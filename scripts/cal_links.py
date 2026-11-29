@@ -213,7 +213,7 @@ OVERRIDES = {
     ('2026-12-11', '联邦政府拨款截止日'): [
         ('公法 119-103 全文（govinfo）', 'https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf'),
         ('H.R.6500 立法进程（congress.gov）', 'https://www.congress.gov/bill/119th-congress/house-bill/6500'),
-        ('华盛顿邮报 11-23（参院共和党对切断伊朗战事经费松口）', 'https://washingtonpost.com/business/2026/11/23/senate-gop-leaders-signal-openness-cutting-off-iran-war-funding'),
+        ('The Hill 11-25（三处卡点：大麻禁令、对伊经费、国防追加）', 'https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline'),
     ],
     ('2026-11-19', '中美元首双边会晤（深圳）'): [
         ('中国外交部通稿 11-19', 'https://www.mfa.gov.cn/zyxw/202611/t20261119_12062924.shtml'),
