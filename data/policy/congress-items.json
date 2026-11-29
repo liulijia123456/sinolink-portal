@@ -1,9 +1,1279 @@
 {
   "schema": 1,
   "board": "congress",
-  "updated_at": "2026-11-28 08:40",
-  "count": 2075,
+  "updated_at": "2026-11-29 08:42",
+  "count": 2090,
   "items": [
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2025-06-26",
+      "stage_date": "2025-06-26",
+      "title": "Preventing Pretrial Gun Purchases Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4173",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4173",
+      "brief": {
+        "at": "2026-11-20",
+        "body": "众议院法案 H.R. 4173《禁止审前释放人员购枪法案》，民主党众议员 Daniel S. Goldman（D-NY-10）于 2025 年 6 月 26 日提出。\n禁止向受审前释放令约束、被禁止购买、持有或接收枪支弹药者出售或转让枪支弹药；并设立补助，支持各州与印第安部落向国家即时犯罪背景核查系统报送审前释放令信息。\n最新行动：2025 年 6 月 26 日，提出当日转交众议院司法委员会。\n据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《禁止审前释放人员购枪法案》",
+      "domain": "司法/执法",
+      "actions": [
+        {
+          "date": "2025-06-26",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-26",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Daniel S. Goldman",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY-10",
+      "committee": "the Judiciary"
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-09",
+      "stage_date": "2026-07-15",
+      "title": "Less Bureaucracy, Better Tribal Education Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9604",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
+      "official_no": "H.R. 9604",
+      "brief": {
+        "at": "2026-10-28",
+        "body": "《减少官僚程序改善部落教育法案》，2026 年 10 月以口头表决后的记名投票 20 票赞成、15 票反对获委员会修正通过并提交全院。\n法案将印第安基础教育、高等教育、职业与技术教育及职业康复相关的职能与权限，由教育部整体移交内政部。\n移交范围为法案生效前教育部行使的全部相关职能；背景是 2025 年 11 月教育部与内政部已就由内政部管理相关竞赛、提供技术服务达成跨部门协议。\n20 比 15 的接近票数显示委员会内部分歧明显，主要争议集中于部落咨询机制与项目连续性。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "减少官僚程序改善部落教育法案",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Burgess Owens",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-UT-4",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-09",
+      "stage_date": "2026-07-15",
+      "title": "Less Bureaucracy, Better International Education Oversight Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9603",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "official_no": "H.R. 9603",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "众议院法案 H.R. 9603《减少官僚程序、改进国际教育监督法案》，由共和党议员 Joe Wilson 于 2026-07-09 提出。\n将教育部国际与外语研究项目的相关职能移交国务院。\n最新行动为 2026-07-15 的「委员会以点名表决 20 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《减少官僚程序、改进国际教育监督法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Joe Wilson",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-SC-2",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-09",
+      "stage_date": "2026-11-17",
+      "title": "Less Bureaucracy, Better Workforce Development Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9607",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 776.",
+      "official_no": "H.R. 9607",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "众议院法案 H.R. 9607《减少官僚程序、改进劳动力发展法案》，由共和党议员 Tim Walberg 于 2026-07-09 提出。\n将教育部劳动力发展项目职能移交劳工部就业与培训管理局。\n最新行动为 2026-11-17 的「列入众议院联合日程第 776 号」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《减少官僚程序、改进劳动力发展法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-11-17",
+          "text": "Placed on the Union Calendar, Calendar No. 776.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Tim Walberg",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MI-5",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-09",
+      "stage_date": "2026-07-15",
+      "title": "Less Bureaucracy, Better Student Aid Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9609",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+      "official_no": "H.R. 9609",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "众议院法案 H.R. 9609《减少官僚程序、改进学生资助法案》，由共和党议员 Tim Walberg 于 2026-07-09 提出。\n将联邦学生贷款服务、违约债务追收等职能由教育部移交财政部。\n最新行动为 2026-07-15 的「委员会以点名表决 19 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《减少官僚程序、改进学生资助法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Tim Walberg",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MI-5",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-09",
+      "stage_date": "2026-07-15",
+      "title": "Less Bureaucracy, Better Higher Education Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9611",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "official_no": "H.R. 9611",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "众议院法案 H.R. 9611《减少官僚程序、改进高等教育法案》，由共和党议员 Mark Harris 于 2026-07-09 提出。\n将教育部高等教育项目职能移交劳工部就业与培训管理局。\n最新行动为 2026-07-15 的「委员会以点名表决 20 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《减少官僚程序、改进高等教育法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Mark Harris",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NC-8",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-09",
+      "stage_date": "2026-11-05",
+      "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9605",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 767.",
+      "official_no": "H.R. 9605",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "众议院法案 H.R. 9605《减少官僚程序、改进外国医学认证法案》，由共和党议员 Glenn Grothman 于 2026-07-09 提出。\n将外国医学院认证相关职能由教育部移交卫生与公众服务部。\n最新行动为 2026-11-05 的「列入众议院联合日程第 767 号」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《减少官僚程序、改进外国医学认证法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-11-05",
+          "text": "Placed on the Union Calendar, Calendar No. 767.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Glenn Grothman",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-WI-6",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-09",
+      "stage_date": "2026-07-15",
+      "title": "Less Bureaucracy, Better K–12 Education Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9610",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+      "official_no": "H.R. 9610",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "众议院法案 H.R. 9610《减少官僚程序、改进K-12教育法案》，由共和党议员 Mark Harris 于 2026-07-09 提出。\n将教育部中小学教育项目职能移交劳工部。\n最新行动为 2026-07-15 的「委员会以点名表决 19 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《减少官僚程序、改进K-12教育法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Financial Services, Natural Resources, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Mark Harris",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NC-8",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-01-20",
+      "stage_date": "2026-02-03",
+      "title": "Consolidated Appropriations Act, 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7148",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Became Public Law No: 119-75.",
+      "official_no": "H.R. 7148",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "【政策背景】美国联邦拨款按 12 项常规拨款法案分项审议，财年自 10 月 1 日起算。2026 财年拨款进程未能在财年初完成，国会遂以综合拨款与持续决议相结合的方式维持政府运转。该案即为此种组合安排的载体，2026年2月3日经总统签署成为第 119-75 号公法，已具直接执行效力。\n【核心内容】据国会研究服务局摘要，该法为多个联邦部门与机构提供 2026 财年剩余时间的拨款，并为国土安全部提供持续拨款至 2026 年 2 月 13 日；同时延长多项到期计划与授权。具体而言，该法纳入 12 项常规拨款法案中的 5 项，其余部门按持续决议方式维持既有水平运行。摘要还述及该法对到期授权的延长安排。\n【要点提炼】其一，该法已生效，其效力为提供拨款与延长授权，不涉及新的实体政策规则。其二，国土安全部的拨款仅延至 2026 年 2 月 13 日，构成后续立法的时间节点，逾期须再行处理。其三，未纳入本法的 7 项常规拨款法案仍待单独审议，相关机构的预算水平在持续决议期内维持不变。其四，具体项目金额与附条件条款以公法文本为准，摘要未逐项列明。",
+        "tier": "full",
+        "stage": "enact"
+      },
+      "title_cn": "《2026年综合拨款法案》",
+      "domain": "财政/税收",
+      "actions": [
+        {
+          "date": "2026-02-03",
+          "text": "Became Public Law No: 119-75.",
+          "tag": "总统"
+        },
+        {
+          "date": "2026-02-03",
+          "text": "Signed by President.",
+          "tag": "总统"
+        },
+        {
+          "date": "2026-02-03",
+          "text": "Presented to President.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-01-30",
+          "text": "Passed/agreed to in Senate: Passed Senate, under the order of 1/30/2026, having achieved 60 votes in the affirmative, with amendments by Yea-Nay Vote. 71 - 29. Record Vote Number: 20.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-01-26",
+          "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 302.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-01-26",
+          "text": "Received in the Senate. Read the first time. Placed on Senate Legislative Calendar under Read the First Time. (Legislative Day January 15, 2026).",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-01-22",
+          "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 341 - 88 (Roll No. 45). (text of amendment in the nature of a substitute: CR H1193-1297)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-01-20",
+          "text": "Referred to the Committee on Appropriations, and in addition to the Committees on the Budget, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-01-20",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Tom Cole",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-OK-4",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-09",
+      "stage_date": "2026-11-17",
+      "title": "Less Bureaucracy, Better Family Engagement Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9608",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 775.",
+      "official_no": "H.R. 9608",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "众议院法案 H.R. 9608《减少官僚程序、改进家庭参与法案》，由共和党议员 Mary E. Miller 于 2026-07-09 提出。\n将教育部四项中小学家庭参与项目的职能移交卫生与公众服务部。\n最新行动为 2026-11-17 的「列入众议院联合日程第 775 号」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《减少官僚程序、改进家庭参与法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-11-17",
+          "text": "Placed on the Union Calendar, Calendar No. 775.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Mary E. Miller",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-IL-15",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-01-20",
+      "stage_date": "2026-04-30",
+      "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7147",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Became Public Law No: 119-86.",
+      "official_no": "H.R. 7147",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "【政策背景】2025 年底至 2026 年初，国土安全部拨款争议导致该部出现部分停摆。国会随后分步处理：先就大部分机构通过拨款，对移民与海关执法局及边境巡逻队另作安排，并就停摆期间的债务确认与工资补发作出规定。该法即为此轮分步处理的产物，2026年4月30日成为第 119-86 号公法。\n【核心内容】据国会研究服务局摘要，该法为国土安全部及其下属机构与办公室提供 2026 财年拨款，但排除移民与海关执法局及美国边境巡逻队两项。该法同时包含批准部分停摆期间所产生债务的条款，并为相关人员提供工资补发安排。摘要所述内容集中于拨款覆盖范围与停摆后续处理。\n【要点提炼】其一，该法已生效，属拨款与停摆收尾类立法，不含新的移民实体规则。其二，被排除的两个机构需另行取得拨款，构成后续立法与预算谈判的观察节点。其三，工资补发与债务批准条款解决的是停摆期间的执行问题，具体金额与程序以公法文本为准。其四，该法与同期综合拨款法共同构成 2026 财年的分段拨款安排。",
+        "tier": "full",
+        "stage": "enact"
+      },
+      "title_cn": "《2026年国土安全及进一步追加持续拨款法案》",
+      "domain": "财政/税收",
+      "actions": [
+        {
+          "date": "2026-04-30",
+          "text": "Became Public Law No: 119-86.",
+          "tag": "总统"
+        },
+        {
+          "date": "2026-04-30",
+          "text": "Signed by President.",
+          "tag": "总统"
+        },
+        {
+          "date": "2026-04-30",
+          "text": "Presented to President.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-04-02",
+          "text": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-03-27",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-02-02",
+          "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 311.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-01-30",
+          "text": "Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-01-26",
+          "text": "Received in the Senate.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-01-22",
+          "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 220 - 207 (Roll no. 42). (text of amendment in the nature of a substitute: CR H1300-1311)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-01-22",
+          "text": "Rule H. Res. 1014 passed House.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-01-20",
+          "text": "Referred to the Committee on Appropriations, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-01-20",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Tom Cole",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-OK-4",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-09",
+      "stage_date": "2026-07-15",
+      "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9606",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "official_no": "H.R. 9606",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "众议院法案 H.R. 9606《减少官僚程序、改进学生家长托育法案》，由共和党议员 Robert F. Onder 于 2026-07-09 提出。\n将教育部面向低收入学生家长的托育准入项目职能移交卫生与公众服务部。\n最新行动为 2026-07-15 的「委员会以点名表决 20 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《减少官僚程序、改进学生家长托育法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Robert F. Onder",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MO-3",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-09",
+      "stage_date": "2026-07-15",
+      "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9602",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "official_no": "H.R. 9602",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "众议院法案 H.R. 9602《减少官僚程序、改进外国捐赠透明度法案》，由共和党议员 Michael Baumgartner 于 2026-07-09 提出。\n将教育部外国捐赠与合同披露职能移交国务院。\n最新行动为 2026-07-15 的「委员会以点名表决 20 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《减少官僚程序、改进外国捐赠透明度法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-07-15",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Michael Baumgartner",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-WA-5",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-06-17",
+      "stage_date": "2026-11-20",
+      "title": "Hurricane Hunter Aircraft Recapitalization Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4802",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
+      "official_no": "S. 4802",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "【政策背景】「飓风猎人」指美国用于穿越热带气旋、投放探空仪并采集气象数据的改装飞机机队，其机体老化与替换需求长期由海洋与大气管理部门与国会讨论。该案由参议院商务、科学和交通委员会审议，2026年11月20日以替代性修正案报送并列入参议院立法日程第 723 号，附书面报告第 119-167 号。\n【核心内容】队列未提供官方摘要，具体条文以 congress.gov 文本为准。据记录案名与委员会报送情况，该案涉及飓风观测机队的更新换代安排，可能包括采购、改装或机队规模调整；具体机型数量、授权额度、采购时间表与实施主体，现有素材未予列明，本速览不作推定。\n【要点提炼】其一，该案属装备采购与观测能力类立法，授权额度与年度拨款程序相互独立，实际采购须经拨款落实。其二，程序上已完成委员会报送并列入参议院立法日程，下一观察节点为参议院全院审议。其三，该案的政策领域在 congress.gov 被标为公共土地与自然资源，与案名所指的航空器更新主题存在口径差异，引用时以案名与委员会管辖为准。其四，条款细节缺少官方摘要，须以 congress.gov 正式文本核实。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《飓风猎人飞机更新换代法案》",
+      "domain": "国防/安全",
+      "actions": [
+        {
+          "date": "2026-11-20",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-11-20",
+          "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-167.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-22",
+          "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-06-17",
+          "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-06-17",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Maria Cantwell",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-WA",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-06-18",
+      "stage_date": "2026-06-18",
+      "title": "No 9/11 Family Left Behind Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9350",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 9350",
+      "brief": {
+        "at": "2026-10-28",
+        "body": "《2026 年不落下任何 9·11 家庭法案》，由纽约州民主党众议员丹尼尔·戈德曼于 2026 年 6 月 18 日提出，交付众议院司法委员会。\n政策领域标注为犯罪与执法，法案名称指向 9·11 事件受害者家属的权益保障。\n此类法案通常涉及受害者赔偿基金的申领资格、程序时限或证据标准，亦可能涉及对外国主权豁免的调整。\n官方摘要未取得，具体条款以 congress.gov 文本为准，不凭标题推定。\n自提出后无进一步程序动作。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "2026 年不落下任何 9·11 家庭法案",
+      "domain": "社会保障",
+      "actions": [
+        {
+          "date": "2026-06-18",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-06-18",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Daniel S. Goldman",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY-10",
+      "committee": "the Judiciary"
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-05-13",
+      "stage_date": "2026-11-17",
+      "title": "DC ROADS Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8801",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 779.",
+      "official_no": "H.R. 8801",
+      "sponsor": "Scott Perry",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-PA-10",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-11-17",
+          "text": "Placed on the Union Calendar, Calendar No. 779.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-05-20",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 22 - 18.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-05-13",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-05-13",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《华盛顿特区抵制压迫性机动车驾驶附加费（DC ROADS）法案》",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《华盛顿特区抵制压迫性机动车驾驶附加费（DC ROADS）法案》（H.R. 8801），由宾夕法尼亚州共和党众议员斯科特·佩里于 2026 年 5 月 13 日提出，交付众议院监督和政府改革委员会。\n案名全称“DC Rejecting Oppressive Automotive Driving Surcharges Act”，官方标题为禁止在哥伦比亚特区征收拥堵费。\n2026 年 5 月 20 日由该委员会以 22 对 18 票表决通过修正案后报送，11 月 17 日列入众议院联合日程第 779 号，进入全院审议备选序列。\n本条系元数据更新重新进入抓取窗口，最新行动日期为 2026 年 11 月 17 日，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准；特区地方立法须经国会审议期，本阶段不涉执行。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-04-06",
+      "stage_date": "2026-04-21",
+      "title": "A Stronger Workforce for America Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8210",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 14.",
+      "official_no": "H.R. 8210",
+      "sponsor": "Tim Walberg",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MI-5",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-04-21",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 14.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-04-06",
+          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-04-06",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2026年美国劳动力增强法案》",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《2026 年美国劳动力增强法案》（H.R. 8210），由密歇根州共和党众议员蒂姆·沃尔伯格于 2026 年 4 月 6 日提出，交付众议院教育和劳动力委员会，并同时交付筹款委员会。\n官方标题为重新授权《劳动力创新与机会法》，该法是联邦职业培训与就业服务体系的主干立法，上次全面授权为 2014 年。\n2026 年 4 月 21 日由众议院委员会以 19 对 14 票表决通过修正案后报送，尚未列入全院议事日程；后续观察节点为规则委员会审议与全院表决。\n本条系元数据更新重新进入抓取窗口，最新行动日期为 2026 年 4 月 21 日，非近日新增立法行动。\n队列未提供官方摘要，重新授权期限、经费规模与绩效条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2025-09-19",
+      "stage_date": "2026-11-17",
+      "title": "Stop DC CAMERA Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5525",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 778.",
+      "official_no": "H.R. 5525",
+      "sponsor": "Scott Perry",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-PA-10",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-11-17",
+          "text": "Placed on the Union Calendar, Calendar No. 778.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-03-18",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 21 - 19.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-09-19",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-09-19",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《华盛顿特区停止专制性机动车执法与恢复自治（Stop DC CAMERA）法案》",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《华盛顿特区停止专制性机动车执法与恢复自治（Stop DC CAMERA）法案》（H.R. 5525），由宾夕法尼亚州共和党众议员斯科特·佩里于 2025 年 9 月 19 日提出，交付众议院监督和政府改革委员会。\n案名全称“Stop DC Capital Authoritarian Motorvehicle Enforcement and Restoration of Autonomy Act”，官方标题为废止哥伦比亚特区使用自动交通执法系统的权限，并允许设置禁止红灯右转的标志。\n2026 年 11 月 17 日列入众议院联合日程第 778 号，进入全院审议备选序列。\n本条系元数据更新重新进入抓取窗口，最新行动日期为 2026 年 11 月 17 日，非近日新增立法行动。\n队列未提供官方摘要，废止范围与既有罚单处理方式以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-11-27",
+      "stage_date": "2026-11-27",
+      "title": "To amend the Egg Products Inspection Act to protect the sale by small farms and use of ungraded shell eggs that are clean, sound, and clearly labeled, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11165",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Agriculture.",
+      "official_no": "H.R. 11165",
+      "sponsor": "Michael Cloud",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TX-27",
+      "committee": "Agriculture",
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "text": "Referred to the House Committee on Agriculture.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-27",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《修订〈蛋制品检验法〉以保护小农场销售与使用未分级带壳蛋法案》",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《修订〈蛋制品检验法〉以保护小农场销售与使用未分级带壳蛋法案》（H.R. 11165），由得克萨斯州共和党众议员迈克尔·克劳德于 2026 年 11 月 27 日提出，交付众议院农业委员会。\n官方标题为修订《蛋制品检验法》，保护小农场销售及使用清洁、完好且标识清晰的未分级带壳蛋。\n该法现行框架对带壳蛋的清洗、分级、冷藏与跨州销售设有统一要求，本议案指向小规模生产者的合规豁免边界。\n2026 年 11 月 27 日提出当日转交委员会，尚无后续立法行动；下一观察节点为农业委员会是否排期审议。\n队列未提供官方摘要，条文尚未由 GPO 发布，“小农场”的规模门槛与销售范围无法核实，以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-11-27",
+      "stage_date": "2026-11-27",
+      "title": "Commending and congratulating the Kansas City Current on winning the 2026 National Women's Soccer League Championship.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1675",
+      "source": "国会官网",
+      "kind": "众议院决议",
+      "agency": "众议院 · Referred to the House Committee on Oversight and Government Reform.",
+      "official_no": "H.Res. 1675",
+      "sponsor": "Emanuel Cleaver",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MO-5",
+      "committee": "Oversight and Government Reform",
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-27",
+          "text": "Submitted in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《祝贺堪萨斯城潮流队夺得2026年全国女子足球联赛冠军决议》",
+      "domain": "其他",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《祝贺堪萨斯城潮流队夺得 2026 年全国女子足球联赛冠军决议》（H.Res. 1675），由密苏里州民主党众议员伊曼纽尔·克利弗于 2026 年 11 月 27 日提出，交付众议院监督和政府改革委员会。\n该决议为礼仪性表彰文本，祝贺总部位于密苏里州堪萨斯城的堪萨斯城潮流队获得 2026 年美国全国女子足球联赛冠军。\n众议院决议不具法律约束力，不产生拨款或监管效力，通过与否仅具象征意义。\n2026 年 11 月 27 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，决议正文所载队员与教练名单以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2025-09-17",
+      "stage_date": "2025-09-17",
+      "title": "988 LGBTQ+ Youth Access Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5434",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
+      "official_no": "H.R. 5434",
+      "sponsor": "Raja Krishnamoorthi",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-IL-8",
+      "committee": "Energy and Commerce",
+      "actions": [
+        {
+          "date": "2025-09-17",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-09-17",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年988热线性少数青年帮扶准入法案》",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《2025 年 988 热线性少数青年帮扶准入法案》（H.R. 5434），由伊利诺伊州民主党众议员拉贾·克里希纳穆尔蒂于 2025 年 9 月 17 日提出，交付众议院能源和商业委员会。\n官方标题为要求卫生与公众服务部部长为向 9-8-8 自杀预防热线求助的性少数青年投入充足资源。\n988 热线于 2022 年启用，由药物滥用和精神健康服务管理局统筹，各州负责本地呼叫中心运营。\n2025 年 9 月 17 日提出当日转交委员会，此后无进一步立法行动；本条系第 119 届国会法案，非近日新进展。\n队列未提供官方摘要，资源投入的具体形式与额度以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-23",
+      "stage_date": "2026-07-23",
+      "title": "Businessowner Immigration Rights and Responsibilities Information Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9943",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Small Business.",
+      "official_no": "H.R. 9943",
+      "sponsor": "Nydia M. Velázquez",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY-7",
+      "committee": "Small Business",
+      "actions": [
+        {
+          "date": "2026-07-23",
+          "text": "Referred to the House Committee on Small Business.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-23",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2026年企业主移民权利与责任信息法案》",
+      "domain": "产业/企业",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《2026 年企业主移民权利与责任信息法案》（H.R. 9943），由纽约州民主党众议员妮迪亚·贝拉斯克斯于 2026 年 7 月 23 日提出，交付众议院小企业委员会。\n官方标题为修订《小企业法》，帮助小企业所有者与雇员了解其在移民执法方面的权利与责任。\n议案指向由小企业管理局提供合规信息与指引，不直接改变移民实体规则。\n2026 年 7 月 23 日提出当日转交委员会，此后无进一步程序动作。\n队列未提供官方摘要，信息提供的载体、语言版本与更新义务以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-07-21",
+      "stage_date": "2026-07-21",
+      "title": "Never Forget the Victims of Terrorism: Joseph D. Mistrulli and Alan Kleinberg USVSST Fund Solvency Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9795",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 9795",
+      "sponsor": "Laura Gillen",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY-4",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2026-07-21",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-21",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《“永不遗忘恐怖主义受害者”美国国家资助恐怖主义受害者基金偿付能力法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《“永不遗忘恐怖主义受害者”美国国家资助恐怖主义受害者基金偿付能力法案》（H.R. 9795），由纽约州民主党众议员劳拉·吉伦于 2026 年 7 月 21 日提出，交付众议院司法委员会。\n官方标题为扩大美国国家资助恐怖主义受害者基金的临时借款权限与强制性分配。\n该基金依 2015 年立法设立，向国家资助恐怖主义事件的受害者提供赔付，资金来源为刑事罚金与没收资产。\n2026 年 7 月 21 日提出当日转交委员会，此后无进一步立法行动；下一观察节点为司法委员会是否排期审议。\n队列未提供官方摘要，借款上限、分配比例与时限以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-11-17",
+      "stage_date": "2026-11-17",
+      "title": "WATCH Russia Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11038",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Foreign Affairs.",
+      "official_no": "H.R. 11038",
+      "sponsor": "Wesley Bell",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MO-1",
+      "committee": "Foreign Affairs",
+      "actions": [
+        {
+          "date": "2026-11-17",
+          "text": "Referred to the House Committee on Foreign Affairs.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《警告盟友并追踪俄罗斯隐蔽敌对行动（WATCH Russia）法案》",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《警告盟友并追踪俄罗斯隐蔽敌对行动（WATCH Russia）法案》（H.R. 11038），由密苏里州民主党众议员韦斯利·贝尔于 2026 年 11 月 17 日提出，交付众议院外交事务委员会。\n案名全称“Warning Allies and Tracking Covert Hostilities by Russia Act”，官方标题为要求国务卿就俄罗斯对北约盟国实施的“灰色地带”活动向国会通报。\n议案以国会知情与通报义务为切入点，不直接设定制裁或军事授权。\n2026 年 11 月 17 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，通报的触发标准、频次与密级以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-11-19",
+      "stage_date": "2026-11-19",
+      "title": "Cyber Resilience for Critical Infrastructure Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11127",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in ea",
+      "official_no": "H.R. 11127",
+      "sponsor": "George Whitesides",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-27",
+      "committee": "Science, Space, and Technology",
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《关键基础设施网络韧性法案》",
+      "domain": "科技/AI",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《关键基础设施网络韧性法案》（H.R. 11127），由加利福尼亚州民主党众议员乔治·怀特塞兹于 2026 年 11 月 19 日提出，交付众议院科学、太空和技术委员会，并同时交付国土安全委员会。\n官方标题为要求国家标准与技术研究院院长就关键基础设施所有者与运营者及时修补软件漏洞设定基准，并设立用于补丁现代化与降低运营技术暴露面的拨款计划。\n2026 年 11 月 19 日提出当日转交两委员会，尚无后续程序动作。\n下一观察节点为两委员会先后审议；若涉及拨款授权，还需与年度预算程序衔接。\n队列未提供官方摘要，基准内容与拨款规模以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-11-19",
+      "stage_date": "2026-11-19",
+      "title": "PROTECT Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11124",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of ",
+      "official_no": "H.R. 11124",
+      "sponsor": "Shri Thanedar",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MI-13",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《为动荡国家提供救济、机会与临时延期（PROTECT）法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《为动荡国家提供救济、机会与临时延期（PROTECT）法案》（H.R. 11124），由密歇根州民主党众议员什里·塔内达尔于 2026 年 11 月 19 日提出，交付众议院司法委员会，并同时交付规则委员会。\n案名全称“Providing Relief, Opportunity, and Temporary Extensions for Countries in Turmoil Act”，官方标题为禁止终止对特定外国的临时保护身份认定。\n临时保护身份由国土安全部依《移民与国籍法》第 244 条指定，涉指定条件、延期与终止程序。\n2026 年 11 月 19 日提出当日转交两委员会，尚无后续程序动作。\n队列未提供官方摘要，所涉国家名单与限制期限以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-11-19",
+      "stage_date": "2026-11-19",
+      "title": "Families Fly Together Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11126",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Transportation and Infrastructure.",
+      "official_no": "H.R. 11126",
+      "sponsor": "Eugene Simon Vindman",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-VA-7",
+      "committee": "Transportation and Infrastructure",
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the House Committee on Transportation and Infrastructure.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2026年家庭同座飞行法案》",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《2026 年家庭同座飞行法案》（H.R. 11126），由弗吉尼亚州民主党众议员尤金·温德曼于 2026 年 11 月 19 日提出，交付众议院交通和基础设施委员会。\n官方标题为修订《2024 年联邦航空管理局再授权法》，要求交通部长就航班家庭同座事项发布最终规则。\n现行法要求航空公司制定家庭同座政策但未设强制标准，本议案将义务推进至部门规章层面。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作；下一观察节点为委员会审议与规章草案公示。\n队列未提供官方摘要，“家庭”的年龄与人数界定以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-11-19",
+      "stage_date": "2026-11-19",
+      "title": "Transboundary Groundwater Research and Mapping Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11125",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Natural Resources.",
+      "official_no": "H.R. 11125",
+      "sponsor": "Juan Vargas",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-52",
+      "committee": "Natural Resources",
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《跨境地下水研究与测绘法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《跨境地下水研究与测绘法案》（H.R. 11125），由加利福尼亚州民主党众议员胡安·巴尔加斯于 2026 年 11 月 19 日提出，交付众议院自然资源委员会。\n官方标题为授权内政部长与加利福尼亚州及其他相关主体合作，对重点跨境含水层开展水文地质特征刻画、测绘与建模。\n议案属研究授权类，不改变跨境水资源的分配规则或条约义务。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，授权额度、重点含水层清单与合作方范围以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-11-19",
+      "stage_date": "2026-11-19",
+      "title": "Enhancing Oversight to End Discrimination in Policing Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11123",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 11123",
+      "sponsor": "Marilyn Strickland",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-WA-10",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《加强监督以终止警务歧视法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《加强监督以终止警务歧视法案》（H.R. 11123），由华盛顿州民主党众议员玛丽莲·斯特里克兰于 2026 年 11 月 19 日提出，交付众议院司法委员会。\n官方标题为改革司法部开展的“模式或惯例”调查，即针对执法机构系统性违法行为的联邦调查程序。\n该调查权源于 1994 年《暴力犯罪控制与执法法》，司法部可据此寻求法院监督下的整改协议。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，改革的具体环节与救济手段以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-28",
+      "introduced": "2026-11-19",
+      "stage_date": "2026-11-19",
+      "title": "To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11122",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
+      "official_no": "H.R. 11122",
+      "sponsor": "Darren Soto",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-FL-9",
+      "committee": "Energy and Commerce",
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《数据中心与LEED认证信息公开网站法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《数据中心与 LEED 认证信息公开网站法案》（H.R. 11122），由佛罗里达州民主党众议员达伦·索托于 2026 年 11 月 19 日提出，交付众议院能源和商业委员会。\n官方标题为要求能源部长建设并维护一个网站，公开数据中心与 LEED 认证相关信息。\n议案为信息公开与网站建设义务，未设能效强制标准或数据中心准入条件。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，网站字段、更新频次与是否需年度报告以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
     {
       "board": "congress",
       "date": "2026-11-27",
@@ -51,10 +1321,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Oversight and Government Reform, Financial Services, Ways and Means, Rules, and En",
       "official_no": "H.R. 10076",
-      "sponsor": "Michael T. McCaul",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-TX-10",
-      "committee": "Foreign Affairs",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 10076《2026年林赛·格雷厄姆制裁俄罗斯与伊朗法案》，由共和党议员 Michael T. McCaul（R-TX-10）于 2026 年 8 月 10 日提出。\n官方标题为「对俄罗斯联邦实施制裁及其他措施」，案名同时列明伊朗，但官方标题仅述俄罗斯，涉伊朗条款无法从公开元数据核实。\n交付众议院外交事务委员会，并另交司法、监督和政府改革、金融服务、筹款、规则、能源和商业五委员会按管辖范围分阶段审议。\n最新行动为 2026-08-10 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，制裁对象、门槛与执行机制以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2026年林赛·格雷厄姆制裁俄罗斯与伊朗法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-08-10",
@@ -67,14 +1341,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2026年林赛·格雷厄姆制裁俄罗斯与伊朗法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 10076《2026年林赛·格雷厄姆制裁俄罗斯与伊朗法案》，由共和党议员 Michael T. McCaul（R-TX-10）于 2026 年 8 月 10 日提出。\n官方标题为「对俄罗斯联邦实施制裁及其他措施」，案名同时列明伊朗，但官方标题仅述俄罗斯，涉伊朗条款无法从公开元数据核实。\n交付众议院外交事务委员会，并另交司法、监督和政府改革、金融服务、筹款、规则、能源和商业五委员会按管辖范围分阶段审议。\n最新行动为 2026-08-10 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，制裁对象、门槛与执行机制以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Michael T. McCaul",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TX-10",
+      "committee": "Foreign Affairs"
     },
     {
       "board": "congress",
@@ -87,10 +1357,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Financial Services, Ways and Means, Oversight and Government Reform, Energy and Co",
       "official_no": "H.R. 6856",
-      "sponsor": "Brian K. Fitzpatrick",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-PA-1",
-      "committee": "Foreign Affairs",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 6856《2025年以实力促和平应对俄罗斯法案》，由共和党议员 Brian K. Fitzpatrick（R-PA-1）于 2025 年 12 月 18 日提出。\n官方标题规定，在俄罗斯政府拒绝与乌克兰谈判和平协议、违反已达成的协议或再次对乌克兰发动军事入侵的情形下，对俄罗斯联邦实施制裁及其他措施。\n交付众议院外交事务委员会，并另交司法、金融服务、筹款、监督和政府改革、能源和商业、规则六委员会分阶段审议。\n最新行动为 2025-12-18 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，制裁触发条件与豁免条款的具体文本以 congress.gov 为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2025年以实力促和平应对俄罗斯法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2025-12-18",
@@ -103,14 +1377,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2025年以实力促和平应对俄罗斯法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 6856《2025年以实力促和平应对俄罗斯法案》，由共和党议员 Brian K. Fitzpatrick（R-PA-1）于 2025 年 12 月 18 日提出。\n官方标题规定，在俄罗斯政府拒绝与乌克兰谈判和平协议、违反已达成的协议或再次对乌克兰发动军事入侵的情形下，对俄罗斯联邦实施制裁及其他措施。\n交付众议院外交事务委员会，并另交司法、金融服务、筹款、监督和政府改革、能源和商业、规则六委员会分阶段审议。\n最新行动为 2025-12-18 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，制裁触发条件与豁免条款的具体文本以 congress.gov 为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Brian K. Fitzpatrick",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-PA-1",
+      "committee": "Foreign Affairs"
     },
     {
       "board": "congress",
@@ -123,10 +1393,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each",
       "official_no": "H.R. 10459",
-      "sponsor": "Janice D. Schakowsky",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-IL-9",
-      "committee": "Oversight and Government Reform",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 10459《2026年美国爱国企业法案》，由民主党议员 Janice D. Schakowsky（D-IL-9）于 2026 年 9 月 16 日提出。\n官方标题为修订《美国法典》第 41 编公共合同部分与第 10 编武装力量部分，对联邦合同增设新要求；门槛、适用范围与合规证明方式未见于公开元数据。\n交付众议院监督和政府改革委员会，并另交军事委员会分阶段审议。\n最新行动为 2026-09-16 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2026年美国爱国企业法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-09-16",
@@ -139,14 +1413,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2026年美国爱国企业法案》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 10459《2026年美国爱国企业法案》，由民主党议员 Janice D. Schakowsky（D-IL-9）于 2026 年 9 月 16 日提出。\n官方标题为修订《美国法典》第 41 编公共合同部分与第 10 编武装力量部分，对联邦合同增设新要求；门槛、适用范围与合规证明方式未见于公开元数据。\n交付众议院监督和政府改革委员会，并另交军事委员会分阶段审议。\n最新行动为 2026-09-16 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Janice D. Schakowsky",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-IL-9",
+      "committee": "Oversight and Government Reform"
     },
     {
       "board": "congress",
@@ -159,10 +1429,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Ways and Means.",
       "official_no": "H.R. 1805",
-      "sponsor": "Carol D. Miller",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-WV-1",
-      "committee": "Ways and Means",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 1805《农村社区医院援助（ARCH）法案》，由共和党议员 Carol D. Miller（R-WV-1）于 2025 年 3 月 3 日提出。案名 ARCH 系 Assistance for Rural Community Hospitals 的缩写。\n据国会研究服务局摘要，法案将「医保依赖医院计划」与「低业务量医院」的支付调整延长至 2031 财年，并要求政府问责局就依医保支付分类获得认定的医院数量提交报告。\n交付众议院筹款委员会。\n最新行动为 2025-03-03 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n摘要为国会研究服务局整理稿，延长方式与支付基数以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《农村社区医院援助（ARCH）法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2025-03-03",
@@ -175,14 +1449,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《农村社区医院援助（ARCH）法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 1805《农村社区医院援助（ARCH）法案》，由共和党议员 Carol D. Miller（R-WV-1）于 2025 年 3 月 3 日提出。案名 ARCH 系 Assistance for Rural Community Hospitals 的缩写。\n据国会研究服务局摘要，法案将「医保依赖医院计划」与「低业务量医院」的支付调整延长至 2031 财年，并要求政府问责局就依医保支付分类获得认定的医院数量提交报告。\n交付众议院筹款委员会。\n最新行动为 2025-03-03 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n摘要为国会研究服务局整理稿，延长方式与支付基数以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Carol D. Miller",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-WV-1",
+      "committee": "Ways and Means"
     },
     {
       "board": "congress",
@@ -195,10 +1465,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
       "official_no": "H.R. 1794",
-      "sponsor": "Diana Harshbarger",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-TN-1",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 1794《2025年美国—亚伯拉罕协议合作与安全法案》，由共和党议员 Diana Harshbarger（R-TN-1）于 2025 年 3 月 3 日提出。\n官方标题为修订《联邦食品、药品和化妆品法》，在食品药品监督管理局内设立「亚伯拉罕协议办公室」；该办公室职能、人员编制与经费来源未见于公开元数据。\n交付众议院能源和商业委员会。\n最新行动为 2025-03-03 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，办公室职权范围以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2025年美国—亚伯拉罕协议合作与安全法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2025-03-03",
@@ -211,14 +1485,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2025年美国—亚伯拉罕协议合作与安全法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 1794《2025年美国—亚伯拉罕协议合作与安全法案》，由共和党议员 Diana Harshbarger（R-TN-1）于 2025 年 3 月 3 日提出。\n官方标题为修订《联邦食品、药品和化妆品法》，在食品药品监督管理局内设立「亚伯拉罕协议办公室」；该办公室职能、人员编制与经费来源未见于公开元数据。\n交付众议院能源和商业委员会。\n最新行动为 2025-03-03 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，办公室职权范围以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Diana Harshbarger",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TN-1",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -231,10 +1501,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
       "official_no": "H.R. 1779",
-      "sponsor": "Earl L. \"Buddy\" Carter",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-GA-1",
-      "committee": "Economic Development, Public Buildings, and Emergency Management",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 1779《停止浪费性拨款（SWAMP）法案》，由共和党议员 Earl L. \"Buddy\" Carter（R-GA-1）于 2025 年 3 月 3 日提出。案名 SWAMP 系 Stop Wasteful Allocations of Money for Pelosi 的缩写。\n官方标题为要求总务署署长出售名为「议长南希·佩洛西联邦大楼」的联邦房产；处置程序、交易条件与收益用途未见于公开元数据。\n经众议院交通和基础设施委员会转交经济发展、公共建筑和应急管理小组委员会。\n最新行动为 2025-03-03 的小组委员会转交，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《停止浪费性拨款（SWAMP）法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2025-03-03",
@@ -252,14 +1526,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《停止浪费性拨款（SWAMP）法案》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 1779《停止浪费性拨款（SWAMP）法案》，由共和党议员 Earl L. \"Buddy\" Carter（R-GA-1）于 2025 年 3 月 3 日提出。案名 SWAMP 系 Stop Wasteful Allocations of Money for Pelosi 的缩写。\n官方标题为要求总务署署长出售名为「议长南希·佩洛西联邦大楼」的联邦房产；处置程序、交易条件与收益用途未见于公开元数据。\n经众议院交通和基础设施委员会转交经济发展、公共建筑和应急管理小组委员会。\n最新行动为 2025-03-03 的小组委员会转交，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      }
+      "sponsor": "Earl L. \"Buddy\" Carter",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-GA-1",
+      "committee": "Economic Development, Public Buildings, and Emergency Management"
     },
     {
       "board": "congress",
@@ -272,10 +1542,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by th",
       "official_no": "H.R. 1776",
-      "sponsor": "Gary J. Palmer",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-AL-6",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 1776《2025年新医保选择法案》，由共和党议员 Gary J. Palmer（R-AL-6）于 2025 年 3 月 3 日提出。\n官方标题为修订《患者保护与平价医疗法案》，设立再保险计划；风险分担比例、资金来源与适用人群未见于公开元数据。\n交付众议院能源和商业委员会，并另交筹款委员会、教育和劳动力委员会分阶段审议。\n最新行动为 2025-03-03 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2025年新医保选择法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2025-03-03",
@@ -288,14 +1562,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2025年新医保选择法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 1776《2025年新医保选择法案》，由共和党议员 Gary J. Palmer（R-AL-6）于 2025 年 3 月 3 日提出。\n官方标题为修订《患者保护与平价医疗法案》，设立再保险计划；风险分担比例、资金来源与适用人群未见于公开元数据。\n交付众议院能源和商业委员会，并另交筹款委员会、教育和劳动力委员会分阶段审议。\n最新行动为 2025-03-03 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Gary J. Palmer",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-AL-6",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -308,10 +1578,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Oversight and Government Reform.",
       "official_no": "H.R. 1760",
-      "sponsor": "Randy K. Sr. Weber",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-TX-14",
-      "committee": "Oversight and Government Reform",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 1760《维护邮政系统安全（USPS）法案》，由共和党议员 Randy K. Weber Sr.（R-TX-14）于 2025 年 2 月 27 日提出。案名 USPS 系 Upholding a Secure Postal System 的缩写。\n官方标题为要求美国总审计长就邮件及邮政署财产被盗、以及其他与邮政服务相关的民事或刑事违法情形向国会提交报告；报告频次与数据口径未见于公开元数据。\n交付众议院监督和政府改革委员会。\n最新行动为 2025-02-27 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《维护邮政系统安全（USPS）法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2025-02-27",
@@ -324,14 +1598,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《维护邮政系统安全（USPS）法案》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 1760《维护邮政系统安全（USPS）法案》，由共和党议员 Randy K. Weber Sr.（R-TX-14）于 2025 年 2 月 27 日提出。案名 USPS 系 Upholding a Secure Postal System 的缩写。\n官方标题为要求美国总审计长就邮件及邮政署财产被盗、以及其他与邮政服务相关的民事或刑事违法情形向国会提交报告；报告频次与数据口径未见于公开元数据。\n交付众议院监督和政府改革委员会。\n最新行动为 2025-02-27 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Randy K. Sr. Weber",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TX-14",
+      "committee": "Oversight and Government Reform"
     },
     {
       "board": "congress",
@@ -344,10 +1614,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
       "official_no": "H.R. 10177",
-      "sponsor": "Victoria Spartz",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-IN-5",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 10177《州级医疗保健市场竞争法案》，由共和党议员 Victoria Spartz（R-IN-5）于 2026 年 8 月 27 日提出。\n官方标题为要求卫生与公众服务部规划与评估助理部长办公室就各州医疗保健领域的竞争与机构整合状况开展年度研究；研究年限、报告内容与是否附带政策建议未见于公开元数据。\n交付众议院能源和商业委员会。\n最新行动为 2026-08-27 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要；该案官方标题与同院 H.R. 3017 完全一致，两案关系未见于公开记录，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《州级医疗保健市场竞争法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2026-08-27",
@@ -360,14 +1634,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《州级医疗保健市场竞争法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 10177《州级医疗保健市场竞争法案》，由共和党议员 Victoria Spartz（R-IN-5）于 2026 年 8 月 27 日提出。\n官方标题为要求卫生与公众服务部规划与评估助理部长办公室就各州医疗保健领域的竞争与机构整合状况开展年度研究；研究年限、报告内容与是否附带政策建议未见于公开元数据。\n交付众议院能源和商业委员会。\n最新行动为 2026-08-27 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要；该案官方标题与同院 H.R. 3017 完全一致，两案关系未见于公开记录，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Victoria Spartz",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-IN-5",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -380,10 +1650,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
       "official_no": "H.R. 3017",
-      "sponsor": "Victoria Spartz",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-IN-5",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 3017《州级医疗保健自由度衡量法案》，由共和党议员 Victoria Spartz（R-IN-5）于 2025 年 4 月 24 日提出。\n据国会研究服务局摘要，法案要求卫生与公众服务部规划与评估助理部长办公室在生效后十年内每年开展研究，内容涉及医疗专业人员执业许可、医院与医疗保险公司等实体的并购整合，并向国会报告，且须与反垄断执法机构协商。\n交付众议院能源和商业委员会。\n最新行动为 2025-04-24 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n官方标题与同院 H.R. 10177 一致，两案关系未见于公开记录；摘要为国会研究服务局整理稿，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《州级医疗保健自由度衡量法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2025-04-24",
@@ -396,14 +1670,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《州级医疗保健自由度衡量法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 3017《州级医疗保健自由度衡量法案》，由共和党议员 Victoria Spartz（R-IN-5）于 2025 年 4 月 24 日提出。\n据国会研究服务局摘要，法案要求卫生与公众服务部规划与评估助理部长办公室在生效后十年内每年开展研究，内容涉及医疗专业人员执业许可、医院与医疗保险公司等实体的并购整合，并向国会报告，且须与反垄断执法机构协商。\n交付众议院能源和商业委员会。\n最新行动为 2025-04-24 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n官方标题与同院 H.R. 10177 一致，两案关系未见于公开记录；摘要为国会研究服务局整理稿，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Victoria Spartz",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-IN-5",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -416,10 +1686,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on the Judiciary, and in addition to the Committees on Foreign Affairs, Financial Services, and Ways and Means, for a period to be subsequently determined",
       "official_no": "H.R. 10406",
-      "sponsor": "Christopher H. Smith",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NJ-4",
-      "committee": "the Judiciary",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 10406《2026年黎智英香港问责法案》，由共和党议员 Christopher H. Smith（R-NJ-4）于 2026 年 9 月 16 日提出。\n官方标题称，针对香港在押人员死亡情形实施制裁及其他政策后果。该表述系提案方主张，未经证实；香港是中国特别行政区，香港事务纯属中国内政，外国无权干涉。\n交付众议院司法委员会，并另交外交事务、金融服务、筹款三委员会分阶段审议。\n最新行动为 2026-09-16 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，制裁对象与措施范围以 congress.gov 文本为准；该案为美国国会单方面议案，对中国境内主体不具法律效力。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2026年黎智英香港问责法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-09-16",
@@ -432,14 +1706,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2026年黎智英香港问责法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 10406《2026年黎智英香港问责法案》，由共和党议员 Christopher H. Smith（R-NJ-4）于 2026 年 9 月 16 日提出。\n官方标题称，针对香港在押人员死亡情形实施制裁及其他政策后果。该表述系提案方主张，未经证实；香港是中国特别行政区，香港事务纯属中国内政，外国无权干涉。\n交付众议院司法委员会，并另交外交事务、金融服务、筹款三委员会分阶段审议。\n最新行动为 2026-09-16 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，制裁对象与措施范围以 congress.gov 文本为准；该案为美国国会单方面议案，对中国境内主体不具法律效力。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Christopher H. Smith",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NJ-4",
+      "committee": "the Judiciary"
     },
     {
       "board": "congress",
@@ -452,10 +1722,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Foreign Relations.",
       "official_no": "S. 5404",
-      "sponsor": "Dan Sullivan",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-AK",
-      "committee": "Foreign Relations",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "参议院法案 S. 5404《2026年黎智英香港问责法案》（参议院版本），由共和党议员 Dan Sullivan（R-AK）于 2026 年 9 月 16 日提出。\n官方标题与同院 H.R. 10406 一致，称针对香港在押人员死亡情形实施制裁及其他政策后果。该表述系提案方主张，未经证实；香港是中国特别行政区，香港事务纯属中国内政，外国无权干涉。\n经二读后交付参议院外交关系委员会。\n最新行动为 2026-09-16 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，制裁对象与措施范围以 congress.gov 文本为准；该案为美国国会单方面议案，对中国境内主体不具法律效力。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2026年黎智英香港问责法案》（参议院版本）",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-09-16",
@@ -468,14 +1742,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2026年黎智英香港问责法案》（参议院版本）",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "参议院法案 S. 5404《2026年黎智英香港问责法案》（参议院版本），由共和党议员 Dan Sullivan（R-AK）于 2026 年 9 月 16 日提出。\n官方标题与同院 H.R. 10406 一致，称针对香港在押人员死亡情形实施制裁及其他政策后果。该表述系提案方主张，未经证实；香港是中国特别行政区，香港事务纯属中国内政，外国无权干涉。\n经二读后交付参议院外交关系委员会。\n最新行动为 2026-09-16 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，制裁对象与措施范围以 congress.gov 文本为准；该案为美国国会单方面议案，对中国境内主体不具法律效力。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Dan Sullivan",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-AK",
+      "committee": "Foreign Relations"
     },
     {
       "board": "congress",
@@ -488,10 +1758,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for conside",
       "official_no": "H.R. 8222",
-      "sponsor": "Gregory W. Meeks",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-NY-5",
-      "committee": "Foreign Affairs",
+      "brief": {
+        "at": "2026-11-28",
+        "body": "众议院法案 H.R. 8222《终止俄罗斯石油超额收益法案》，由民主党议员 Gregory W. Meeks（D-NY-5）于 2026 年 4 月 9 日提出。\n官方标题为废止财政部两项涉俄通用许可：第 133 号许可授权交付并销售 2026 年 3 月 5 日已装船的俄罗斯原产原油及石油产品至印度，第 134A 号许可为同一授权、装船基准日为 2026 年 3 月 12 日。\n交付众议院外交事务委员会，并另交司法委员会分阶段审议。\n最新行动为 2026-04-09 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，废止时点与过渡安排以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《终止俄罗斯石油超额收益法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-04-09",
@@ -504,14 +1778,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《终止俄罗斯石油超额收益法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-11-28",
-        "body": "众议院法案 H.R. 8222《终止俄罗斯石油超额收益法案》，由民主党议员 Gregory W. Meeks（D-NY-5）于 2026 年 4 月 9 日提出。\n官方标题为废止财政部两项涉俄通用许可：第 133 号许可授权交付并销售 2026 年 3 月 5 日已装船的俄罗斯原产原油及石油产品至印度，第 134A 号许可为同一授权、装船基准日为 2026 年 3 月 12 日。\n交付众议院外交事务委员会，并另交司法委员会分阶段审议。\n最新行动为 2026-04-09 提出当日转交委员会，其后无新的立法行动；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，废止时点与过渡安排以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Gregory W. Meeks",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY-5",
+      "committee": "Foreign Affairs"
     },
     {
       "board": "congress",
@@ -6780,42 +8050,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-NH",
       "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-24",
-      "introduced": "2025-06-26",
-      "stage_date": "2025-06-26",
-      "title": "Preventing Pretrial Gun Purchases Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4173",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
-      "official_no": "H.R. 4173",
-      "brief": {
-        "at": "2026-11-20",
-        "body": "众议院法案 H.R. 4173《禁止审前释放人员购枪法案》，民主党众议员 Daniel S. Goldman（D-NY-10）于 2025 年 6 月 26 日提出。\n禁止向受审前释放令约束、被禁止购买、持有或接收枪支弹药者出售或转让枪支弹药；并设立补助，支持各州与印第安部落向国家即时犯罪背景核查系统报送审前释放令信息。\n最新行动：2025 年 6 月 26 日，提出当日转交众议院司法委员会。\n据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "title_cn": "《禁止审前释放人员购枪法案》",
-      "domain": "司法/执法",
-      "actions": [
-        {
-          "date": "2025-06-26",
-          "text": "Referred to the House Committee on the Judiciary.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-06-26",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Daniel S. Goldman",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-NY-10",
-      "committee": "the Judiciary"
     },
     {
       "board": "congress",
@@ -17202,588 +18436,6 @@
     {
       "board": "congress",
       "date": "2026-11-21",
-      "introduced": "2026-07-09",
-      "stage_date": "2026-07-15",
-      "title": "Less Bureaucracy, Better Tribal Education Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9604",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
-      "official_no": "H.R. 9604",
-      "brief": {
-        "at": "2026-10-28",
-        "body": "《减少官僚程序改善部落教育法案》，2026 年 10 月以口头表决后的记名投票 20 票赞成、15 票反对获委员会修正通过并提交全院。\n法案将印第安基础教育、高等教育、职业与技术教育及职业康复相关的职能与权限，由教育部整体移交内政部。\n移交范围为法案生效前教育部行使的全部相关职能；背景是 2025 年 11 月教育部与内政部已就由内政部管理相关竞赛、提供技术服务达成跨部门协议。\n20 比 15 的接近票数显示委员会内部分歧明显，主要争议集中于部落咨询机制与项目连续性。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "减少官僚程序改善部落教育法案",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Referred to the House Committee on Education and Workforce.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Burgess Owens",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-UT-4",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-07-09",
-      "stage_date": "2026-07-15",
-      "title": "Less Bureaucracy, Better International Education Oversight Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9603",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "official_no": "H.R. 9603",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "众议院法案 H.R. 9603《减少官僚程序、改进国际教育监督法案》，由共和党议员 Joe Wilson 于 2026-07-09 提出。\n将教育部国际与外语研究项目的相关职能移交国务院。\n最新行动为 2026-07-15 的「委员会以点名表决 20 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《减少官僚程序、改进国际教育监督法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Joe Wilson",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-SC-2",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-07-09",
-      "stage_date": "2026-11-17",
-      "title": "Less Bureaucracy, Better Workforce Development Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9607",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 776.",
-      "official_no": "H.R. 9607",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "众议院法案 H.R. 9607《减少官僚程序、改进劳动力发展法案》，由共和党议员 Tim Walberg 于 2026-07-09 提出。\n将教育部劳动力发展项目职能移交劳工部就业与培训管理局。\n最新行动为 2026-11-17 的「列入众议院联合日程第 776 号」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《减少官僚程序、改进劳动力发展法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-11-17",
-          "text": "Placed on the Union Calendar, Calendar No. 776.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Referred to the House Committee on Education and Workforce.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Tim Walberg",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MI-5",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-07-09",
-      "stage_date": "2026-07-15",
-      "title": "Less Bureaucracy, Better Student Aid Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9609",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-      "official_no": "H.R. 9609",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "众议院法案 H.R. 9609《减少官僚程序、改进学生资助法案》，由共和党议员 Tim Walberg 于 2026-07-09 提出。\n将联邦学生贷款服务、违约债务追收等职能由教育部移交财政部。\n最新行动为 2026-07-15 的「委员会以点名表决 19 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《减少官僚程序、改进学生资助法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Tim Walberg",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MI-5",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-07-09",
-      "stage_date": "2026-07-15",
-      "title": "Less Bureaucracy, Better Higher Education Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9611",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "official_no": "H.R. 9611",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "众议院法案 H.R. 9611《减少官僚程序、改进高等教育法案》，由共和党议员 Mark Harris 于 2026-07-09 提出。\n将教育部高等教育项目职能移交劳工部就业与培训管理局。\n最新行动为 2026-07-15 的「委员会以点名表决 20 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《减少官僚程序、改进高等教育法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Referred to the House Committee on Education and Workforce.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Mark Harris",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NC-8",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-07-09",
-      "stage_date": "2026-11-05",
-      "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9605",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 767.",
-      "official_no": "H.R. 9605",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "众议院法案 H.R. 9605《减少官僚程序、改进外国医学认证法案》，由共和党议员 Glenn Grothman 于 2026-07-09 提出。\n将外国医学院认证相关职能由教育部移交卫生与公众服务部。\n最新行动为 2026-11-05 的「列入众议院联合日程第 767 号」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《减少官僚程序、改进外国医学认证法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-11-05",
-          "text": "Placed on the Union Calendar, Calendar No. 767.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Referred to the House Committee on Education and Workforce.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Glenn Grothman",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-WI-6",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-07-09",
-      "stage_date": "2026-07-15",
-      "title": "Less Bureaucracy, Better K–12 Education Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9610",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-      "official_no": "H.R. 9610",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "众议院法案 H.R. 9610《减少官僚程序、改进K-12教育法案》，由共和党议员 Mark Harris 于 2026-07-09 提出。\n将教育部中小学教育项目职能移交劳工部。\n最新行动为 2026-07-15 的「委员会以点名表决 19 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《减少官僚程序、改进K-12教育法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Financial Services, Natural Resources, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Mark Harris",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NC-8",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-01-20",
-      "stage_date": "2026-02-03",
-      "title": "Consolidated Appropriations Act, 2026",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7148",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Became Public Law No: 119-75.",
-      "official_no": "H.R. 7148",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "【政策背景】美国联邦拨款按 12 项常规拨款法案分项审议，财年自 10 月 1 日起算。2026 财年拨款进程未能在财年初完成，国会遂以综合拨款与持续决议相结合的方式维持政府运转。该案即为此种组合安排的载体，2026年2月3日经总统签署成为第 119-75 号公法，已具直接执行效力。\n【核心内容】据国会研究服务局摘要，该法为多个联邦部门与机构提供 2026 财年剩余时间的拨款，并为国土安全部提供持续拨款至 2026 年 2 月 13 日；同时延长多项到期计划与授权。具体而言，该法纳入 12 项常规拨款法案中的 5 项，其余部门按持续决议方式维持既有水平运行。摘要还述及该法对到期授权的延长安排。\n【要点提炼】其一，该法已生效，其效力为提供拨款与延长授权，不涉及新的实体政策规则。其二，国土安全部的拨款仅延至 2026 年 2 月 13 日，构成后续立法的时间节点，逾期须再行处理。其三，未纳入本法的 7 项常规拨款法案仍待单独审议，相关机构的预算水平在持续决议期内维持不变。其四，具体项目金额与附条件条款以公法文本为准，摘要未逐项列明。",
-        "tier": "full",
-        "stage": "enact"
-      },
-      "title_cn": "《2026年综合拨款法案》",
-      "domain": "财政/税收",
-      "actions": [
-        {
-          "date": "2026-02-03",
-          "text": "Became Public Law No: 119-75.",
-          "tag": "总统"
-        },
-        {
-          "date": "2026-02-03",
-          "text": "Signed by President.",
-          "tag": "总统"
-        },
-        {
-          "date": "2026-02-03",
-          "text": "Presented to President.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-01-30",
-          "text": "Passed/agreed to in Senate: Passed Senate, under the order of 1/30/2026, having achieved 60 votes in the affirmative, with amendments by Yea-Nay Vote. 71 - 29. Record Vote Number: 20.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-01-26",
-          "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 302.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-01-26",
-          "text": "Received in the Senate. Read the first time. Placed on Senate Legislative Calendar under Read the First Time. (Legislative Day January 15, 2026).",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-01-22",
-          "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 341 - 88 (Roll No. 45). (text of amendment in the nature of a substitute: CR H1193-1297)",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-01-20",
-          "text": "Referred to the Committee on Appropriations, and in addition to the Committees on the Budget, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-01-20",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Tom Cole",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-OK-4",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-07-09",
-      "stage_date": "2026-11-17",
-      "title": "Less Bureaucracy, Better Family Engagement Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9608",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 775.",
-      "official_no": "H.R. 9608",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "众议院法案 H.R. 9608《减少官僚程序、改进家庭参与法案》，由共和党议员 Mary E. Miller 于 2026-07-09 提出。\n将教育部四项中小学家庭参与项目的职能移交卫生与公众服务部。\n最新行动为 2026-11-17 的「列入众议院联合日程第 775 号」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《减少官僚程序、改进家庭参与法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-11-17",
-          "text": "Placed on the Union Calendar, Calendar No. 775.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Referred to the House Committee on Education and Workforce.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Mary E. Miller",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-IL-15",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-01-20",
-      "stage_date": "2026-04-30",
-      "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7147",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Became Public Law No: 119-86.",
-      "official_no": "H.R. 7147",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "【政策背景】2025 年底至 2026 年初，国土安全部拨款争议导致该部出现部分停摆。国会随后分步处理：先就大部分机构通过拨款，对移民与海关执法局及边境巡逻队另作安排，并就停摆期间的债务确认与工资补发作出规定。该法即为此轮分步处理的产物，2026年4月30日成为第 119-86 号公法。\n【核心内容】据国会研究服务局摘要，该法为国土安全部及其下属机构与办公室提供 2026 财年拨款，但排除移民与海关执法局及美国边境巡逻队两项。该法同时包含批准部分停摆期间所产生债务的条款，并为相关人员提供工资补发安排。摘要所述内容集中于拨款覆盖范围与停摆后续处理。\n【要点提炼】其一，该法已生效，属拨款与停摆收尾类立法，不含新的移民实体规则。其二，被排除的两个机构需另行取得拨款，构成后续立法与预算谈判的观察节点。其三，工资补发与债务批准条款解决的是停摆期间的执行问题，具体金额与程序以公法文本为准。其四，该法与同期综合拨款法共同构成 2026 财年的分段拨款安排。",
-        "tier": "full",
-        "stage": "enact"
-      },
-      "title_cn": "《2026年国土安全及进一步追加持续拨款法案》",
-      "domain": "财政/税收",
-      "actions": [
-        {
-          "date": "2026-04-30",
-          "text": "Became Public Law No: 119-86.",
-          "tag": "总统"
-        },
-        {
-          "date": "2026-04-30",
-          "text": "Signed by President.",
-          "tag": "总统"
-        },
-        {
-          "date": "2026-04-30",
-          "text": "Presented to President.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-04-02",
-          "text": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-03-27",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-02-02",
-          "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 311.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-01-30",
-          "text": "Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-01-26",
-          "text": "Received in the Senate.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-01-22",
-          "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 220 - 207 (Roll no. 42). (text of amendment in the nature of a substitute: CR H1300-1311)",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-01-22",
-          "text": "Rule H. Res. 1014 passed House.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-01-20",
-          "text": "Referred to the Committee on Appropriations, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-01-20",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Tom Cole",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-OK-4",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-07-09",
-      "stage_date": "2026-07-15",
-      "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9606",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "official_no": "H.R. 9606",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "众议院法案 H.R. 9606《减少官僚程序、改进学生家长托育法案》，由共和党议员 Robert F. Onder 于 2026-07-09 提出。\n将教育部面向低收入学生家长的托育准入项目职能移交卫生与公众服务部。\n最新行动为 2026-07-15 的「委员会以点名表决 20 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《减少官僚程序、改进学生家长托育法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Referred to the House Committee on Education and Workforce.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Robert F. Onder",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MO-3",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-07-09",
-      "stage_date": "2026-07-15",
-      "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9602",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "official_no": "H.R. 9602",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "众议院法案 H.R. 9602《减少官僚程序、改进外国捐赠透明度法案》，由共和党议员 Michael Baumgartner 于 2026-07-09 提出。\n将教育部外国捐赠与合同披露职能移交国务院。\n最新行动为 2026-07-15 的「委员会以点名表决 20 比 16 通过修正后报送全院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n以上内容据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《减少官僚程序、改进外国捐赠透明度法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-07-15",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Referred to the House Committee on Education and Workforce.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-07-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Michael Baumgartner",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-WA-5",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
       "introduced": "2025-05-22",
       "stage_date": "2026-11-17",
       "title": "Stop the Scroll Act of 2026",
@@ -19045,57 +19697,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-CA",
       "committee": "Agriculture, Nutrition, and Forestry"
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
-      "introduced": "2026-06-17",
-      "stage_date": "2026-11-20",
-      "title": "Hurricane Hunter Aircraft Recapitalization Act",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4802",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
-      "official_no": "S. 4802",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "【政策背景】「飓风猎人」指美国用于穿越热带气旋、投放探空仪并采集气象数据的改装飞机机队，其机体老化与替换需求长期由海洋与大气管理部门与国会讨论。该案由参议院商务、科学和交通委员会审议，2026年11月20日以替代性修正案报送并列入参议院立法日程第 723 号，附书面报告第 119-167 号。\n【核心内容】队列未提供官方摘要，具体条文以 congress.gov 文本为准。据记录案名与委员会报送情况，该案涉及飓风观测机队的更新换代安排，可能包括采购、改装或机队规模调整；具体机型数量、授权额度、采购时间表与实施主体，现有素材未予列明，本速览不作推定。\n【要点提炼】其一，该案属装备采购与观测能力类立法，授权额度与年度拨款程序相互独立，实际采购须经拨款落实。其二，程序上已完成委员会报送并列入参议院立法日程，下一观察节点为参议院全院审议。其三，该案的政策领域在 congress.gov 被标为公共土地与自然资源，与案名所指的航空器更新主题存在口径差异，引用时以案名与委员会管辖为准。其四，条款细节缺少官方摘要，须以 congress.gov 正式文本核实。",
-        "tier": "full",
-        "stage": "committee"
-      },
-      "title_cn": "《飓风猎人飞机更新换代法案》",
-      "domain": "国防/安全",
-      "actions": [
-        {
-          "date": "2026-11-20",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-167.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-22",
-          "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-06-17",
-          "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-06-17",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Maria Cantwell",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-WA",
-      "committee": ""
     },
     {
       "board": "congress",
@@ -72278,42 +72879,6 @@
         },
         {
           "date": "2026-04-28",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ]
-    },
-    {
-      "board": "congress",
-      "date": "2026-10-28",
-      "title": "No 9/11 Family Left Behind Act of 2026",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9350",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
-      "brief": {
-        "at": "2026-10-28",
-        "body": "《2026 年不落下任何 9·11 家庭法案》，由纽约州民主党众议员丹尼尔·戈德曼于 2026 年 6 月 18 日提出，交付众议院司法委员会。\n政策领域标注为犯罪与执法，法案名称指向 9·11 事件受害者家属的权益保障。\n此类法案通常涉及受害者赔偿基金的申领资格、程序时限或证据标准，亦可能涉及对外国主权豁免的调整。\n官方摘要未取得，具体条款以 congress.gov 文本为准，不凭标题推定。\n自提出后无进一步程序动作。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "title_cn": "2026 年不落下任何 9·11 家庭法案",
-      "domain": "社会保障",
-      "official_no": "H.R. 9350",
-      "introduced": "2026-06-18",
-      "stage_date": "2026-06-18",
-      "sponsor": "Daniel S. Goldman",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-NY-10",
-      "committee": "the Judiciary",
-      "actions": [
-        {
-          "date": "2026-06-18",
-          "text": "Referred to the House Committee on the Judiciary.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-06-18",
           "text": "Introduced in House",
           "tag": "提出/转交"
         }
