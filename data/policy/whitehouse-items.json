@@ -1,9 +1,298 @@
 {
   "schema": 1,
   "board": "whitehouse",
-  "updated_at": "2026-11-28 08:05",
-  "count": 452,
+  "updated_at": "2026-11-29 08:51",
+  "count": 469,
   "items": [
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24231",
+      "title_cn": "通告：拟修改对巴西第301条关税行动并征求意见（糖类改从量税、成品飞机加征10%）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "美国贸易代表办公室（USTR）通告（91 FR 77282），2026-11-27 开启评论，就修改对巴西第301条关税行动征求意见。\n• 背景：2026-07-20 起依第301条对全部巴西货物加征25%，此后磋商无进展；巴方已启动《经济互惠法》反制程序并向WTO提起争端。\n• 拟改两处：糖类以从量税取代25%从价税——原蔗糖0.44美元/公斤、原甜菜或精炼糖0.60美元/公斤，仅适用于按高档次税率入境的糖，且按非歧视原则实施；成品飞机取消豁免，改征10%从价税。\n• 程序：书面评论至2026-12-30，出席听证申请至12-07，听证会2027-01-14。\n• 状态：拟议阶段，尚未生效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "财政部",
+      "official_no": "2026-24344",
+      "title_cn": "最终规则：高价位抵押贷款评估要求豁免门槛上调至3.55万美元",
+      "domain": "住房",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "货币监理署、美联储与消费者金融保护局联合最终规则（91 FR 76955），修订《诚实借贷法》第129H条官方解释。\n• 核心：高价抵押贷款（HPML）法定评估要求的小额交易豁免门槛由3.42万美元上调至3.55万美元。\n• 依据：按2026-06-01生效的城市工薪阶层消费者物价指数（CPI-W）年度调整。\n• 生效：2027-01-01。\n• 编号：RIN 1557-AF58、7100-AH35；案卷 OCC-2026-0760、R-1905。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24304/endangered-and-threatened-wildlife-and-plants-threatened-species-status-for-streaked-horned-lark",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "内政部",
+      "official_no": "2026-24304",
+      "title_cn": "拟议规则：条纹角百灵列为受威胁物种并适用第4(d)条规则",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "美国鱼类及野生动植物管理局（FWS）拟议规则（91 FR 77410，RIN 1018-BJ18）。\n• 对象：条纹角百灵（Eremophila alpestris strigata），俄勒冈与华盛顿的草原鸣禽亚种。\n• 动作：拟列为受威胁物种，并配套《濒危物种法》第4(d)条保护性规定；该亚种现已在名录内，定稿后为维持受威胁地位并延续既有保护。\n• 依据：复核现有最佳科学与商业数据，认定列入名录具有正当性。\n• 程序：评论截止2027-01-29。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Piebald Madtom",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24292/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "内政部",
+      "official_no": "2026-24292",
+      "title_cn": "拟议规则：花斑石鲶列为受威胁物种并适用第4(d)条规则",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "FWS拟议规则（91 FR 77029，RIN 1018-BH43）。\n• 对象：花斑石鲶（Noturus gladiator），分布于密西西比与田纳西的鱼类。\n• 动作：拟列为受威胁物种并配套第4(d)条规则；定稿后将列入名录并延伸《濒危物种法》保护。\n• 附带：本件同时构成对相关请愿的12个月认定结论。\n• 依据：复核现有最佳科学与商业数据，认定列入具有正当性。\n• 程序：评论截止2027-01-29。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With a Section 4(d) Rule for Blanding's Turtle",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24221/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-a-section-4d-rule-for",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "内政部",
+      "official_no": "2026-24221",
+      "title_cn": "拟议规则：布兰丁龟列为受威胁物种并适用第4(d)条规则",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "FWS拟议规则（91 FR 77340，RIN 1018-BH36）。\n• 对象：布兰丁龟（Emydoidea blandingii），分布于美国中东部14州及加拿大东部3省。\n• 动作：拟列为受威胁物种并配套第4(d)条规则；同时构成对请愿的12个月认定结论。\n• 附带认定：为该物种指定关键栖息地\"不审慎\"（not prudent），即不划定关键栖息地。\n• 程序：评论截止2027-01-29。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Cascade and Columbia Torrent Salamanders",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24220/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "内政部",
+      "official_no": "2026-24220",
+      "title_cn": "拟议规则：卡斯凯德与哥伦比亚湍螈列为受威胁物种并适用第4(d)条规则",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "FWS拟议规则（91 FR 77374，RIN 1018-BH31）。\n• 对象：卡斯凯德湍螈（Rhyacotriton cascadae，喀斯喀特山脉西坡特有种）与哥伦比亚湍螈（R. kezeri，海岸山脉特有种），均见于华盛顿与俄勒冈。\n• 动作：拟将两种均列为受威胁物种并配套第4(d)条规则；同时构成对请愿的12个月认定结论。\n• 附带认定：关键栖息地\"目前无法确定\"（not determinable）。\n• 程序：评论截止2027-01-29。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for Ferris's Copper",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24219/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "内政部",
+      "official_no": "2026-24219",
+      "title_cn": "拟议规则：费里斯铜灰蝶列为受威胁物种并适用第4(d)条规则",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "FWS拟议规则（91 FR 77052，RIN 1018-BH95）。\n• 对象：费里斯铜灰蝶（Lycaena ferrisi），亚利桑那州蝶类。\n• 动作：拟列为受威胁物种并配套第4(d)条规则；同时构成对请愿的12个月认定结论。\n• 附带认定：指定关键栖息地\"不审慎\"，不划定关键栖息地。\n• 依据：复核现有最佳科学与商业数据，认定列入具有正当性。\n• 程序：评论截止2027-01-29。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Tharp's Bluestar",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24218/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-tharps-bluestar",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "内政部",
+      "official_no": "2026-24218",
+      "title_cn": "拟议规则：塔普蓝星花列为濒危物种",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "FWS拟议规则（91 FR 77071，RIN 1018-BH07）。\n• 对象：塔普蓝星花（Amsonia tharpii），新墨西哥与得克萨斯植物。\n• 动作：拟列为濒危物种（endangered），未配套第4(d)条规则；定稿后列入濒危植物名录。\n• 依据：本件同时构成对请愿的12个月认定结论，复核数据后认定列入具有正当性。\n• 程序：评论截止2027-01-29。\n• 说明：同日该局共发布6项名录动作（5项受威胁、1项濒危），属集中批量发布。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; Pacific Coast Groundfish Fishery Management Plan; Amendment 38; 2027-28 Biennial Specifications and Management Measures",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-24262",
+      "title_cn": "最终规则：西海岸底栖鱼类2027—2028年度捕捞规格及第38号修正案",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "国家海洋渔业局（NMFS）最终规则（91 FR 76986，RIN 0648-BO46，案卷 261124-0011）。\n• 内容：落实华盛顿、俄勒冈、加州外专属经济区底栖鱼类2027—2028年度捕捞规格与管理措施，依《马格努森-史蒂文斯渔业养护与管理法》及太平洋沿岸底栖鱼类管理计划。\n• 第38号修正案：取消黄眼平鲉与加州瘤平鲉的重建计划要求。\n• 另修订同时适用于底栖鱼类与太平洋大比目鱼的若干禁渔区。\n• 生效：2027-01-01。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Gulf of Alaska; 2027 and 2028 Harvest Specifications for Groundfish",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24248/fisheries-of-the-exclusive-economic-zone-off-alaska-gulf-of-alaska-2027-and-2028-harvest",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "商务部",
+      "official_no": "2026-24248",
+      "title_cn": "拟议规则：阿拉斯加湾底栖鱼类2027—2028年度捕捞规格",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "NMFS拟议规则（91 FR 77089，案卷 261124-0005，RTID 0648-XG139）。\n• 内容：设定阿拉斯加湾底栖鱼类2027、2028两个捕捞年度的可捕量、分配额，以及太平洋大比目鱼禁止性兼捕（PSC）上限。\n• 关系：2027年度规格将取代此前的2026／2027年度最终规格；2028年度规格将于2028年初被新规格取代。\n• 目的：按管理计划养护与管理该海域底栖鱼类资源。\n• 程序：评论截止2026-12-30。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Further Reducing Bureaucracy and Burden in Part 1370",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24239/further-reducing-bureaucracy-and-burden-in-part-1370",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24239",
+      "title_cn": "拟议规则：进一步削减第1370部分监管负担（家庭暴力预防与服务计划条例）",
+      "domain": "社会保障",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "卫生与公众服务部儿童与家庭管理局（ACF）拟议规则（91 FR 77024，RIN 0970-AD45，案卷 ACF-2026-0793）。\n• 内容：进一步撤销并替换《家庭暴力预防与服务法》项目实施条例（45 CFR 第1370部分），精简条文、删除与法条重复内容。\n• 新增程序：对不再履行州反家暴联盟法定职能的机构，建立依规撤销其指定资格的流程。\n• 程序：评论截止2026-12-30。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Medical Devices; Radiology Devices; Classification of the Post-Ablation Tissue Response Prediction Software",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24214/medical-devices-radiology-devices-classification-of-the-post-ablation-tissue-response-prediction",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24214",
+      "title_cn": "最终规则：消融后组织反应预测软件归入Ⅱ类器械（放射科器械）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "FDA分类命令（91 FR 76974，案卷 FDA-2026-N-12256），2026-11-30生效。\n• 动作：将\"消融后组织反应预测软件\"归入Ⅱ类器械（特殊控制），属放射科器械。\n• 含义：适用该器械类型的特殊控制将写入分类法典条文；FDA认定Ⅱ类可在合理保证安全有效的同时降低监管负担、提升创新器械可及性。\n• 备注：本件为分类命令，具体特殊控制条款以命令文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Medical Devices; Gastroenterology-Urology Devices; Classification of the Gastrointestinal Capsule Endoscopy Analysis Software Device",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24213/medical-devices-gastroenterology-urology-devices-classification-of-the-gastrointestinal-capsule",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24213",
+      "title_cn": "最终规则：胃肠道胶囊内镜分析软件归入Ⅱ类器械（胃肠泌尿科器械）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "FDA分类命令（91 FR 76972，案卷 FDA-2026-N-12145），2026-11-30生效。\n• 动作：将\"胃肠道胶囊内镜分析软件\"归入Ⅱ类器械（特殊控制），属胃肠泌尿科器械。\n• 含义：适用该器械类型的特殊控制将写入分类法典条文；FDA认定Ⅱ类可合理保证安全有效，并降低监管负担、提升创新器械可及性。\n• 备注：本件为分类命令，具体特殊控制条款以命令文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Airworthiness Directives; GROB Aircraft AG Gliders",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24268/airworthiness-directives-grob-aircraft-ag-gliders",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-24268",
+      "title_cn": "拟议规则：适航指令——GROB G 109／G 109B 滑翔机（燃油关断阀手柄裂纹）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "联邦航空局（FAA）拟议适航指令（91 FR 77014，案卷 FAA-2026-15289，MCAI-2026-00591-G）。\n• 适用：所有 GROB G 109 与 G 109B 滑翔机。\n• 起因：一份塑料燃油关断阀手柄开裂导致供油中断的报告。\n• 要求：对塑料手柄重复检查裂纹，发现裂纹即更换为铝制手柄的改进型关断阀；禁止再安装塑料手柄关断阀。\n• 程序：评论截止2027-01-14。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule III for Model Years 2022 to 2031 Passenger Cars and Light Trucks; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24227/the-safer-affordable-fuel-efficient-safe-vehicles-rule-iii-for-model-years-2022-to-2031-passenger",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-24227",
+      "title_cn": "最终规则：《安全经济燃油效率汽车规则III》技术更正（2022—2031车型年）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "国家公路交通安全管理局（NHTSA）最终规则（91 FR 76985，案卷 NHTSA-2025-0491），更正2026-09-30刊发的《安全经济燃油效率汽车规则III》最终规则中4处技术错误。\n• 49 CFR 523.11(b)：所引 SAE J2807 的重新确认时间应为2024年11月，原文误为2024年2月。\n• 49 CFR 536.6(b)(2)：删去首句\"or traded\"，消除2028车型年起信用可否交易的表述歧义。\n• 49 CFR 537.7(c)(5)：两处笔误补正（补\"model year\"、明确适用条款序号）。\n• 生效：原最终规则仍于2026-11-30生效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24216/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-24216",
+      "title_cn": "最终规则：标准仪表进近程序及起飞最低标准、障碍物离场程序修订（第4246号修正）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "FAA最终规则（91 FR 76971，案卷 31695，第4246号修正），2026-11-30生效。\n• 内容：对若干机场的标准仪表进近程序（SIAP）及配套起飞最低标准、障碍物离场程序作修订、暂停或删除。\n• 动因：采用新订或修订的准则，或国家空域系统发生变化（新导航设施投产、新增障碍物、空中交通要求调整）。\n• 性质：例行程序性修订，具体机场与程序清单以规则附件为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-11-30",
+      "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24215/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-24215",
+      "title_cn": "最终规则：标准仪表进近程序及起飞最低标准、障碍物离场程序修订（第4245号修正）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "FAA最终规则（91 FR 76969，案卷 31694，第4245号修正），2026-11-30生效。\n• 内容：对若干机场设立、修订、暂停或删除标准仪表进近程序（SIAP）及配套起飞最低标准、障碍物离场程序。\n• 动因：采用新订或修订的准则，或国家空域系统发生变化（新导航设施投产、新增障碍物、空中交通要求调整）。\n• 性质：例行程序性修订，具体机场与程序清单以规则附件为准。",
+        "tier": "note"
+      }
+    },
     {
       "board": "whitehouse",
       "date": "2026-11-27",
