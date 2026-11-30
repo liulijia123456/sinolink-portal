@@ -213,6 +213,14 @@ OVERRIDES = {
         ('慕安会 2027 会前公告（12—14 日、会场）', 'https://securityconference.org/en/news/full/3-months-to-go-munich-security-conference-2027'),
         ('慕安会官网', 'https://securityconference.org/en/'),
     ],
+    ('2026-12-12', '路易斯安那第 5、第 6 选区联邦众议院决选'): [
+        ('路易斯安那州务卿选举日期页（2026-12-12 联邦众议员开放式决选）',
+         'https://www.sos.la.gov/elections-voting/election-dates'),
+        ('路易斯安那州 2026 年选举日历（sos.la.gov）',
+         'https://www.sos.la.gov/media/p31j4zkc/elections-calendar-2026.pdf'),
+        ('Ballotpedia 2026 年路易斯安那联邦众议院选举',
+         'https://ballotpedia.org/United_States_House_of_Representatives_elections_in_Louisiana,_2026'),
+    ],
     ('2026-12-01', '参议院民主党领袖选举'): [
         ('The Hill 11-21（逐人表态统计 15:5）', 'https://thehill.com/homenews/senate/6235600-van-hollen-schumer-senate-race'),
         ('ABC News 刊美联社电 11-21（选情与 12-01 投票）', 'https://abcnews.com/Politics/wireStory/democrats-swept-senate-promised-change-leadership-vote-testing-138342385'),
