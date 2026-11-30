@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "board": "congress",
-  "updated_at": "2026-11-29 08:42",
+  "updated_at": "2026-11-30 16:26",
   "count": 2090,
   "items": [
     {
@@ -720,10 +720,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Placed on the Union Calendar, Calendar No. 779.",
       "official_no": "H.R. 8801",
-      "sponsor": "Scott Perry",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-PA-10",
-      "committee": "",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《华盛顿特区抵制压迫性机动车驾驶附加费（DC ROADS）法案》（H.R. 8801），由宾夕法尼亚州共和党众议员斯科特·佩里于 2026 年 5 月 13 日提出，交付众议院监督和政府改革委员会。\n案名全称“DC Rejecting Oppressive Automotive Driving Surcharges Act”，官方标题为禁止在哥伦比亚特区征收拥堵费。\n2026 年 5 月 20 日由该委员会以 22 对 18 票表决通过修正案后报送，11 月 17 日列入众议院联合日程第 779 号，进入全院审议备选序列。\n本条系元数据更新重新进入抓取窗口，最新行动日期为 2026 年 11 月 17 日，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准；特区地方立法须经国会审议期，本阶段不涉执行。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《华盛顿特区抵制压迫性机动车驾驶附加费（DC ROADS）法案》",
+      "domain": "交通",
       "actions": [
         {
           "date": "2026-11-17",
@@ -746,14 +750,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《华盛顿特区抵制压迫性机动车驾驶附加费（DC ROADS）法案》",
-      "domain": "交通",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《华盛顿特区抵制压迫性机动车驾驶附加费（DC ROADS）法案》（H.R. 8801），由宾夕法尼亚州共和党众议员斯科特·佩里于 2026 年 5 月 13 日提出，交付众议院监督和政府改革委员会。\n案名全称“DC Rejecting Oppressive Automotive Driving Surcharges Act”，官方标题为禁止在哥伦比亚特区征收拥堵费。\n2026 年 5 月 20 日由该委员会以 22 对 18 票表决通过修正案后报送，11 月 17 日列入众议院联合日程第 779 号，进入全院审议备选序列。\n本条系元数据更新重新进入抓取窗口，最新行动日期为 2026 年 11 月 17 日，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准；特区地方立法须经国会审议期，本阶段不涉执行。",
-        "tier": "note",
-        "stage": "committee"
-      }
+      "sponsor": "Scott Perry",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-PA-10",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -766,10 +766,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 14.",
       "official_no": "H.R. 8210",
-      "sponsor": "Tim Walberg",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MI-5",
-      "committee": "",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《2026 年美国劳动力增强法案》（H.R. 8210），由密歇根州共和党众议员蒂姆·沃尔伯格于 2026 年 4 月 6 日提出，交付众议院教育和劳动力委员会，并同时交付筹款委员会。\n官方标题为重新授权《劳动力创新与机会法》，该法是联邦职业培训与就业服务体系的主干立法，上次全面授权为 2014 年。\n2026 年 4 月 21 日由众议院委员会以 19 对 14 票表决通过修正案后报送，尚未列入全院议事日程；后续观察节点为规则委员会审议与全院表决。\n本条系元数据更新重新进入抓取窗口，最新行动日期为 2026 年 4 月 21 日，非近日新增立法行动。\n队列未提供官方摘要，重新授权期限、经费规模与绩效条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《2026年美国劳动力增强法案》",
+      "domain": "教育/劳动",
       "actions": [
         {
           "date": "2026-04-21",
@@ -787,14 +791,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2026年美国劳动力增强法案》",
-      "domain": "教育/劳动",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《2026 年美国劳动力增强法案》（H.R. 8210），由密歇根州共和党众议员蒂姆·沃尔伯格于 2026 年 4 月 6 日提出，交付众议院教育和劳动力委员会，并同时交付筹款委员会。\n官方标题为重新授权《劳动力创新与机会法》，该法是联邦职业培训与就业服务体系的主干立法，上次全面授权为 2014 年。\n2026 年 4 月 21 日由众议院委员会以 19 对 14 票表决通过修正案后报送，尚未列入全院议事日程；后续观察节点为规则委员会审议与全院表决。\n本条系元数据更新重新进入抓取窗口，最新行动日期为 2026 年 4 月 21 日，非近日新增立法行动。\n队列未提供官方摘要，重新授权期限、经费规模与绩效条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      }
+      "sponsor": "Tim Walberg",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MI-5",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -807,10 +807,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Placed on the Union Calendar, Calendar No. 778.",
       "official_no": "H.R. 5525",
-      "sponsor": "Scott Perry",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-PA-10",
-      "committee": "",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《华盛顿特区停止专制性机动车执法与恢复自治（Stop DC CAMERA）法案》（H.R. 5525），由宾夕法尼亚州共和党众议员斯科特·佩里于 2025 年 9 月 19 日提出，交付众议院监督和政府改革委员会。\n案名全称“Stop DC Capital Authoritarian Motorvehicle Enforcement and Restoration of Autonomy Act”，官方标题为废止哥伦比亚特区使用自动交通执法系统的权限，并允许设置禁止红灯右转的标志。\n2026 年 11 月 17 日列入众议院联合日程第 778 号，进入全院审议备选序列。\n本条系元数据更新重新进入抓取窗口，最新行动日期为 2026 年 11 月 17 日，非近日新增立法行动。\n队列未提供官方摘要，废止范围与既有罚单处理方式以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《华盛顿特区停止专制性机动车执法与恢复自治（Stop DC CAMERA）法案》",
+      "domain": "交通",
       "actions": [
         {
           "date": "2026-11-17",
@@ -833,14 +837,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《华盛顿特区停止专制性机动车执法与恢复自治（Stop DC CAMERA）法案》",
-      "domain": "交通",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《华盛顿特区停止专制性机动车执法与恢复自治（Stop DC CAMERA）法案》（H.R. 5525），由宾夕法尼亚州共和党众议员斯科特·佩里于 2025 年 9 月 19 日提出，交付众议院监督和政府改革委员会。\n案名全称“Stop DC Capital Authoritarian Motorvehicle Enforcement and Restoration of Autonomy Act”，官方标题为废止哥伦比亚特区使用自动交通执法系统的权限，并允许设置禁止红灯右转的标志。\n2026 年 11 月 17 日列入众议院联合日程第 778 号，进入全院审议备选序列。\n本条系元数据更新重新进入抓取窗口，最新行动日期为 2026 年 11 月 17 日，非近日新增立法行动。\n队列未提供官方摘要，废止范围与既有罚单处理方式以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      }
+      "sponsor": "Scott Perry",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-PA-10",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -853,10 +853,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Agriculture.",
       "official_no": "H.R. 11165",
-      "sponsor": "Michael Cloud",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-TX-27",
-      "committee": "Agriculture",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《修订〈蛋制品检验法〉以保护小农场销售与使用未分级带壳蛋法案》（H.R. 11165），由得克萨斯州共和党众议员迈克尔·克劳德于 2026 年 11 月 27 日提出，交付众议院农业委员会。\n官方标题为修订《蛋制品检验法》，保护小农场销售及使用清洁、完好且标识清晰的未分级带壳蛋。\n该法现行框架对带壳蛋的清洗、分级、冷藏与跨州销售设有统一要求，本议案指向小规模生产者的合规豁免边界。\n2026 年 11 月 27 日提出当日转交委员会，尚无后续立法行动；下一观察节点为农业委员会是否排期审议。\n队列未提供官方摘要，条文尚未由 GPO 发布，“小农场”的规模门槛与销售范围无法核实，以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《修订〈蛋制品检验法〉以保护小农场销售与使用未分级带壳蛋法案》",
+      "domain": "农业/食品",
       "actions": [
         {
           "date": "2026-11-27",
@@ -869,14 +873,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《修订〈蛋制品检验法〉以保护小农场销售与使用未分级带壳蛋法案》",
-      "domain": "农业/食品",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《修订〈蛋制品检验法〉以保护小农场销售与使用未分级带壳蛋法案》（H.R. 11165），由得克萨斯州共和党众议员迈克尔·克劳德于 2026 年 11 月 27 日提出，交付众议院农业委员会。\n官方标题为修订《蛋制品检验法》，保护小农场销售及使用清洁、完好且标识清晰的未分级带壳蛋。\n该法现行框架对带壳蛋的清洗、分级、冷藏与跨州销售设有统一要求，本议案指向小规模生产者的合规豁免边界。\n2026 年 11 月 27 日提出当日转交委员会，尚无后续立法行动；下一观察节点为农业委员会是否排期审议。\n队列未提供官方摘要，条文尚未由 GPO 发布，“小农场”的规模门槛与销售范围无法核实，以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Michael Cloud",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TX-27",
+      "committee": "Agriculture"
     },
     {
       "board": "congress",
@@ -889,10 +889,14 @@
       "kind": "众议院决议",
       "agency": "众议院 · Referred to the House Committee on Oversight and Government Reform.",
       "official_no": "H.Res. 1675",
-      "sponsor": "Emanuel Cleaver",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MO-5",
-      "committee": "Oversight and Government Reform",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《祝贺堪萨斯城潮流队夺得 2026 年全国女子足球联赛冠军决议》（H.Res. 1675），由密苏里州民主党众议员伊曼纽尔·克利弗于 2026 年 11 月 27 日提出，交付众议院监督和政府改革委员会。\n该决议为礼仪性表彰文本，祝贺总部位于密苏里州堪萨斯城的堪萨斯城潮流队获得 2026 年美国全国女子足球联赛冠军。\n众议院决议不具法律约束力，不产生拨款或监管效力，通过与否仅具象征意义。\n2026 年 11 月 27 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，决议正文所载队员与教练名单以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《祝贺堪萨斯城潮流队夺得2026年全国女子足球联赛冠军决议》",
+      "domain": "其他",
       "actions": [
         {
           "date": "2026-11-27",
@@ -905,14 +909,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《祝贺堪萨斯城潮流队夺得2026年全国女子足球联赛冠军决议》",
-      "domain": "其他",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《祝贺堪萨斯城潮流队夺得 2026 年全国女子足球联赛冠军决议》（H.Res. 1675），由密苏里州民主党众议员伊曼纽尔·克利弗于 2026 年 11 月 27 日提出，交付众议院监督和政府改革委员会。\n该决议为礼仪性表彰文本，祝贺总部位于密苏里州堪萨斯城的堪萨斯城潮流队获得 2026 年美国全国女子足球联赛冠军。\n众议院决议不具法律约束力，不产生拨款或监管效力，通过与否仅具象征意义。\n2026 年 11 月 27 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，决议正文所载队员与教练名单以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Emanuel Cleaver",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MO-5",
+      "committee": "Oversight and Government Reform"
     },
     {
       "board": "congress",
@@ -925,10 +925,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
       "official_no": "H.R. 5434",
-      "sponsor": "Raja Krishnamoorthi",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-IL-8",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《2025 年 988 热线性少数青年帮扶准入法案》（H.R. 5434），由伊利诺伊州民主党众议员拉贾·克里希纳穆尔蒂于 2025 年 9 月 17 日提出，交付众议院能源和商业委员会。\n官方标题为要求卫生与公众服务部部长为向 9-8-8 自杀预防热线求助的性少数青年投入充足资源。\n988 热线于 2022 年启用，由药物滥用和精神健康服务管理局统筹，各州负责本地呼叫中心运营。\n2025 年 9 月 17 日提出当日转交委员会，此后无进一步立法行动；本条系第 119 届国会法案，非近日新进展。\n队列未提供官方摘要，资源投入的具体形式与额度以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2025年988热线性少数青年帮扶准入法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2025-09-17",
@@ -941,14 +945,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2025年988热线性少数青年帮扶准入法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《2025 年 988 热线性少数青年帮扶准入法案》（H.R. 5434），由伊利诺伊州民主党众议员拉贾·克里希纳穆尔蒂于 2025 年 9 月 17 日提出，交付众议院能源和商业委员会。\n官方标题为要求卫生与公众服务部部长为向 9-8-8 自杀预防热线求助的性少数青年投入充足资源。\n988 热线于 2022 年启用，由药物滥用和精神健康服务管理局统筹，各州负责本地呼叫中心运营。\n2025 年 9 月 17 日提出当日转交委员会，此后无进一步立法行动；本条系第 119 届国会法案，非近日新进展。\n队列未提供官方摘要，资源投入的具体形式与额度以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Raja Krishnamoorthi",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-IL-8",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -961,10 +961,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Small Business.",
       "official_no": "H.R. 9943",
-      "sponsor": "Nydia M. Velázquez",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-NY-7",
-      "committee": "Small Business",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《2026 年企业主移民权利与责任信息法案》（H.R. 9943），由纽约州民主党众议员妮迪亚·贝拉斯克斯于 2026 年 7 月 23 日提出，交付众议院小企业委员会。\n官方标题为修订《小企业法》，帮助小企业所有者与雇员了解其在移民执法方面的权利与责任。\n议案指向由小企业管理局提供合规信息与指引，不直接改变移民实体规则。\n2026 年 7 月 23 日提出当日转交委员会，此后无进一步程序动作。\n队列未提供官方摘要，信息提供的载体、语言版本与更新义务以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2026年企业主移民权利与责任信息法案》",
+      "domain": "产业/企业",
       "actions": [
         {
           "date": "2026-07-23",
@@ -977,14 +981,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2026年企业主移民权利与责任信息法案》",
-      "domain": "产业/企业",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《2026 年企业主移民权利与责任信息法案》（H.R. 9943），由纽约州民主党众议员妮迪亚·贝拉斯克斯于 2026 年 7 月 23 日提出，交付众议院小企业委员会。\n官方标题为修订《小企业法》，帮助小企业所有者与雇员了解其在移民执法方面的权利与责任。\n议案指向由小企业管理局提供合规信息与指引，不直接改变移民实体规则。\n2026 年 7 月 23 日提出当日转交委员会，此后无进一步程序动作。\n队列未提供官方摘要，信息提供的载体、语言版本与更新义务以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Nydia M. Velázquez",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY-7",
+      "committee": "Small Business"
     },
     {
       "board": "congress",
@@ -997,10 +997,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on the Judiciary.",
       "official_no": "H.R. 9795",
-      "sponsor": "Laura Gillen",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-NY-4",
-      "committee": "the Judiciary",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《“永不遗忘恐怖主义受害者”美国国家资助恐怖主义受害者基金偿付能力法案》（H.R. 9795），由纽约州民主党众议员劳拉·吉伦于 2026 年 7 月 21 日提出，交付众议院司法委员会。\n官方标题为扩大美国国家资助恐怖主义受害者基金的临时借款权限与强制性分配。\n该基金依 2015 年立法设立，向国家资助恐怖主义事件的受害者提供赔付，资金来源为刑事罚金与没收资产。\n2026 年 7 月 21 日提出当日转交委员会，此后无进一步立法行动；下一观察节点为司法委员会是否排期审议。\n队列未提供官方摘要，借款上限、分配比例与时限以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《“永不遗忘恐怖主义受害者”美国国家资助恐怖主义受害者基金偿付能力法案》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2026-07-21",
@@ -1013,14 +1017,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《“永不遗忘恐怖主义受害者”美国国家资助恐怖主义受害者基金偿付能力法案》",
-      "domain": "司法/执法",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《“永不遗忘恐怖主义受害者”美国国家资助恐怖主义受害者基金偿付能力法案》（H.R. 9795），由纽约州民主党众议员劳拉·吉伦于 2026 年 7 月 21 日提出，交付众议院司法委员会。\n官方标题为扩大美国国家资助恐怖主义受害者基金的临时借款权限与强制性分配。\n该基金依 2015 年立法设立，向国家资助恐怖主义事件的受害者提供赔付，资金来源为刑事罚金与没收资产。\n2026 年 7 月 21 日提出当日转交委员会，此后无进一步立法行动；下一观察节点为司法委员会是否排期审议。\n队列未提供官方摘要，借款上限、分配比例与时限以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Laura Gillen",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY-4",
+      "committee": "the Judiciary"
     },
     {
       "board": "congress",
@@ -1033,10 +1033,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Foreign Affairs.",
       "official_no": "H.R. 11038",
-      "sponsor": "Wesley Bell",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MO-1",
-      "committee": "Foreign Affairs",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《警告盟友并追踪俄罗斯隐蔽敌对行动（WATCH Russia）法案》（H.R. 11038），由密苏里州民主党众议员韦斯利·贝尔于 2026 年 11 月 17 日提出，交付众议院外交事务委员会。\n案名全称“Warning Allies and Tracking Covert Hostilities by Russia Act”，官方标题为要求国务卿就俄罗斯对北约盟国实施的“灰色地带”活动向国会通报。\n议案以国会知情与通报义务为切入点，不直接设定制裁或军事授权。\n2026 年 11 月 17 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，通报的触发标准、频次与密级以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《警告盟友并追踪俄罗斯隐蔽敌对行动（WATCH Russia）法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-11-17",
@@ -1049,14 +1053,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《警告盟友并追踪俄罗斯隐蔽敌对行动（WATCH Russia）法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《警告盟友并追踪俄罗斯隐蔽敌对行动（WATCH Russia）法案》（H.R. 11038），由密苏里州民主党众议员韦斯利·贝尔于 2026 年 11 月 17 日提出，交付众议院外交事务委员会。\n案名全称“Warning Allies and Tracking Covert Hostilities by Russia Act”，官方标题为要求国务卿就俄罗斯对北约盟国实施的“灰色地带”活动向国会通报。\n议案以国会知情与通报义务为切入点，不直接设定制裁或军事授权。\n2026 年 11 月 17 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，通报的触发标准、频次与密级以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Wesley Bell",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MO-1",
+      "committee": "Foreign Affairs"
     },
     {
       "board": "congress",
@@ -1069,10 +1069,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in ea",
       "official_no": "H.R. 11127",
-      "sponsor": "George Whitesides",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-CA-27",
-      "committee": "Science, Space, and Technology",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《关键基础设施网络韧性法案》（H.R. 11127），由加利福尼亚州民主党众议员乔治·怀特塞兹于 2026 年 11 月 19 日提出，交付众议院科学、太空和技术委员会，并同时交付国土安全委员会。\n官方标题为要求国家标准与技术研究院院长就关键基础设施所有者与运营者及时修补软件漏洞设定基准，并设立用于补丁现代化与降低运营技术暴露面的拨款计划。\n2026 年 11 月 19 日提出当日转交两委员会，尚无后续程序动作。\n下一观察节点为两委员会先后审议；若涉及拨款授权，还需与年度预算程序衔接。\n队列未提供官方摘要，基准内容与拨款规模以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《关键基础设施网络韧性法案》",
+      "domain": "科技/AI",
       "actions": [
         {
           "date": "2026-11-19",
@@ -1085,14 +1089,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《关键基础设施网络韧性法案》",
-      "domain": "科技/AI",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《关键基础设施网络韧性法案》（H.R. 11127），由加利福尼亚州民主党众议员乔治·怀特塞兹于 2026 年 11 月 19 日提出，交付众议院科学、太空和技术委员会，并同时交付国土安全委员会。\n官方标题为要求国家标准与技术研究院院长就关键基础设施所有者与运营者及时修补软件漏洞设定基准，并设立用于补丁现代化与降低运营技术暴露面的拨款计划。\n2026 年 11 月 19 日提出当日转交两委员会，尚无后续程序动作。\n下一观察节点为两委员会先后审议；若涉及拨款授权，还需与年度预算程序衔接。\n队列未提供官方摘要，基准内容与拨款规模以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "George Whitesides",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-27",
+      "committee": "Science, Space, and Technology"
     },
     {
       "board": "congress",
@@ -1105,10 +1105,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of ",
       "official_no": "H.R. 11124",
-      "sponsor": "Shri Thanedar",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MI-13",
-      "committee": "the Judiciary",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《为动荡国家提供救济、机会与临时延期（PROTECT）法案》（H.R. 11124），由密歇根州民主党众议员什里·塔内达尔于 2026 年 11 月 19 日提出，交付众议院司法委员会，并同时交付规则委员会。\n案名全称“Providing Relief, Opportunity, and Temporary Extensions for Countries in Turmoil Act”，官方标题为禁止终止对特定外国的临时保护身份认定。\n临时保护身份由国土安全部依《移民与国籍法》第 244 条指定，涉指定条件、延期与终止程序。\n2026 年 11 月 19 日提出当日转交两委员会，尚无后续程序动作。\n队列未提供官方摘要，所涉国家名单与限制期限以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《为动荡国家提供救济、机会与临时延期（PROTECT）法案》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2026-11-19",
@@ -1121,14 +1125,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《为动荡国家提供救济、机会与临时延期（PROTECT）法案》",
-      "domain": "司法/执法",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《为动荡国家提供救济、机会与临时延期（PROTECT）法案》（H.R. 11124），由密歇根州民主党众议员什里·塔内达尔于 2026 年 11 月 19 日提出，交付众议院司法委员会，并同时交付规则委员会。\n案名全称“Providing Relief, Opportunity, and Temporary Extensions for Countries in Turmoil Act”，官方标题为禁止终止对特定外国的临时保护身份认定。\n临时保护身份由国土安全部依《移民与国籍法》第 244 条指定，涉指定条件、延期与终止程序。\n2026 年 11 月 19 日提出当日转交两委员会，尚无后续程序动作。\n队列未提供官方摘要，所涉国家名单与限制期限以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Shri Thanedar",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MI-13",
+      "committee": "the Judiciary"
     },
     {
       "board": "congress",
@@ -1141,10 +1141,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Transportation and Infrastructure.",
       "official_no": "H.R. 11126",
-      "sponsor": "Eugene Simon Vindman",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-VA-7",
-      "committee": "Transportation and Infrastructure",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《2026 年家庭同座飞行法案》（H.R. 11126），由弗吉尼亚州民主党众议员尤金·温德曼于 2026 年 11 月 19 日提出，交付众议院交通和基础设施委员会。\n官方标题为修订《2024 年联邦航空管理局再授权法》，要求交通部长就航班家庭同座事项发布最终规则。\n现行法要求航空公司制定家庭同座政策但未设强制标准，本议案将义务推进至部门规章层面。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作；下一观察节点为委员会审议与规章草案公示。\n队列未提供官方摘要，“家庭”的年龄与人数界定以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2026年家庭同座飞行法案》",
+      "domain": "交通",
       "actions": [
         {
           "date": "2026-11-19",
@@ -1157,14 +1161,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《2026年家庭同座飞行法案》",
-      "domain": "交通",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《2026 年家庭同座飞行法案》（H.R. 11126），由弗吉尼亚州民主党众议员尤金·温德曼于 2026 年 11 月 19 日提出，交付众议院交通和基础设施委员会。\n官方标题为修订《2024 年联邦航空管理局再授权法》，要求交通部长就航班家庭同座事项发布最终规则。\n现行法要求航空公司制定家庭同座政策但未设强制标准，本议案将义务推进至部门规章层面。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作；下一观察节点为委员会审议与规章草案公示。\n队列未提供官方摘要，“家庭”的年龄与人数界定以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Eugene Simon Vindman",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-VA-7",
+      "committee": "Transportation and Infrastructure"
     },
     {
       "board": "congress",
@@ -1177,10 +1177,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Natural Resources.",
       "official_no": "H.R. 11125",
-      "sponsor": "Juan Vargas",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-CA-52",
-      "committee": "Natural Resources",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《跨境地下水研究与测绘法案》（H.R. 11125），由加利福尼亚州民主党众议员胡安·巴尔加斯于 2026 年 11 月 19 日提出，交付众议院自然资源委员会。\n官方标题为授权内政部长与加利福尼亚州及其他相关主体合作，对重点跨境含水层开展水文地质特征刻画、测绘与建模。\n议案属研究授权类，不改变跨境水资源的分配规则或条约义务。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，授权额度、重点含水层清单与合作方范围以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《跨境地下水研究与测绘法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-11-19",
@@ -1193,14 +1197,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《跨境地下水研究与测绘法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《跨境地下水研究与测绘法案》（H.R. 11125），由加利福尼亚州民主党众议员胡安·巴尔加斯于 2026 年 11 月 19 日提出，交付众议院自然资源委员会。\n官方标题为授权内政部长与加利福尼亚州及其他相关主体合作，对重点跨境含水层开展水文地质特征刻画、测绘与建模。\n议案属研究授权类，不改变跨境水资源的分配规则或条约义务。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，授权额度、重点含水层清单与合作方范围以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Juan Vargas",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-52",
+      "committee": "Natural Resources"
     },
     {
       "board": "congress",
@@ -1213,10 +1213,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on the Judiciary.",
       "official_no": "H.R. 11123",
-      "sponsor": "Marilyn Strickland",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-WA-10",
-      "committee": "the Judiciary",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《加强监督以终止警务歧视法案》（H.R. 11123），由华盛顿州民主党众议员玛丽莲·斯特里克兰于 2026 年 11 月 19 日提出，交付众议院司法委员会。\n官方标题为改革司法部开展的“模式或惯例”调查，即针对执法机构系统性违法行为的联邦调查程序。\n该调查权源于 1994 年《暴力犯罪控制与执法法》，司法部可据此寻求法院监督下的整改协议。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，改革的具体环节与救济手段以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《加强监督以终止警务歧视法案》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2026-11-19",
@@ -1229,14 +1233,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《加强监督以终止警务歧视法案》",
-      "domain": "司法/执法",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《加强监督以终止警务歧视法案》（H.R. 11123），由华盛顿州民主党众议员玛丽莲·斯特里克兰于 2026 年 11 月 19 日提出，交付众议院司法委员会。\n官方标题为改革司法部开展的“模式或惯例”调查，即针对执法机构系统性违法行为的联邦调查程序。\n该调查权源于 1994 年《暴力犯罪控制与执法法》，司法部可据此寻求法院监督下的整改协议。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，改革的具体环节与救济手段以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Marilyn Strickland",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-WA-10",
+      "committee": "the Judiciary"
     },
     {
       "board": "congress",
@@ -1249,10 +1249,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
       "official_no": "H.R. 11122",
-      "sponsor": "Darren Soto",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-FL-9",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《数据中心与 LEED 认证信息公开网站法案》（H.R. 11122），由佛罗里达州民主党众议员达伦·索托于 2026 年 11 月 19 日提出，交付众议院能源和商业委员会。\n官方标题为要求能源部长建设并维护一个网站，公开数据中心与 LEED 认证相关信息。\n议案为信息公开与网站建设义务，未设能效强制标准或数据中心准入条件。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，网站字段、更新频次与是否需年度报告以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《数据中心与LEED认证信息公开网站法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-11-19",
@@ -1265,14 +1269,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《数据中心与LEED认证信息公开网站法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《数据中心与 LEED 认证信息公开网站法案》（H.R. 11122），由佛罗里达州民主党众议员达伦·索托于 2026 年 11 月 19 日提出，交付众议院能源和商业委员会。\n官方标题为要求能源部长建设并维护一个网站，公开数据中心与 LEED 认证相关信息。\n议案为信息公开与网站建设义务，未设能效强制标准或数据中心准入条件。\n2026 年 11 月 19 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，网站字段、更新频次与是否需年度报告以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Darren Soto",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-FL-9",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
