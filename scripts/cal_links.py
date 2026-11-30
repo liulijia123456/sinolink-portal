@@ -205,8 +205,16 @@ OVERRIDES = {
         ('西班牙国家公报 皇家法令 806/2026', 'https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742'),
         ('新华社 11-12（选举与罢工背景）', 'https://world.people.com.cn/n1/2026/1112/c1002-40832555.html'),
     ],
+    ('2027-01-18', '达沃斯世界经济论坛年会'): [
+        ('世界经济论坛 2027 年会页（18—22 日、主题）', 'https://events.weforum.org/en/events/world-economic-forum-annual-meeting-2027/home'),
+        ('WEF 活动总表', 'https://www.weforum.org/events'),
+    ],
+    ('2027-02-12', '第 63 届慕尼黑安全会议'): [
+        ('慕安会 2027 会前公告（12—14 日、会场）', 'https://securityconference.org/en/news/full/3-months-to-go-munich-security-conference-2027'),
+        ('慕安会官网', 'https://securityconference.org/en/'),
+    ],
     ('2026-12-01', '参议院民主党领袖选举'): [
-        ('The Hill 11-21（逐人表态统计 15:5、34 人未表态）', 'https://thehill.com/homenews/senate/6235600-van-hollen-schumer-senate-race'),
+        ('The Hill 11-21（逐人表态统计 15:5）', 'https://thehill.com/homenews/senate/6235600-van-hollen-schumer-senate-race'),
         ('ABC News 刊美联社电 11-21（选情与 12-01 投票）', 'https://abcnews.com/Politics/wireStory/democrats-swept-senate-promised-change-leadership-vote-testing-138342385'),
         ('路透社 11-22（55 人投票与 28 票门槛，经 Internazionale 转载）', 'https://www.internazionale.it/ultime-notizie-reuters/2026/11/22/schumer-led-democrats-to-big-senate-win-now-some-say-they-need-a-new-leader'),
     ],
@@ -281,7 +289,9 @@ WIRE_HOSTS = ('xinhuanet.com', 'news.cn', 'cnr.cn', 'cctv.cn', 'cctv.com', 'news
 OFFICIAL_TLDS = ('.gov', '.gov.', '.mil', '.int', '.europa.eu', 'un.org', 'imf.org',
                  'worldbank.org', 'oecd.org', 'wto.org', 'g20.org', 'apec.org', 'asean.org',
                  'unfccc.int', 'wam.ae', 'gov.uk', 'gov.cn', 'boe.es',
-                 'nyse.com', 'uscode.house.gov')
+                 'nyse.com', 'uscode.house.gov',
+                 # 会议主办方官网：与政府/国际组织同属一手，不能按媒体计
+                 'weforum.org', 'securityconference.org')
 
 
 def link_tier(url):
