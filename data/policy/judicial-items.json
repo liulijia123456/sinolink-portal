@@ -1,9 +1,27 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-11-29 09:56",
-  "count": 149,
+  "updated_at": "2026-11-30 16:36",
+  "count": 150,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-11-29",
+      "title": "United Auburn Indian Community of the Auburn Rancheria v. United States Department of the Interior",
+      "url": "https://www.courtlistener.com/opinion/11111508/united-auburn-indian-community-of-the-auburn-rancheria-v-united-states/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "National Environmental Policy Act, and Administrative Procedure Act. See Patwin Compl. ¶¶ 140–197; Auburn",
+      "official_no": "",
+      "title_cn": "奥本印第安社群诉美国内政部（准予 Scotts Valley 部落介入三案）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-11-30",
+        "body": "11 月 29 日，哥伦比亚特区联邦地区法院就三起关联案件作出合并意见，准许 Scotts Valley 部落依联邦民事诉讼规则第 24(a)(2) 条作为权利事项介入。\n\n三案由 Patwin 两部落、Auburn、Lytton 提起，挑战内政部 2025 年 1 月 10 日将加州 Vallejo 约 160 英亩地块纳入信托并认定其具备 IGRA 博彩资格的决定，主张违反 IRA、IGRA、《国家环境政策法》等法，指其忽视部落祖先联系。该部 2026 年 7 月 30 日重新考虑后推翻该认定。\n\n法院认定四要件均满足：申请及时（诉讼长期中止）、对地块享有财产利益、诉请成立将丧失唯一信托土地、政府可能与部落立场分歧且在他案中为其对手方。裁定仅涉诉讼参加，未触及被诉决定合法性。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-11-25",
