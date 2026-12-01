@@ -1,9 +1,81 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-11-30 16:36",
-  "count": 150,
+  "updated_at": "2026-12-01 10:05",
+  "count": 154,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-11-30",
+      "title": "Donahue v. Union Pacific Railroad Company",
+      "url": "https://www.courtlistener.com/opinion/11142736/donahue-v-union-pacific-railroad-company/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第九巡回上诉法院",
+      "summary": "of Appeals to review challenges to a final agency action by the FRA, and (3) the FRSA and regulations",
+      "official_no": "",
+      "title_cn": "多纳休等诉联合太平洋铁路公司（ADA 色觉检测认证，部分维持部分撤销发回）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "第九巡回上诉法院就两起合并审理的残障就业歧视案作出部分维持、部分撤销并发回的判决。\n\n四名原告系联合太平洋铁路公司机车司机或列车员，因未通过公司依联邦铁路管理局规程实施的两项色觉检测被取消资格，主张第二项「光炮」视野检测不可靠、构成《美国残疾人法》下的歧视。法院先排除管辖权障碍：该法及规程文本均未要求行政复审，《霍布斯法》专属管辖不被触发，地区法院有权审理。\n\n实体上，戈斯、坎贝尔、布兰肯希普未能就「合格个人」要件提出真正争点，维持对其的简易判决；多纳休则举证曾三次通过私人验光师施测的石原检测，而规程明定通过该检测即达认证视力标准，故强加第二项检测构成基于实际或被认为残疾的不利雇佣行为，该部分撤销并发回，审查职业关联与经营必要抗辩。比法官部分协同、部分异议，认为多纳休亦未证明符合规程要求。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-11-30",
+      "title": "Costa Dondoni v. Blanche",
+      "url": "https://www.courtlistener.com/opinion/11147242/costa-dondoni-v-blanche/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第一巡回上诉法院",
+      "summary": "Docket Management in Immigration Proceedings final rule (the \"Docket Management Regulation\")",
+      "official_no": "",
+      "title_cn": "科斯塔·东多尼诉布兰奇（BIA 误判移送请求性质，撤销并发回）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "第一巡回上诉法院准许一名巴西籍青年的复审申请，撤销移民上诉委员会驳回分案与移送请求的决定并发回重审。\n\n申请人 2021 年未成年入境且无有效入境文件，移民法官裁定可遣返后，其与家人申请庇护、暂缓遣返及《禁止酷刑公约》保护。马萨诸塞州法院 2024 年认定其遭父亲遗弃，据此 USCIS 于 2025 年 1 月批准「特殊移民少年」分类。其请求委员会分案并移送移民法官，以便依当时有效的案件管理规程争取行政关闭或终止程序等临时待遇。\n\n委员会将请求性质误认为身份调整，以未证明相应初步资格为由驳回。法院认为应按其实际请求的临时待遇审查初步资格，误认请求并据以适用错误标准即构成裁量滥用，两项动议的处理均予撤销并发回；判决另载明政府在庭上已承认移民法官对终止或行政关闭享有裁量权。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-11-30",
+      "title": "Austin Tepp v. Union Pacific Railroad Company",
+      "url": "https://www.courtlistener.com/opinion/11144897/austin-tepp-v-union-pacific-railroad-company/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第七巡回上诉法院",
+      "summary": "Emphasizing that dismissal is a draconian sanction, Mr. Tepp submits that the district court’s evaluation",
+      "official_no": "",
+      "title_cn": "特普诉联合太平洋铁路公司（逾期未追诉驳回，维持原判）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "第七巡回上诉法院维持地区法院依《联邦民事诉讼规则》第 41(b) 条作出的驳回判决（No. 25-2926，里普尔法官主笔）。\n\n特普因铁路道口事故起诉联合太平洋铁路公司，诉讼历时约五年。其律师错过约十九个期限、多次缺席电话状态会议，法院曾四次警告可能因未追诉而驳回，最终在其未提交终局审前命令后，于 2025 年 8 月以不得再行起诉的方式驳回。\n\n法院按「鲍尔—奥拉」六因素审查，认定地区法院已权衡期限违反的频率与严重性、当事人与律师间的责任分配、对被告的偏见及案件实体可胜性，并查明警告实为四次（含治安法官 2023 年的一次），未构成裁量滥用；判决另指出地区法院明确表示纵不考虑该律师在其他案件中的迟延史，亦将作出同一裁决。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-11-30",
+      "title": "Center for Biological Diversity v. United States Environmental Protection Agency",
+      "url": "https://www.courtlistener.com/opinion/11141691/center-for-biological-diversity-v-united-states-environmental-protection/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第九巡回上诉法院",
+      "summary": "consult with the Services to ensure that “any [agency] action … is not likely to jeopardize the continued",
+      "official_no": "",
+      "title_cn": "生物多样性中心诉环保署（镉水质标准与《濒危物种法》协商义务，驳回重审申请）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "第九巡回上诉法院 11 月 30 日作出命令，驳回对合议庭判决的再审与全院庭审再审申请（No. 23-2946）。\n\n争点为：环保署依《清洁水法》第 304(a) 条发布镉水质建议标准前，未依《濒危物种法》第 7 条与渔业与野生动物管理局、国家海洋渔业局协商，生物多样性中心是否具备起诉资格。原合议庭维持地区法院简易判决、撤销该建议，并以程序性损害认定因果关系可追溯。\n\n佩兹与托马斯法官就驳回全院再审发表声明；范戴克法官联署另外七名法官提出异议，认为建议标准不具约束力，州是否采纳含多重裁量环节，因果链过度疏远，原告不符合宪法第三条的起诉资格要件。本条目所据文书系对再审申请的处理，实体结论以原合议庭判决为准。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-11-29",
@@ -14,13 +86,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "National Environmental Policy Act, and Administrative Procedure Act. See Patwin Compl. ¶¶ 140–197; Auburn",
       "official_no": "",
-      "title_cn": "奥本印第安社群诉美国内政部（准予 Scotts Valley 部落介入三案）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-11-30",
         "body": "11 月 29 日，哥伦比亚特区联邦地区法院就三起关联案件作出合并意见，准许 Scotts Valley 部落依联邦民事诉讼规则第 24(a)(2) 条作为权利事项介入。\n\n三案由 Patwin 两部落、Auburn、Lytton 提起，挑战内政部 2025 年 1 月 10 日将加州 Vallejo 约 160 英亩地块纳入信托并认定其具备 IGRA 博彩资格的决定，主张违反 IRA、IGRA、《国家环境政策法》等法，指其忽视部落祖先联系。该部 2026 年 7 月 30 日重新考虑后推翻该认定。\n\n法院认定四要件均满足：申请及时（诉讼长期中止）、对地块享有财产利益、诉请成立将丧失唯一信托土地、政府可能与部落立场分歧且在他案中为其对手方。裁定仅涉诉讼参加，未触及被诉决定合法性。",
         "tier": "note"
-      }
+      },
+      "title_cn": "奥本印第安社群诉美国内政部（准予 Scotts Valley 部落介入三案）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
