@@ -1,9 +1,1484 @@
 {
   "schema": 1,
   "board": "congress",
-  "updated_at": "2026-11-30 16:26",
-  "count": 2090,
+  "updated_at": "2026-12-01 08:53",
+  "count": 2116,
   "items": [
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-17",
+      "stage_date": "2026-11-17",
+      "title": "WATCH Russia Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11038",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Foreign Affairs.",
+      "official_no": "H.R. 11038",
+      "brief": {
+        "at": "2026-11-29",
+        "body": "《警告盟友并追踪俄罗斯隐蔽敌对行动（WATCH Russia）法案》（H.R. 11038），由密苏里州民主党众议员韦斯利·贝尔于 2026 年 11 月 17 日提出，交付众议院外交事务委员会。\n案名全称“Warning Allies and Tracking Covert Hostilities by Russia Act”，官方标题为要求国务卿就俄罗斯对北约盟国实施的“灰色地带”活动向国会通报。\n议案以国会知情与通报义务为切入点，不直接设定制裁或军事授权。\n2026 年 11 月 17 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，通报的触发标准、频次与密级以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《警告盟友并追踪俄罗斯隐蔽敌对行动（WATCH Russia）法案》",
+      "domain": "国防/安全",
+      "actions": [
+        {
+          "date": "2026-11-17",
+          "text": "Referred to the House Committee on Foreign Affairs.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Wesley Bell",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MO-1",
+      "committee": "Foreign Affairs"
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-04-30",
+      "stage_date": "2026-11-20",
+      "title": "Veterans Protection from Fraud Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4445",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Held at the desk.",
+      "official_no": "S. 4445",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "参议院法案 S. 4445《2026年退役军人防欺诈法案》，由民主党议员 Catherine Cortez Masto 于 2026-04-30 提出。\n涉及退役军人防欺诈事项，参议院通过后已将院会行动通知众议院，具体条款未在素材中列明。\n最新行动为 2026-11-20 的「参议院院会行动已通知众议院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "both"
+      },
+      "title_cn": "《2026年退役军人防欺诈法案》",
+      "domain": "司法/执法",
+      "actions": [
+        {
+          "date": "2026-11-20",
+          "text": "Message on Senate action sent to the House.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-11-20",
+          "text": "Received in the House.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-11-18",
+          "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S5778; text: CR S5778)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-11-18",
+          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-04-30",
+          "text": "Read twice and referred to the Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-04-30",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Catherine Cortez Masto",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NV",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-12-03",
+      "stage_date": "2026-11-20",
+      "title": "FAIR Leave Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3321",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Held at the desk.",
+      "official_no": "S. 3321",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "参议院法案 S. 3321《FAIR休假法案》，由共和党议员 Joni Ernst 于 2025-12-03 提出。\n涉及职工休假安排的公平性，案名缩写全称与具体条款未在素材中列明。\n最新行动为 2026-11-20 的「参议院院会行动已通知众议院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "both"
+      },
+      "title_cn": "《FAIR休假法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-11-20",
+          "text": "Message on Senate action sent to the House.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-11-20",
+          "text": "Received in the House.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+          "tag": "院会"
+        },
+        {
+          "date": "2025-12-03",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-12-03",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Joni Ernst",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-IA",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-07-16",
+      "stage_date": "2026-11-19",
+      "title": "Preventive Health Savings Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4464",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Received in the Senate and Read twice and referred to the Committee on the Budget.",
+      "official_no": "H.R. 4464",
+      "brief": {
+        "at": "2026-11-24",
+        "body": "【政策背景】\n国会预算办公室对法案的常规评分通常限于十年预算窗口。预防性健康措施的成本多发生在当期，健康收益与支出节约则可能延后至窗口之外，此类立法在评分中因此处于不利位置。跨党派议员长期寻求在常规评分之外增设补充估算机制，以纠正这一时间错配带来的评分偏差。\n\n【核心内容】\n法案要求国会预算办公室在收到国会请求时，评估拟议立法能否通过预防性健康服务减少十年预算窗口之外的联邦支出。法案将「预防性健康服务」界定为以保护、促进和维持公众、个体与特定人群的健康与福祉、预防疾病、失能与过早死亡为目标的行为。若预算办公室认定法案可在窗口之外产生净节约，须向请求方提供相应估算。法案由共和党众议员 Jay Obernolte（R-CA-23）于 2025 年 7 月 16 日提出。\n\n【要点提炼】\n1. 2026 年 11 月 19 日参议院收到众议院通过的法案文本并完成二读，转交参议院预算委员会，程序进入两院环节。\n2. 法案不直接拨款，改变的是预算评分的估算口径，影响后续预防性健康类立法的评分结果。\n3. 后续观察点为参议院预算委员会的审议安排与两院文本协调；若参议院修正，须回到众议院处理版本差异。",
+        "tier": "full",
+        "stage": "first"
+      },
+      "title_cn": "《预防性健康储蓄法案》",
+      "domain": "财政/税收",
+      "actions": [
+        {
+          "date": "2026-11-19",
+          "text": "Received in the Senate and Read twice and referred to the Committee on the Budget.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 401 - 0 (Roll no. 327).",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Placed on the Union Calendar, Calendar No. 777.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Reported by the Committee on Budget. H. Rept. 119-882.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-09-16",
+          "text": "Ordered to be Reported by the Yeas and Nays: 29 - 0.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-07-16",
+          "text": "Referred to the House Committee on the Budget.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-16",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Jay Obernolte",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-CA-23",
+      "committee": "the Budget"
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-17",
+      "stage_date": "2026-11-17",
+      "title": "Support Through Loss Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5735",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "official_no": "S. 5735",
+      "brief": {
+        "at": "2026-11-22",
+        "body": "参议院法案 S. 5735《丧亲支持法案》，由民主党议员 Tammy Duckworth 于 2026-11-17 提出。\n就职工经历丧亲或妊娠损失后的休假支持作出规定，具体条款未在素材中列明。\n最新行动为 2026-11-17 的「二读后交付卫生、教育、劳工和养老金委员会」。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《丧亲支持法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-11-17",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Tammy Duckworth",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-IL",
+      "committee": "Health, Education, Labor, and Pensions"
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-18",
+      "stage_date": "2026-11-18",
+      "title": "To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11059",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Natural Resources.",
+      "official_no": "H.R. 11059",
+      "brief": {
+        "at": "2026-11-20",
+        "body": "众议院法案 H.R. 11059《更新南马里兰国家遗产区地方协调机构法案》，民主党众议员 Steny H. Hoyer（D-MD-5）于 2026 年 11 月 18 日提出。\n修订《约翰·丁格尔保护、管理与休闲法》，更新南马里兰国家遗产区的地方协调机构，属遗产区治理主体的技术性调整。\n最新行动：2026 年 11 月 18 日，提出当日转交众议院自然资源委员会。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《更新南马里兰国家遗产区地方协调机构法案》",
+      "domain": "能源/环境",
+      "actions": [
+        {
+          "date": "2026-11-18",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-18",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Steny H. Hoyer",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MD-5",
+      "committee": "Natural Resources"
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-17",
+      "stage_date": "2026-11-17",
+      "title": "To amend the Federal Water Pollution Control Act to establish a Hawaiian Islands Program, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11052",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Transportation and Infrastructure.",
+      "official_no": "H.R. 11052",
+      "brief": {
+        "at": "2026-11-19",
+        "body": "众议院法案 H.R. 11052《修订〈联邦水污染控制法〉设立夏威夷群岛计划的法案》，民主党众议员 Jill N. Tokuda（D-HI-2）于 2026 年 11 月 17 日提出。\n修订《联邦水污染控制法》，设立夏威夷群岛计划，由众议院交通与基础设施委员会主管。队列未提供条款级摘要，计划范围以 congress.gov 文本为准。\n最新行动：2026 年 11 月 17 日提出当日转交委员会，尚无后续立法行动。\n队列未提供官方摘要。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《修订〈联邦水污染控制法〉设立夏威夷群岛计划的法案》",
+      "domain": "能源/环境",
+      "actions": [
+        {
+          "date": "2026-11-17",
+          "text": "Referred to the House Committee on Transportation and Infrastructure.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Jill N. Tokuda",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-HI-2",
+      "committee": "Transportation and Infrastructure"
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-13",
+      "stage_date": "2026-11-13",
+      "title": "IT Acquisition Readiness Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11036",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Oversight and Government Reform.",
+      "official_no": "H.R. 11036",
+      "brief": {
+        "at": "2026-11-15",
+        "body": "H.R. 11036·《要求联邦机构负责人就信息技术合同人员配置提交年度评估法案》｜众议院法案·第119届国会｜提案人 James R. Walkinshaw（D-VA-11）｜提出 2026-11-13\n要求联邦机构负责人每年就信息技术合同官与合同官代表的编制需求提交评估，并据此提交信息技术采购队伍的编制与培养计划。\n最新行动 2026-11-13：交付众议院监督和政府改革委员会审议。\n信息边界：法案于 2026-11-13 提出，尚无委员会审议行动与国会研究服务局摘要，条款以 congress.gov 公布文本为准；本届国会法案成案率通常在 5%–10% 区间，本阶段不作条款推定。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《信息技术采购准备法案》",
+      "domain": "政府运作",
+      "actions": [
+        {
+          "date": "2026-11-13",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-13",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "James R. Walkinshaw",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-VA-11",
+      "committee": "Oversight and Government Reform"
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-02-05",
+      "stage_date": "2025-02-05",
+      "title": "US-Kazakhstan Trade Modernization Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1024",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Ways and Means.",
+      "official_no": "H.R. 1024",
+      "brief": {
+        "at": "2026-10-29",
+        "body": "· 官方摘要：授权总统认定《1974 年贸易法》第 402 条（杰克逊-瓦尼克修正案）不适用于哈萨克斯坦。\n· 该修正案对部分现行与前非市场经济国家给予正常贸易关系待遇设限，除非满足移民自由等条件；依其条款，总统可先行延长该待遇。\n· 交付众议院筹款委员会，尚未表决。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "美哈贸易现代化法案",
+      "domain": "贸易/关税",
+      "actions": [
+        {
+          "date": "2025-02-05",
+          "text": "Referred to the House Committee on Ways and Means.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-02-05",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Jimmy Panetta",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-19",
+      "committee": "Ways and Means"
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-05-14",
+      "stage_date": "2025-05-14",
+      "title": "FAIR Leave Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3404",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, and Oversight and Government Reform, for a period to be subsequentl",
+      "official_no": "H.R. 3404",
+      "sponsor": "Sarah McBride",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-DE",
+      "committee": "Education and Workforce",
+      "actions": [
+        {
+          "date": "2025-05-14",
+          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-05-14",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《FAIR休假法案》",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院法案 H.R. 3404《FAIR休假法案》，由民主党众议员 Sarah McBride 于 2025 年 5 月 14 日提出，交付众议院教育和劳动力委员会，并另交众议院行政委员会、监督和政府改革委员会。\n案名全称“Fair Access for Individuals to Receive Leave Act”，官方标题为修订 1993 年《家庭与医疗休假法》，取消对受雇于同一雇主的已婚夫妇休假的部分限制。法案以休假资格与配额为切入点，不涉及新的补贴安排。\n2025 年 5 月 14 日提出当日转交委员会，其后无进一步立法行动。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体修订条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-09-29",
+      "stage_date": "2026-09-29",
+      "title": "A bill to amend the Federal Water Pollution Control Act to establish the Hawaiian Islands Program, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5578",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on Environment and Public Works.",
+      "official_no": "S. 5578",
+      "sponsor": "Mazie K. Hirono",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-HI",
+      "committee": "Environment and Public Works",
+      "actions": [
+        {
+          "date": "2026-09-29",
+          "text": "Read twice and referred to the Committee on Environment and Public Works.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-09-29",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《设立夏威夷群岛计划（修订〈联邦水污染控制法〉）法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "参议院法案 S. 5578《设立夏威夷群岛计划（修订〈联邦水污染控制法〉）法案》，由民主党参议员 Mazie K. Hirono 于 2026 年 9 月 29 日提出，交付参议院环境与公共工程委员会。\n官方标题为修订《联邦水污染控制法》，设立“夏威夷群岛计划”，并作其他相关调整。计划的具体授权额度、实施主体与执行期限未在现有素材中列明。\n2026 年 9 月 29 日参议院二读后交付委员会，尚无后续程序动作。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-17",
+      "stage_date": "2026-11-17",
+      "title": "To amend the Federal Water Pollution Control Act to provide grants to upgrade or convert small-capacity cesspools for households in the State of Hawaii.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11053",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Transportation and Infrastructure.",
+      "official_no": "H.R. 11053",
+      "sponsor": "Jill N. Tokuda",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-HI-2",
+      "committee": "Transportation and Infrastructure",
+      "actions": [
+        {
+          "date": "2026-11-17",
+          "text": "Referred to the House Committee on Transportation and Infrastructure.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《夏威夷州小容量污水池改造与转换补助法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院法案 H.R. 11053《夏威夷州小容量污水池改造与转换补助法案》，由民主党众议员 Jill N. Tokuda 于 2026 年 11 月 17 日提出，交付众议院交通和基础设施委员会。\n官方标题为修订《联邦水污染控制法》，向夏威夷州家庭提供补助，用于改造或转换小容量污水池（cesspool）。补助额度、分摊比例与实施主体未在现有素材中列明。\n2026 年 11 月 17 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-09-29",
+      "stage_date": "2026-09-29",
+      "title": "A bill to amend the Federal Water Pollution Control Act to provide grants to upgrade or convert small-capacity cesspools for households in the State of Hawaii.",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5577",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on Environment and Public Works.",
+      "official_no": "S. 5577",
+      "sponsor": "Mazie K. Hirono",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-HI",
+      "committee": "Environment and Public Works",
+      "actions": [
+        {
+          "date": "2026-09-29",
+          "text": "Read twice and referred to the Committee on Environment and Public Works.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-09-29",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《夏威夷州小容量污水池改造与转换补助法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "参议院法案 S. 5577《夏威夷州小容量污水池改造与转换补助法案》，由民主党参议员 Mazie K. Hirono 于 2026 年 9 月 29 日提出，交付参议院环境与公共工程委员会。\n官方标题为修订《联邦水污染控制法》，向夏威夷州家庭提供补助，用于改造或转换小容量污水池（cesspool）。与众议院 H.R. 11053 为同名两院版本，补助额度与实施主体均未在现有素材中列明。\n2026 年 9 月 29 日参议院二读后交付委员会，与众议院同名版本程序位置相同。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-17",
+      "stage_date": "2026-11-17",
+      "title": "Support Through Loss Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11050",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, Oversight and Government Reform, the Judiciary, and Energy and Comm",
+      "official_no": "H.R. 11050",
+      "sponsor": "Ayanna Pressley",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MA-7",
+      "committee": "Education and Workforce",
+      "actions": [
+        {
+          "date": "2026-11-17",
+          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, Oversight and Government Reform, the Judiciary, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-17",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《妊娠与生育损失后带薪休假支持法案》",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院法案 H.R. 11050《妊娠与生育损失后带薪休假支持法案》，由民主党众议员 Ayanna Pressley 于 2026 年 11 月 17 日提出，交付众议院教育和劳动力委员会，并另交众议院行政、监督和政府改革、司法、能源和商业四委员会。\n官方标题为允许美国民众在妊娠损失、未获活产的宫腔内人工授精或辅助生殖技术程序、死产、收养或代孕安排未成、以及影响妊娠或生育的诊断或事件之后，获得带薪休假以处理自身及伴侣的健康需求，并支持相关研究与教育。休假天数与薪资替代率未在现有素材中列明。\n2026 年 11 月 17 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-18",
+      "stage_date": "2026-11-18",
+      "title": "Expressing support for the designation of November 18, 2026, as \"National GIS Day\".",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1668",
+      "source": "国会官网",
+      "kind": "众议院决议",
+      "agency": "众议院 · Referred to the House Committee on Science, Space, and Technology.",
+      "official_no": "H.Res. 1668",
+      "sponsor": "Pete Aguilar",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-33",
+      "committee": "Science, Space, and Technology",
+      "actions": [
+        {
+          "date": "2026-11-18",
+          "text": "Referred to the House Committee on Science, Space, and Technology.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-18",
+          "text": "Submitted in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《指定2026年11月18日为“全国地理信息系统日”决议》",
+      "domain": "科技/AI",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院决议 H.Res. 1668《指定2026年11月18日为“全国地理信息系统日”决议》，由民主党众议员 Pete Aguilar 于 2026 年 11 月 18 日提交，交付众议院科学、太空和技术委员会。\n决议表达对将 2026 年 11 月 18 日指定为“全国地理信息系统日”（National GIS Day）的支持。决议属纪念性表态，不具立法效力，不涉及拨款或监管授权。\n2026 年 11 月 18 日提交众议院并转交委员会，尚无后续程序动作。\n队列未提供官方摘要，具体表述以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-11-18",
+      "stage_date": "2025-11-18",
+      "title": "Expressing support for the designation of November 19, 2025, as \"National GIS Day\".",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/890",
+      "source": "国会官网",
+      "kind": "众议院决议",
+      "agency": "众议院 · Referred to the House Committee on Science, Space, and Technology.",
+      "official_no": "H.Res. 890",
+      "sponsor": "Pete Aguilar",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-33",
+      "committee": "Science, Space, and Technology",
+      "actions": [
+        {
+          "date": "2025-11-18",
+          "text": "Referred to the House Committee on Science, Space, and Technology.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-11-18",
+          "text": "Submitted in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《指定2025年11月19日为“全国地理信息系统日”决议》",
+      "domain": "科技/AI",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院决议 H.Res. 890《指定2025年11月19日为“全国地理信息系统日”决议》，由民主党众议员 Pete Aguilar 于 2025 年 11 月 18 日提交，交付众议院科学、太空和技术委员会。\n据国会研究服务局摘要，决议支持将 2025 年 11 月 19 日指定为“全国地理信息系统日”，并鼓励继续运用地理信息系统技术开展学习、应对社会议题和推动经济增长。决议属纪念性表态，不具立法效力。\n2025 年 11 月 18 日提交众议院并转交委员会，其后无进一步行动。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n摘要为国会研究服务局对本决议的概述，具体表述以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-18",
+      "stage_date": "2026-11-18",
+      "title": "A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area.",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5759",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on Energy and Natural Resources.",
+      "official_no": "S. 5759",
+      "sponsor": "Chris Van Hollen",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MD",
+      "committee": "Energy and Natural Resources",
+      "actions": [
+        {
+          "date": "2026-11-18",
+          "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-18",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《修订〈丁格尔保护、管理与游憩法〉更新南马里兰国家遗产区地方协调机构法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "参议院法案 S. 5759《修订〈丁格尔保护、管理与游憩法〉更新南马里兰国家遗产区地方协调机构法案》，由民主党参议员 Chris Van Hollen 于 2026 年 11 月 18 日提出，交付参议院能源和自然资源委员会。\n官方标题为修订《小约翰·丁格尔保护、管理与游憩法》，更新南马里兰国家遗产区的地方协调机构。变更涉及承担协调职责的具体主体，未涉及新的授权额度。\n2026 年 11 月 18 日参议院二读后交付委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-16",
+      "stage_date": "2026-11-16",
+      "title": "No Forced Arbitration for Child Sexual Exploitation and Cyber Injuries Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5723",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on the Judiciary.",
+      "official_no": "S. 5723",
+      "sponsor": "Josh Hawley",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MO",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2026-11-16",
+          "text": "Read twice and referred to the Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-16",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《禁止对儿童性剥削与网络伤害案件强制仲裁法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "参议院法案 S. 5723《禁止对儿童性剥削与网络伤害案件强制仲裁法案》，由共和党参议员 Josh Hawley 于 2026 年 11 月 16 日提出。\n官方标题为修订《美国法典》第 9 编，就涉及儿童网络伤害与儿童性剥削的争议仲裁作出规定。法案拟在此类争议中排除预先约定的强制仲裁条款，使当事人可径行诉讼。\n2026 年 11 月 16 日参议院二读后交付委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-11-16",
+      "stage_date": "2026-11-16",
+      "title": "IT Acquisition Readiness Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5721",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "official_no": "S. 5721",
+      "sponsor": "Mark R. Warner",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-VA",
+      "committee": "Homeland Security and Governmental Affairs",
+      "actions": [
+        {
+          "date": "2026-11-16",
+          "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-16",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《信息技术采购准备法案》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "参议院法案 S. 5721《信息技术采购准备法案》，由民主党参议员 Mark R. Warner 于 2026 年 11 月 16 日提出，交付参议院国土安全与政府事务委员会。\n官方标题为要求联邦机构负责人就信息技术合同官员及合同官员代表的编制需求提交年度评估，并据评估提交信息技术采购队伍编制与培养计划。法案指向采购人力，不涉及采购程序或预算规模调整。\n2026 年 11 月 16 日参议院二读后交付委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-04-29",
+      "stage_date": "2026-07-23",
+      "title": "Strengthening America’s Turning Point Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1518",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 479.",
+      "official_no": "S. 1518",
+      "sponsor": "Kirsten E. Gillibrand",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-07-23",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 479.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-07-23",
+          "text": "Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-02-04",
+          "text": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-04-29",
+          "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-04-29",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《巩固美国转折点法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "【政策背景】\n萨拉托加国家历史公园位于纽约州斯蒂尔沃特，保存 1777 年萨拉托加战役的战场遗存。该战役结果促成美方与法国结盟，常被视为独立战争的转折点。公园法定类别为国家历史公园，由国家公园管理局管理。将类别改为国家战场公园的主张，核心在于使命名与园区的军事史属性相符，并区别于以自然与景观资源保护为主的公园类别。此类更名案通常不涉及边界、用地与管理体制的调整。\n\n【核心内容】\n法案将萨拉托加国家历史公园更名为萨拉托加国家战场公园，除此之外未设其他条款。参议院版本由民主党参议员 Kirsten Gillibrand（D-NY）于 2025 年 4 月 29 日提出，同日二读交付能源和自然资源委员会。2025 年 12 月 9 日，该委员会国家公园小组委员会举行听证，听证记录编为 S.Hrg. 119-238；2026 年 2 月 4 日，委员会表决同意不作修正报送；7 月 23 日，参议员 Lee 代表委员会报送，未附书面报告，同日列入参议院立法日程总议程第 479 号。\n众议院同名版本 H.R. 1550 由共和党众议员 Elise Stefanik（R-NY-21）提出，经两院通过后于 2026 年 11 月 12 日呈送总统，11 月 23 日签署成为第 119-147 号公法。\n本案文本未附国会研究服务局条款级摘要，更名后的官方称谓与生效衔接以 congress.gov 文本为准。\n\n【要点提炼】\n1. 参议院版本当前位于立法日程第 479 号，尚未提交院会表决，程序上处于委员会报送后的待安排状态。\n2. 众议院同名版本已成为第 119-147 号公法，更名事项在两院版本中内容一致，参议院版本的实际推进空间有限。\n3. 法案不改变园区边界、用地规模与管理机构，行政成本集中于名称相关的标识与出版物更新。\n4. 后续观察点为参议院是否就该版本安排院会程序，以及国家公园管理局启用新名称的时间。",
+        "tier": "full",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-02-25",
+      "stage_date": "2026-11-23",
+      "title": "Strengthening America’s Turning Point Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1550",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Became Public Law No: 119-147.",
+      "official_no": "H.R. 1550",
+      "sponsor": "Elise M. Stefanik",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NY-21",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-11-23",
+          "text": "Became Public Law No: 119-147.",
+          "tag": "总统"
+        },
+        {
+          "date": "2026-11-23",
+          "text": "Signed by President.",
+          "tag": "总统"
+        },
+        {
+          "date": "2026-11-12",
+          "text": "Presented to President.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-09-29",
+          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent. (consideration: CR S5140-5144)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-07-23",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 492.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-07-23",
+          "text": "Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-02-04",
+          "text": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-05-14",
+          "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-05-13",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1974)",
+          "tag": "院会"
+        },
+        {
+          "date": "2025-02-25",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-02-25",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《巩固美国转折点法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "【政策背景】\n萨拉托加国家历史公园位于纽约州斯蒂尔沃特，保存 1777 年萨拉托加战役的战场遗存。该战役的结局促成美方与法国结盟，通常被视为独立战争进程的转折点。公园由国家公园管理局管理，法定类别为“国家历史公园”（National Historical Park）。多年以来，地方与联邦层面均有意见主张改以“国家战场公园”（National Battlefield Park）命名，理由是园区核心价值在于军事史，命名类别应与之匹配，并与以自然与景观保护为主的公园类别相区分。\n\n【核心内容】\n法案仅一项实质内容：将萨拉托加国家历史公园更名为萨拉托加国家战场公园。法案不改变公园边界，不新增用地，不设立新的管理机构，也不改变国家公园管理局对该园区的管理权限与拨款渠道。众议院版本由共和党众议员 Elise Stefanik（R-NY-21）于 2025 年 2 月 25 日提出。\n参议院同名版本 S. 1518 由民主党参议员 Kirsten Gillibrand（D-NY）于 2025 年 4 月 29 日提出，经二读交付能源和自然资源委员会；2025 年 12 月 9 日由该委员会国家公园小组委员会举行听证，2026 年 2 月 4 日经委员会表决同意不作修正报送，7 月 23 日由参议员 Lee 代表委员会报送，并列入参议院立法日程总议程第 479 号，未附书面报告。\n众议院版本经两院通过后，于 2026 年 11 月 12 日呈送总统，11 月 23 日签署成为第 119-147 号公法。上述内容据国会研究服务局摘要与两院行动记录整理。\n\n【要点提炼】\n1. 法案已完成全部立法程序，自 2026 年 11 月 23 日起具直接执行效力，公法编号 119-147。\n2. 内容限于名称变更，不涉及土地、预算与管理体制调整，实施成本主要为国家公园管理局标识、地图与解说材料的更新。\n3. 参议院同名版本 S. 1518 仍列于参议院立法日程第 479 号；在众议院版本已成法的情况下，其实质作用主要限于程序留档。\n4. 后续观察点为国家公园管理局依新名称更新官方标识与出版物的时点，以及更名是否影响既有的园区规划文件引用。",
+        "tier": "full",
+        "stage": "enact"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-08-27",
+      "stage_date": "2026-09-16",
+      "title": "Automotive National and Economic Security Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10158",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported by the Yeas and Nays: 33 - 0.",
+      "official_no": "H.R. 10158",
+      "sponsor": "Diana Harshbarger",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TN-1",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-09-16",
+          "text": "Ordered to be Reported by the Yeas and Nays: 33 - 0.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-08-27",
+          "text": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-08-27",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-08-27",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2026年汽车产业国家安全与经济安全法案》",
+      "domain": "产业/企业",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院法案 H.R. 10158《2026年汽车产业国家安全与经济安全法案》，由共和党众议员 Diana Harshbarger 于 2026 年 8 月 27 日提出，交付众议院能源和商业委员会，并另交科学、太空和技术委员会。\n官方标题为要求商务部长就外国对手对美国汽车产业构成的国家安全与经济安全风险开展研究。法案指向风险评估，未直接设定关税、出口管制或补贴措施；研究范围与提交时限未在现有素材中列明。\n2026 年 9 月 16 日以点名表决 33 票赞成、0 票反对由委员会报送全院，尚未列入众议院议事日程。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-08-31",
+      "stage_date": "2026-08-31",
+      "title": "Pennington County Land Conveyance Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10190",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Natural Resources.",
+      "official_no": "H.R. 10190",
+      "sponsor": "Dusty Johnson",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-SD",
+      "committee": "Natural Resources",
+      "actions": [
+        {
+          "date": "2026-08-31",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-08-31",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《彭宁顿县土地转让法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院法案 H.R. 10190《彭宁顿县土地转让法案》，由共和党众议员 Dusty Johnson 于 2026 年 8 月 31 日提出，交付众议院自然资源委员会。\n官方标题为要求农业部长将南达科他州彭宁顿县境内的部分国家森林系统土地转让给该县。地块面积、转让对价与用途限制未在现有素材中列明。\n2026 年 8 月 31 日提出当日转交委员会，尚无后续程序动作。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-08-07",
+      "stage_date": "2026-11-12",
+      "title": "Pennington County Land Conveyance Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5359",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 711.",
+      "official_no": "S. 5359",
+      "sponsor": "John Thune",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-SD",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-11-12",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 711.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-11-12",
+          "text": "Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-08-07",
+          "text": "Read twice and referred to the Committee on Energy and Natural Resources. (text: CR S4567)",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-08-07",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《彭宁顿县土地转让法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "【政策背景】\n美国国家森林系统土地由联邦持有、林务局管理，向州、县等地方政府转让此类土地须由国会单独立法授权，行政机关不能自行处分。此类转让案通常逐块推进，条款中会一并载明地块范围、对价、用途限制与违约回售安排。由于涉及联邦资产处置，法案须分别经众议院自然资源委员会与参议院能源和自然资源委员会审议，两院版本往往同步提出、进度不一。\n\n【核心内容】\n法案要求农业部长将南达科他州彭宁顿县境内的特定国家森林系统土地转让给该县。参议院版本由共和党参议员 John Thune（R-SD）于 2026 年 8 月 7 日提出，同日二读交付能源和自然资源委员会（文本见国会记录 S4567）；2026 年 9 月 16 日委员会举行听证，9 月 30 日表决同意按替代性修正案报送；11 月 12 日由参议员 Lee 代表委员会以替代性修正案报送，未附书面报告，同日列入参议院立法日程总议程第 711 号。\n众议院同名版本 H.R. 10190 由共和党众议员 Dusty Johnson（R-SD）于 2026 年 8 月 31 日提出，同日转交自然资源委员会，尚无后续程序动作。\n现有素材未列明地块面积、转让对价、用途限制及是否附回售条款，亦未提供国会研究服务局的条款级摘要，上述要素以 congress.gov 文本为准。\n\n【要点提炼】\n1. 参议院版本已由委员会报送并列入立法日程第 711 号，处于待院会安排阶段；众议院版本仍停留在委员会转交环节。\n2. 委员会以替代性修正案方式报送，意味着报送文本与此前提出的版本存在差异，具体改动内容须比对文本。\n3. 法案为单一地块的定向转让授权，不构成普遍性土地处置政策，适用范围限于彭宁顿县。\n4. 后续观察点为参议院院会是否安排审议，以及众议院自然资源委员会是否就同名版本启动审议。",
+        "tier": "full",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-05-12",
+      "stage_date": "2026-11-18",
+      "title": "American Sovereignty and Monterey Historic Military Site Study Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8735",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported (Amended) by Unanimous Consent.",
+      "official_no": "H.R. 8735",
+      "sponsor": "Jimmy Panetta",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-19",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-11-18",
+          "text": "Ordered to be Reported (Amended) by Unanimous Consent.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-05-12",
+          "text": "Referred to the Subcommittee on Federal Lands.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-05-12",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-05-12",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《美国主权与蒙特雷历史军事遗址研究法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "【政策背景】\n国家公园管理局在考虑将某一区域纳入国家公园体系前，通常先开展特殊资源研究（special resource study），评估资源的国家重要性、适宜性与可行性，并测算管理成本与替代方案。研究本身不产生保护义务，也不改变土地权属，是否建园须由国会另行立法。这一程序使地方历史资源的联邦化管理具备可核查的前置依据，也使国会在表决前获得成本与管理方案信息。\n\n【核心内容】\n法案要求内政部长对加利福尼亚州蒙特雷市的下普雷西迪奥历史公园（Lower Presidio Historic Park）开展特殊资源研究。法案由民主党众议员 Jimmy Panetta（D-CA-19）于 2026 年 5 月 12 日提出，同日转交众议院自然资源委员会，并交付该委员会联邦土地小组委员会；5 月 21 日小组委员会举行听证。2026 年 11 月 18 日，小组委员会解除审议，同日委员会以一致同意方式按修正案报送全院。\n现有素材未列明研究的具体范围、完成期限与经费上限，亦未提供国会研究服务局的条款级摘要，上述要素以 congress.gov 文本为准。\n\n【要点提炼】\n1. 法案处于委员会报送阶段，尚未列入众议院议事日程，下一步取决于规则委员会是否给予审议规则。\n2. 条款指向研究授权而非建园授权，即使成法也不直接改变该区域的保护地位与管理主体。\n3. 委员会按修正案报送，研究范围与期限条款可能已较原提案调整，须比对报送文本。\n4. 后续观察点为众议院院会安排、参议院是否提出对应版本，以及研究结论对后续建园立法的影响。",
+        "tier": "full",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-04-14",
+      "stage_date": "2026-11-18",
+      "title": "Quindaro Townsite National Historic Landmark Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8276",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
+      "official_no": "H.R. 8276",
+      "sponsor": "Derek Schmidt",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-KS-2",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-11-18",
+          "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-09-10",
+          "text": "Referred to the Subcommittee on Federal Lands.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-04-14",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-04-14",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《昆达罗镇址国家历史地标法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "【政策背景】\n国家历史地标（National Historic Landmark）是美国内政部长依《历史遗址法》指定的国家级历史资源类别，用以标识具有全国性意义的地点、建筑与街区。该指定由内政部长依程序作出，国会亦可通过立法直接指定特定对象。与纳入国家公园体系不同，地标指定不改变土地权属，也不必然带来联邦运营或拨款，其主要效果在于确立资源的历史地位，并在联邦项目审查中构成重要的考量因素。\n\n【核心内容】\n法案将昆达罗镇址（Quindaro Townsite）指定为国家历史地标。该镇址位于堪萨斯州，与 19 世纪废奴运动相关。法案由共和党众议员 Derek Schmidt（R-KS-2）于 2026 年 4 月 14 日提出，同日转交众议院自然资源委员会，9 月 10 日交付该委员会联邦土地小组委员会；9 月 16 日小组委员会举行听证。2026 年 11 月 18 日，小组委员会解除审议，同日委员会以一致同意方式按替代性修正案报送全院。\n现有素材未列明指定范围的四至边界、保护责任分配与后续管理安排，亦未提供国会研究服务局的条款级摘要，上述要素以 congress.gov 文本为准。\n\n【要点提炼】\n1. 法案处于委员会报送阶段，尚未列入众议院议事日程，下一步取决于规则委员会是否给予审议规则。\n2. 指定为地标不改变土地权属，也不自动带来联邦运营与拨款，与建园立法在效果上存在实质差别。\n3. 委员会按替代性修正案报送，指定范围可能已较原提案调整，须比对报送文本。\n4. 后续观察点为众议院院会安排、参议院是否提出对应版本，以及内政部依指定结果启动的后续程序。",
+        "tier": "full",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2026-06-23",
+      "stage_date": "2026-11-12",
+      "title": "Earth MRI Reauthorization Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4870",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 709.",
+      "official_no": "S. 4870",
+      "sponsor": "Lisa Murkowski",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-AK",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-11-12",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 709.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-11-12",
+          "text": "Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-06-23",
+          "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-06-23",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2026年地球测绘资源计划重新授权法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "【政策背景】\n地球测绘资源计划（Earth Mapping Resources Initiative，Earth MRI）由美国地质调查局执行，通过地质填图、地球物理与地球化学测量，补充关键矿产与地下水资源的基底数据。该计划最初依托 2021 年《基础设施投资与就业法》获得授权与经费，授权期满后须由国会重新授权方能延续。关键矿产供应链的勘查基础数据具有公共产品属性，单一企业难以承担区域尺度测量的成本，因此该计划的延续主要依赖联邦拨款。\n\n【核心内容】\n法案修订《基础设施投资与就业法》，重新授权地球测绘资源计划。法案由共和党参议员 Lisa Murkowski（R-AK）于 2026 年 6 月 23 日提出，同日二读交付能源和自然资源委员会；2026 年 9 月 16 日委员会举行听证，9 月 30 日表决同意按替代性修正案报送；11 月 12 日由参议员 Lee 代表委员会以替代性修正案报送，未附书面报告，同日列入参议院立法日程总议程第 709 号。\n现有素材未列明重新授权的年限与授权额度，亦未提供国会研究服务局的条款级摘要，上述要素以 congress.gov 文本为准。\n\n【要点提炼】\n1. 参议院版本已由委员会报送并列入立法日程第 709 号，处于待院会安排阶段，尚未表决。\n2. 法案属重新授权类立法，决定计划能否延续及可支配资源规模，不新设机构或项目。\n3. 委员会以替代性修正案报送，授权年限与额度可能较原提案有调整，须比对报送文本。\n4. 后续观察点为参议院院会审议安排，以及众议院是否提出对应版本；若两院版本并行，须经协调程序统一文本。",
+        "tier": "full",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-03-25",
+      "stage_date": "2025-03-25",
+      "title": "Uzbekistan Normalized Trade Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2329",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Ways and Means.",
+      "official_no": "H.R. 2329",
+      "sponsor": "Trent Kelly",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MS-1",
+      "committee": "Ways and Means",
+      "actions": [
+        {
+          "date": "2025-03-25",
+          "text": "Referred to the House Committee on Ways and Means.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-03-25",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《乌兹别克斯坦正常贸易关系法案》",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院法案 H.R. 2329《乌兹别克斯坦正常贸易关系法案》，由共和党众议员 Trent Kelly 于 2025 年 3 月 25 日提出，交付众议院筹款委员会。\n据国会研究服务局摘要，法案授权总统认定 1974 年《贸易法》第 402 条（即杰克逊—瓦尼克修正案）不适用于乌兹别克斯坦，从而给予其产品正常贸易关系待遇。该修正案原以移民自由为条件，限制部分转型经济体的正常贸易关系地位。\n2025 年 3 月 25 日提出当日转交委员会，其后无进一步行动。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n摘要为国会研究服务局概述，适用条件与程序以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-11-04",
+      "stage_date": "2025-11-04",
+      "title": "To authorize the extension of nondiscriminatory treatment (normal trade relations treatment) to products of certain countries.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5917",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Ways and Means.",
+      "official_no": "H.R. 5917",
+      "sponsor": "Carol D. Miller",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-WV-1",
+      "committee": "Ways and Means",
+      "actions": [
+        {
+          "date": "2025-11-04",
+          "text": "Referred to the House Committee on Ways and Means.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-11-04",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《给予特定国家产品正常贸易关系待遇法案》",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院法案 H.R. 5917《给予特定国家产品正常贸易关系待遇法案》，由共和党众议员 Carol D. Miller 于 2025 年 11 月 4 日提出，交付众议院筹款委员会。\n据国会研究服务局摘要，法案授权总统认定 1974 年《贸易法》第 402 条（杰克逊—瓦尼克修正案）不适用于“受涵盖国家”，给予其产品正常贸易关系待遇；“受涵盖国家”指除白俄罗斯、古巴和朝鲜以外的国家。法案属框架性授权，未逐一列明适用国别。\n2025 年 11 月 4 日提出当日转交委员会，其后无进一步行动。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n摘要为国会研究服务局概述，适用条件与程序以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-11-04",
+      "stage_date": "2025-11-04",
+      "title": "A bill to authorize the extension of nondiscriminatory treatment (normal trade relations treatment) to products of certain countries.",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3103",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on Finance.",
+      "official_no": "S. 3103",
+      "sponsor": "Steve Daines",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MT",
+      "committee": "Finance",
+      "actions": [
+        {
+          "date": "2025-11-04",
+          "text": "Read twice and referred to the Committee on Finance.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-11-04",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《给予特定国家产品正常贸易关系待遇法案》",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "参议院法案 S. 3103《给予特定国家产品正常贸易关系待遇法案》，由共和党参议员 Steve Daines 于 2025 年 11 月 4 日提出，交付参议院财政委员会。\n据国会研究服务局摘要，法案授权总统认定 1974 年《贸易法》第 402 条（杰克逊—瓦尼克修正案）不适用于“受涵盖国家”，给予其产品正常贸易关系待遇；“受涵盖国家”指除白俄罗斯、古巴和朝鲜以外的国家。与众议院 H.R. 5917 为同名两院版本。\n2025 年 11 月 4 日参议院二读后交付委员会，其后无进一步行动。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n摘要为国会研究服务局概述，适用条件与程序以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-05-08",
+      "stage_date": "2025-05-08",
+      "title": "Student Loan Marriage Penalty Elimination Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3285",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Ways and Means.",
+      "official_no": "H.R. 3285",
+      "sponsor": "Glenn Grothman",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-WI-6",
+      "committee": "Ways and Means",
+      "actions": [
+        {
+          "date": "2025-05-08",
+          "text": "Referred to the House Committee on Ways and Means.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-05-08",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年消除学生贷款婚姻惩罚法案》",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院法案 H.R. 3285《2025年消除学生贷款婚姻惩罚法案》，由共和党众议员 Glenn Grothman 于 2025 年 5 月 8 日提出，交付众议院筹款委员会。\n据国会研究服务局摘要，法案将共同申报的已婚夫妇学生贷款利息扣除上限由 2,500 美元提高至 5,000 美元。现行法下已婚夫妇须共同申报并适用单一 2,500 美元限额，即使双方各自本可分别扣除至该额度。\n2025 年 5 月 8 日提出当日转交委员会，其后无进一步行动。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n摘要为国会研究服务局概述，具体条文与适用年度以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-03-10",
+      "stage_date": "2026-03-24",
+      "title": "Tyler’s Law",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/921",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Held at the desk.",
+      "official_no": "S. 921",
+      "sponsor": "Jim Banks",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-IN",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-03-24",
+          "text": "Held at the desk.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-03-24",
+          "text": "Received in the House.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-03-23",
+          "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S1559-1560; text: CR S1559-1560)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-03-23",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-01-28",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 307.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-01-28",
+          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-01-15",
+          "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-03-10",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-03-10",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《泰勒法案》",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "参议院法案 S. 921《泰勒法案》，由共和党参议员 Jim Banks 于 2025 年 3 月 10 日提出。\n据国会研究服务局摘要，法案要求药物滥用与精神健康服务管理局就医院急诊科对用药过量患者检测芬太尼及芬太尼类物质开展研究并发布指导意见，内容包括检测频次、实施所需资源及对患者的影响，指导意见须在研究完成后九个月内发布。\n2026 年 3 月 23 日参议院以一致同意方式通过修正案版本，3 月 24 日送达众议院并置于案桌，尚未交付委员会。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n摘要为国会研究服务局概述，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "both"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-07-31",
+      "stage_date": "2025-07-31",
+      "title": "Taxpayer Notification and Privacy Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2629",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on Finance. (text: CR S5000)",
+      "official_no": "S. 2629",
+      "sponsor": "John Barrasso",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-WY",
+      "committee": "Finance",
+      "actions": [
+        {
+          "date": "2025-07-31",
+          "text": "Read twice and referred to the Committee on Finance. (text: CR S5000)",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-31",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年纳税人通知与隐私法案》",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "参议院法案 S. 2629《2025年纳税人通知与隐私法案》，由共和党参议员 John Barrasso 于 2025 年 7 月 31 日提出，交付参议院财政委员会。\n据国会研究服务局摘要，法案扩展国内收入署向第三方（如雇主、银行）索取与纳税人联邦税负有关信息时的通知义务，并明确纳税人在该情形下的权利。现行法要求国税局至少提前 45 天通知，但未要求说明所索取的具体信息，法案拟补充该项说明要求（附条件与例外）。\n2025 年 7 月 31 日参议院二读后交付委员会（文本见国会记录 S5000），其后无进一步行动。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n摘要为国会研究服务局概述，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-06-25",
+      "stage_date": "2025-06-25",
+      "title": "CIRCUIT Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4128",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Ways and Means.",
+      "official_no": "H.R. 4128",
+      "sponsor": "Russell Fry",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-SC-7",
+      "committee": "Ways and Means",
+      "actions": [
+        {
+          "date": "2025-06-25",
+          "text": "Referred to the House Committee on Ways and Means.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-25",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《关键公用事业基础设施与变压器韧性信贷激励（CIRCUIT）法案》",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院法案 H.R. 4128《关键公用事业基础设施与变压器韧性信贷激励（CIRCUIT）法案》，由共和党众议员 Russell Fry 于 2025 年 6 月 25 日提出，交付众议院筹款委员会。\n案名全称“Credit Incentives for Resilient Critical Utility Infrastructure and Transformers Act”。据国会研究服务局摘要，法案将先进制造业税收抵免扩及配电变压器：对输入 34.5 千伏以下、输出 600 伏以下、60 赫兹的变压器，按生产成本给予最高 10% 抵免。\n2025 年 6 月 25 日提出当日转交委员会，其后无进一步行动。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n摘要为国会研究服务局概述，具体条文与适用年度以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-11-30",
+      "introduced": "2025-03-18",
+      "stage_date": "2025-03-18",
+      "title": "Tar Sands Tax Loophole Elimination Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2224",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Ways and Means.",
+      "official_no": "H.R. 2224",
+      "sponsor": "Janice D. Schakowsky",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-IL-9",
+      "committee": "Ways and Means",
+      "actions": [
+        {
+          "date": "2025-03-18",
+          "text": "Referred to the House Committee on Ways and Means.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-03-18",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《消除油砂税收漏洞法案》",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-01",
+        "body": "众议院法案 H.R. 2224《消除油砂税收漏洞法案》，由民主党众议员 Janice D. Schakowsky 于 2025 年 3 月 18 日提出，交付众议院筹款委员会。\n据国会研究服务局摘要，法案将原油消费税中“原油”的定义扩展至沥青或沥青混合物及其提炼油（含油砂）、以及油母质来源油（含油页岩）。该税对炼厂接收的原油与进口石油按每桶 0.26 美元征收（2025 年税率），收入用于危险物质超级基金等信托基金。\n2025 年 3 月 18 日提出当日转交委员会，其后无进一步行动。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n摘要为国会研究服务局概述，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
     {
       "board": "congress",
       "date": "2026-11-28",
@@ -1021,42 +2496,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-NY-4",
       "committee": "the Judiciary"
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-28",
-      "introduced": "2026-11-17",
-      "stage_date": "2026-11-17",
-      "title": "WATCH Russia Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11038",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Referred to the House Committee on Foreign Affairs.",
-      "official_no": "H.R. 11038",
-      "brief": {
-        "at": "2026-11-29",
-        "body": "《警告盟友并追踪俄罗斯隐蔽敌对行动（WATCH Russia）法案》（H.R. 11038），由密苏里州民主党众议员韦斯利·贝尔于 2026 年 11 月 17 日提出，交付众议院外交事务委员会。\n案名全称“Warning Allies and Tracking Covert Hostilities by Russia Act”，官方标题为要求国务卿就俄罗斯对北约盟国实施的“灰色地带”活动向国会通报。\n议案以国会知情与通报义务为切入点，不直接设定制裁或军事授权。\n2026 年 11 月 17 日提出当日转交委员会，尚无后续程序动作。\n队列未提供官方摘要，通报的触发标准、频次与密级以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "title_cn": "《警告盟友并追踪俄罗斯隐蔽敌对行动（WATCH Russia）法案》",
-      "domain": "国防/安全",
-      "actions": [
-        {
-          "date": "2026-11-17",
-          "text": "Referred to the House Committee on Foreign Affairs.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-11-17",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Wesley Bell",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MO-1",
-      "committee": "Foreign Affairs"
     },
     {
       "board": "congress",
@@ -6887,62 +8326,6 @@
     {
       "board": "congress",
       "date": "2026-11-24",
-      "introduced": "2026-04-30",
-      "stage_date": "2026-11-20",
-      "title": "Veterans Protection from Fraud Act of 2026",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4445",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Held at the desk.",
-      "official_no": "S. 4445",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "参议院法案 S. 4445《2026年退役军人防欺诈法案》，由民主党议员 Catherine Cortez Masto 于 2026-04-30 提出。\n涉及退役军人防欺诈事项，参议院通过后已将院会行动通知众议院，具体条款未在素材中列明。\n最新行动为 2026-11-20 的「参议院院会行动已通知众议院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "both"
-      },
-      "title_cn": "《2026年退役军人防欺诈法案》",
-      "domain": "司法/执法",
-      "actions": [
-        {
-          "date": "2026-11-20",
-          "text": "Message on Senate action sent to the House.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Received in the House.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-11-18",
-          "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S5778; text: CR S5778)",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-11-18",
-          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-04-30",
-          "text": "Read twice and referred to the Committee on the Judiciary.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-04-30",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Catherine Cortez Masto",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-NV",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-24",
       "introduced": "2025-07-28",
       "stage_date": "2026-11-20",
       "title": "Reserve Organization of America Charter Amendments Act of 2026",
@@ -7187,57 +8570,6 @@
       "sponsor": "Kirsten E. Gillibrand",
       "sponsor_party": "D",
       "sponsor_tag": "D-NY",
-      "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-24",
-      "introduced": "2025-12-03",
-      "stage_date": "2026-11-20",
-      "title": "FAIR Leave Act",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3321",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Held at the desk.",
-      "official_no": "S. 3321",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "参议院法案 S. 3321《FAIR休假法案》，由共和党议员 Joni Ernst 于 2025-12-03 提出。\n涉及职工休假安排的公平性，案名缩写全称与具体条款未在素材中列明。\n最新行动为 2026-11-20 的「参议院院会行动已通知众议院」。本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "both"
-      },
-      "title_cn": "《FAIR休假法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-11-20",
-          "text": "Message on Senate action sent to the House.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-11-20",
-          "text": "Received in the House.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
-          "tag": "院会"
-        },
-        {
-          "date": "2025-12-03",
-          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-12-03",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Joni Ernst",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-IA",
       "committee": ""
     },
     {
@@ -10420,67 +11752,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-AR-1",
       "committee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-23",
-      "introduced": "2025-07-16",
-      "stage_date": "2026-11-19",
-      "title": "Preventive Health Savings Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4464",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Received in the Senate and Read twice and referred to the Committee on the Budget.",
-      "official_no": "H.R. 4464",
-      "brief": {
-        "at": "2026-11-24",
-        "body": "【政策背景】\n国会预算办公室对法案的常规评分通常限于十年预算窗口。预防性健康措施的成本多发生在当期，健康收益与支出节约则可能延后至窗口之外，此类立法在评分中因此处于不利位置。跨党派议员长期寻求在常规评分之外增设补充估算机制，以纠正这一时间错配带来的评分偏差。\n\n【核心内容】\n法案要求国会预算办公室在收到国会请求时，评估拟议立法能否通过预防性健康服务减少十年预算窗口之外的联邦支出。法案将「预防性健康服务」界定为以保护、促进和维持公众、个体与特定人群的健康与福祉、预防疾病、失能与过早死亡为目标的行为。若预算办公室认定法案可在窗口之外产生净节约，须向请求方提供相应估算。法案由共和党众议员 Jay Obernolte（R-CA-23）于 2025 年 7 月 16 日提出。\n\n【要点提炼】\n1. 2026 年 11 月 19 日参议院收到众议院通过的法案文本并完成二读，转交参议院预算委员会，程序进入两院环节。\n2. 法案不直接拨款，改变的是预算评分的估算口径，影响后续预防性健康类立法的评分结果。\n3. 后续观察点为参议院预算委员会的审议安排与两院文本协调；若参议院修正，须回到众议院处理版本差异。",
-        "tier": "full",
-        "stage": "first"
-      },
-      "title_cn": "《预防性健康储蓄法案》",
-      "domain": "财政/税收",
-      "sponsor": "Jay Obernolte",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-CA-23",
-      "committee": "the Budget",
-      "actions": [
-        {
-          "date": "2026-11-19",
-          "text": "Received in the Senate and Read twice and referred to the Committee on the Budget.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 401 - 0 (Roll no. 327).",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-11-17",
-          "text": "Placed on the Union Calendar, Calendar No. 777.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-11-17",
-          "text": "Reported by the Committee on Budget. H. Rept. 119-882.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-09-16",
-          "text": "Ordered to be Reported by the Yeas and Nays: 29 - 0.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-07-16",
-          "text": "Referred to the House Committee on the Budget.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-07-16",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ]
     },
     {
       "board": "congress",
@@ -19368,42 +20639,6 @@
     {
       "board": "congress",
       "date": "2026-11-21",
-      "introduced": "2026-11-17",
-      "stage_date": "2026-11-17",
-      "title": "Support Through Loss Act",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5735",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "official_no": "S. 5735",
-      "brief": {
-        "at": "2026-11-22",
-        "body": "参议院法案 S. 5735《丧亲支持法案》，由民主党议员 Tammy Duckworth 于 2026-11-17 提出。\n就职工经历丧亲或妊娠损失后的休假支持作出规定，具体条款未在素材中列明。\n最新行动为 2026-11-17 的「二读后交付卫生、教育、劳工和养老金委员会」。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "title_cn": "《丧亲支持法案》",
-      "domain": "教育/劳动",
-      "actions": [
-        {
-          "date": "2026-11-17",
-          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-11-17",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Tammy Duckworth",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-IL",
-      "committee": "Health, Education, Labor, and Pensions"
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-21",
       "introduced": "2025-07-23",
       "stage_date": "2026-11-20",
       "title": "Muhammad Ali American Boxing Revival Act of 2026",
@@ -26751,42 +27986,6 @@
       "date": "2026-11-19",
       "introduced": "2026-11-18",
       "stage_date": "2026-11-18",
-      "title": "To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area.",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11059",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Referred to the House Committee on Natural Resources.",
-      "official_no": "H.R. 11059",
-      "sponsor": "Steny H. Hoyer",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MD-5",
-      "committee": "Natural Resources",
-      "title_cn": "《更新南马里兰国家遗产区地方协调机构法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-11-20",
-        "body": "众议院法案 H.R. 11059《更新南马里兰国家遗产区地方协调机构法案》，民主党众议员 Steny H. Hoyer（D-MD-5）于 2026 年 11 月 18 日提出。\n修订《约翰·丁格尔保护、管理与休闲法》，更新南马里兰国家遗产区的地方协调机构，属遗产区治理主体的技术性调整。\n最新行动：2026 年 11 月 18 日，提出当日转交众议院自然资源委员会。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "actions": [
-        {
-          "date": "2026-11-18",
-          "text": "Referred to the House Committee on Natural Resources.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-11-18",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ]
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-19",
-      "introduced": "2026-11-18",
-      "stage_date": "2026-11-18",
       "title": "To amend the Internal Revenue Code of 1986 to increase the limitation on the amount of gain which may be excluded from gross income by reason of the sale or exchange of a principal residence, and for other purposes.",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11074",
       "source": "国会官网",
@@ -31066,42 +32265,6 @@
         {
           "date": "2026-11-17",
           "text": "Referred to the House Committee on Homeland Security.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-11-17",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ]
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-18",
-      "introduced": "2026-11-17",
-      "stage_date": "2026-11-17",
-      "title": "To amend the Federal Water Pollution Control Act to establish a Hawaiian Islands Program, and for other purposes.",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11052",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Referred to the House Committee on Transportation and Infrastructure.",
-      "official_no": "H.R. 11052",
-      "sponsor": "Jill N. Tokuda",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-HI-2",
-      "committee": "Transportation and Infrastructure",
-      "title_cn": "《修订〈联邦水污染控制法〉设立夏威夷群岛计划的法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-11-19",
-        "body": "众议院法案 H.R. 11052《修订〈联邦水污染控制法〉设立夏威夷群岛计划的法案》，民主党众议员 Jill N. Tokuda（D-HI-2）于 2026 年 11 月 17 日提出。\n修订《联邦水污染控制法》，设立夏威夷群岛计划，由众议院交通与基础设施委员会主管。队列未提供条款级摘要，计划范围以 congress.gov 文本为准。\n最新行动：2026 年 11 月 17 日提出当日转交委员会，尚无后续立法行动。\n队列未提供官方摘要。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "actions": [
-        {
-          "date": "2026-11-17",
-          "text": "Referred to the House Committee on Transportation and Infrastructure.",
           "tag": "提出/转交"
         },
         {
@@ -38076,42 +39239,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-WA-2",
       "committee": "Energy and Commerce"
-    },
-    {
-      "board": "congress",
-      "date": "2026-11-14",
-      "introduced": "2026-11-13",
-      "stage_date": "2026-11-13",
-      "title": "To require Federal agency heads to submit an annual assessment on staffing needs of information technology contracting officers and contracting officer's representatives, to require the heads to submit a plan on information technology acquisition workforce staffing and development using the assessments, and for other purposes.",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11036",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Referred to the House Committee on Oversight and Government Reform.",
-      "official_no": "H.R. 11036",
-      "brief": {
-        "at": "2026-11-15",
-        "body": "H.R. 11036·《要求联邦机构负责人就信息技术合同人员配置提交年度评估法案》｜众议院法案·第119届国会｜提案人 James R. Walkinshaw（D-VA-11）｜提出 2026-11-13\n要求联邦机构负责人每年就信息技术合同官与合同官代表的编制需求提交评估，并据此提交信息技术采购队伍的编制与培养计划。\n最新行动 2026-11-13：交付众议院监督和政府改革委员会审议。\n信息边界：法案于 2026-11-13 提出，尚无委员会审议行动与国会研究服务局摘要，条款以 congress.gov 公布文本为准；本届国会法案成案率通常在 5%–10% 区间，本阶段不作条款推定。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "title_cn": "《要求联邦机构负责人就信息技术合同人员配置提交年度评估法案》",
-      "domain": "政府运作",
-      "actions": [
-        {
-          "date": "2026-11-13",
-          "text": "Referred to the House Committee on Oversight and Government Reform.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-11-13",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "James R. Walkinshaw",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-VA-11",
-      "committee": "Oversight and Government Reform"
     },
     {
       "board": "congress",
@@ -75200,42 +76327,6 @@
         },
         {
           "date": "2026-09-24",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ]
-    },
-    {
-      "board": "congress",
-      "date": "2026-10-28",
-      "title": "US-Kazakhstan Trade Modernization Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1024",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Referred to the House Committee on Ways and Means.",
-      "title_cn": "美哈贸易现代化法案",
-      "domain": "贸易/关税",
-      "brief": {
-        "at": "2026-10-29",
-        "body": "· 官方摘要：授权总统认定《1974 年贸易法》第 402 条（杰克逊-瓦尼克修正案）不适用于哈萨克斯坦。\n· 该修正案对部分现行与前非市场经济国家给予正常贸易关系待遇设限，除非满足移民自由等条件；依其条款，总统可先行延长该待遇。\n· 交付众议院筹款委员会，尚未表决。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "official_no": "H.R. 1024",
-      "introduced": "2025-02-05",
-      "stage_date": "2025-02-05",
-      "sponsor": "Jimmy Panetta",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-CA-19",
-      "committee": "Ways and Means",
-      "actions": [
-        {
-          "date": "2025-02-05",
-          "text": "Referred to the House Committee on Ways and Means.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-02-05",
           "text": "Introduced in House",
           "tag": "提出/转交"
         }
