@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-11-30T16:23:02+08:00",
+ "updated_at": "2026-12-01T08:26:01+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -9,7 +9,7 @@
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
    "fetched": 6,
-   "added": 0,
+   "added": 3,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 0,
+   "added": 2,
    "error": ""
   },
   {
@@ -57,10 +57,10 @@
    "name": "Veterans Affairs",
    "type": "html",
    "url": "https://www.va.gov/opa/pressrel/",
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "added": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": ""
   },
   {
    "agency": "国土安全部",
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 1,
+   "added": 2,
    "error": ""
   },
   {
@@ -87,10 +87,10 @@
    "name": "Justice",
    "type": "html",
    "url": "https://www.justice.gov/news",
-   "status": "ok",
-   "fetched": 11,
+   "status": "error",
+   "fetched": 0,
    "added": 0,
-   "error": ""
+   "error": "RuntimeError: 渲染返回空页面"
   },
   {
    "agency": "农业部",
@@ -164,6 +164,111 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-11-30",
+   "title": "Nominations Sent to the Senate",
+   "title_cn": "白宫向参议院提交十项提名，涉联邦法警与监察长",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 白宫11月30日向参议院提交10项人事提名，涵盖法警、检察官与监察长。\n· 5人获提名为联邦法警，分驻佛罗里达、路易斯安那、阿拉巴马、爱达荷与北卡罗来纳。\n· 另提名得州东区联邦检察官、国家网络主任、内政部法务长及两个机构的监察长。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
+   "title_cn": "第一夫人邀请寄养收养儿童与军人子女做客白宫",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 第一夫人梅拉尼娅11月30日在白宫接待寄养后遭收养的儿童与军人子女。\n· 她表示「培育未来」计划本学期在26所大学共有100名奖学金学生在读。\n· 孩子们在东厅制作丁香橙、白宫蜂蜜罐与木制挑战币，并在红厅用种子纸写信。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
+   "title_cn": "第一夫人发布「美国绽放」白宫圣诞装饰主题",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 第一夫人11月30日发布「美国绽放」白宫圣诞装饰，主题呼应建国250年。\n· 装饰以信仰、自由、服务与想象力四项原则贯穿国事楼层各厅。\n· 蓝厅18英尺官方圣诞树以金鹰为顶，红厅设全息风扇圣诞树，姜饼屋仿白宫蜂房。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Secretary Rubio’s Travel to Belgium",
+   "title_cn": "国务卿鲁比奥将赴布鲁塞尔出席北约外长会议",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/secretary-rubios-travel-to-belgium/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Travel to Belgium Media Note November 30, 2026 Secretary of State Marco Rubio will travel to Brussels, December 2, for the NATO Foreign Ministers Meeting, where he will focus on burden-sharing and scaling the integrated transatlantic defense industrial base among NATO allies. The Secretary will also have a bilateral meeting with NATO Secretary General Mark",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 国务院11月30日发布媒体通告，鲁比奥将于12月2日访问布鲁塞尔。\n· 他将出席北约外长会议，重点讨论责任分担与跨大西洋防务工业基础整合。\n· 除外长会议外，鲁比奥还将会晤北约秘书长吕特，举行双边会谈。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Barbados National Day",
+   "title_cn": "美国祝贺巴巴多斯独立60周年，重申深化双边合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/barbados-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Barbados National Day Press Statement November 30, 2026 On behalf of the United States of America, I extend my congratulations to the people of Barbados on the 60th anniversary of your independence. As the United States commemorates 250 years of independence, we also recognize six decades of diplomatic relations with Barbados. These historic milestones underscore th",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥11月30日就巴巴多斯独立60周年发表新闻声明。\n· 声明指出两国建交已历60年，并与美国建国250周年同期。\n· 美方表示将通过加强边境安全合作等途径深化双边伙伴关系。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Robbers",
+   "title_cn": "ICE周末逮捕15名重罪非法移民，含杀人及性侵罪犯",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/11/30/worst-worst-ice-arrests-murderers-pedophiles-and-robbers",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 国土安全部11月30日通报，ICE在感恩节周末逮捕15名重罪非法移民。\n· 被捕者以墨西哥籍8人最多，另有古巴与多米尼加各2人，几内亚、缅甸、洪都拉斯各1人。\n· 罪名包括过失杀人、谋杀未遂、儿童性侵、持械抢劫与毒品贩运。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "DHS Condemns Sanctuary Politicians in Virginia for Forcing Local Authorities to End 287(g) Cooperation with ICE",
+   "title_cn": "国土安全部批评弗吉尼亚州终止与ICE的287(g)合作",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/11/30/dhs-condemns-sanctuary-politicians-virginia-forcing-local-authorities-end-287g",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 国土安全部11月30日发表声明，批评弗州州长斯潘伯格终止287(g)合作。\n· 声明称斯潘伯格上任初期即签署行政令，禁止州级机构配合ICE执法。\n· 声明列举劳登县多起案件，含一名危地马拉籍男子因性侵8岁女童获刑25年。"
+   }
+  },
   {
    "date": "2026-11-29",
    "title": "Mexican Alien Granted Green Card by Obama Administration Kills Palm Beach County Sheriff’s Detective in Drunk-Driving Crash on Thanksgiving Day",
