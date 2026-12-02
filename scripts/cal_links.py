@@ -286,6 +286,10 @@ OVERRIDES = {
         ('H.R. 8800 立法进程（众院 07-22 通过、09-14 送参院）', 'https://www.congress.gov/bill/119th-congress/house-bill/8800'),
         ('S. 4784 立法进程（07-27 推进动议）', 'https://www.congress.gov/bill/119th-congress/senate-bill/4784'),
     ],
+    ('2026-11-15', '2027 财年拨款与新一轮临时拨款'): [
+        ('央视新闻 12-01（仅剩 11 天窗口期、白宫要求 CR 延至 2027-03-31）', 'https://news.cctv.com/2026/12/01/ARTIVZz446xHm4IBZzES9Qfq261201.shtml'),
+        ('国会 H.R.6500 立法进程（现行 CR 至 2026-12-11）', 'https://www.congress.gov/bill/119th-congress/house-bill/6500'),
+    ],
 }
 
 
