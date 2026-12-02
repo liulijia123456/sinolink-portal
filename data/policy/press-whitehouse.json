@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-01T08:26:01+08:00",
+ "updated_at": "2026-12-02T09:34:02+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 6,
-   "added": 3,
+   "fetched": 5,
+   "added": 1,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 2,
+   "added": 6,
    "error": ""
   },
   {
@@ -48,8 +48,8 @@
    "type": "html",
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
-   "fetched": 15,
-   "added": 0,
+   "fetched": 14,
+   "added": 2,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 2,
+   "added": 3,
    "error": ""
   },
   {
@@ -165,6 +165,156 @@
  ],
  "items": [
   {
+   "date": "2026-12-02",
+   "title": "An Important Step Toward Accountability in Lebanon",
+   "title_cn": "美国欢迎黎巴嫩将爆炸物案移交司法委员会",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/an-important-step-toward-accountability-in-lebanon/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State An Important Step Toward Accountability in Lebanon Press Statement December 1, 2026 The United States welcomes the decision of the Government of Lebanon to refer the Dahr al-Baydar explosives case to the Judicial Council, the country’s highest court for crimes against the security of the state. This decision marks an important milestone in asserting Lebanon’s indepe",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 国务院12月1日发表声明，欢迎黎巴嫩政府将达尔巴伊达尔爆炸物案移交司法委员会审理。\n· 声明称该决定是维护黎巴嫩独立、确立国家对境内武装活动专属权威的重要一步。\n· 真主党已公开宣称对事件负责，美方呼吁黎各派支持国家机构并配合独立司法程序。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Secretary of State Marco Rubio Remarks to the Press",
+   "title_cn": "鲁比奥在安德鲁斯联合基地就乌克兰与北约答记者问",
+   "agency": "国务院",
+   "kind": "讲话",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-24/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Joint Base Andrews Secretary of State Marco Rubio Remarks to the Press Remarks December 1, 2026 SECRETARY RUBIO: Sorry I’m late. Okay, let’s go. It’s got to be quick though, because I got a phone call. Oh, you made it on. QUESTION: Thank you. Thank you. Mr. Secretary, what can you tell us about Ukraine and its complaints that Russia has been hammering it, and it doe",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥12月1日在安德鲁斯联合基地就乌克兰防空拦截弹短缺与星链服务争议答问。\n· 他表示拦截弹非量产装备且各国普遍需求，美方正在研究援助方案，近期或有新消息。\n· 就俄导弹落入波兰，他称任何国家都有权击落进入本国领空的导弹，并称美方政策是推动停战。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Romania National Day",
+   "title_cn": "美国祝贺罗马尼亚国庆日，明年迎来战略伙伴关系30周年",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/romania-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Romania National Day Press Statement December 1, 2026 On behalf of the United States of America, I extend warm congratulations to the people of Romania as you celebrate your National Day. Romania is a steadfast ally and a trusted friend. Our friendship is anchored in our shared values rooted in Western civilization and our commitment to freedom, democracy, and indiv",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥12月1日发表声明，代表美国向庆祝国庆日的罗马尼亚人民致以祝贺。\n· 声明称罗马尼亚是北约东翼与黑海地区威慑稳定的关键力量，两国开展能源安全与基础设施投资合作。\n· 声明指出未来一年将迎来美罗战略伙伴关系30周年，期待扩大双边贸易与投资。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Laos National Day",
+   "title_cn": "美国祝贺老挝国庆，称将继续合作清除未爆弹药",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/laos-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Laos National Day Press Statement December 1, 2026 On behalf of the American people, I extend my congratulations to the Lao People’s Democratic Republic on its national day. Your national day is an opportunity to admire the resilience, unity, and determination of the people of Laos. It is also a chance to reflect on the progress our countries have made in our bilate",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥12月1日发表声明，代表美国人民祝贺老挝人民民主共和国国庆。\n· 声明称老挝国庆是回顾双边关系进展的契机，美方希望加强两国纽带并拓展合作。\n· 双方合作重点包括促进投资、清除未爆弹药和打击跨国犯罪，以推动地区和平与繁荣。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Central African Republic National Day",
+   "title_cn": "美国祝贺中非共和国建国68周年，愿拓展双边市场",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/central-african-republic-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Central African Republic National Day Press Statement December 1, 2026 On behalf of the United States, I offer my sincere congratulations to the people of the Central African Republic as you mark the 68th anniversary of the founding of your Republic. The friendship between our nations rests on a common interest in a stable and prosperous Central African Republic. Ov",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥12月1日发表声明，祝贺中非共和国建国68周年。\n· 声明称两国友谊基于对中非稳定与繁荣的共同关切。\n· 美方表示未来一年愿与中非政府合作，为两国企业开拓新市场并改善地区安全。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Energy Department Approves Additional LNG Exports from Corpus Christi LNG",
+   "title_cn": "能源部批准科珀斯克里斯蒂液化厂增15.45%出口",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 能源部12月1日批准得州科珀斯克里斯蒂液化厂（切尼尔能源旗下）出口量增加15.45%。\n· 新增授权为每日最多6.9亿立方英尺液化天然气，可销往自贸协定与非自贸协定国家。\n· 能源部称自解除上届政府出口审批禁令以来，已批准逾230亿立方英尺/日的出口授权。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "WORST OF THE WORST: ICE Arrests Sexual Predators, Domestic and Violent Assailants, and Other Public Safety Threats",
+   "title_cn": "ICE逮捕五名涉性侵与家暴定罪的非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/01/worst-worst-ice-arrests-sexual-predators-domestic-and-violent-assailants-and-other",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 国土安全部12月1日通报，移民与海关执法局近日逮捕5名有暴力犯罪前科的非法移民。\n· 被捕者来自墨西哥、危地马拉和洪都拉斯，罪名含未遂性侵、家暴、加重攻击与持有管制药物。\n· 案件分别发生在亚利桑那、佛罗里达、田纳西、宾夕法尼亚和得克萨斯休斯敦。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "SANCTUARY INSANITY: ICE Arrests and Deports Illegal Alien Convicted Three Times for Child Cruelty After Los Angeles Sanctuary Politicians Released Him",
+   "title_cn": "ICE逮捕并遣返三度因虐童定罪的墨西哥籍移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/01/sanctuary-insanity-ice-arrests-and-deports-illegal-alien-convicted-three-times",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 国土安全部12月1日通报，洛杉矶县警局11月14日以涉毒治安问题逮捕墨西哥籍非法移民瓦斯克斯。\n· 移民局曾发出拘留令要求不予释放，当地未予执行并于次日将其释放，移民局随后逮捕并遣返。\n· 该人有三项虐童定罪，此前于2011年、2012年和2024年三次被遣返。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Illegal Alien Released Into the Country by Biden Administration Savagely Bites ICE Officer During Arrest in New Jersey",
+   "title_cn": "危地马拉籍移民在新泽西被捕时咬伤ICE警员",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/01/illegal-alien-released-country-biden-administration-savagely-bites-ice-officer",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 国土安全部12月1日通报，纽瓦克移民执法人员11月29日在特伦顿开展定向执法行动。\n· 执法人员遇到危地马拉籍非法移民罗克-加西亚，其激烈拒捕并咬伤一名警员大腿。\n· 该人2023年8月经亚利桑那非法入境后被边境巡逻队逮捕并获释，案件将提请联邦起诉。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Nominations Sent to the Senate",
+   "title_cn": "白宫补交两名联邦地区法官提名并撤回一项",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 白宫11月30日向参议院提交两项联邦地区法官提名。\n· 人选为得州北区法赫伊与北卡罗来纳中区奥尼尔，分别接替退休的博伊尔与施罗德。\n· 同时撤回此前对俄亥俄州盖泽出任得州北区联邦地区法官的提名。"
+   }
+  },
+  {
    "date": "2026-11-30",
    "title": "Nominations Sent to the Senate",
    "title_cn": "白宫向参议院提交十项提名，涉联邦法警与监察长",
@@ -211,6 +361,21 @@
   },
   {
    "date": "2026-11-30",
+   "title": "United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China",
+   "title_cn": "美三部门联合发布对华经商风险提示",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman United States Warns of Heightened Risks for American Businesses Operating in or Doing Business with China Fact Sheet November 30, 2026 The U.S. Departments of State and Homeland Security, together with the Office of the United States Trade Representative, today issued a joint China Business Advisory warning American businesses, financial institutions, and individuals of the",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 国务院、国土安全部与贸易代表办公室11月30日联合发布对华经商风险提示。\n· 提示列举国务院六项新规，涉报复守法企业、供应链审查、投资与技术数据转移限制等。\n· 文件称2026年5月和8月中方已援引第835号规定，禁止企业配合欧盟相关调查。"
+   }
+  },
+  {
+   "date": "2026-11-30",
    "title": "Secretary Rubio’s Travel to Belgium",
    "title_cn": "国务卿鲁比奥将赴布鲁塞尔出席北约外长会议",
    "agency": "国务院",
@@ -237,6 +402,21 @@
     "at": "2026-11-30",
     "tier": "news",
     "body": "· 国务卿鲁比奥11月30日就巴巴多斯独立60周年发表新闻声明。\n· 声明指出两国建交已历60年，并与美国建国250周年同期。\n· 美方表示将通过加强边境安全合作等途径深化双边伙伴关系。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Energy Secretary Prevents Shutdown of Coal-Fired Power Generation in Florida",
+   "title_cn": "能源部长发紧急令维持佛州燃煤机组运行",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 能源部长赖特11月30日签署紧急命令，要求奥兰多公用事业委员会维持斯坦顿中心1号机组运行。\n· 命令自2026年12月1日生效至2027年2月28日，理由为保障电网可靠性并降低停电风险。\n· 能源部称该机组在今冬风暴期间1月31日至2月6日发电66230兆瓦时。"
    }
   },
   {
