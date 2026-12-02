@@ -1,9 +1,60 @@
 {
   "schema": 1,
   "board": "whitehouse",
-  "updated_at": "2026-12-01 08:14",
-  "count": 469,
+  "updated_at": "2026-12-02 09:27",
+  "count": 472,
   "items": [
+    {
+      "board": "whitehouse",
+      "date": "2026-12-01",
+      "title": "Firearms License Processes When Changing Control",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24349/firearms-license-processes-when-changing-control",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "司法部",
+      "official_no": "2026-24349",
+      "title_cn": "拟议规则：明确枪支执照持照企业控制权变更时的执照效力与续期条件",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-02",
+        "body": "司法部烟酒枪炮及爆炸物管理局（ATF）2026 年 12 月 1 日在联邦公报发布拟议规则，拟修订《联邦法规汇编》第 27 编第 478 部分，案卷号 ATF-2026-0430，规章标识号 1140-AB06。\n核心动作：针对持照企业经营实体发生控制权变更的情形，厘清该变更何时影响其执照效力、以及变更后是否仍可续期，以减少现行规定在控制权变动认定上的不确定性。\n程序阶段：仍属拟议规则，未公布生效日期；书面意见须于 2027 年 3 月 1 日前提交，邮寄以邮戳为准，联邦电子规则制定门户在该日东部时间午夜之后不再接收。\n信息边界：具体修订条文、适用对象与过渡安排以联邦公报正式文本为准，最终规则尚未发布。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-01",
+      "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24348/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "商务部",
+      "official_no": "2026-24348",
+      "title_cn": "拟议规则：修订《海岸带管理法》州计划审阅、河口研究保护区与联邦一致性规定",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-02",
+        "body": "商务部国家海洋和大气管理局（NOAA）2026 年 12 月 1 日发布拟议规则，拟修订《海岸带管理法》下三类规定，涉及 15 CFR 第 921、923、930 部分，案卷号 261125-0045，规章标识号 0648-BO54。\n审阅程序：删除部分由规章设定的程序性要求，替换不准确与过时的引述，简化对州海岸带管理计划及国家河口研究保护区的审阅流程。\n联邦一致性：回归「尽最大可能一致」的法定表述，使联邦机构在作一致性认定时得以更多考虑财政约束，相应扩大行政裁量空间。\n程序阶段：属拟议规则，意见截止 2026 年 12 月 31 日，未设生效日期；NOAA 称修订意在提升行政灵活性与效率，并使规则表述回归法条文本。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-01",
+      "title": "Safety Zone; Charleston Captain of the Port Zone, Charleston, SC",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24354/safety-zone-charleston-captain-of-the-port-zone-charleston-sc",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "国土安全部",
+      "official_no": "2026-24354",
+      "title_cn": "拟议规则：查尔斯顿港无动力船舶移位作业期间设立临时安全区",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-02",
+        "body": "国土安全部海岸警卫队 2026 年 12 月 1 日发布拟议规则，拟依据 33 CFR 第 165 部分，在库珀河、万多河与查尔斯顿港特定可航水域设立安全区，案卷号 USCG-2026-1261，规章标识号 1625-AA00。\n触发条件：港口内实施无动力船舶（dead ship）移位操作的特定情形期间。\n核心动作：禁止人员与船舶进入安全区，经查尔斯顿分区港务监督长特别授权者除外；目的在于使作业期间的人员、船舶与海洋环境免受潜在危害。\n程序阶段：属拟议规则，相关意见须于 2026 年 12 月 31 日前提交，尚未确定生效日期。",
+        "tier": "note"
+      }
+    },
     {
       "board": "whitehouse",
       "date": "2026-11-30",

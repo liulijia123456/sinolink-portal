@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "built_at": "2026-12-02T09:16:38+08:00",
-  "source_fetched_at": "2026-12-02 08:55",
+  "built_at": "2026-12-02T09:28:58+08:00",
+  "source_fetched_at": "2026-12-02 09:27",
   "boards": {
     "whitehouse": {
-      "count": 469,
-      "updated_at": "2026-12-01 08:14"
+      "count": 472,
+      "updated_at": "2026-12-02 09:27"
     },
     "congress": {
       "count": 2187,
