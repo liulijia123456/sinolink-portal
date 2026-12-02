@@ -1,6 +1,6 @@
 {
  "board": "agencies",
- "updated_at": "2026-11-26T09:27:28+08:00",
+ "updated_at": "2026-12-02T09:42:27+08:00",
  "sources": [
   {
    "agency": "美联储（Federal Reserve）",
@@ -9,7 +9,7 @@
    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
    "status": "ok",
    "fetched": 20,
-   "added": 2,
+   "added": 1,
    "error": ""
   },
   {
@@ -17,10 +17,10 @@
    "name": "CFIUS",
    "type": "html",
    "url": "https://home.treasury.gov/policy-issues/international/the-committee-on-foreign-investment-in-the-united-states-cfius",
-   "status": "empty",
+   "status": "error",
    "fetched": 0,
    "added": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "agency": "联邦通信委员会 FCC",
@@ -54,6 +54,21 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-01",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "title_cn": "美联储批准 FedNow 服务经中介转账的最终规则",
+   "agency": "美联储（Federal Reserve）",
+   "kind": "新闻稿",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "source": "Federal Reserve",
+   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 美联储12月1日敲定最终规则，允许银行与信用社经中介通过 FedNow 转账。\n· 新规与2026年4月发布的提案一致，允许参与机构与代理行办理跨境支付的国际段。\n· 规则将在《联邦公报》刊登30天后生效；此前 FedNow 转账仅限两家美国银行。"
+   }
+  },
   {
    "date": "2026-11-25",
    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
