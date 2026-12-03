@@ -1,9 +1,45 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-02 09:59",
-  "count": 158,
+  "updated_at": "2026-12-03 17:16",
+  "count": 160,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-02",
+      "title": "Doe v. University of the Potomac",
+      "url": "https://www.courtlistener.com/opinion/11200418/doe-v-university-of-the-potomac/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "Reply (Reply), ECF No. 31. “A preliminary injunction or temporary restraining order ‘is an extraordinary",
+      "official_no": "",
+      "title_cn": "多伊诉波托马克大学（残障学生申请紧急禁令被驳回）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-02",
+        "body": "哥伦比亚特区联邦地区法院 12 月 2 日驳回一名国际研究生针对波托马克大学的临时限制令与初步禁令动议。原告自行诉讼，持 F-1 签证攻读研究生并修读 System Auditing 课程。9 月 21 日她投诉教授出勤问题，同日因前一日作业涉嫌 AI 抄袭被扣分，其后以患创伤后应激障碍为由，请求记为「病历不完整」成绩、由中立第三方评分并减负。\n\n她诉称校方未提供合理便利，构成《康复法》第 504 条、《美国残疾人法》第三编及特区人权法项下歧视，10 月起诉；学期末该课不及格。其请求包括恢复原绩点、追溯减负退课、冻结财务催收并禁止影响 F-1 身份。\n\n法院认定其未证明损害确定且重大、实际而非理论、无法补救且迫在眉睫，故不准予救济，并指实体胜诉可能性亦弱。本裁定属中间处置，未作实体终局判断。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-02",
+      "title": "Long v. Public Company Accounting Oversight Board",
+      "url": "https://www.courtlistener.com/opinion/11200399/long-v-public-company-accounting-oversight-board/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "including five factors: (1) whether a preliminary injunction is pending; (2) the breadth of the discovery",
+      "official_no": "",
+      "title_cn": "朗诉美国公众公司会计监督委员会（前雇员残疾歧视案的加速取证动议）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-02",
+        "body": "哥伦比亚特区联邦地区法院 12 月 2 日就前雇员残疾歧视案作出加速取证裁定。原告系美国公众公司会计监督委员会前雇员，2025 年 6 月确诊 IV 期转移性胃癌，2026 年 4 月申请病假与合理便利期间被解雇。她起诉该委员会及两名官员，依特区人权法与家庭医疗休假法主张未提供合理便利、干涉与报复，另附普通法请求。\n\n法院准予其证据保全性质的视频庭外取证，须于 2027 年 1 月 11 日前完成，每日不超三小时、总计七小时；其余请求一并驳回，含十项书面询问、十五项文件请求及对两名个人被告与机构作证代表的取证。法院依五要素标准，认其病情使保全取证紧迫，广泛取证则绕开常规程序。\n\n驳回起诉动议仍在审理，法院表示应先审议该动议再定取证范围。本裁定属证据开示阶段中间处置，未触及歧视主张实体。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-01",
@@ -14,13 +50,13 @@
       "agency": "第六巡回上诉法院",
       "summary": "for summary judgment. Gino moved for spoliation sanctions 1For these facts, we mostly rely on",
       "official_no": "",
-      "title_cn": "吉诺诉沃伊托维奇（涉警察执法过度武力与合格豁免）",
-      "domain": "司法/执法",
       "brief": {
         "at": "2026-12-02",
         "body": "第六巡回上诉法院 2026 年 12 月 1 日作出公布判决，Thapar 法官主笔。案件源于 2022 年密歇根州新布法罗市的一次交通拦检：原告吉诺为被拦车辆驾驶人的妹妹，在警官沃伊托维奇执行上铐时挣脱，被摔至地面并面部受伤。吉诺依第 42 编第 1983 条主张过度武力，并对该市提出未培训、未监督的 Monell 请求。地区法院准予简易判决，认定警官享有合格豁免，另驳回电子证据灭失制裁动议。\n\n上诉法院维持原判：两次使用武力在整体情境下均属客观合理，原告未能证明存在第四修正案违宪，Monell 请求因缺乏基础违宪行为一并失据；制裁动议因未证明《联邦民事诉讼规则》第 37(e)(2) 条所要求的故意而不成立。White 法官就前两项认定持异议，主张撤销简易判决并回发。",
         "tier": "note"
-      }
+      },
+      "title_cn": "吉诺诉沃伊托维奇（涉警察执法过度武力与合格豁免）",
+      "domain": "司法/执法"
     },
     {
       "board": "judicial",
@@ -32,13 +68,13 @@
       "agency": "第五巡回上诉法院",
       "summary": "C.F.R. § 1208.31, together with the related agency action that permits execution of my reinstated removal",
       "official_no": "",
-      "title_cn": "杜阿尔特-卡多佐诉布兰奇（涉恢复遣返令与无合理恐惧认定的可审性）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-02",
         "body": "第五巡回上诉法院 2026 年 12 月 1 日以公布命令处置，合议庭为 Higginson、Willett、Oldham 三位法官，以合议庭名义署名。申请人就移民法官 2026 年 9 月 18 日维持「无合理恐惧」认定（依第 8 编第 1208.31 条）及据以执行恢复遣返令的相关机关行为，请求依第 8 编第 1252 条复审。\n\n法院未即时裁定管辖权，而将政府以缺乏管辖权为由提出的驳回动议「随案保留」，并准许政府延期十日答复停止遣返动议。Oldham 法官持异议，主张应径行准予驳回：恢复遣返令并非「遣返令」，依 Riley 诉邦迪案（2025），否定合理恐惧认定亦不构成新的遣返令，故第 1252 条未授予管辖权。管辖问题尚待后续处理，未触及庇护与制止遣返请求的实体评价。",
         "tier": "note"
-      }
+      },
+      "title_cn": "杜阿尔特-卡多佐诉布兰奇（涉恢复遣返令与无合理恐惧认定的可审性）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -50,13 +86,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "constitutes agency action unreasonably delayed in violation of the Administrative Procedure Act (“APA”),",
       "official_no": "",
-      "title_cn": "科尔达希诉罗兰兹（涉领事签证审理迟延之诉）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-02",
         "body": "哥伦比亚特区联邦地区法院 2026 年 12 月 1 日作出备忘录意见，Mehta 法官主笔，准予被告依《联邦民事诉讼规则》第 12(b)(6) 条提出的驳回起诉动议，并随附终局可上诉命令。\n\n原告为美国公民及其巴西籍配偶，2020 年 9 月提交 I-130 申请并获准，2025 年 6 月在里约总领馆面签后依《移民与国籍法》第 221(g) 条转入行政处理，至起诉时约十八个月未决。原告依《行政程序法》第 706(1) 条主张不合理迟延，并请求依第 1361 条签发履职令。法院按 TRAC 六因素权衡，认定十八个月未超出本辖区视为合理的三年至五年区间，所指公共负担政策关联亦不成立，故未陈述可获救济的请求；履职令因《行政程序法》已提供充分救济而不予签发。判决未触及签证申请的实体审查。",
         "tier": "note"
-      }
+      },
+      "title_cn": "科尔达希诉罗兰兹（涉领事签证审理迟延之诉）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -68,13 +104,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "(federal questions), identifying the Administrative Procedure Act and the Immigration and Nationality",
       "official_no": "",
-      "title_cn": "哈菲兹诉鲁比奥（涉 F-1 学生签证行政处理迟延）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-02",
         "body": "哥伦比亚特区联邦地区法院 2026 年 12 月 1 日作出备忘录意见，Jackson 法官主笔，准予被告驳回动议，履职令申请与起诉状一并驳回。\n\n原告为孟加拉国国民，2024 年 3 月获佛蒙特大学博士项目录取，同年 4 月提交 F-1 学生签证申请，5 月面签当日依《移民与国籍法》第 221(g) 条被告知拒签、待行政处理，其后逾十四个月无实质进展。原告依《行政程序法》第 706(1) 条、第 555(b) 条及第 1361 条请求强制裁决。\n\n法院依特区巡回 Karimova 案认定，第 555(b) 条未对领事官员设定明确、非裁量的作为义务，签证官拒签并转入行政处理即构成终局处置。Jackson 法官对 Karimova 表示保留，认为该判决偏于学理，惟因无上级相反指引而仍予适用。",
         "tier": "note"
-      }
+      },
+      "title_cn": "哈菲兹诉鲁比奥（涉 F-1 学生签证行政处理迟延）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
