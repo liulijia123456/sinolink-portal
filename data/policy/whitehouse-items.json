@@ -1,9 +1,230 @@
 {
   "schema": 1,
   "board": "whitehouse",
-  "updated_at": "2026-12-02 09:27",
-  "count": 472,
+  "updated_at": "2026-12-03 16:18",
+  "count": 485,
   "items": [
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Thanksgiving Day, 2026",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24500/thanksgiving-day-2026",
+      "source": "联邦公报",
+      "kind": "公告",
+      "agency": "美国总统行政办公室",
+      "official_no": "2026-24500",
+      "title_cn": "2026 年感恩节公告（第 11083 号公告）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "【政策背景】总统公告属《联邦公报》“总统文件”类，为依宪法与联邦法律授予总统职权发布的礼仪性、号召性文件，不设定监管义务。第 11083 号公告由总统于 2026 年 11 月 24 日签署，2026 年 12 月 2 日刊于《联邦公报》第 91 卷第 230 期（91 FR 77765—77766）。本年度适逢美国独立 250 周年，公告以此作为叙事起点。\n【核心内容】公告宣布 2026 年 11 月 26 日（星期四）为全国感恩节，号召民众在家中与礼拜场所聚会，并为所受福佑向上帝祈祷。正文以较长篇幅追述 1620 年 102 名乘客乘“五月花号”抵达新英格兰、经历严冬后与万帕诺亚格人共同庆祝丰收的历史，将其叙述为感恩节传统的起源；随后以宗教信仰与先辈坚韧为线索，强调宗教自由在国家认同中的地位，并专段致敬节日期间驻外服役的武装部队人员。文本整体为价值宣示，未涉及任何联邦项目、拨款、监管要求或机构职责分工，亦无生效条款与评论程序。\n【要点提炼】一、文种为公告（Proclamation 11083），签署日 2026 年 11 月 24 日，刊发日 12 月 2 日。二、确定日期为 2026 年 11 月 26 日，属年度例行宣布。三、全文约两页，无附件、无图表，仅概括援引宪法与法律授权。四、不产生法律义务，不影响任何在办规则或行政程序。五、与同期两份总统决定（第 2027-04、2027-05 号）刊于同一卷期，属年末总统文件集中刊发。",
+        "tier": "full"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
+      "source": "联邦公报",
+      "kind": "总统决定",
+      "agency": "美国总统行政办公室",
+      "official_no": "2026-24499",
+      "title_cn": "关于阿拉伯叙利亚共和国具备接受国防物资与国防服务资格的总统决定（第 2027-05 号总统决定）",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "· 文种与主体：第 2027-05 号总统决定，2026 年 11 月 20 日签署，以致国务卿备忘录形式作出，12 月 2 日刊于《联邦公报》（91 FR 77763）。\n· 核心认定：依《1961 年对外援助法》第 503(a) 条与《武器出口管制法》第 3(a)(1) 条，认定向阿拉伯叙利亚共和国提供军事援助、国防物资与国防服务将增强美国安全并促进世界和平。\n· 程序要求：授权并要求国务卿将本决定连同理由备忘录转致国会，并在《联邦公报》公布。\n· 信息边界：正文未列具体物项、金额、交付时间表与附加条件，相关细节载于未随文公布的理由备忘录。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
+      "source": "联邦公报",
+      "kind": "总统决定",
+      "agency": "美国总统行政办公室",
+      "official_no": "2026-24498",
+      "title_cn": "关于外国政府打击人口贩运努力的总统决定（第 2027-04 号总统决定）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "· 文种与主体：第 2027-04 号总统决定，2026 年 11 月 20 日签署，依《2000 年人口贩运受害者保护法》第 110 条作出。\n· 直接限制：2027 财年对缅甸、乍得、伊朗、尼加拉瓜、苏丹停供非人道、非贸易相关援助；对阿富汗、白俄罗斯、中国、古巴、朝鲜、厄立特里亚、中国香港、中国澳门、俄罗斯另限制官员参加教育文化交流项目。\n· 多边投票：指示在多边开发银行与 IMF 的美国执行董事，对上列多数国家及南苏丹贷款投反对票。\n· 国家利益豁免：柬埔寨、老挝获全面豁免；阿富汗、乍得、刚果（布）、苏丹、委内瑞拉获多边投票豁免；白俄罗斯、厄立特里亚、俄罗斯获部分教育交流豁免；刚果（布）、南苏丹另有定向项目部分豁免。\n· 适用期限：2027 财年，直至相关政府达标或作出显著努力。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "财政部",
+      "official_no": "2026-24423",
+      "title_cn": "《金融数据透明法》联合数据标准：规章条款重新编排（最终规则）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "【政策背景】《2022 年金融数据透明法》（FDTA）要求各联邦金融监管机构采用共同的数据标准，使监管报送数据具备机器可读性与跨机构互操作性。货币监理署（OCC）据此已在《联邦法规汇编》第 12 编设置相应条款。本件为该体系下的技术性编排调整，由财政部与货币监理署共同署名发布。\n【核心内容】最终规则将 OCC 现行的 FDTA 数据标准条款整体迁移至 12 CFR 第 15 部分与第 49 部分的新位置，属“重新编排”（redesignation）。官方摘要明确本行动未对现行监管文本作任何修改，即被迁移条款的实体义务、适用范围与合规要求均保持不变，仅条文编号与所在部分发生变化。规则生效日为 2027 年 1 月 4 日，监管标识号（RIN）1557-AF61，刊于 91 FR 77501。文件未设评论程序，属直接生效的最终规则，正文亦未提出合规过渡期或费用豁免安排。\n【要点提炼】一、性质为纯编排性迁移，不新增、不放宽、不收紧任何实体义务。二、生效日 2027 年 1 月 4 日，落在年初联邦规则集中生效期。三、涉及 12 CFR 第 15、49 两部分，机构指引、检查手册与合规文件中的条文引用需按新编号更新。四、FDTA 联合数据标准由各监管机构分别完成本机构规则的编排，本件仅为 OCC 部分，未覆盖其他银行监管机构。五、规则属 OCC 与财政部联合行动，反映跨机构数据标准体系进入条文落地阶段。",
+        "tier": "full"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "司法部",
+      "official_no": "2026-24421",
+      "title_cn": "远程医疗特别注册与有限州远程医疗注册（最终规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "【政策背景】《2008 年瑞安·海特在线药房消费者保护法》原则上要求开具管制药品处方前完成面对面医学评估，仅当执业者处于该法定义的“远程医疗执业”情形时方可豁免。缉毒局（DEA）于 2025 年就特别注册框架发布拟议规则制定通知，本件为历经评论程序后的最终规则，刊于 91 FR 77660。\n【核心内容】最终规则在 DEA 注册体系内新设两类特别注册：一是远程医疗处方注册，授权合格执业者通过远程医疗开具附表 III 至 V 管制药品；二是高级远程医疗处方注册，授权精神科医师、临终关怀医师等专科执业者开具附表 II 至 V 管制药品。申请前提是依 21 U.S.C. 823(g) 至少在某一州持有 DEA 注册；处方对象限于注册人持有 823(g) 注册的州境内患者，或在其他州另行取得州远程医疗注册（State Telemedicine Registration）。费用方面，两类处方特别注册均为 888 美元每三年，州远程医疗注册为 55 美元每三年。相对于提案，最终规则不再推进“远程医疗平台注册”，DEA 在收到 474 条相关意见后决定暂不定稿，配套定义条款一并删除。规则自 2027 年 1 月 1 日生效；21 CFR 1307.42 项下的临时处方授权延续至 2027 年 8 月 15 日当日结束。\n【要点提炼】一、以注册加州界的方式替代面对面评估豁免，形成可核查的准入通道。二、两类注册按管制级别分层，附表 II 仅向专科执业者开放。三、处方、记录与报告要求强化，包含患者身份核验影像记录、远程医疗诊疗记录与处方数据报送；附表 III 类阿片使用障碍（丁丙诺啡）治疗设六个月期限，并要求按周复核处方监控数据库。四、平台注册暂缓，平台类主体本轮不在规制范围内。五、生效日至临时授权截止日之间留有约七个半月过渡窗口，申请人须在 2027 年 8 月 15 日前完成注册方可延续处方权限。",
+        "tier": "full"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Fisheries of the Northeastern United States; Atlantic Surfclam and Ocean Quahog Fisheries; Proposed 2027-2028 Fishing Quotas",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24427/fisheries-of-the-northeastern-united-states-atlantic-surfclam-and-ocean-quahog-fisheries-proposed",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "商务部",
+      "official_no": "2026-24427",
+      "title_cn": "东北部渔业：大西洋浪蛤与北极蛤渔业 2027—2028 年捕捞配额（拟议规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "· 文种与主体：拟议规则并征求意见，国家海洋与大气管理局（NOAA）国家海洋渔业局（NMFS）发布，刊于 91 FR 77546。\n· 核心动作：拟对 2027 年大西洋浪蛤与北极蛤商业渔业实施维持现状的配额，并对 2028 年作同等水平预测；同时拟在 2027 渔季暂停大西洋浪蛤最小壳长限制。\n· 程序节点：评论须于 2026 年 12 月 17 日前提交，尚未定稿，最终配额以最终规则为准。\n· 法律依据与落点：依《马格努森—史蒂文斯渔业养护与管理法》防止过度捕捞并实现最适产量，条文落点 50 CFR 第 648 部分。\n· 信息边界：摘要未列具体配额数值，实际吨位以规则表格为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Atka Mackerel in the Central Aleutian District of the Bering Sea and Aleutian Islands Management Area",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24409/fisheries-of-the-exclusive-economic-zone-off-alaska-atka-mackerel-in-the-central-aleutian-district",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-24409",
+      "title_cn": "阿拉斯加专属经济区渔业：白令海与阿留申群岛管理区中央阿留申区阿特卡鲭鱼定向捕捞关闭（临时规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "· 文种与主体：临时规则（临时禁渔），NMFS 发布，刊于 91 FR 77529。\n· 核心动作：禁止参与白令海与阿留申群岛管理区拖网限入渔业的船舶，在中央阿留申区从事阿特卡鲭鱼定向捕捞。\n· 生效时点：2026 年 11 月 30 日阿拉斯加当地时间 12 时起，至 2026 年 12 月 31 日 24 时止。\n· 管理理由：防止超出 2026 年该区分配给拖网限入渔业船舶的阿特卡鲭鱼总可捕量。\n· 条文落点：50 CFR 第 679 部分；临时规则不经预告评论程序，随总可捕量执行进度调整。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Less Than 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24405/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-less-than-50-feet",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-24405",
+      "title_cn": "阿拉斯加专属经济区渔业：阿拉斯加湾中央监管区 50 英尺以下延绳钓捕捞船太平洋鳕定向捕捞关闭（临时规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "· 文种与主体：临时规则（临时禁渔），NMFS 发布，刊于 91 FR 77529。\n· 核心动作：禁止全长不足 50 英尺（15.2 米）、使用延绳钓渔具的捕捞船，在阿拉斯加湾中央监管区从事太平洋鳕定向捕捞。\n· 生效时点：2026 年 11 月 30 日阿拉斯加当地时间 12 时起，至 2026 年 12 月 31 日 24 时止。\n· 管理理由：防止超出 2026 年分配给该船型与渔具组合的太平洋鳕总可捕量。\n· 条文落点：50 CFR 第 679 部分；属配额执行型临时措施，非新设长期管理措施。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Fisheries of the Northeastern United States; Mid-Atlantic Blueline Tilefish Fisheries; 2027-2029 Specifications",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24403/fisheries-of-the-northeastern-united-states-mid-atlantic-blueline-tilefish-fisheries-2027-2029",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "商务部",
+      "official_no": "2026-24403",
+      "title_cn": "东北部渔业：中大西洋蓝线方头鱼渔业 2027—2029 年管理规格（拟议规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "· 文种与主体：拟议规则并征求意见，NMFS 发布，刊于 91 FR 77543。\n· 核心动作：为北卡罗来纳州与弗吉尼亚州交界线以北的蓝线方头鱼渔业设定 2027 至 2029 渔季管理规格，含可捕水平与其他管理措施。\n· 程序节点：评论须于 2026 年 12 月 17 日前提交，规格尚未定稿。\n· 法律依据：依《马格努森—史蒂文斯渔业养护与管理法》及方头鱼渔业管理计划，防止过度捕捞并实现最适产量。\n· 条文落点：50 CFR 第 648 部分；摘要未列具体数值，以规则正文表格为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24399/fisheries-of-the-exclusive-economic-zone-off-alaska-bering-sea-and-aleutian-islands-2027-and-2028",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "商务部",
+      "official_no": "2026-24399",
+      "title_cn": "阿拉斯加专属经济区渔业：白令海与阿留申群岛底层鱼类 2027、2028 年捕捞规格（拟议规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "· 文种与主体：拟议规则、捕捞规格并征求意见，NMFS 发布，刊于 91 FR 77548。\n· 核心动作：为白令海与阿留申群岛底层鱼类渔业设定 2027 与 2028 渔季的捕捞规格、配额分配及禁止性兼捕上限。\n· 程序节点：评论须于 2027 年 1 月 4 日前提交；2027 年规格将取代 2026 与 2027 年最终规格中已定部分，2028 年规格预计于 2028 年初被新一期最终规格取代。\n· 法律依据：依《马格努森—史蒂文斯渔业养护与管理法》及白令海与阿留申群岛底层鱼类渔业管理计划。\n· 条文落点：50 CFR 第 679 部分；摘要未列各鱼种具体吨位。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24395",
+      "title_cn": "医疗器械；心血管器械：外周血管用临时弹簧圈栓塞辅助装置归入第Ⅱ类（最终命令）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "【政策背景】依《联邦食品、药品和化妆品法》，1976 年 5 月 28 日前未进入商业流通的器械（修正案后器械）由法律自动归入第Ⅲ类并要求上市前批准，除非 FDA 采取分类或再分类行动。FDA 可依申请将此类器械归入第Ⅰ类或第Ⅱ类，本次即属应请求作出的分类命令。\n【核心内容】FDA 将外周血管用临时弹簧圈栓塞辅助装置归入第Ⅱ类（特殊控制）。命令同时确定该器械类型适用的特殊控制内容，并将其纳入分类法规的编纂条文，落点为 21 CFR 第 870 部分。FDA 的认定理由是：归入第Ⅱ类可在提供安全性与有效性合理保证的同时，使该器械处于低于自动第Ⅲ类归属的监管层级，从而降低监管负担、改善患者对创新器械的可及性。命令自 2026 年 12 月 2 日生效，文本载明该分类自 2024 年 2 月 21 日起即已适用，本次为将其编入法规的最终修正。文件类型为最终修正与最终命令，未设评论程序。\n【要点提炼】一、文种为最终命令（final amendment; final order），刊于 91 FR 77502。二、器械归入第Ⅱ类，适用特殊控制而非上市前批准。三、分类自 2024 年 2 月 21 日起适用，命令生效日为 2026 年 12 月 2 日。四、条文落点为 21 CFR 第 870 部分（心血管器械）。五、后续同类器械可依 510(k) 上市前通知路径申报，特殊控制构成实质等同性审查的比对基准。",
+        "tier": "full"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24391",
+      "title_cn": "医疗器械；放射器械：低骨密度机会性评估放射软件归入第Ⅱ类（最终命令）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "【政策背景】按《联邦食品、药品和化妆品法》第 513(f)(1) 条，1976 年《医疗器械修正案》生效前未进入商业流通的器械自动归入第Ⅲ类，须经上市前批准；FDA 可依请求以命令方式将其分类或再分类至第Ⅰ、Ⅱ类。本件为针对一款放射影像软件作出的分类命令。\n【核心内容】FDA 将用于低骨密度机会性评估的放射软件归入第Ⅱ类（特殊控制）。该软件属影像后处理工具，在既有影像检查中附带评估骨密度征象，“机会性”指不增加额外扫描即可获得提示性结果。命令确定了适用于该器械类型的特殊控制，并将其写入分类法规条文，落点为 21 CFR 第 892 部分（放射器械）。FDA 认定第Ⅱ类归属可在保证安全性与有效性的前提下降低监管负担，并提升患者对创新器械的可及性。命令自 2026 年 12 月 2 日生效，文本载明该分类自 2024 年 4 月 9 日起已适用。\n【要点提炼】一、文种为最终命令（final amendment; final order），刊于 91 FR 77504。二、归入第Ⅱ类，以特殊控制替代上市前批准。三、分类适用起点为 2024 年 4 月 9 日，命令生效日为 2026 年 12 月 2 日。四、条文落点 21 CFR 第 892 部分；软件类器械的变更控制与临床性能表述由特殊控制条款约束。五、与同期另一件心血管器械分类命令（2026-24395）同批发布，均属提案后编入法规的常规补录。",
+        "tier": "full"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-02",
+      "title": "Amendment of Class D and Class E Airspace; Naples, FL",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24436/amendment-of-class-d-and-class-e-airspace-naples-fl",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-24436",
+      "title_cn": "D 类与 E 类空域修订：佛罗里达州那不勒斯（拟议规则更正与评论期延长）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-03",
+        "body": "· 文种与主体：拟议规则制定通知的更正与评论期延长，联邦航空管理局（FAA）发布，刊于 91 FR 77538。\n· 核心动作：更正 2026 年 11 月 18 日刊出的那不勒斯（佛罗里达州）D 类与 E 类空域修订提案中两处 FAA 案卷号与空域案卷号笔误，不改变提案实质内容。\n· 程序节点：评论截止日延至 2027 年 1 月 19 日。\n· 条文落点：14 CFR 第 71 部分；监管标识号 2120-AA66。\n· 关联条目：同一空域议题的原始提案已入库（2026-23437），本条为程序性更正，非新提案。",
+        "tier": "note"
+      }
+    },
     {
       "board": "whitehouse",
       "date": "2026-12-01",
@@ -13,13 +234,13 @@
       "kind": "拟议规则",
       "agency": "司法部",
       "official_no": "2026-24349",
-      "title_cn": "拟议规则：明确枪支执照持照企业控制权变更时的执照效力与续期条件",
-      "domain": "司法/执法",
       "brief": {
         "at": "2026-12-02",
         "body": "司法部烟酒枪炮及爆炸物管理局（ATF）2026 年 12 月 1 日在联邦公报发布拟议规则，拟修订《联邦法规汇编》第 27 编第 478 部分，案卷号 ATF-2026-0430，规章标识号 1140-AB06。\n核心动作：针对持照企业经营实体发生控制权变更的情形，厘清该变更何时影响其执照效力、以及变更后是否仍可续期，以减少现行规定在控制权变动认定上的不确定性。\n程序阶段：仍属拟议规则，未公布生效日期；书面意见须于 2027 年 3 月 1 日前提交，邮寄以邮戳为准，联邦电子规则制定门户在该日东部时间午夜之后不再接收。\n信息边界：具体修订条文、适用对象与过渡安排以联邦公报正式文本为准，最终规则尚未发布。",
         "tier": "note"
-      }
+      },
+      "title_cn": "拟议规则：明确枪支执照持照企业控制权变更时的执照效力与续期条件",
+      "domain": "司法/执法"
     },
     {
       "board": "whitehouse",
@@ -30,13 +251,13 @@
       "kind": "拟议规则",
       "agency": "商务部",
       "official_no": "2026-24348",
-      "title_cn": "拟议规则：修订《海岸带管理法》州计划审阅、河口研究保护区与联邦一致性规定",
-      "domain": "能源/环境",
       "brief": {
         "at": "2026-12-02",
         "body": "商务部国家海洋和大气管理局（NOAA）2026 年 12 月 1 日发布拟议规则，拟修订《海岸带管理法》下三类规定，涉及 15 CFR 第 921、923、930 部分，案卷号 261125-0045，规章标识号 0648-BO54。\n审阅程序：删除部分由规章设定的程序性要求，替换不准确与过时的引述，简化对州海岸带管理计划及国家河口研究保护区的审阅流程。\n联邦一致性：回归「尽最大可能一致」的法定表述，使联邦机构在作一致性认定时得以更多考虑财政约束，相应扩大行政裁量空间。\n程序阶段：属拟议规则，意见截止 2026 年 12 月 31 日，未设生效日期；NOAA 称修订意在提升行政灵活性与效率，并使规则表述回归法条文本。",
         "tier": "note"
-      }
+      },
+      "title_cn": "拟议规则：修订《海岸带管理法》州计划审阅、河口研究保护区与联邦一致性规定",
+      "domain": "能源/环境"
     },
     {
       "board": "whitehouse",
@@ -47,13 +268,13 @@
       "kind": "拟议规则",
       "agency": "国土安全部",
       "official_no": "2026-24354",
-      "title_cn": "拟议规则：查尔斯顿港无动力船舶移位作业期间设立临时安全区",
-      "domain": "交通",
       "brief": {
         "at": "2026-12-02",
         "body": "国土安全部海岸警卫队 2026 年 12 月 1 日发布拟议规则，拟依据 33 CFR 第 165 部分，在库珀河、万多河与查尔斯顿港特定可航水域设立安全区，案卷号 USCG-2026-1261，规章标识号 1625-AA00。\n触发条件：港口内实施无动力船舶（dead ship）移位操作的特定情形期间。\n核心动作：禁止人员与船舶进入安全区，经查尔斯顿分区港务监督长特别授权者除外；目的在于使作业期间的人员、船舶与海洋环境免受潜在危害。\n程序阶段：属拟议规则，相关意见须于 2026 年 12 月 31 日前提交，尚未确定生效日期。",
         "tier": "note"
-      }
+      },
+      "title_cn": "拟议规则：查尔斯顿港无动力船舶移位作业期间设立临时安全区",
+      "domain": "交通"
     },
     {
       "board": "whitehouse",
