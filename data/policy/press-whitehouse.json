@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-02T09:34:02+08:00",
+ "updated_at": "2026-12-03T16:27:53+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 5,
-   "added": 1,
+   "fetched": 6,
+   "added": 4,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 6,
+   "added": 5,
    "error": ""
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 14,
-   "added": 2,
+   "added": 0,
    "error": ""
   },
   {
@@ -59,7 +59,7 @@
    "url": "https://www.va.gov/opa/pressrel/",
    "status": "ok",
    "fetched": 10,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
@@ -87,10 +87,10 @@
    "name": "Justice",
    "type": "html",
    "url": "https://www.justice.gov/news",
-   "status": "error",
-   "fetched": 0,
-   "added": 0,
-   "error": "RuntimeError: 渲染返回空页面"
+   "status": "ok",
+   "fetched": 12,
+   "added": 12,
+   "error": ""
   },
   {
    "agency": "农业部",
@@ -165,6 +165,141 @@
  ],
  "items": [
   {
+   "date": "2026-12-03",
+   "title": "Secretary of State Marco Rubio with Andrea Mitchell of NBC News",
+   "title_cn": "鲁比奥接受NBC专访，谈芯片出口与乌克兰局势",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Brussels, Belgium NATO Headquarters Secretary of State Marco Rubio with Andrea Mitchell of NBC News Interview December 2, 2026 QUESTION: Mr. Secretary, while we’ve been here at NATO, Washington and the world is focused on Jensen Huang and on what happened in Capitol Hill. And I know you weren’t there, but you said – you told us yesterday that the possibility of nati",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 鲁比奥12月2日在布鲁塞尔北约总部接受NBC记者米切尔专访。\n· 称若证实芯片流入不当方，须经独立调查追责，不能仅凭媒体报道。\n· 谈及北约防务开支、乌克兰拦截弹短缺与推动俄乌停火谈判进展。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
+   "title_cn": "特朗普发表门罗主义203周年总统文告",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 文告纪念门罗主义提出203周年，重申西半球不容外部干预。\n· 称本届政府两年内完成移民体系改革，阻断毒品与人口贩运流入。\n· 提及与丹麦、格陵兰签署协议，以强化本半球防务能力。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
+   "title_cn": "第一夫人出席海军陆战队玩具捐赠活动并致辞",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 第一夫人12月2日在年度海军陆战队「玩具送给孩子们」活动致辞。\n· 称这是她第六年参与该慈善项目，为经济困难儿童募集全新玩具。\n· 强调匿名的善举可激发儿童想象力，影响其未来职业与创造。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
+   "title_cn": "第一夫人出席布莱尔国宾馆之友招待会并致辞",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 第一夫人12月2日晚出席布莱尔国宾馆之友招待会并发表讲话。\n· 讲话援引南北战争历史与1978年以埃和谈，强调对话促进和平。\n· 新闻稿提及她此前促成奥列什基与赫尔松地区达成为期六天停火。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
+   "title_cn": "特朗普签署五项国会法案，涉土地移交与云存储",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 12月2日签署H.R.2302与H.R.2400，将加州部分土地交两部落信托。\n· 另签H.R.5254，授权内政部与大拱门公园基金会合作办私人活动。\n· 并签H.R.7834《安全云存储法》与H.R.8454，调整联邦土地管辖。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "United Arab Emirates National Day",
+   "title_cn": "美国祝贺阿联酋建国55周年，强调安全合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-arab-emirates-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State United Arab Emirates National Day Press Statement December 2, 2026 On behalf of the United States of America, I extend warm congratulations to His Highness Sheikh Mohamed bin Zayed Al Nahyan, President of the United Arab Emirates, and to the people of the UAE, on the occasion of the 55th anniversary of the founding of the UAE. The United States celebrates the more t",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 鲁比奥12月2日发表声明，祝贺阿联酋建国55周年。\n· 向阿联酋总统穆罕默德·本·扎耶德·阿勒纳哈扬及该国人民致意。\n· 称两国友谊已逾五十年，期待来年深化地区稳定与安全合作。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Secretary Rubio’s Call with Norway Foreign Minister Eide",
+   "title_cn": "鲁比奥与挪威外交大臣艾德通话，商讨欧安组织会议",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-norway-foreign-minister-eide/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Call with Norway Foreign Minister Eide Readout December 1, 2026 Secretary of State Marco Rubio spoke today with Norwegian Foreign Minister Espen Barth Eide. They discussed key issues related to the upcoming OSCE Ministerial Council meeting in Lugano, Switzerland.",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 鲁比奥12月1日与挪威外交大臣埃斯彭·巴尔特·艾德通话。\n· 双方讨论即将在瑞士卢加诺举行的欧安组织部长理事会会议。\n· 通话内容由国务院发言人办公室以简要纪要形式对外发布。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Secretary of State Marco Rubio Remarks to the Press",
+   "title_cn": "鲁比奥在布鲁塞尔北约总部举行记者会",
+   "agency": "国务院",
+   "kind": "讲话",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Brussels, Belgium NATO Headquarters Secretary of State Marco Rubio Remarks to the Press Remarks December 2, 2026 SECRETARY RUBIO: All right. Figure I’d get you guys in early so you can file – and you can then go home. Let’s go, come on. QUESTION: Mr. Secretary, you just warned that the risk of spillover is growing alarmedly. Does that mean that you’re sort of pullin",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 鲁比奥12月2日在北约总部就军力部署评估回应记者提问。\n· 称美国在印太、欧洲与西半球均有承诺，正评估全球兵力态势。\n· 指欧洲盟国财力充足，已有六至七国宣布提高防务开支。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Secretary of State Marco Rubio and NATO Secretary General Mark Rutte After Their Meeting",
+   "title_cn": "鲁比奥与北约秘书长吕特会晤后共同露面",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Brussels, Belgium NATO Headquarters Secretary of State Marco Rubio and NATO Secretary General Mark Rutte After Their Meeting Remarks December 2, 2026 SECRETARY GENERAL RUTTE: Well, good morning. I really want to welcome Marco Rubio, Secretary of State, to the NATO building. He’s a great friend of NATO. Let me assure you, Marco, again that the successful summit in Th",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 鲁比奥12月2日在北约总部与秘书长吕特会晤并共同会见记者。\n· 吕特称海牙与安卡拉峰会推动欧洲增加国防开支、持续援乌。\n· 鲁比奥称北约较两年前更强，关注冲突外溢至成员国领土风险。"
+   }
+  },
+  {
    "date": "2026-12-02",
    "title": "An Important Step Toward Accountability in Lebanon",
    "title_cn": "美国欢迎黎巴嫩将爆炸物案移交司法委员会",
@@ -177,6 +312,126 @@
     "at": "2026-12-02",
     "tier": "news",
     "body": "· 国务院12月1日发表声明，欢迎黎巴嫩政府将达尔巴伊达尔爆炸物案移交司法委员会审理。\n· 声明称该决定是维护黎巴嫩独立、确立国家对境内武装活动专属权威的重要一步。\n· 真主党已公开宣称对事件负责，美方呼吁黎各派支持国家机构并配合独立司法程序。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Salem Man Pleads Guilty in Firebombing Attack on Tesla Dealership",
+   "title_cn": "俄勒冈州男子承认纵火焚烧特斯拉门店",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/salem-man-pleads-guilty-firebombing-attack-tesla-dealership",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 43岁塞勒姆居民兰斯基12月2日承认一项跨州商业财产纵火未遂罪。\n· 2025年1月20日清晨他向特斯拉门店投掷多枚燃烧瓶，损毁七辆车。\n· 司法部称损失至少50万美元，现场指纹与监控成为关键证据。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Member of Vast International Alien Smuggling Organization Sentenced",
+   "title_cn": "国际偷渡组织成员获刑41个月，涉数千人",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/member-vast-international-alien-smuggling-organization-sentenced",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 38岁墨西哥籍被告苏尼加-加西亚被判处41个月监禁。\n· 另处三年监督释放，罪名是共谋牟利偷运数千名外籍人员入境。\n· 司法部称该网络在境内外设中转点，偷渡者来自埃及、巴基斯坦等国。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Justice Department Opinion Reaffirms Parents’ Right to Know About Their Children’s Gender Identity and School Curriculum",
+   "title_cn": "司法部意见：学校不得向家长隐瞒学生性别认同",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-opinion-reaffirms-parents-right-know-about-their-childrens-gender",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 司法部法律顾问办公室12月2日就《家庭教育权利与隐私法》出具意见。\n· 认定学校不得以该法为由，向家长隐瞒学生社会性别转换情况。\n· 意见称教育部可制定退出程序，并扣减违规学校的联邦资金。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Corrupt Guatemalan Mayor Sentenced for Drug Trafficking Conspiracy as Part of Homeland Security Task Force Initiative",
+   "title_cn": "危地马拉前市长因贩毒共谋被判80个月监禁",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/corrupt-guatemalan-mayor-sentenced-drug-trafficking-conspiracy-part-homeland-security-task",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 58岁危地马拉前市长罗梅罗·拉莫斯·克鲁斯12月2日被判80个月监禁。\n· 其参与向美国走私逾250公斤可卡因，2026年7月已认罪。\n· 指控为共谋输入五公斤以上可卡因，案件在国土安全专案组框架下侦办。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Sexual Predators",
+   "title_cn": "移民局12月1日逮捕五名重罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/02/worst-worst-ice-arrests-murderers-pedophiles-and-sexual-predators",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 移民与海关执法局12月1日在全国逮捕五名有重罪定罪的非法移民。\n· 五人分别来自墨西哥三人、澳大利亚一人、多米尼加共和国一人。\n· 罪名含过失杀人、对13岁以下儿童加重性侵与三级性犯罪行为。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "SANCTUARY INSANITY: DHS Deports Illegal Alien Released by Illinois Sanctuary Politicians Despite Being Charged with Aggravated Assault",
+   "title_cn": "伊利诺伊庇护政策放人，联邦逮捕后将其驱逐",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/02/sanctuary-insanity-dhs-deports-illegal-alien-released-illinois-sanctuary",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 厄瓜多尔籍非法移民因持械加重攻击被捕，库克县拒绝执行拘留令。\n· 该人2023年7月经加州入境后获释，2026年9月30日收到最终驱逐令。\n· 国土安全部称移民局与海关与边境保护局已将其逮捕并驱逐出境。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "DHS Calls Out Governor Spanberger and Virginia Sanctuary Politicians for Allowing Fairfax County to Become a Hotbed of Illegal Alien Crime",
+   "title_cn": "国土安全部批评弗州费尔法克斯县庇护政策",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 国土安全部12月2日发声明，批评弗州州长斯潘伯格等推行庇护政策。\n· 声明称2026年费尔法克斯县凶杀案嫌疑人中半数为非法移民。\n· 并引数据称该县暴力犯罪在检察官德斯卡诺任内上升92%。"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "title": "HUD, USDA, and VA sign historic MOU to strengthen federal housing programs",
+   "title_cn": "住建部、农业部与退伍军人事务部签署住房合作备忘录",
+   "agency": "退伍军人事务部",
+   "kind": "新闻稿",
+   "url": "https://news.va.gov/press-room/hud-usda-and-va-sign-historic-mou-to-strengthen-federal-housing-programs/",
+   "source": "Veterans Affairs",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-02",
+    "tier": "news",
+    "body": "· 三部门12月2日签署谅解备忘录，建立联邦住房项目协作框架。\n· 备忘录落实《21世纪住房之路法》第801条，该条2026年7月11日生效。\n· 由住建部牵头协调，共享住房研究与市场数据以支持政策制定。"
    }
   },
   {
@@ -237,6 +492,81 @@
     "at": "2026-12-01",
     "tier": "news",
     "body": "· 国务卿鲁比奥12月1日发表声明，祝贺中非共和国建国68周年。\n· 声明称两国友谊基于对中非稳定与繁荣的共同关切。\n· 美方表示未来一年愿与中非政府合作，为两国企业开拓新市场并改善地区安全。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Mexican Drug Trafficker Pleads Guilty to Drug Trafficking Conspiracy",
+   "title_cn": "墨西哥籍毒贩承认共谋走私冰毒与芬太尼",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/mexican-drug-trafficker-pleads-guilty-drug-trafficking-conspiracy",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 47岁墨西哥籍被告马尔克斯·马尔克斯12月1日承认一项输入毒品共谋罪。\n· 涉走私逾500克冰毒与逾400克芬太尼，含约20万粒芬太尼药丸。\n· 其2024年2月1日自危地马拉引渡抵美，量刑定于2027年4月13日。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Justice Department Supports Christian Groups’ Lawsuits Seeking Relief for Youth and Educational Programs",
+   "title_cn": "司法部支持两家基督教团体就土地分区提起诉讼",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-supports-christian-groups-lawsuits-seeking-relief-youth-and-educational",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 司法部本周就两起案件提交支持性意见，力挺初步禁令申请。\n· 案件涉密歇根州利兰镇与得州达拉斯市，均指分区条例歧视宗教集会。\n· 司法部称《宗教土地使用与被收容人员法》要求宗教集会获平等对待。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Justice Department Obtains Remedies to Restore Competition in Critical Construction Products",
+   "title_cn": "司法部就建筑锚固产品垄断案达成补救协议",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-obtains-remedies-restore-competition-critical-construction-products",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 反垄断局要求通用技术公司停止维持混凝土锚固产品垄断的行为。\n· 该公司2018年收购Precision-Hayes、2024年收购P.T. Atlas，均未申报。\n· 拟议和解含五年法院指定监察员，得州总检察长参与本案。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Chinese ‘Businesswoman’ Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
+   "title_cn": "中国籍女子被控非法充当外国代理人",
+   "agency": "司法部",
+   "kind": "声明",
+   "url": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 联邦大陪审团12月1日起诉中国公民金迪，指其未登记充当外国代理人。\n· 指控称其2022年至2026年9月多次赴美，按中方情报人员指示收集信息。\n· 起诉书称其以北京一家智库为掩护，另被控向联邦探员作虚假陈述。"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "title": "BMW Agrees to Pay $23.7M To Resolve False Claims Act Allegations Relating to Evaded Customs Duties",
+   "title_cn": "宝马支付2370万美元了结逃避关税指控",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/bmw-agrees-pay-237m-resolve-false-claims-act-allegations-relating-evaded-customs-duties",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-01",
+    "tier": "news",
+    "body": "· 宝马三家美国子公司同意支付2372万2920美元了结《虚假申报法》指控。\n· 指控称2017年4月至2023年12月，宝马将中国产X7行李架报为墨西哥原产。\n· 司法部称此举规避应缴关税，和解协议不构成责任认定。"
    }
   },
   {
@@ -402,6 +732,51 @@
     "at": "2026-11-30",
     "tier": "news",
     "body": "· 国务卿鲁比奥11月30日就巴巴多斯独立60周年发表新闻声明。\n· 声明指出两国建交已历60年，并与美国建国250周年同期。\n· 美方表示将通过加强边境安全合作等途径深化双边伙伴关系。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Medical Device Company to Pay $53M to Resolve False Claims Act Allegations Relating to Improper Inducements",
+   "title_cn": "卡尔史托斯美国子公司付5300万美元了结回扣指控",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 德国卡尔史托斯美国子公司同意支付5300万美元了结《虚假申报法》指控。\n· 指控称2014年至2019年其以「卓越中心」等名义向医院及医生提供回扣。\n· 其中4635万美元付联邦、665万美元付各州，两名举报人获875万美元。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Florida Businessman Sentenced for Tax Evasion",
+   "title_cn": "迈阿密商人逃税被判八个月监禁并赔偿156万美元",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/florida-businessman-sentenced-tax-evasion",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 迈阿密居民约瑟夫·斯图尔特因逃税被判八个月监禁及三年监督释放。\n· 其2013年至2018年未申报约462万美元收入，造成税收损失约157万美元。\n· 另被判向美国政府支付156万2774美元赔偿金并接受监管。"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "title": "DOJ Secures Agreement with the State of Alabama and the Alabama Department of Corrections to Resolve Violations of the Eighth Amendment of the U.S. Constitution",
+   "title_cn": "司法部与阿拉巴马州就监狱条件达成和解协议",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/doj-secures-agreement-state-alabama-and-alabama-department-corrections-resolve-violations",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-30",
+    "tier": "news",
+    "body": "· 司法部与阿拉巴马州及州惩教署就男监违宪条件达成拟议法院命令。\n· 该协议回应司法部2019年与2020年报告，涉暴力、性侵与过度用武。\n· 协议设分阶段整改，不设联邦接管人，保留州执行自主权。"
    }
   },
   {
