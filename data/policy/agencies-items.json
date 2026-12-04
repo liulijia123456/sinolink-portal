@@ -1,9 +1,196 @@
 {
   "schema": 1,
   "board": "agencies",
-  "updated_at": "2026-12-03 17:11",
-  "count": 190,
+  "updated_at": "2026-12-04 17:46",
+  "count": 201,
   "items": [
+    {
+      "board": "agencies",
+      "date": "2026-12-04",
+      "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24639/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-24639",
+      "title_cn": "银行控股公司的设立、收购与合并（Stearns 员工持股计划增持至 25.5016%，通告）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "美联储依《银行控股公司法案》与 Y 条例受理一宗申请，属个案批复，非规则修订。\n· 明尼阿波利斯辖区：圣克劳德（明尼苏达州）Stearns Financial Services, Inc. 员工持股计划申请增持该公司有表决权股份至 25.5016%，并由此间接收购同地 Stearns Bank, N.A. 的额外有表决权股份。\n· 意见须于 2027 年 1 月 4 日前送达明尼阿波利斯联邦储备银行或理事会秘书处。\n· 申请公开部分可即时查阅，评论将不作删改予以公开。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-04",
+      "title": "Collection of Checks and Other Items by Federal Reserve Banks and Funds Transfers Through the Fedwire Funds Service and the FedNow Service; Regulation J",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24595/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-24595",
+      "title_cn": "支票托收与 Fedwire、FedNow 资金划转；J 条例修订允许 FedNow 使用非储备银行中介行（规则）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "美联储发布 J 条例 C 分节最终修订（案卷 R-1891，RIN 7100-AH23），2027 年 1 月 4 日生效。\n· 解除现行限制，允许 FedNow 参与方在支付指令中指定储备银行以外的中介行；此前一笔 FedNow 转账最多只能涉及两家美国银行，实质限于境内支付。\n· 与 Fedwire 资金划转服务的中介行安排对齐，支持依托代理行的跨境支付等私营部门用例。\n· 理事会未采纳设立中介行资格标准、公开名录或注册撤销事由的建议，认为与 Fedwire 现行代理行模式风险相当。\n· 参与 FedNow 属自愿；选用中介行者须在支付指令中列明该行，合规成本未被视为本规则所致。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-04",
+      "title": "Information Collection Being Submitted for Review and Approval to Office of Management and Budget",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24562/information-collection-being-submitted-for-review-and-approval-to-office-of-management-and-budget",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-24562",
+      "title_cn": "信息采集事项提交管理与预算办公室（OMB）审查批准：800 MHz 频段干扰防治（OMB 3060-1080，通告）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "联邦通信委员会依《文书削减法》将一项信息采集报送管理与预算办公室（OMB）作 30 日审查，意见截止 2027 年 1 月 4 日。\n· 控制编号 3060-1080，主题为预防或消除干扰及 800 MHz 频段重配置相关采集，属既有许可延期。\n· 受访对象为营利性主体及州、地方、部落政府，58 家受访者、2,870 份回复；单次回复 0.5 至 10 小时（均值 4.5 小时），年负担合计 9,012 小时，无年度成本。\n· 采集目的为协助 800 MHz 持照人防止与化解干扰，服务于消除对公共安全通信的干扰。\n· 意见须经 reginfo.gov 提交，并抄送 FCC。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-04",
+      "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24658/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24658",
+      "title_cn": "二次电池、含其产品及组件 337 调查申诉受理与公共利益意见征询（DN 3958，中国、德国、中国香港）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "美国国际贸易委员会收到 337 调查申诉（DN 3958），涉二次电池、含其产品及组件。\n· 申诉方为松下能源株式会社及其北美关联公司共三家，2026 年 12 月 1 日提交。\n· 列名被申请人七家：中国 EVE Energy、Greenworks（江苏）、Chervon（中国）贸易、南京泉峰；德国 Robert Bosch、BMW；中国香港 Techtronic Industries。\n· 请求签发有限排除令与停止令，并在 60 日总统审查期内对涉案产品征收保证金。\n· 公共利益书面意见须于公告后 8 个日历日（12 月 12 日）前提交；委员会尚未决定立案。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-04",
+      "title": "Submission for OMB Review; Comment Request; Notice of Request for Extension of Previously Approved Generic Clearance for the Collection of Qualitative Feedback on Agency Service Delivery",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24657/submission-for-omb-review-comment-request-notice-of-request-for-extension-of-previously-approved",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24657",
+      "title_cn": "服务交付定性反馈通用许可延期征询：OMB 3117-0222 三年延期（MISC-034，通告）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "美国国际贸易委员会依《文书削减法》就「服务交付定性反馈采集」通用许可申请三年延期征求公众意见（案卷 MISC-034）。\n· 现行 OMB 控制编号 3117-0222，2027 年 3 月 31 日到期，本次为到期前续期。\n· 该采集系联邦政府统一精简公众服务反馈流程的组成部分，仅获取定性信息，不作统计推断。\n· 委员会估算年负担 350 小时、1,000 名受访者，无记录保存负担。\n· 意见须于公告后 60 日内经 EDIS 提交，即 2027 年 2 月 2 日前。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-03",
+      "title": "Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24570/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-24570",
+      "title_cn": "高成本普遍服务计划改革（A-CAM I）：九家运营商支持期延至 2028 年 12 月 31 日（规则）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "联邦通信委员会发布最终规则（FCC 26-79，WC 26-96、10-90），2027 年 1 月 4 日生效。\n· 将替代性连接美国成本模型（A-CAM）I 类运营商的支持期延长两年，至 2028 年 12 月 31 日。\n· 延长适用于控股公司层面的九家企业，维持约每年 800 万美元高成本支持。\n· 使 A-CAM I 与修订版 A-CAM I、A-CAM II 三类落日机制统一于 2028 年底结束，避免支持中断导致服务扰动。\n· 委员会明确不再延至 2028 年 12 月 31 日之后，亦未采纳提前终止 A-CAM I 或另设长期机制的主张。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-03",
+      "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24538/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24538",
+      "title_cn": "快速断开装置、含其产品及组件 337 调查申诉受理与公共利益意见征询（DN 3957，日本、泰国、加拿大、美国）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "美国国际贸易委员会收到 337 调查申诉（DN 3957），涉快速断开装置、含其产品及组件。\n· 申诉方为 Colder Products Company，2026 年 11 月 30 日提交。\n· 列名被申请人八家：日本 Nidec 株式会社及其美国两家、泰国两家子公司；美国 Super Micro Computer（Supermicro）；加拿大 CES（Intelliflex）与美国 Intelliflex USA。\n· 请求签发普遍排除令，或备位请求有限排除令与停止令，并在 60 日总统审查期内对涉案产品征收保证金。\n· 公共利益书面意见须于公告后 8 个日历日（12 月 11 日）前提交；委员会尚未决定立案。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-03",
+      "title": "Gas Powered Pressure Washers From Thailand, Institution of Antidumping and Countervailing Duty Investigations and Scheduling of Preliminary Phase Investigations",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24471/gas-powered-pressure-washers-from-thailand-institution-of-antidumping-and-countervailing-duty",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24471",
+      "title_cn": "泰国燃气动力高压清洗机反倾销与反补贴调查立案及初裁日程（701-TA-813、731-TA-1815，通告）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "美国国际贸易委员会依《1930 年关税法》启动对泰国燃气动力高压清洗机的反倾销与反补贴调查（701-TA-813、731-TA-1815，初裁阶段），涉 HTS 8424.30.90。\n· 申诉方为威斯康星州 FNA Group, Inc.，2026 年 11 月 30 日提出。\n· 初裁须于 2027 年 1 月 14 日前作出，委员会意见于其后 5 个工作日内（1 月 22 日前）送商务部。\n· 工作人员会议定于 12 月 18 日 9:30，出席申请截止 12 月 16 日中午；庭前书面证词 12 月 17 日 16:00 前，书面简报 12 月 23 日 17:15 前。\n· 本阶段仅判断美国产业是否因相关进口面临实质损害合理迹象，不涉及倾销或补贴幅度认定。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-03",
+      "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From Georgia and India",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24470/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-georgia-and-india",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24470",
+      "title_cn": "格鲁吉亚与印度无缝碳钢及合金钢管线管：肯定性初裁并启动终局阶段（701-TA-810、731-TA-1811-1812）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "美国国际贸易委员会就格鲁吉亚与印度无缝碳钢及合金钢管线管作出初裁，认定有合理迹象表明美国产业因相关进口受到实质损害。\n· 案号 701-TA-810（印度补贴）与 731-TA-1811-1812（格鲁吉亚、印度低于公平价值销售），涉 HTS 7304.19.10、7304.19.50、7304.31.60、7304.39.00、7304.51.50、7304.59.60 与 7304.59.80。\n· 申诉方为休斯敦 Vallourec Star、Tenaris USA 及美国钢铁工人联合会，2026 年 10 月 15 日提出；11 月 5 日举行会议，11 月 30 日表决并提交，见 USITC 出版物 5824。\n· 终局阶段同步启动，具体日程待商务部作出肯定性初裁后另行公告。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-03",
+      "title": "Certain Steel Nails From Malaysia, Oman, South Korea, Taiwan, and Vietnam",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24462/certain-steel-nails-from-malaysia-oman-south-korea-taiwan-and-vietnam",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24462",
+      "title_cn": "马来西亚、阿曼、韩国、中国台湾、越南钢钉：第二次五年复审肯定性裁决（701-TA-521、731-TA-1252-1255 及 1257）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "美国国际贸易委员会就马来西亚、阿曼、韩国、中国台湾、越南钢钉作出第二次五年复审肯定性裁决。\n· 认定撤销越南钢钉反补贴税令，以及马来西亚、阿曼、韩国、中国台湾、越南钢钉反倾销税令，可能导致美国产业实质损害在合理可预见期内继续或再度发生。\n· 案号 701-TA-521 与 731-TA-1252-1255、1257；2026 年 5 月 1 日启动复审，8 月 4 日决定采用加速程序。\n· 裁决于 2026 年 11 月 20 日表决并提交，见 USITC 出版物 5820。\n· 依该裁决，现行双反税令继续有效五年。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-03",
+      "title": "High Purity Dissolving Pulp From Brazil and Norway; Determinations",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24461/high-purity-dissolving-pulp-from-brazil-and-norway-determinations",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24461",
+      "title_cn": "巴西与挪威高纯度溶解浆：终裁认定未造成实质损害（701-TA-777、731-TA-1762-1763）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "美国国际贸易委员会就巴西与挪威高纯度溶解浆作出终裁，认定美国产业未因相关进口受到实质损害或实质损害威胁。\n· 案号 701-TA-777（巴西补贴）与 731-TA-1762-1763（巴西、挪威低于公平价值销售），涉 HTS 4702.00.00。\n· 申诉方为佛罗里达州杰克逊维尔 Rayonier Advanced Materials 与美国钢铁工人联合会，调查于 2025 年 8 月 12 日启动；2026 年 10 月 8 日举行听证，11 月 30 日表决并提交，见 USITC 出版物 5813。\n· Negatu 委员未参加表决。\n· 因终裁否定，商务部不得就上述产品签发反倾销或反补贴令。",
+        "tier": "note"
+      }
+    },
     {
       "board": "agencies",
       "date": "2026-12-02",
@@ -13,13 +200,13 @@
       "kind": "通告",
       "agency": "美联储（Federal Reserve）",
       "official_no": "2026-24417",
-      "title_cn": "银行控股公司组建、收购与合并申请通告",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-03",
         "body": "美联储 12 月 2 日发布银行控股公司组建、收购与合并申请通告（2026-24417），依《1956 年银行控股公司法》（12 U.S.C. 1841 及以下）与 Y 条例（12 CFR 第 225 部分）受理，属个案申请而非规则修订。\n本批仅一宗：犹他州盐湖城 OpenRepublic Holdings Inc. 申请成为银行控股公司，方式为收购同地 OpenRepublic Bank, National Association。\n受理辖区为旧金山联邦储备银行，申请材料公开部分可在该行及理事会查阅。\n意见须于 2027 年 1 月 4 日前送达理事会秘书处，收到的意见将不作删改公开。",
         "tier": "note"
-      }
+      },
+      "title_cn": "银行控股公司组建、收购与合并申请通告",
+      "domain": "金融/保险"
     },
     {
       "board": "agencies",
@@ -30,13 +217,13 @@
       "kind": "通告",
       "agency": "国际贸易委员会 USITC",
       "official_no": "2026-24415",
-      "title_cn": "木制栅栏部件（中国）肯定性初裁",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-03",
         "body": "美国国际贸易委员会 12 月 2 日公布木制栅栏部件（中国）初裁（701-TA-807 / 731-TA-1808），认定有合理迹象表明美国产业因中国进口受补贴及低于公平价值销售而实质受损，两案均为肯定性初裁。\n涉案商品归入 HTS 4404.10.00、4407.19.00、4421.99.70；申诉方为美国木制栅栏生产者联盟（Alta Forest Products、Sierra Pacific Industries、Mendocino Forest Products），9 月 24 日提出申诉，10 月 16 日举行公开会议。\n委员会 11 月 30 日表决并提交，意见载于 USITC 第 5821 号出版物。\n终局阶段同时启动；待商务部作出肯定性初裁后，委员会另行发布终局日程通告。",
         "tier": "note"
-      }
+      },
+      "title_cn": "木制栅栏部件（中国）肯定性初裁",
+      "domain": "贸易/关税"
     },
     {
       "board": "agencies",
