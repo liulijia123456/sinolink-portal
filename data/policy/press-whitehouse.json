@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-03T16:27:53+08:00",
+ "updated_at": "2026-12-04T17:18:45+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,7 +8,7 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 6,
+   "fetched": 8,
    "added": 4,
    "error": ""
   },
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 5,
+   "added": 1,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 3,
+   "added": 4,
    "error": ""
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://www.justice.gov/news",
    "status": "ok",
    "fetched": 12,
-   "added": 12,
+   "added": 6,
    "error": ""
   },
   {
@@ -166,6 +166,66 @@
  "items": [
   {
    "date": "2026-12-03",
+   "title": "Nominations Sent to the Senate",
+   "title_cn": "白宫向参议院提交五名田纳西河谷管理局董事提名",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 白宫向参议院提交五名田纳西河谷管理局董事会成员提名。\n· 田纳西州因曼获连任提名，任期至2032年5月18日。\n· 其余提名涉密西西比州两人、田纳西州一人，任期至2031或2032年。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
+   "title_cn": "特朗普签署两党《美国可负担性与就业法》",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 特朗普12月3日签署两党《美国可负担性与就业法》，改革联邦许可程序。\n· 法案简化《国家环境政策法》《清洁水法》《濒危物种法》等审查要求。\n· 白宫称法案使人均年工资增922美元、年节省366美元，释放至多1.5万亿美元投资。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Presidential Message on National Impaired Driving Prevention Month",
+   "title_cn": "特朗普发布全国预防酒后及药后驾驶月公告",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 特朗普发布全国预防酒驾与药驾月公告，称醉驾属可预防的选择。\n· 公告称酒驾每年致近1.2万人死亡，平均每44分钟一人。\n· 公告提及《莱肯·赖利法》所含“萨拉法”，要求羁押被控致死或重伤他人的非法移民。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Congressional Bill H.R. 2347 Signed into Law",
+   "title_cn": "特朗普签署H.R.2347号法案，改革联邦许可程序",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 特朗普12月3日签署H.R.2347号《2026年两党美国可负担性与就业法》。\n· 法案简化环境政策法、清洁水法、濒危物种法与历史保护法相关要求。\n· 法案扩大联邦对州际输电管辖、加快能源项目审批，并明确性侵非惩罚性赔偿不计入总收入。"
+   }
+  },
+  {
+   "date": "2026-12-03",
    "title": "Secretary of State Marco Rubio with Andrea Mitchell of NBC News",
    "title_cn": "鲁比奥接受NBC专访，谈芯片出口与乌克兰局势",
    "agency": "国务院",
@@ -177,6 +237,171 @@
     "at": "2026-12-03",
     "tier": "news",
     "body": "· 鲁比奥12月2日在布鲁塞尔北约总部接受NBC记者米切尔专访。\n· 称若证实芯片流入不当方，须经独立调查追责，不能仅凭媒体报道。\n· 谈及北约防务开支、乌克兰拦截弹短缺与推动俄乌停火谈判进展。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "8th Meeting of U.S.-EU Dialogue on China",
+   "title_cn": "美欧举行第八轮中国议题对话，将深化协调",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/8th-meeting-of-u-s-eu-dialogue-on-china/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman 8th Meeting of U.S.-EU Dialogue on China Media Note December 3, 2026 On December 3, 2026, Under Secretary of State for Political Affairs Allison Hooker and Deputy Secretary General for Political Affairs at the European External Action Service (EEAS) Olof Skoog met in Brussels and co-chaired the eighth meeting of the U.S.-EU Dialogue on China. The two sides shared their stra",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 12月3日，美欧第八轮中国议题对话在布鲁塞尔举行。\n· 美方由政治事务副国务卿胡克出席，欧方为对外行动署政治事务副总干事斯科格。\n· 双方就各自对华战略评估交换意见，讨论经济安全与外交政策议题，并表示将深化合作。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Estonian National Pleads Guilty to Laundering Health Care Fraud Proceeds",
+   "title_cn": "爱沙尼亚籍男子认罪，涉洗钱近300万美元医保欺诈所得",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/estonian-foreign-national-pleads-guilty-laundering-health-care-fraud-proceeds",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 爱沙尼亚籍男子卡鲁纳斯在纽约布鲁克林认罪，涉洗钱近300万美元。\n· 其为“淘金行动”医保欺诈案的资金运送人，涉案方虚假申报耐用医疗设备。\n· 卡鲁纳斯6月11日被引渡至美国，量刑定于2027年4月26日，最高20年监禁。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
+   "title_cn": "司法部超智能工作组发布企业合规指引",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 司法部会同超智能工作组发布指引，供检察官评估相关企业合规计划。\n· 该指引适用于开发、部署或使用超智能（SI）技术的企业及机构。\n· 司法部长布兰奇称，指引旨在鼓励企业安全采用该技术并提高执法可预期性。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "The Department of Justice Files Complaint Against the State of Illinois for a Second Time to Challenge Its Renewed Attempt to Provide In-State Tuition to Illegal Aliens",
+   "title_cn": "司法部再次起诉伊利诺伊州，质疑无证移民州内学费",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/department-justice-files-complaint-against-state-illinois-second-time-challenge-its-renewed",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 司法部就伊利诺伊州修订法再次提起诉讼，指其向无证移民提供州内学费。\n· 诉状请求禁止该州执行相关法律，并禁止再立同类优待法律。\n· 该案使司法部此类诉讼总数达28起，已有六州相关法律被永久禁止执行。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Alien from India Charged with False Claim of U.S. Citizenship and Unlawful Voting in 2024 Election",
+   "title_cn": "印度籍人士被控虚假声称美国公民身份并非法投票",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/alien-india-charged-false-claim-us-citizenship-and-unlawful-voting-2024-election",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 明尼苏达州联邦大陪审团起诉印度籍人士乔拉，共三项罪名。\n· 指控称其在2024年11月5日大选中虚假声称美国公民身份并投票。\n· 每项罪名最高可判五年监禁，案件由国土安全调查局侦办。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Alien from Bosnia Charged with False Claim of U.S. Citizenship and Unlawful Voting in 2024 Election",
+   "title_cn": "波黑籍人士被控虚假声称美国公民身份并非法投票",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/alien-bosnia-charged-false-claim-us-citizenship-and-unlawful-voting-2024-election",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 明尼苏达州联邦大陪审团起诉波黑籍人士迪多维奇，共三项罪名。\n· 指控称其在明尼苏达州库恩拉皮兹签署选民证书，虚假确认公民身份并投票。\n· 每项罪名最高可判五年监禁，案件由国土安全调查局侦办。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "13 Indianapolis Defendants Tied to “Father Killers” Gang Charged with RICO Conspiracy, Drug Trafficking Conspiracy, and Multiple Murders Following Homeland Security Task Force Investigation",
+   "title_cn": "印第安纳波利斯13人涉“杀父者”帮派被控RICO等罪",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/13-indianapolis-defendants-tied-father-killers-gang-charged-rico-conspiracy-drug-trafficking",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 联邦起诉印第安纳波利斯13名“杀父者”帮派成员及关联人，涉RICO共谋等罪。\n· 起诉书称该帮派在印第安纳及中西部实施至少三起谋杀、贩毒与抢劫。\n· 七名被告面临终身监禁或死刑，其余六人最高终身监禁。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "WORST OF THE WORST: ICE Arrests Pedophiles, Drug Traffickers, and Robbers",
+   "title_cn": "ICE逮捕五名涉儿童性侵、贩毒与抢劫的非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/03/worst-worst-ice-arrests-pedophiles-drug-traffickers-and-robbers",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 移民与海关执法局通报，逮捕五名涉儿童性侵、贩毒、抢劫等罪行的非法移民。\n· 五人分别来自墨西哥（2人）、尼日利亚、萨尔瓦多与古巴。\n· 通报开篇称，全美最安全十座城市中有七座与ICE合作执法。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "SANCTUARY INSANITY: DHS Calls Out Fairfax County Sanctuary Politicians for Releasing Illegal Alien Charged with Felony Drug Trafficking",
+   "title_cn": "国安部批费尔法克斯县释放涉毒品重罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/03/sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-releasing",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 国安部称弗吉尼亚州费尔法克斯县拒绝配合ICE，释放涉毒品重罪非法移民。\n· 该男子阿马亚-佩雷斯为洪都拉斯籍，10月9日因贩运管制药物被捕。\n· ICE当日发出拘留令，县方11月30日未予执行并放人，该男子现仍在逃。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "ICE Lodges Detainers for Four Illegal Aliens Arrested for Animal Cruelty in Joint Operation in Florida",
+   "title_cn": "ICE就佛州四名涉严重虐待动物的非法移民发拘留令",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/03/ice-lodges-detainers-four-illegal-aliens-arrested-animal-cruelty-joint-operation",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 佛州联合执法行动11月20日逮捕四名涉严重虐待动物的非法移民。\n· 四人分别来自墨西哥（2人）、巴基斯坦与海地，均已被发拘留令。\n· 国安部称四人均在拜登政府时期入境美国或逾期滞留。"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "title": "More than 381K Veterans enrolled in VA healthcare in FY2026",
+   "title_cn": "2026财年逾38.1万名退伍军人新加入VA医疗",
+   "agency": "退伍军人事务部",
+   "kind": "新闻稿",
+   "url": "https://news.va.gov/press-room/more-than-381k-veterans-enrolled-in-va-healthcare-in-fy2026/",
+   "source": "Veterans Affairs",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-03",
+    "tier": "news",
+    "body": "· 退伍军人事务部称2026财年新增38.1万名退伍军人加入VA医疗。\n· 全年月均逾3.1万人登记，外联活动发送逾5000万封邮件。\n· 同期完成8270万人次直接诊疗预约，同比增长4.9%，新开47家医疗设施。"
    }
   },
   {
@@ -3012,6 +3237,21 @@
     "at": "2026-11-14",
     "tier": "news",
     "body": "· 能源部针对中西部电网可靠性问题发布紧急命令，确保冬季供电。\n· 命令要求中大陆独立系统运营商协同消费者能源公司保障坎贝尔燃煤电厂运行。\n· 该电厂位于密歇根州西奥利夫，原定2025年5月31日关停，比设计寿命提前15年。"
+   }
+  },
+  {
+   "date": "2026-11-14",
+   "title": "DHS Condemns Dangerous Targeting of ICE Officers at Hilton Garden Inn Burbank by Far-Left Activists, Commends Hilton for Launching an Investigation",
+   "title_cn": "国安部谴责伯班克酒店内针对ICE探员的告示信",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/03/dhs-condemns-dangerous-targeting-ice-officers-hilton-garden-inn-burbank-far-left",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-11-14",
+    "tier": "news",
+    "body": "· 国安部谴责有人冒用希尔顿酒店管理层名义，在伯班克酒店客房散发告示信。\n· 该信日期为2026年11月14日，披露ICE探员住宿信息，疑为活动人士所为。\n· 希尔顿称该信未经授权并已启动调查；国安部称针对执法人员袭击增逾1600%。"
    }
   },
   {
