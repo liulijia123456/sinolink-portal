@@ -1,9 +1,740 @@
 {
   "schema": 1,
   "board": "whitehouse",
-  "updated_at": "2026-12-03 16:18",
-  "count": 485,
+  "updated_at": "2026-12-04 17:08",
+  "count": 528,
   "items": [
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Technical Corrections to the Harmonized Tariff Schedule of the United States",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24600/technical-corrections-to-the-harmonized-tariff-schedule-of-the-united-states",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24600",
+      "title_cn": "美国协调关税表技术性更正（通告）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）通告，对《美国协调关税表》（HTSUS）作技术性更正。\n· 核心动作：更正内容以通告附件（Annex）列明，属税则条文层面的技术性修订，未提出新的关税措施或税率调整。\n· 生效时点：2026年12月4日生效。\n· 信息边界：官方摘要未列明具体税目与编码，明细须查附件原文。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "财政部",
+      "official_no": "2026-24633",
+      "title_cn": "拟对阿联酋联合银行有限公司（United Bank Limited UAE）采取特别措施：认定为主要洗钱关注金融机构（拟议规则）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：财政部金融犯罪执法网络（FinCEN）拟议规则，依《美国爱国者法》第311条提出。\n· 核心认定：认定阿联酋联合银行有限公司（United Bank Limited）在阿联酋的分支机构为美国境外主要洗钱关注金融机构。\n· 拟议措施：禁止美国金融机构为其开立或维持代理账户；要求采取合理步骤不处理涉及该行的代理账户交易；对外国代理账户实施特别尽职调查。\n· 程序：评论截止2027年1月4日；31 CFR 1010。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Publication of a Cuba-Related Determination",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24611/publication-of-a-cuba-related-determination",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "财政部",
+      "official_no": "2026-24611",
+      "title_cn": "发布古巴相关认定（规则）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：财政部外国资产控制办公室（OFAC）公布行业认定（规则）。\n· 法律依据：2026年5月1日第14404号行政令（91 FR 25061）第2(a)(i)(A)条，授权对古巴经济特定行业的经营者实施制裁。\n· 认定内容：该条适用于古巴经济的电子、制造、海运与科技四个行业；认定于2026年11月5日作出并生效。\n· 程序：认定此前已在OFAC网站公布，本次为联邦公报刊登；31 CFR 516。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Interior Priorities and Allocation System",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24642/interior-priorities-and-allocation-system",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "内政部",
+      "official_no": "2026-24642",
+      "title_cn": "内政部优先事项与分配制度（暂行最终规则）",
+      "domain": "产业/企业",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：内政部暂行最终规则，落实《国防生产法》（DPA）第101条授权。\n· 核心内容：建立受理援助申请、下达评级订单（rated orders）、提供特别优先协助、签发分配令的程序与行政条款。\n· 规则基础：以能源部现行同类规章为蓝本，仅按职责委任变化作小幅调整；43 CFR 52、53。\n· 时点：2026年12月4日生效；评论截止2027年2月2日，逾期意见不予考虑。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "农业部",
+      "official_no": "2026-24643",
+      "title_cn": "儿童营养项目：项目要求与《2025—2030年美国居民膳食指南》对齐（拟议规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：农业部拟议规则，修订儿童营养项目要求。\n· 核心内容：国家学校午餐与学校早餐项目对接《2025—2030年美国居民膳食指南》，强调提供全食物、增加蛋白质食品、限制深加工食品并简化项目要求；同时更新儿童与成人照护食品项目、暑期食品服务项目的部分规定。\n· 程序：评论截止2027年1月4日；7 CFR 210、215、220、225、226；含可分性条款。\n· 时点：农业部预计2027年中前发布最终规则，供各州与地方运营方准备，部分条款分阶段实施。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Onions Grown in South Texas; Revised Reporting Requirements and New Information Collection",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24635/onions-grown-in-south-texas-revised-reporting-requirements-and-new-information-collection",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "农业部",
+      "official_no": "2026-24635",
+      "title_cn": "得克萨斯州南部洋葱；修订报告要求并新增信息收集（拟议规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：农业部拟议规则，落实得克萨斯州南部洋葱委员会建议。\n· 核心内容：要求所有洋葱处理商每年7月15日前，就本财年经手的所有生产者向委员会报送联系方式，以改进产业联络与沟通。\n· 配套事项：农业营销局（AMS）同时公告，将就新增信息收集向管理与预算办公室（OMB）申请批准。\n· 程序：评论截止2027年2月2日（含《文书削减法》负担意见）；7 CFR 959。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Onions Grown in Certain Designated Counties in Idaho and Malheur County, Oregon; Decreased Assessment Rate",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24608/onions-grown-in-certain-designated-counties-in-idaho-and-malheur-county-oregon-decreased-assessment",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "农业部",
+      "official_no": "2026-24608",
+      "title_cn": "爱达荷州特定县与俄勒冈州马尔赫尔县洋葱；下调摊款费率（规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：农业部最终规则，落实爱达荷—东俄勒冈洋葱委员会建议。\n· 核心内容：将2025—2026及后续财年摊款费率由每英担0.07美元下调至0.05美元，适用于爱达荷州特定指定县与俄勒冈州马尔赫尔县所产洋葱。\n· 时点：2027年1月4日生效；费率持续有效，直至修改、中止或终止。\n· 依据：7 CFR 958。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Domestic Dates Produced or Packed in Riverside County, California; Increased Assessment Rate",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24607/domestic-dates-produced-or-packed-in-riverside-county-california-increased-assessment-rate",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "农业部",
+      "official_no": "2026-24607",
+      "title_cn": "加利福尼亚州里弗赛德县生产或包装的国产椰枣；上调摊款费率（规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：农业部最终规则，落实加利福尼亚椰枣行政委员会建议。\n· 核心内容：将2025—2026作物年度及后续年度摊款费率由每英担0.05美元上调至0.25美元，适用于里弗赛德县生产或包装的国产椰枣。\n· 时点：2027年1月4日生效；费率持续有效，直至修改、中止或终止。\n· 依据：7 CFR 987。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Onions Grown in South Texas; Temporary Suspension of Continuance Referendum",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24606/onions-grown-in-south-texas-temporary-suspension-of-continuance-referendum",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "农业部",
+      "official_no": "2026-24606",
+      "title_cn": "得克萨斯州南部洋葱；暂停延续表决（规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：农业部最终规则，将暂行最终规则原样转为最终规则。\n· 核心内容：暂停得克萨斯州南部洋葱联邦营销令下的延续表决要求至2032年1月1日。\n· 理由：2026年应举行的延续表决，与2026年1月23日启动的营销令修订正式立法程序重叠；暂缓执行以优先推进该程序（其中可能包含生产者表决）。\n· 时点：2026年12月4日生效，7 CFR 959.84(d) 中止执行至2032年1月1日。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Administrative Detention of Tobacco Products",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24659",
+      "title_cn": "烟草制品的行政扣留（拟议规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：食品药品管理局（FDA）拟议规则，建立烟草制品行政扣留制度。\n· 核心内容：对检查中发现、有掺假或标识不实嫌疑的烟草制品实施扣留，覆盖制造、加工、包装、存放或运输环节的设施与车辆。\n· 目的：在FDA考虑后续措施（含法律行动）期间，防止相关产品继续流通或使用。\n· 程序：评论截止2027年2月2日；21 CFR 16、1100。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24604",
+      "title_cn": "医疗器械；血液学与病理器械；骨髓穿刺液自动细胞定位装置分类（规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：FDA最终命令，将骨髓穿刺液自动细胞定位装置列入Ⅱ类（特殊控制）。\n· 核心内容：特殊控制要求写入该器械类型的分类成文条款；FDA认定Ⅱ类分类可合理保证安全性与有效性，并降低监管负担、加快创新器械可及。\n· 时点：2026年12月4日生效；分类自2024年3月22日起适用。\n· 依据：21 CFR 864。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Table Mounted Miniaturized Electromechanical Surgical System",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24602",
+      "title_cn": "医疗器械；普通与整形外科器械；桌面式微型机电手术系统分类（规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：FDA最终命令，将桌面式微型机电手术系统列入Ⅱ类（特殊控制）。\n· 核心内容：特殊控制要求写入该器械类型的分类成文条款；FDA认定Ⅱ类分类可合理保证安全性与有效性，并降低监管负担。\n· 时点：2026年12月4日生效；分类自2024年2月23日起适用。\n· 依据：21 CFR 878。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24596",
+      "title_cn": "世界贸易中心健康计划；14份请愿要求将自身免疫性疾病列入相关疾病清单；认定证据不足（规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：世界贸易中心（WTC）健康计划署长决定，驳回将自身免疫性疾病列入WTC相关疾病清单的请愿。\n· 涉及请愿：第027、028、030、037、038、040、043、044、049、054、064、065、072、074号共14份。\n· 认定：审查科学医学文献及请愿人提交材料后，认为现有证据不足以支持进一步行动，也不足以请科学/技术咨询委员会提出建议或发布拟议规则。\n· 时点：2026年12月4日起驳回；42 CFR 88。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP); Bombardier, Inc.) Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24641/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-24641",
+      "title_cn": "适航指令；加拿大空中客车有限合伙公司（型号合格证原由C系列飞机有限合伙公司持有）飞机",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：联邦航空局（FAA）最终规则（适航指令），适用于加拿大空中客车有限合伙公司BD-500-1A10、BD-500-1A11全部飞机。\n· 触发事件：在役飞机左推力杆因推力反向器锁定凸轮在油门象限组件（TQA）内脱落，无法从高N1位收回。\n· 要求：以可用件更换特定TQA，并禁止安装受影响部件。\n· 时点：2026年12月21日生效；14 CFR 39；同时征求评论。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24634/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-24634",
+      "title_cn": "适航指令；波音公司飞机",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：FAA最终规则（适航指令），适用于波音777-200、-200LR、-300、-300ER系列全部飞机。\n· 触发事件：发现卫星通信（SATCOM）高增益天线转接板存在腐蚀。\n· 要求：对该转接板实施重复性腐蚀检查，并按检查结果采取相应措施。\n· 时点：2027年1月8日生效；14 CFR 39。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24629/airworthiness-directives-bombardier-inc-airplanes",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-24629",
+      "title_cn": "适航指令；庞巴迪公司飞机",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：FAA最终规则（适航指令），适用于庞巴迪BD-100-1A10全部飞机。\n· 触发事件：自动驾驶断开后出现俯仰失控，此前发动机指示与机组警报系统（EICAS）提示自动驾驶持续在升降舵上施加较大抬头或低头力。\n· 要求：修订飞机飞行手册（AFM），将AP STAB TRIM FAIL (C)提示的处理程序由非正常程序改为紧急程序。\n· 时点：2027年1月8日生效；14 CFR 39。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24627/airworthiness-directives-rolls-royce-deutschland-ltd-and-co-kg-engines",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-24627",
+      "title_cn": "适航指令；罗尔斯-罗伊斯德国有限公司发动机",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：FAA最终规则（适航指令），替代2025-26-03号适航指令，适用于罗尔斯-罗伊斯德国有限公司Trent 1000系列多型发动机。\n· 原指令要求：对高压压气机后鼓腔及各转子盘间腔实施重复性孔探检查，视结果拆发。\n· 本次调整：因厂家发布修订版服务文件，相应更新检查要求与合规方式。\n· 时点：2027年1月8日生效；14 CFR 39。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Airworthiness Directives; Airbus SAS Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24613/airworthiness-directives-airbus-sas-airplanes",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-24613",
+      "title_cn": "适航指令；空中客车SAS飞机",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：FAA拟议规则（拟议适航指令），拟替代2022-25-03号适航指令。\n· 适用范围：空客A300 B4-603、B4-622、B4-605R、B4-622R及A310-203、-222、-304、-322、-324、-325型飞机。\n· 核心内容：继续要求对特定框位密封保持器泄放孔铆钉头周边实施高频涡流（HFEC）检查并采取纠正措施，同时缩短首次检查的合规时限。\n· 程序：评论截止2027年1月19日；14 CFR 39。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Amendment of Class C Airspace; Indianapolis International Airport, Indianapolis, IN",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24601/amendment-of-class-c-airspace-indianapolis-international-airport-indianapolis-in",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-24601",
+      "title_cn": "修订C类空域；印第安纳州印第安纳波利斯国际机场",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：FAA最终规则，对印第安纳波利斯国际机场C类空域法定描述作行政性修订。\n· 核心内容：按国家空域系统资源库（NASR）更新机场基准点坐标；统一标题格式；补入10英里半径内4,800英尺平均海平面高度上限（此前遗漏）。\n· 影响范围：不改变该C类空域的横向边界、高度层或运行要求。\n· 时点：2027年2月18日0901 UTC生效；14 CFR 71。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-04",
+      "title": "Safety Zones; Annual Events in the Captain of the Port Detroit Zone-Sandusky New Year's Eve Fireworks",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24636/safety-zones-annual-events-in-the-captain-of-the-port-detroit-zone-sandusky-new-years-eve-fireworks",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-24636",
+      "title_cn": "安全区；底特律港区年度活动——桑达斯基跨年夜烟花",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：海岸警卫队通告，执行底特律港区年度活动安全区规定。\n· 核心内容：为桑达斯基跨年夜烟花活动设安全区，保护桑达斯基湾人员与财产安全。\n· 执行时段：2026年12月31日18:00—18:30，2027年1月1日00:00—00:30。\n· 约束：执行期间未经底特律港区长或指定代表许可，任何人员或船舶不得进入；33 CFR 165.941。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Continuation of the National Emergency With Respect to the Global Illicit Drug Trade",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade",
+      "source": "联邦公报",
+      "kind": "总统通告",
+      "agency": "美国总统行政办公室",
+      "official_no": "2026-24615",
+      "title_cn": "关于全球非法毒品贸易的国家紧急状态继续有效（总统通告）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：总统通告（2026年11月30日签署），依《国家紧急状态法》第202(d)条继续国家紧急状态。\n· 对象：2021年12月15日第14059号行政令宣布的全球非法毒品贩运国家紧急状态，原定2026年12月15日到期。\n· 决定：延续一年。\n· 依据表述：通告称有关措施使药物过量死亡总数下降14%、芬太尼死亡同比下降22%，但芬太尼等合成阿片类流入仍构成非同寻常的威胁。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption",
+      "source": "联邦公报",
+      "kind": "总统通告",
+      "agency": "美国总统行政办公室",
+      "official_no": "2026-24614",
+      "title_cn": "关于严重侵犯人权与腐败行为的国家紧急状态继续有效（总统通告）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：总统通告（2026年11月30日签署），依《国家紧急状态法》第202(d)条继续国家紧急状态。\n· 对象：2017年12月20日第13818号行政令宣布的严重侵犯人权与腐败行为国家紧急状态，原定2026年12月20日到期。\n· 决定：延续一年。\n· 理由：源自美国境外（全部或实质部分）的侵权与腐败行为，其普遍性与严重性继续构成对美国国家安全、外交政策与经济的非同寻常威胁。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Cambodia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24559",
+      "title_cn": "第 301 条认定与征求意见通告：柬埔寨制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉柬埔寨。\n· 认定：柬埔寨在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对柬埔寨全部产品加征最高25%关税，扣除现行第301条关税，并对部分货物给予豁免。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24558",
+      "title_cn": "第 301 条认定与征求意见通告：中国台湾制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉中国台湾。\n· 认定：中国台湾在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对中国台湾全部产品加征最高25%关税，扣除现行第301条关税，并对部分货物给予豁免。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24555/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24555",
+      "title_cn": "第 301 条认定与征求意见通告：韩国制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉韩国。\n· 认定：韩国在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对韩国全部产品加征最高25%关税，扣除现行第301条关税，并对部分货物给予豁免。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Thailand Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24554/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24554",
+      "title_cn": "第 301 条认定与征求意见通告：泰国制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉泰国。\n· 认定：泰国在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对泰国全部产品加征最高25%关税，扣除现行第301条关税，并对部分货物给予豁免。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Japan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24551/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24551",
+      "title_cn": "第 301 条认定与征求意见通告：日本制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉日本。\n· 认定：日本在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对日本全部货物加征最高15%关税，扣除最惠国税率与现行第301条关税；若磋商与承诺被认为不足，备选方案为最高20%。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24550",
+      "title_cn": "第 301 条认定与征求意见通告：印度制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉印度。\n· 认定：印度在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对印度全部货物加征最高25%关税，扣除现行第301条关税，并对部分货物给予豁免。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24549",
+      "title_cn": "第 301 条认定与征求意见通告：中国制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉中国。\n· 认定：中国在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对未列入附件之中国产品加征最高20%关税、附件A产品加征最高10%，附件B（中美理事会“30-for-30”清单产品）豁免；税率扣除强迫劳动第301条调查项下已征税负，并计入2025年10月30日吉隆坡联合安排所述的20%税率。若接触被认为不足，备选方案为最高40%。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24548",
+      "title_cn": "第 301 条认定与征求意见通告：孟加拉国制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉孟加拉国。\n· 认定：孟加拉国在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对孟加拉国全部产品加征最高20%关税，扣除现行第301条关税，并对部分货物给予豁免。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Switzerland Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24547/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24547",
+      "title_cn": "第 301 条认定与征求意见通告：瑞士制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉瑞士。\n· 认定：瑞士在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对瑞士全部货物加征最高15%关税，扣除最惠国税率与现行第301条关税；若磋商与既有承诺被认为不足，备选方案为最高20%。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Singapore Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24546/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24546",
+      "title_cn": "第 301 条认定与征求意见通告：新加坡制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉新加坡。\n· 认定：新加坡在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对新加坡全部货物加征最高20%关税，扣除现行第301条关税，并对部分货物给予豁免。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Vietnam Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24545",
+      "title_cn": "第 301 条认定与征求意见通告：越南制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉越南。\n· 认定：越南在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对越南全部货物加征最高35%关税，扣除现行第301条关税，并对部分货物给予豁免。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Indonesia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24544/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24544",
+      "title_cn": "第 301 条认定与征求意见通告：印度尼西亚制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉印度尼西亚。\n· 认定：印度尼西亚在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对印度尼西亚全部产品加征最高25%关税，扣除现行第301条关税，附件所列产品除外。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of the European Union Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24543/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24543",
+      "title_cn": "第 301 条认定与征求意见通告：欧盟制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉欧盟。\n· 认定：欧盟在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对欧盟全部产品加征最高20%关税，扣除现行第301条关税；豁免清单列于通告附件，另设公开听证。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Malaysia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24542/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-24542",
+      "title_cn": "第 301 条认定与征求意见通告：马来西亚制造业结构性产能过剩",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：美国贸易代表办公室（USTR）第301条调查认定与征求意见通告，涉马来西亚。\n· 认定：马来西亚在制造业结构性产能过剩与产能方面的做法不合理，加重或限制美国商业，依《1974年贸易法》第301条可采取行动。\n· 拟议行动：对马来西亚全部产品加征最高25%关税，扣除现行第301条关税，并对部分货物给予豁免。\n· 程序：评论截止2027年1月5日，听证会2027年1月25日于美国国际贸易委员会；调查于2026年3月11日启动（91 FR 12886）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "司法部",
+      "official_no": "2026-24581",
+      "title_cn": "从《预防、发现和应对监狱强奸的国家标准》中移除性别意识形态（拟议规则）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：司法部拟议规则，修订2012年依《2003年监狱强奸消除法》发布的全国标准。\n· 适用范围：成人监狱与看守所、拘留所、社区监禁设施、少年设施。\n· 核心内容：从标准中移除性别意识形态内容；保障包括女性在内的所有脆弱在押人员的安全、隐私与尊严；统一州与联邦惩教系统的政策与定义；将部分裁量权归还有关惩教系统。\n· 程序：评论截止2027年1月4日；28 CFR 115。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Fraud Civil Remedies",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24537/fraud-civil-remedies",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-24537",
+      "title_cn": "欺诈民事救济（规则）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：商务部最终规则，更新本部门评估罚款、追回欺诈所得资金的行政程序。\n· 法律依据：1986年《项目欺诈民事救济法》，经《2025财年国防授权法》（公法118-159）修订并更名为《行政虚假申报法》。\n· 核心内容：落实修订后的罚款额度、新增定义，允许合同上诉委员会法官担任主审官；另作少量澄清与程序调整。\n· 时点：2026年12月3日生效；15 CFR 25。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Reef Fish Fishery of the Gulf of America; 2027 Red Grouper Commercial Quota Retention",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24490/reef-fish-fishery-of-the-gulf-of-america-2027-red-grouper-commercial-quota-retention",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-24490",
+      "title_cn": "美洲湾礁鱼渔业；2027年红石斑鱼商业配额保留（规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：国家海洋渔业局（NMFS）最终规则，落实墨西哥湾渔业管理委员会框架行动。\n· 核心内容：2027渔年扣留美洲湾红石斑鱼商业配额的一部分，用于设立配额池，为实施渔业管理计划第63号修正案（试点项目）作准备。\n· 影响机制：该部分配额原应于2027年1月1日分配给石斑鱼与笛鲷个体捕捞配额（GT-IFQ）持有人。\n· 时点：2027年1月1日生效；50 CFR 622。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Uniform Compliance Date for Food Labeling Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24517",
+      "title_cn": "食品标签法规的统一合规日期（规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：食品药品管理局（FDA）最终行动，设定食品标签法规的统一合规日期。\n· 核心内容：对2027年1月1日至2028年12月31日期间发布的食品标签法规，统一以2030年1月1日为合规日期。\n· 目的：集中标签变更的过渡时点，降低反复改版的合规成本。\n· 程序：2026年12月3日生效；评论截止2027年2月1日；21 CFR 101。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Increasing the Limit for Nonrecurring Adoption Expenses",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24493/increasing-the-limit-for-nonrecurring-adoption-expenses",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-24493",
+      "title_cn": "提高非经常性收养费用限额（拟议规则）",
+      "domain": "社会保障",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：卫生与公众服务部儿童与家庭管理局（ACF）拟议规则。\n· 核心内容：将《社会保障法》第四篇E项下可报销的非经常性收养费用上限由2,000美元提高至4,000美元，联邦财政参与比例为50%。\n· 理由：现行限额自1988年确立，38年间物价累计上涨逾150%，实际价值已被侵蚀。\n· 程序：评论截止2027年1月4日；45 CFR 1356.41；案卷号ACF-2026-1057。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24487/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-bolivia",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-24487",
+      "title_cn": "延长对玻利维亚考古与民族学材料的进口限制（规则）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：海关与边境保护局（CBP）最终规则，修订进口限制规定。\n· 核心内容：延长对玻利维亚特定类别考古与民族学材料的进口限制至2031年12月4日。\n· 沿革：该限制最初由T.D. 01-86号决定实施，最近一次经CBP Decision 21-18延长。\n· 时点：2026年12月4日生效；19 CFR 12。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-03",
+      "title": "Safety Zone; Missouri River, Mile Marker 377.5-378, Parkville, MO",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24486/safety-zone-missouri-river-mile-marker-3775-378-parkville-mo",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-24486",
+      "title_cn": "安全区；密苏里河377.5至378英里标，密苏里州帕克维尔（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "· 文种与主体：海岸警卫队暂行最终规则，设立临时安全区。\n· 范围：密苏里河主航道377.5至378英里标之间烟花发射点周边300英尺半径水域。\n· 目的：保护人员、船舶与水域环境免受烟花燃放可能产生的危害。\n· 时段：2026年12月4日20:15—22:15。\n· 约束：未经上密西西比河港区长或指定代表许可，任何船舶或人员不得进入；33 CFR 165。",
+        "tier": "note"
+      }
+    },
     {
       "board": "whitehouse",
       "date": "2026-12-02",
@@ -13,13 +744,13 @@
       "kind": "公告",
       "agency": "美国总统行政办公室",
       "official_no": "2026-24500",
-      "title_cn": "2026 年感恩节公告（第 11083 号公告）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-03",
         "body": "【政策背景】总统公告属《联邦公报》“总统文件”类，为依宪法与联邦法律授予总统职权发布的礼仪性、号召性文件，不设定监管义务。第 11083 号公告由总统于 2026 年 11 月 24 日签署，2026 年 12 月 2 日刊于《联邦公报》第 91 卷第 230 期（91 FR 77765—77766）。本年度适逢美国独立 250 周年，公告以此作为叙事起点。\n【核心内容】公告宣布 2026 年 11 月 26 日（星期四）为全国感恩节，号召民众在家中与礼拜场所聚会，并为所受福佑向上帝祈祷。正文以较长篇幅追述 1620 年 102 名乘客乘“五月花号”抵达新英格兰、经历严冬后与万帕诺亚格人共同庆祝丰收的历史，将其叙述为感恩节传统的起源；随后以宗教信仰与先辈坚韧为线索，强调宗教自由在国家认同中的地位，并专段致敬节日期间驻外服役的武装部队人员。文本整体为价值宣示，未涉及任何联邦项目、拨款、监管要求或机构职责分工，亦无生效条款与评论程序。\n【要点提炼】一、文种为公告（Proclamation 11083），签署日 2026 年 11 月 24 日，刊发日 12 月 2 日。二、确定日期为 2026 年 11 月 26 日，属年度例行宣布。三、全文约两页，无附件、无图表，仅概括援引宪法与法律授权。四、不产生法律义务，不影响任何在办规则或行政程序。五、与同期两份总统决定（第 2027-04、2027-05 号）刊于同一卷期，属年末总统文件集中刊发。",
         "tier": "full"
-      }
+      },
+      "title_cn": "2026 年感恩节公告（第 11083 号公告）",
+      "domain": "政府运作"
     },
     {
       "board": "whitehouse",
@@ -30,13 +761,13 @@
       "kind": "总统决定",
       "agency": "美国总统行政办公室",
       "official_no": "2026-24499",
-      "title_cn": "关于阿拉伯叙利亚共和国具备接受国防物资与国防服务资格的总统决定（第 2027-05 号总统决定）",
-      "domain": "国防/安全",
       "brief": {
         "at": "2026-12-03",
         "body": "· 文种与主体：第 2027-05 号总统决定，2026 年 11 月 20 日签署，以致国务卿备忘录形式作出，12 月 2 日刊于《联邦公报》（91 FR 77763）。\n· 核心认定：依《1961 年对外援助法》第 503(a) 条与《武器出口管制法》第 3(a)(1) 条，认定向阿拉伯叙利亚共和国提供军事援助、国防物资与国防服务将增强美国安全并促进世界和平。\n· 程序要求：授权并要求国务卿将本决定连同理由备忘录转致国会，并在《联邦公报》公布。\n· 信息边界：正文未列具体物项、金额、交付时间表与附加条件，相关细节载于未随文公布的理由备忘录。",
         "tier": "note"
-      }
+      },
+      "title_cn": "关于阿拉伯叙利亚共和国具备接受国防物资与国防服务资格的总统决定（第 2027-05 号总统决定）",
+      "domain": "国防/安全"
     },
     {
       "board": "whitehouse",
@@ -47,13 +778,13 @@
       "kind": "总统决定",
       "agency": "美国总统行政办公室",
       "official_no": "2026-24498",
-      "title_cn": "关于外国政府打击人口贩运努力的总统决定（第 2027-04 号总统决定）",
-      "domain": "司法/执法",
       "brief": {
         "at": "2026-12-03",
         "body": "· 文种与主体：第 2027-04 号总统决定，2026 年 11 月 20 日签署，依《2000 年人口贩运受害者保护法》第 110 条作出。\n· 直接限制：2027 财年对缅甸、乍得、伊朗、尼加拉瓜、苏丹停供非人道、非贸易相关援助；对阿富汗、白俄罗斯、中国、古巴、朝鲜、厄立特里亚、中国香港、中国澳门、俄罗斯另限制官员参加教育文化交流项目。\n· 多边投票：指示在多边开发银行与 IMF 的美国执行董事，对上列多数国家及南苏丹贷款投反对票。\n· 国家利益豁免：柬埔寨、老挝获全面豁免；阿富汗、乍得、刚果（布）、苏丹、委内瑞拉获多边投票豁免；白俄罗斯、厄立特里亚、俄罗斯获部分教育交流豁免；刚果（布）、南苏丹另有定向项目部分豁免。\n· 适用期限：2027 财年，直至相关政府达标或作出显著努力。",
         "tier": "note"
-      }
+      },
+      "title_cn": "关于外国政府打击人口贩运努力的总统决定（第 2027-04 号总统决定）",
+      "domain": "司法/执法"
     },
     {
       "board": "whitehouse",
@@ -64,13 +795,13 @@
       "kind": "规则",
       "agency": "财政部",
       "official_no": "2026-24423",
-      "title_cn": "《金融数据透明法》联合数据标准：规章条款重新编排（最终规则）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-03",
         "body": "【政策背景】《2022 年金融数据透明法》（FDTA）要求各联邦金融监管机构采用共同的数据标准，使监管报送数据具备机器可读性与跨机构互操作性。货币监理署（OCC）据此已在《联邦法规汇编》第 12 编设置相应条款。本件为该体系下的技术性编排调整，由财政部与货币监理署共同署名发布。\n【核心内容】最终规则将 OCC 现行的 FDTA 数据标准条款整体迁移至 12 CFR 第 15 部分与第 49 部分的新位置，属“重新编排”（redesignation）。官方摘要明确本行动未对现行监管文本作任何修改，即被迁移条款的实体义务、适用范围与合规要求均保持不变，仅条文编号与所在部分发生变化。规则生效日为 2027 年 1 月 4 日，监管标识号（RIN）1557-AF61，刊于 91 FR 77501。文件未设评论程序，属直接生效的最终规则，正文亦未提出合规过渡期或费用豁免安排。\n【要点提炼】一、性质为纯编排性迁移，不新增、不放宽、不收紧任何实体义务。二、生效日 2027 年 1 月 4 日，落在年初联邦规则集中生效期。三、涉及 12 CFR 第 15、49 两部分，机构指引、检查手册与合规文件中的条文引用需按新编号更新。四、FDTA 联合数据标准由各监管机构分别完成本机构规则的编排，本件仅为 OCC 部分，未覆盖其他银行监管机构。五、规则属 OCC 与财政部联合行动，反映跨机构数据标准体系进入条文落地阶段。",
         "tier": "full"
-      }
+      },
+      "title_cn": "《金融数据透明法》联合数据标准：规章条款重新编排（最终规则）",
+      "domain": "金融/保险"
     },
     {
       "board": "whitehouse",
@@ -81,13 +812,13 @@
       "kind": "规则",
       "agency": "司法部",
       "official_no": "2026-24421",
-      "title_cn": "远程医疗特别注册与有限州远程医疗注册（最终规则）",
-      "domain": "医疗/医药",
       "brief": {
         "at": "2026-12-03",
         "body": "【政策背景】《2008 年瑞安·海特在线药房消费者保护法》原则上要求开具管制药品处方前完成面对面医学评估，仅当执业者处于该法定义的“远程医疗执业”情形时方可豁免。缉毒局（DEA）于 2025 年就特别注册框架发布拟议规则制定通知，本件为历经评论程序后的最终规则，刊于 91 FR 77660。\n【核心内容】最终规则在 DEA 注册体系内新设两类特别注册：一是远程医疗处方注册，授权合格执业者通过远程医疗开具附表 III 至 V 管制药品；二是高级远程医疗处方注册，授权精神科医师、临终关怀医师等专科执业者开具附表 II 至 V 管制药品。申请前提是依 21 U.S.C. 823(g) 至少在某一州持有 DEA 注册；处方对象限于注册人持有 823(g) 注册的州境内患者，或在其他州另行取得州远程医疗注册（State Telemedicine Registration）。费用方面，两类处方特别注册均为 888 美元每三年，州远程医疗注册为 55 美元每三年。相对于提案，最终规则不再推进“远程医疗平台注册”，DEA 在收到 474 条相关意见后决定暂不定稿，配套定义条款一并删除。规则自 2027 年 1 月 1 日生效；21 CFR 1307.42 项下的临时处方授权延续至 2027 年 8 月 15 日当日结束。\n【要点提炼】一、以注册加州界的方式替代面对面评估豁免，形成可核查的准入通道。二、两类注册按管制级别分层，附表 II 仅向专科执业者开放。三、处方、记录与报告要求强化，包含患者身份核验影像记录、远程医疗诊疗记录与处方数据报送；附表 III 类阿片使用障碍（丁丙诺啡）治疗设六个月期限，并要求按周复核处方监控数据库。四、平台注册暂缓，平台类主体本轮不在规制范围内。五、生效日至临时授权截止日之间留有约七个半月过渡窗口，申请人须在 2027 年 8 月 15 日前完成注册方可延续处方权限。",
         "tier": "full"
-      }
+      },
+      "title_cn": "远程医疗特别注册与有限州远程医疗注册（最终规则）",
+      "domain": "医疗/医药"
     },
     {
       "board": "whitehouse",
@@ -98,13 +829,13 @@
       "kind": "拟议规则",
       "agency": "商务部",
       "official_no": "2026-24427",
-      "title_cn": "东北部渔业：大西洋浪蛤与北极蛤渔业 2027—2028 年捕捞配额（拟议规则）",
-      "domain": "农业/食品",
       "brief": {
         "at": "2026-12-03",
         "body": "· 文种与主体：拟议规则并征求意见，国家海洋与大气管理局（NOAA）国家海洋渔业局（NMFS）发布，刊于 91 FR 77546。\n· 核心动作：拟对 2027 年大西洋浪蛤与北极蛤商业渔业实施维持现状的配额，并对 2028 年作同等水平预测；同时拟在 2027 渔季暂停大西洋浪蛤最小壳长限制。\n· 程序节点：评论须于 2026 年 12 月 17 日前提交，尚未定稿，最终配额以最终规则为准。\n· 法律依据与落点：依《马格努森—史蒂文斯渔业养护与管理法》防止过度捕捞并实现最适产量，条文落点 50 CFR 第 648 部分。\n· 信息边界：摘要未列具体配额数值，实际吨位以规则表格为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "东北部渔业：大西洋浪蛤与北极蛤渔业 2027—2028 年捕捞配额（拟议规则）",
+      "domain": "农业/食品"
     },
     {
       "board": "whitehouse",
@@ -115,13 +846,13 @@
       "kind": "规则",
       "agency": "商务部",
       "official_no": "2026-24409",
-      "title_cn": "阿拉斯加专属经济区渔业：白令海与阿留申群岛管理区中央阿留申区阿特卡鲭鱼定向捕捞关闭（临时规则）",
-      "domain": "农业/食品",
       "brief": {
         "at": "2026-12-03",
         "body": "· 文种与主体：临时规则（临时禁渔），NMFS 发布，刊于 91 FR 77529。\n· 核心动作：禁止参与白令海与阿留申群岛管理区拖网限入渔业的船舶，在中央阿留申区从事阿特卡鲭鱼定向捕捞。\n· 生效时点：2026 年 11 月 30 日阿拉斯加当地时间 12 时起，至 2026 年 12 月 31 日 24 时止。\n· 管理理由：防止超出 2026 年该区分配给拖网限入渔业船舶的阿特卡鲭鱼总可捕量。\n· 条文落点：50 CFR 第 679 部分；临时规则不经预告评论程序，随总可捕量执行进度调整。",
         "tier": "note"
-      }
+      },
+      "title_cn": "阿拉斯加专属经济区渔业：白令海与阿留申群岛管理区中央阿留申区阿特卡鲭鱼定向捕捞关闭（临时规则）",
+      "domain": "农业/食品"
     },
     {
       "board": "whitehouse",
@@ -132,13 +863,13 @@
       "kind": "规则",
       "agency": "商务部",
       "official_no": "2026-24405",
-      "title_cn": "阿拉斯加专属经济区渔业：阿拉斯加湾中央监管区 50 英尺以下延绳钓捕捞船太平洋鳕定向捕捞关闭（临时规则）",
-      "domain": "农业/食品",
       "brief": {
         "at": "2026-12-03",
         "body": "· 文种与主体：临时规则（临时禁渔），NMFS 发布，刊于 91 FR 77529。\n· 核心动作：禁止全长不足 50 英尺（15.2 米）、使用延绳钓渔具的捕捞船，在阿拉斯加湾中央监管区从事太平洋鳕定向捕捞。\n· 生效时点：2026 年 11 月 30 日阿拉斯加当地时间 12 时起，至 2026 年 12 月 31 日 24 时止。\n· 管理理由：防止超出 2026 年分配给该船型与渔具组合的太平洋鳕总可捕量。\n· 条文落点：50 CFR 第 679 部分；属配额执行型临时措施，非新设长期管理措施。",
         "tier": "note"
-      }
+      },
+      "title_cn": "阿拉斯加专属经济区渔业：阿拉斯加湾中央监管区 50 英尺以下延绳钓捕捞船太平洋鳕定向捕捞关闭（临时规则）",
+      "domain": "农业/食品"
     },
     {
       "board": "whitehouse",
@@ -149,13 +880,13 @@
       "kind": "拟议规则",
       "agency": "商务部",
       "official_no": "2026-24403",
-      "title_cn": "东北部渔业：中大西洋蓝线方头鱼渔业 2027—2029 年管理规格（拟议规则）",
-      "domain": "农业/食品",
       "brief": {
         "at": "2026-12-03",
         "body": "· 文种与主体：拟议规则并征求意见，NMFS 发布，刊于 91 FR 77543。\n· 核心动作：为北卡罗来纳州与弗吉尼亚州交界线以北的蓝线方头鱼渔业设定 2027 至 2029 渔季管理规格，含可捕水平与其他管理措施。\n· 程序节点：评论须于 2026 年 12 月 17 日前提交，规格尚未定稿。\n· 法律依据：依《马格努森—史蒂文斯渔业养护与管理法》及方头鱼渔业管理计划，防止过度捕捞并实现最适产量。\n· 条文落点：50 CFR 第 648 部分；摘要未列具体数值，以规则正文表格为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "东北部渔业：中大西洋蓝线方头鱼渔业 2027—2029 年管理规格（拟议规则）",
+      "domain": "农业/食品"
     },
     {
       "board": "whitehouse",
