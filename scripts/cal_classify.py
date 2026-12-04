@@ -238,8 +238,8 @@ OVERRIDES = {
         {'cat': 'pol', 'topic': 'fiscal', 'actor': 'agency'},      # 食品与药品监管，循库内健康类归 fiscal 口径
     ('2026-12-21', 'NRC 核材料许可豁免规则生效'):
         {'cat': 'pol', 'topic': 'energy', 'actor': 'agency'},      # 核材料许可与豁免
-    ('2026-12-28', 'NRC AP1000 设计认证续期生效'):
-        {'cat': 'pol', 'topic': 'energy', 'actor': 'agency'},      # 核电机组设计认证
+    ('2026-12-04', 'NRC 撤回 AP1000 设计认证续期规则'):
+        {'cat': 'pol', 'topic': 'energy', 'actor': 'agency'},      # 核电机组设计认证规则撤回（原 2026-12-28 生效条目已删）
     ('2026-12-28', 'HHS 健康信息技术去监管规则生效'):
         {'cat': 'pol', 'topic': 'fiscal', 'actor': 'agency'},      # 医疗信息化与支付衔接
     ('2026-12-28', 'USDA 农宅担保贷款 ADU 条款生效'):
