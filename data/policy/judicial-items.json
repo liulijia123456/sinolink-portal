@@ -1,9 +1,189 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-03 17:16",
-  "count": 160,
+  "updated_at": "2026-12-04 17:54",
+  "count": 170,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-03",
+      "title": "Wessinger v. Westcott",
+      "url": "https://www.courtlistener.com/opinion/11218406/wessinger-v-westcott/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第五巡回上诉法院",
+      "summary": "presented—through an emergency motion for preliminary injunction.” Wessinger, 2026 WL 3581432, at *4.",
+      "official_no": "",
+      "title_cn": "韦辛格诉韦斯科特（涉死刑执行方式合宪性之诉，准予中止证据开示）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "路易斯安那州死囚韦辛格依第 1983 条起诉州公共安全与惩教部秘书长、运营主管及安哥拉监狱长，主张该州批准的氮气窒息与双药注射两种执行方式违反第八修正案，请求禁令阻止执行。地区法院 11 月 17 日驳回基于主权豁免的驳回动议，11 月 20 日认定该上诉无实益，第五巡回同日发出行政中止。\n\n第五巡回（希金森、威利特、奥尔德姆）现准予官员方中止证据开示的动议并加速审理，要求 12 月 7 日提交上诉理由书、9 日答辩、11 日回复。法院依据州方宣誓声明——若韦辛格选择戊巴比妥注射即采用该方法、48 小时内可取得药物——认定中止开示的风险由此降低。\n\n本裁定属程序性处理，未就执行方式合宪性作出实体判断；希金森法官部分协同。州方已于 11 月 20 日申请 12 月 18 日执行令。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-03",
+      "title": "Vlsi Technology LLC v. Opensky Industries, LLC",
+      "url": "https://www.courtlistener.com/opinion/11216026/vlsi-technology-llc-v-opensky-industries-llc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "联邦巡回上诉法院",
+      "summary": "and concluded that OpenSky and PQA engaged in sanctionable misconduct, but rejected VLSI’s request to",
+      "official_no": "",
+      "title_cn": "VLSI 诉 OpenSky 工业公司（涉专利复审制裁与显而易见性认定）",
+      "domain": "科技/AI",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "VLSI 就专利审判与上诉委员会（PTAB）的最终书面决定及主任的制裁决定提起上诉。联邦巡回（戴克、林恩、雷诺，戴克主笔）作出部分驳回、部分维持的处置：对立案决定的异议依第 314(d) 条不属上诉法院审查范围，予以驳回；主任认定 OpenSky 与专利质量保证公司存在可制裁不当行为的决定获维持。\n\n实体部分，法院维持委员会认定 '759 专利权利要求 1、14、17、18、21、22、24 及 '373 专利权利要求 1–16 因显而易见不可专利。VLSI 请求解封被密封检举材料的动议亦被驳回，费用由被上诉人承担。\n\n本判决与同日 VLSI 诉专利质量保证公司、OpenSky 诉 VLSI 两案由同一合议庭分别出判，均源于同一组多方复审程序。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-03",
+      "title": "Opensky Industries, LLC v. Vlsi Technology LLC",
+      "url": "https://www.courtlistener.com/opinion/11216034/opensky-industries-llc-v-vlsi-technology-llc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "联邦巡回上诉法院",
+      "summary": "accused OpenSky of misconduct. In a February 2023 Sanctions Order, the Director of the United States Patent",
+      "official_no": "",
+      "title_cn": "OpenSky 工业公司诉 VLSI（涉专利复审律师费制裁，撤销并发回）",
+      "domain": "科技/AI",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "OpenSky 就专利审判与上诉委员会主任 2023 年 12 月作出的律师费命令提起上诉。联邦巡回（戴克、林恩、雷诺，雷诺主笔）撤销该命令并发回。\n\n法院认可主任得就 OpenSky 在证据开示中的不当行为与滥用程序裁定律师费，但要求发回后依 Goodyear 案明确说明 VLSI 所付费用如何系因该不当行为而发生，不得以结果归责代替因果说明。\n\n法院同时划定三条禁区：不得以 OpenSky 提起有实体依据的多方复审申请、其主观动机，或曾寻求和解付款为费用基础，上述行为受 Noerr-Pennington 原则保护。本判决仅处理律师费，未改变委员会关于专利有效性的认定；双方各自负担费用。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-03",
+      "title": "Ivan Stark, Jr. v. Brenton Bragan",
+      "url": "https://www.courtlistener.com/opinion/11225916/ivan-stark-jr-v-brenton-bragan/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第七巡回上诉法院",
+      "summary": "briefing, the Bureau amended § 523.42(a) by interim final rule, removing the language that tied commencement",
+      "official_no": "",
+      "title_cn": "斯塔克诉布拉根（涉《第一步法》时间积分能否折抵监督释放）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "联邦囚犯斯塔克依第 2241 条申请人身保护令，主张监狱局拒绝就两段时间计算《第一步法》时间积分：判刑后至抵达指定监狱、由非监狱局管理的临时拘押设施收容的约 11 个月，以及在芝加哥大都会惩教中心等待转监的 31 天。地区法院依监狱局规程驳回。\n\n第七巡回（布伦南首席法官、伊斯特布鲁克、基尔施，布伦南主笔）认定上诉未因斯塔克已转入预释放监管并开始监督释放而失去实际意义，但实体上维持原判：该法不允许以时间积分缩短监督释放期间。\n\n法院并指出，人身保护令不具补偿功能，不能以折抵监督释放替代已无法追回的早期转监利益。本判决为实体维持，非程序性驳回。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-03",
+      "title": "Patent Quality Assurance LLC v. Vlsi Technology LLC",
+      "url": "https://www.courtlistener.com/opinion/11216027/patent-quality-assurance-llc-v-vlsi-technology-llc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "联邦巡回上诉法院",
+      "summary": "IPR2021-01229, Paper 143 (PTAB Dec. 13, 2023) (“Final Sanctions Order”). 1 The Director deter- mined that PQA",
+      "official_no": "",
+      "title_cn": "专利质量保证公司诉 VLSI（涉专利复审制裁决定，维持）",
+      "domain": "科技/AI",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "专利质量保证公司（PQA）就主任维持对其制裁的决定提起上诉。联邦巡回（戴克、林恩、雷诺，林恩主笔）维持。\n\n法院认定，主任依第 316 条有权在调查滥用程序时自行命令证据开示，不受 Garmin 案对当事人依第 42.51(b)(2) 条申请额外开示所设条件的限制；PQA 自认拒绝遵守开示命令，据第 42.12(a)(1)、(5) 条施加制裁未属裁量滥用。\n\nPQA 另对初次制裁决定的滥用程序认定提出异议，但在答辩中自认该争点已无实际意义——主任在复议决定中未保留相关认定，法院据此未再就其实体内容与可上诉性表态。本判决仅涉制裁程序，未触及涉诉专利有效性。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-03",
+      "title": "Sundaramurthy v. Abbott Vascular, Inc.",
+      "url": "https://www.courtlistener.com/opinion/11218402/sundaramurthy-v-abbott-vascular-inc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第一巡回上诉法院",
+      "summary": "(D. Mass. Dec. 6, 2021). With respect to preemption, the district court explained that the GraftMaster",
+      "official_no": "",
+      "title_cn": "孙达拉穆尔蒂诉雅培血管公司（涉冠状动脉支架产品责任）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "患者孙达拉穆尔蒂在心脏手术中接受雅培血管公司生产的 GraftMaster 冠状动脉支架，支架在回撤时卡住、气囊状态不明，最终经开胸手术取出。他依马萨诸塞州法起诉，主张设计、制造与标识过失及默示担保违反。\n\n第一巡回（蒙特卡尔沃、林奇、霍华德，霍华德主笔）维持三项原审处理。制造缺陷过失请求：该州法要求就此提供专家证言，原告未提供，简易判决支持雅培。默示担保请求：即使原审将其误读为仅主张警示瑕疵，该误读亦属无害错误，维持驳回。追加对主治医师与医院经营方违约请求：原告未诉称存在可产生所主张义务的合同关系，驳回未见裁量滥用。\n\n判决为实体维持，未创设新的联邦医疗器械责任规则。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-03",
+      "title": "The Satanic Temple v. Mark Campbell",
+      "url": "https://www.courtlistener.com/opinion/11225586/the-satanic-temple-v-mark-campbell/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第八巡回上诉法院",
+      "summary": "Administrative Services (DAS or Director) seeks a stay pending appeal of the district court’s order enjoining him",
+      "official_no": "",
+      "title_cn": "撒旦神庙诉坎贝尔（涉州议会大厦有限公共论坛言论限制，准予中止禁令）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "撒旦神庙及个人申请人多次申请在艾奥瓦州议会大厦圆形大厅举办 Krampus 扮装活动，州行政服务部依议会大厦使用规则，以服装与道具可能对未成年人有害为由拒绝。地区法院发出初步禁令，禁止部长执行该拒绝。\n\n第八巡回（谢泼德、格拉兹、贾斯汀·史密斯）以全院名义准予上诉期间中止：圆形大厅属限定公共论坛，部长的拒绝以服装与道具的惊悚效果、而非申请人观点为据，具有内容中立性，且与保护未成年访客、维护大厦安全使用的正当利益合理相关。\n\n法院并认定活动定于 2026 年 12 月 12 日举行，不中止将使州方利益受不可回复损害。本裁定仅为上诉期间的中止，非对初步禁令的实体维持或撤销。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-03",
+      "title": "Akerman v. Merit Systems Protection Board",
+      "url": "https://www.courtlistener.com/opinion/11222503/akerman-v-merit-systems-protection-board/",
+      "source": "CourtListener",
+      "kind": "裁定",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "order (Dkt. 98) denying his motion for a preliminary injunction, renewed motion for leave to proceed in",
+      "official_no": "",
+      "title_cn": "阿克曼诉功绩制保护委员会（涉 FOIA 与隐私法信息公开之诉）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "原告阿克曼自行诉讼，依《信息自由法》与《隐私法》起诉功绩制保护委员会、特别检察官办公室、平等就业机会委员会、国防部监察长办公室与劳工部，后追加陆军与空军，请求强制公开并更正与其联邦雇佣相关的记录。\n\n莫斯法官当日就被告驳回动议（部分按简易判决处理）作出部分准予、部分驳回的处理：四项隐私法请求因未穷尽行政救济而不予支持，其中一项另因超过时效而不成立；两项信息自由法请求以简易判决支持被告，理由包括相关机关无记录及请求范围不及于原告所指材料。\n\n原告要求中止诉讼以待其补充职务执行令申请、以及就解封举行听证的动议被驳回，提交补充证据的动议获准。本裁定未涉及原告雇佣处分的实体合法性。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-03",
+      "title": "Talbott v. Trump",
+      "url": "https://www.courtlistener.com/opinion/11214834/talbott-v-trump/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "Court commends to the interested reader its Preliminary Injunction opinion for a full discussion of this",
+      "official_no": "",
+      "title_cn": "塔尔博特诉特朗普（涉跨性别者服役禁令，准予集体认证）",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "原告塔尔博特等就禁止跨性别者服兵役的政策提起诉讼。2025 年 1 月行政令及国防部长随后发布的实施政策构成该禁令。哥伦比亚特区巡回此前部分维持、部分撤销地区法院的初步禁令——对现役军人维持、对申请入伍者撤销——发回后于 2026 年 11 月 17 日回到地区法院。\n\n雷耶斯法官当日准予集体认证，并批准追加集体律师的联合动议。集体涵盖依该政策因跨性别身份不能服役者，下设三个子集体：自愿离职或退役者、非自愿离职者、申请入伍者。被告名义上反对认证，仅就共同提出的集体定义提出若干具体异议，未实质争辩认证适当性。\n\n本裁定仅解决集体认证的程序问题，未重新审理政策合宪性。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-03",
+      "title": "Lemmon v. Trump",
+      "url": "https://www.courtlistener.com/opinion/11228102/lemmon-v-trump/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "District and Virginia have moved for a preliminary injunction, ECF Nos. 115, 117, and the District and",
+      "official_no": "",
+      "title_cn": "莱蒙诉特朗普（涉阿灵顿凯旋门建设授权，准予初步禁令）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "三名越战老兵与一名建筑史学者于 2026 年 2 月起诉，主张联邦政府缺乏国会授权即在阿灵顿国家公墓附近纪念圆环兴建 250 英尺高的「凯旋门」；哥伦比亚特区与弗吉尼亚州于同年 10 月另案起诉，两案合并。11 月 5 日内政部作出批准建设的最终决定，法院当晚发出临时限制令，其后延长至 12 月 3 日。\n\n丘特坎法官当日准予两份初步禁令动议，并依《美国法典》第 5 编第 705 条中止该行政机关行为。法院认定原告就《清洁水法》与第 40 编第 8106 条的请求具有胜诉可能，据此未再审理《国家历史保护法》《国家环境政策法》等其余请求。\n\n本裁定为审前救济，非终局实体判决。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-02",
@@ -14,13 +194,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "Reply (Reply), ECF No. 31. “A preliminary injunction or temporary restraining order ‘is an extraordinary",
       "official_no": "",
-      "title_cn": "多伊诉波托马克大学（残障学生申请紧急禁令被驳回）",
-      "domain": "教育/劳动",
       "brief": {
         "at": "2026-12-02",
         "body": "哥伦比亚特区联邦地区法院 12 月 2 日驳回一名国际研究生针对波托马克大学的临时限制令与初步禁令动议。原告自行诉讼，持 F-1 签证攻读研究生并修读 System Auditing 课程。9 月 21 日她投诉教授出勤问题，同日因前一日作业涉嫌 AI 抄袭被扣分，其后以患创伤后应激障碍为由，请求记为「病历不完整」成绩、由中立第三方评分并减负。\n\n她诉称校方未提供合理便利，构成《康复法》第 504 条、《美国残疾人法》第三编及特区人权法项下歧视，10 月起诉；学期末该课不及格。其请求包括恢复原绩点、追溯减负退课、冻结财务催收并禁止影响 F-1 身份。\n\n法院认定其未证明损害确定且重大、实际而非理论、无法补救且迫在眉睫，故不准予救济，并指实体胜诉可能性亦弱。本裁定属中间处置，未作实体终局判断。",
         "tier": "note"
-      }
+      },
+      "title_cn": "多伊诉波托马克大学（残障学生申请紧急禁令被驳回）",
+      "domain": "教育/劳动"
     },
     {
       "board": "judicial",

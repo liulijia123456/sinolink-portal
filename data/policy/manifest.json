@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "built_at": "2026-12-04T17:50:27+08:00",
-  "source_fetched_at": "2026-12-04 17:46",
+  "built_at": "2026-12-04T17:57:20+08:00",
+  "source_fetched_at": "2026-12-04 17:54",
   "boards": {
     "whitehouse": {
       "count": 528,
@@ -16,8 +16,8 @@
       "updated_at": "2026-12-04 17:46"
     },
     "judicial": {
-      "count": 160,
-      "updated_at": "2026-12-03 17:16"
+      "count": 170,
+      "updated_at": "2026-12-04 17:54"
     }
   }
 }
