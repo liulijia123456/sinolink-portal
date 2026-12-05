@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-04T17:18:45+08:00",
+ "updated_at": "2026-12-05T09:02:58+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 8,
-   "added": 4,
+   "fetched": 7,
+   "added": 1,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 1,
+   "added": 5,
    "error": ""
   },
   {
@@ -59,7 +59,7 @@
    "url": "https://www.va.gov/opa/pressrel/",
    "status": "ok",
    "fetched": 10,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 4,
+   "added": 2,
    "error": ""
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://www.justice.gov/news",
    "status": "ok",
    "fetched": 12,
-   "added": 6,
+   "added": 9,
    "error": ""
   },
   {
@@ -164,6 +164,261 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-04",
+   "title": "Presidential Message on Hanukkah",
+   "title_cn": "特朗普发表光明节致辞，重申打击反犹主义",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 总统与第一夫人向美国及全球犹太社群致以光明节问候。\n· 该节日又称灯节，源自两千多年前马加比起义与圣殿重献。\n· 按犹太传统，圣殿灯油仅够一日之用，却连续燃烧八夜。\n· 总统重申美国捍卫宗教自由，并承诺继续消除国内反犹主义。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Trump Administration Takes Home Major Wins at International Maritime Organization, Ensures No Global Carbon Tax",
+   "title_cn": "美方称在国际海事组织挫败全球航运碳税方案",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/trump-administration-takes-home-major-wins-at-international-maritime-organization-ensures-no-global-carbon-tax/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Trump Administration Takes Home Major Wins at International Maritime Organization, Ensures No Global Carbon Tax Press Statement December 4, 2026 The United States’ position has not changed. President Trump will not allow a global carbon tax. This week at the 85th session of the International Maritime Organization (IMO) Marine Environment Prot",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 美方称在本周国际海事组织第85届海上环保委员会会议上阻止全球航运碳税。\n· 净零框架碳税未获通过，各方将就替代框架在2027年继续讨论。\n· 美方强调任何最终协议须排除全球碳税并尊重美国主权。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Thailand National Day",
+   "title_cn": "美国祝贺泰国国庆，强调条约同盟与贸易合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/thailand-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Thailand National Day Press Statement December 4, 2026 I extend my sincere congratulations to the Kingdom of Thailand on the occasion of its National Day, December 5. The United States and Thailand share one of America’s oldest diplomatic relationships, and a longstanding treaty alliance that remains vital to peace, security, and prosperity in the Indo-Pacific. Over",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 鲁比奥就12月5日泰国国庆日向泰王国政府与人民致贺。\n· 声明称美泰关系属美国最悠久外交关系之一，并有条约同盟。\n· 双方过去一年推进对等贸易，并合作打击跨国犯罪与网络诈骗。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "State Department Takes Steps to Make Parcel on Foreign Missions Center Site Available for a New Children’s National Hospital Campus",
+   "title_cn": "国务院拟向国家儿童医院转让外地使团中心15英亩地块",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/state-department-takes-steps-to-make-parcel-on-foreign-missions-center-site-available-for-a-new-childrens-national-hospital-campus/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman State Department Takes Steps to Make Parcel on Foreign Missions Center Site Available for a New Children’s National Hospital Campus Press Statement December 4, 2026 The U.S. Department of State has signed a nonbinding term sheet with Children’s National Hospital and the District of Columbia outlining steps for a proposed transfer of approxima",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 国务院与哥伦比亚特区及国家儿童医院签署非约束性条款清单。\n· 拟转让地块位于前沃尔特·里德陆军医疗中心院址，约15英亩。\n· 医院将承担地块清理费用，最终出售仍待多项监管审查批准。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Secretary Rubio’s Call with Guyanese President Ali",
+   "title_cn": "鲁比奥与圭亚那总统通话，重申经济安全伙伴关系",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-guyanese-president-ali-2/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Call with Guyanese President Ali Readout December 4, 2026 Secretary of State Marco Rubio spoke today with Guyanese President Irfaan Ali to reaffirm the strong partnership between the United States and Guyana on economic and security priorities. The Secretary underscored the U.S. policy regarding the Essequibo land boundary between Guyana and Venezuela rema",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 鲁比奥当日与圭亚那总统伊尔凡·阿里通话，讨论双边合作。\n· 双方重申两国在经济与安全优先事项上的牢固伙伴关系。\n· 鲁比奥表示美方对圭亚那与委内瑞拉埃塞奎博边界的政策未变。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Joint Statement on the Quad Counterterrorism Working Group",
+   "title_cn": "四方安全对话反恐工作组第四次会议在堪培拉举行",
+   "agency": "国务院",
+   "kind": "声明",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-on-the-quad-counterterrorism-working-group/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Joint Statement on the Quad Counterterrorism Working Group Media Note December 4, 2026 The text of the following statement was released by the Governments of the United States of America, the Commonwealth of Australia, the Republic of India, and the State of Japan on the occasion of the 4th Quad Counterterrorism Working Group (CTWG) meeting. Begin Text. The fourth Quad Coun",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 第四届四方反恐工作组会议12月3日在澳大利亚堪培拉举行。\n· 四国谴责一切形式恐怖主义，并核可《反恐高层原则》。\n· 会议讨论无人机系统与超级智能被恐怖分子滥用的威胁。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "South Florida Resident Sentenced for Smuggling Firearms from Florida to Haiti as Part of Homeland Security Task Force Initiative",
+   "title_cn": "佛州居民因向海地走私140余支枪械获刑四年",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 53岁佛州归化公民卡西米尔被判四年监禁及三年监督释放。\n· 其自2020年起无许可证向海地出口至少140支枪械。\n· 至少两支半自动步枪后落入海地黑帮联盟头目谢里齐耶手中。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Michigan Man Arrested for Sexual Exploitation of a Minor",
+   "title_cn": "密歇根州男子因性剥削未成年人被捕",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/michigan-man-arrested-sexual-exploitation-minor",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 27岁密歇根州男子罗因性剥削未成年人被起诉后被捕。\n· 其2020年6月至11月胁迫北卡州一名15岁未成年人发送色情影像。\n· 司法部称其利用数百个社交账号敲诈数百名受害者，含多名未成年人。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Los Angeles-Area Doctor Pleads Guilty to $10M Hospice Fraud Scheme Targeting Medicare",
+   "title_cn": "洛杉矶地区医生认罪，涉千万美元临终关怀医保欺诈",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/los-angeles-area-doctor-pleads-guilty-10m-hospice-fraud-scheme-targeting-medicare",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 83岁托伦斯市医生理查德·基奇就一项医保欺诈罪名认罪。\n· 其任两家临终关怀机构医疗主任，虚假认证患者为绝症。\n· 案件造成联邦医疗保险损失逾1000万美元，量刑定于2027年8月5日。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Ivorian and Nigerian Men Arrested and Prosecuted for International Financially Motivated “Sextortion” and Money Laundering Schemes Resulting in Deaths of American Children",
+   "title_cn": "科特迪瓦与尼日利亚多名男子因性敲诈儿童被诉",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 科特迪瓦与尼日利亚数十名男子因跨国性敲诈被起诉或判刑。\n· 受害者遍布美加英法西意等国，总数达数千人，含未成年人。\n· 其中13人与导致美国儿童自杀身亡的敲诈案直接相关。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Former U.S. National Security Advisor John R. Bolton II Sentenced for Violating the Espionage Act",
+   "title_cn": "前国家安全事务助理博尔顿违反《间谍法》获刑六个月",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 78岁马里兰州居民博尔顿被判六个月监禁并处罚金225万美元。\n· 其将涉密日记内容发送给两名无权接触国防信息的家人。\n· 博尔顿2018年4月至2019年9月任总统国家安全事务助理。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "FBI “Most Wanted Fraudster” Returned to Houston to Face Charges in $142M Medicare Fraud Scheme",
+   "title_cn": "FBI通缉欺诈犯自越南遣返，涉1.42亿美元医保欺诈",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 42岁前休斯敦实验室老板泰自越南被遣返，已在休斯敦首次出庭。\n· 其被控2019年12月至2022年5月提交约1.42亿美元虚假索赔。\n· 联邦医疗保险就该批基因检测索赔实付约9500万美元。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "DOJ Fraud Division, FBI Efforts Lead to Arrests in Kenya of Fraudsters Tied to “Ghost Student” Fraud Scheme",
+   "title_cn": "美方与肯尼亚联合行动，逮捕“幽灵学生”欺诈嫌犯",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/doj-fraud-division-fbi-efforts-lead-arrests-kenya-fraudsters-tied-ghost-student-fraud-scheme",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 美肯联合行动在内罗毕、梅鲁与毛阿逮捕5名欺诈嫌疑人。\n· 该网络涉盗用身份、虚假申请联邦学生资助，涉款180万美元。\n· 行动查获30余台数字设备与3辆汽车，另有一名嫌疑人在逃。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force",
+   "title_cn": "得州承包商认罪，涉空军IT合同欺诈与串标",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 66岁圣安东尼奥承包商曼宁就欺诈、行贿与串标共谋认罪。\n· 其2018年10月至2022年10月虚增太平洋空军IT合同成本。\n· 政府多付至少1400万美元，其已没收逾50万并将赔偿逾180万。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "California Man and Company Plead Guilty to Trafficking Turtles",
+   "title_cn": "加州男子及公司认罪，涉向台湾走私野生龟类",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/california-man-and-company-plead-guilty-trafficking-turtles",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 加州亨特及其公司奇妙世界宠物供应就违反《莱西法》认罪。\n· 其付钱在佛州野外非法采集1732只巨头麝香龟等三类龟。\n· 被告谎称龟为人工繁殖以取得出口许可，并试图向台湾运送292只。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "WORST OF THE WORST: ICE Arrests Pedophiles, Sexual Predators, and Violent Assailants",
+   "title_cn": "ICE逮捕五名涉性侵、入室与非法再入境的移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/04/worst-worst-ice-arrests-pedophiles-sexual-predators-and-violent-assailants",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 移民与海关执法局前一日逮捕5名有重罪定罪的非法移民。\n· 被捕者分别来自洪都拉斯、玻利维亚与危地马拉三国，共5人。\n· 罪名含法定强奸、儿童性侵、勒颈、入室盗窃与非法再入境。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "DHS, DOJ, and Homeland Security Task Force Partners Indict Florida Man for Providing Material Support to a Foreign Terrorist Organization",
+   "title_cn": "佛州男子因向外国恐怖组织提供物质支持被起诉",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/04/dhs-doj-and-homeland-security-task-force-partners-indict-florida-man-providing",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 29岁佛州蒂图斯维尔居民戴维斯被大陪审团以六项罪名起诉。\n· 其被控自7月26日起共谋盗租车辆，将车送至墨西哥交给同伙。\n· 车辆被提供给2025年2月26日列为外国恐怖组织的哈利斯科新一代卡特尔。"
+   }
+  },
   {
    "date": "2026-12-03",
    "title": "Nominations Sent to the Senate",
