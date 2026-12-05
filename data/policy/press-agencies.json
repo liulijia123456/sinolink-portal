@@ -1,6 +1,6 @@
 {
  "board": "agencies",
- "updated_at": "2026-12-02T09:42:27+08:00",
+ "updated_at": "2026-12-05T10:18:07+08:00",
  "sources": [
   {
    "agency": "美联储（Federal Reserve）",
@@ -54,6 +54,21 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-04",
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "title_cn": "美联储批准 First Bancorp 合并南卡罗来纳州一家银行控股公司",
+   "agency": "美联储（Federal Reserve）",
+   "kind": "新闻稿",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "source": "Federal Reserve",
+   "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 美联储理事会12月4日（周五）批准 First Bancorp 的合并申请。\n· 合并标的为南卡罗来纳州的 First Carolina Bancshares 及其子行。\n· 理事会并批准 First Bank 合并该子行 Carolina Bank & Trust。"
+   }
+  },
   {
    "date": "2026-12-01",
    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
