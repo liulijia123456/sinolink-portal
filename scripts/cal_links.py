@@ -290,6 +290,11 @@ OVERRIDES = {
         ('央视新闻 12-01（仅剩 11 天窗口期、白宫要求 CR 延至 2027-03-31）', 'https://news.cctv.com/2026/12/01/ARTIVZz446xHm4IBZzES9Qfq261201.shtml'),
         ('国会 H.R.6500 立法进程（现行 CR 至 2026-12-11）', 'https://www.congress.gov/bill/119th-congress/house-bill/6500'),
     ],
+    ('2026-12-03', '《2026 年两党美国可负担性与就业法》签署成法'): [
+        ('公法 119-155 登记文本（govinfo）', 'https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm'),
+        ('众议院书记官表决记录第 332 号（12-01 249-176）', 'https://clerk.house.gov/evs/2026/roll332.xml'),
+        ('央视新闻 12-03（签署与主要内容）', 'https://news.cctv.com/2026/12/03/ARTIzM1HTe5XLzxPc4rSQGv4261203.shtml'),
+    ],
 }
 
 
