@@ -1,9 +1,153 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-04 17:54",
-  "count": 170,
+  "updated_at": "2026-12-05 10:25",
+  "count": 178,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-04",
+      "title": "Malan v. Moniz",
+      "url": "https://www.courtlistener.com/opinion/11239485/malan-v-moniz/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第一巡回上诉法院",
+      "summary": "Malan contends that the automatic stay was ultra vires and violated the Due Process Clause of the Fifth",
+      "official_no": "",
+      "title_cn": "马兰诉莫尼兹（涉移民保释裁定被自动中止，上诉因无实际意义驳回）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-05",
+        "body": "第一巡回上诉法院（No. 25-2093）审理移民羁押人身保护令上诉。原告主张国土安全部依 8 C.F.R. § 1003.19(i)(2) 对移民法官准予保释的裁定自动中止，属越权并违反第五修正案正当程序；地区法院（马萨诸塞州区）驳回，认为羁押未超 150 日规章上限即合法。上诉期间，本院依 Rule 23(b) 裁定以 3,000 美元担保释放；两日后 BIA 依 Matter of Yajure Hurtado 认定其属 § 1225(b)(2)(A) 强制羁押对象、移民法官无权受理保释，撤销原裁定。本院据此认定上诉已无实际意义，并拒绝适用「可重复而规避审查」例外，予以驳回，未就自动中止的合法性作实体判断。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-04",
+      "title": "Shannon Waller, Jr. v. Board of Regents of the University System of Geor",
+      "url": "https://www.courtlistener.com/opinion/11237552/shannon-waller-jr-v-board-of-regents-of-the-university-system-of-geor/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第十一巡回上诉法院",
+      "summary": "misconduct. The letter stated that the proposed sanctions for these violations were a grade of “F”",
+      "official_no": "",
+      "title_cn": "沃勒诉佐治亚大学系统董事会（涉临床实习成绩处分的合同与残障歧视之诉，维持驳回）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-05",
+        "body": "第十一巡回上诉法院（No. 24-13307）依申请部分准许合议庭再审，撤回原判决（184 F.4th 1327）并重新出具，更正其中「合议庭一致」的错误表述。原告系中部佐治亚州立大学呼吸治疗专业学生，临床实习期间被认定危及患者安全，校方对其实习课程处以「F」成绩；其起诉董事会及雇员，主张违约与残障歧视。地区法院以州主权豁免驳回违约请求，并依 Rule 12(b)(6) 驳回《美国残疾人法》第二编与《康复法》第 504 条请求。上诉法院维持，认为起诉状仅系推测，不足以合理推断处分系因残障，且未指明各被告的具体行为。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-04",
+      "title": "Old Slip v. Allstate",
+      "url": "https://www.courtlistener.com/opinion/11238140/old-slip-v-allstate/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第二巡回上诉法院",
+      "summary": "expedited hearing on Old Slip’s motion for a preliminary injunction. Old Slip contends that we have interlocutory",
+      "official_no": "",
+      "title_cn": "旧斯利普保险服务公司诉全州保险公司（涉临时限制令是否属可上诉的初步禁令，驳回上诉）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-05",
+        "body": "第二巡回上诉法院（Nos. 25-1320、25-1417）审理保险销售特许协议终止纠纷的上诉。Old Slip 与全州保险公司签订特许协议，后者以未经授权代理为由解约；Old Slip 在纽约州法院起诉并获临时限制令，案件因多元化管辖移送联邦法院。地区法院（S.D.N.Y.，Clarke 法官）认定州法院限制令在移送后失效，并拒绝就初步禁令申请举行加速听审。上诉法院认为，该限制令不构成可依 28 U.S.C. § 1292(a)(1) 上诉的「事实上的初步禁令」，拒绝加速听审亦非可上诉裁定，故因缺乏上诉管辖驳回上诉，中止申请一并作为无实际意义驳回。实体争议未涉。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-04",
+      "title": "PacifiCorp v. Wyoming Industrial Energy",
+      "url": "https://www.courtlistener.com/opinion/11238169/pacificorp-v-wyoming-industrial-energy/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第十巡回上诉法院",
+      "summary": "file open access non-discriminatory transmission tariffs that contain minimum terms and conditions of non-discriminatory",
+      "official_no": "",
+      "title_cn": "太平洋电力公司诉怀俄明工业能源消费者（涉州零售电价核定中第三方备用容量成本的联邦优先效力，维持）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-05",
+        "body": "第十巡回上诉法院（Nos. 25-8061、25-8065）审理怀俄明州零售电价核定的联邦优先效力之争。州公共服务委员会在费率案中采纳「WIEC 调整」，将第三方备用容量成本从测算中剔除；PacifiCorp 主张该做法使其无法收回联邦能源管理委员会费率所含成本。地区法院驳回撤诉动议、准予 PacifiCorp 简易判决，宣告该命令被联邦法优先并禁止执行。上诉法院依「申报费率原则」维持，认定州委员会核定零售电价时须将 FERC 管辖的批发购电成本作为合理运营费用予以认可，并驳回委员会依 Burford 原则请求中止审理的主张。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-04",
+      "title": "In Re: OpenAI, Inc. Copyright Lit.",
+      "url": "https://www.courtlistener.com/opinion/11238141/in-re-openai-inc-copyright-lit/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第二巡回上诉法院",
+      "summary": "Copyright Act of 1909, “the Congress did not sanction an existing right, but created a new one”). In",
+      "official_no": "",
+      "title_cn": "In re OpenAI 版权诉讼（涉 DMCA 版权管理信息移除与起诉资格，撤销并发回）",
+      "domain": "科技/AI",
+      "brief": {
+        "at": "2026-12-05",
+        "body": "第二巡回上诉法院（No. 25-1756）审理《数字千年版权法》第 1202(b)(1) 条之诉的起诉资格问题。Raw Story 与 AlterNet 主张 OpenAI 训练 ChatGPT 时故意移除其新闻文章的版权管理信息。地区法院先以缺乏第三条起诉资格驳回并拒绝修改诉状，案件并入多区诉讼后再次驳回。上诉法院撤销并发回，指示准予修改：原告所称「文本提取本身即构成未经授权复制」侵犯第 106(1) 条复制权，属传统上可认知的损害，满足具体性要求；对单纯违法移除是否即构成损害未表态度，留待他日。Jacobs 法官持异议，认为因果关系不成立。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-04",
+      "title": "Mercedes Choc-Macz v. Todd Blanche",
+      "url": "https://www.courtlistener.com/opinion/11237551/mercedes-choc-macz-v-todd-blanche/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第八巡回上诉法院",
+      "summary": "Choc-Macz petitions for review of this final agency action, arguing the BIA abused its discretion in concluding",
+      "official_no": "",
+      "title_cn": "乔克-马茨诉布兰奇（涉危地马拉庇护与禁止遣返申请被拒的复审，驳回申请）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-05",
+        "body": "第八巡回上诉法院（No. 25-3195）审理危地马拉籍母子的庇护复审申请。二人 2019 年未经有效证件入境，移民法官 2022 年听证后驳回庇护、禁止遣返与《禁止酷刑公约》救济，令 60 日内自愿离境；BIA 于 2025 年 10 月 2 日维持，认定所受侵害未达迫害程度、对未来迫害的恐惧不具客观合理性。上诉法院依实质证据标准认为原认定并无不当：申诉人自述侵害限于侮辱与限制外出、就业，无身体伤害；对「巫术」的恐惧缺乏客观依据；「群体迫害模式」主张未在行政阶段提出，属未穷尽救济。据此驳回复审申请。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-04",
+      "title": "Doe v. McHenry",
+      "url": "https://www.courtlistener.com/opinion/11239436/doe-v-mchenry/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "Prisons' implementation of the President's Executive Order 14168 directing the Attorney General to ensure",
+      "official_no": "",
+      "title_cn": "多伊诉麦克亨利（涉第 14168 号行政令下跨性别囚犯转押，准予初步禁令）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-05",
+        "body": "哥伦比亚特区联邦地区法院（Lamberth 法官）就跨性别女性囚犯的押置争议作出备忘录意见。原告质疑联邦监狱局执行第 14168 号行政令（要求确保跨性别女性不在女监羁押），法院此前已多次基于第八修正案发布初步禁令；上一份禁令依《监狱诉讼改革法》18 U.S.C. § 3626(a)(2) 于 2026 年 12 月 6 日自动到期，原告申请新的初步禁令。法院认定：转押男监将使原告面临性暴力、自伤与自杀的重大风险，权益衡量支持救济；就最少干预要求，维持现有女监押置比责令另设男监专用单元干预更小。法院准予初步禁令，另行发布命令。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-04",
+      "title": "Beatty v. Trump",
+      "url": "https://www.courtlistener.com/opinion/11238997/beatty-v-trump/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "F. Supp. 3d 41, 62 (D.D.C. 2026). The preliminary injunction also stopped the Board from renaming the",
+      "official_no": "",
+      "title_cn": "比蒂诉特朗普（涉肯尼迪中心闭馆改造决议，准予解除初步禁令）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-05",
+        "body": "哥伦比亚特区联邦地区法院（Cooper 法官）就肯尼迪中心闭馆改造的预防性救济作出裁定。2026 年 5 月，法院曾初步禁止董事会依其表决全面闭馆两年改造，理由是该表决未实质考量法定义务，仅追认主席既定决定；同一禁令亦禁止以总统姓名更名，更名争点仍在上诉。董事会其后委托两家房地产顾问机构评估并重新表决，政府于 11 月动议解除禁令。法院认定董事会此次已按法定要求准备与审议，两年闭馆改造属管理裁量的合理行使，继续执行禁令有损公共利益，据此解除该禁令并另行发布命令；可由披露令、信托义务与国会监督约束施工变更。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-03",
@@ -14,13 +158,13 @@
       "agency": "第五巡回上诉法院",
       "summary": "presented—through an emergency motion for preliminary injunction.” Wessinger, 2026 WL 3581432, at *4.",
       "official_no": "",
-      "title_cn": "韦辛格诉韦斯科特（涉死刑执行方式合宪性之诉，准予中止证据开示）",
-      "domain": "司法/执法",
       "brief": {
         "at": "2026-12-04",
         "body": "路易斯安那州死囚韦辛格依第 1983 条起诉州公共安全与惩教部秘书长、运营主管及安哥拉监狱长，主张该州批准的氮气窒息与双药注射两种执行方式违反第八修正案，请求禁令阻止执行。地区法院 11 月 17 日驳回基于主权豁免的驳回动议，11 月 20 日认定该上诉无实益，第五巡回同日发出行政中止。\n\n第五巡回（希金森、威利特、奥尔德姆）现准予官员方中止证据开示的动议并加速审理，要求 12 月 7 日提交上诉理由书、9 日答辩、11 日回复。法院依据州方宣誓声明——若韦辛格选择戊巴比妥注射即采用该方法、48 小时内可取得药物——认定中止开示的风险由此降低。\n\n本裁定属程序性处理，未就执行方式合宪性作出实体判断；希金森法官部分协同。州方已于 11 月 20 日申请 12 月 18 日执行令。",
         "tier": "note"
-      }
+      },
+      "title_cn": "韦辛格诉韦斯科特（涉死刑执行方式合宪性之诉，准予中止证据开示）",
+      "domain": "司法/执法"
     },
     {
       "board": "judicial",
@@ -140,13 +284,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "order (Dkt. 98) denying his motion for a preliminary injunction, renewed motion for leave to proceed in",
       "official_no": "",
-      "title_cn": "阿克曼诉功绩制保护委员会（涉 FOIA 与隐私法信息公开之诉）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-04",
         "body": "原告阿克曼自行诉讼，依《信息自由法》与《隐私法》起诉功绩制保护委员会、特别检察官办公室、平等就业机会委员会、国防部监察长办公室与劳工部，后追加陆军与空军，请求强制公开并更正与其联邦雇佣相关的记录。\n\n莫斯法官当日就被告驳回动议（部分按简易判决处理）作出部分准予、部分驳回的处理：四项隐私法请求因未穷尽行政救济而不予支持，其中一项另因超过时效而不成立；两项信息自由法请求以简易判决支持被告，理由包括相关机关无记录及请求范围不及于原告所指材料。\n\n原告要求中止诉讼以待其补充职务执行令申请、以及就解封举行听证的动议被驳回，提交补充证据的动议获准。本裁定未涉及原告雇佣处分的实体合法性。",
         "tier": "note"
-      }
+      },
+      "title_cn": "阿克曼诉功绩制保护委员会（涉 FOIA 与隐私法信息公开之诉）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -158,13 +302,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "Court commends to the interested reader its Preliminary Injunction opinion for a full discussion of this",
       "official_no": "",
-      "title_cn": "塔尔博特诉特朗普（涉跨性别者服役禁令，准予集体认证）",
-      "domain": "国防/安全",
       "brief": {
         "at": "2026-12-04",
         "body": "原告塔尔博特等就禁止跨性别者服兵役的政策提起诉讼。2025 年 1 月行政令及国防部长随后发布的实施政策构成该禁令。哥伦比亚特区巡回此前部分维持、部分撤销地区法院的初步禁令——对现役军人维持、对申请入伍者撤销——发回后于 2026 年 11 月 17 日回到地区法院。\n\n雷耶斯法官当日准予集体认证，并批准追加集体律师的联合动议。集体涵盖依该政策因跨性别身份不能服役者，下设三个子集体：自愿离职或退役者、非自愿离职者、申请入伍者。被告名义上反对认证，仅就共同提出的集体定义提出若干具体异议，未实质争辩认证适当性。\n\n本裁定仅解决集体认证的程序问题，未重新审理政策合宪性。",
         "tier": "note"
-      }
+      },
+      "title_cn": "塔尔博特诉特朗普（涉跨性别者服役禁令，准予集体认证）",
+      "domain": "国防/安全"
     },
     {
       "board": "judicial",
