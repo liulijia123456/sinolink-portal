@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-05T09:02:58+08:00",
+ "updated_at": "2026-12-06T08:28:20+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 7,
-   "added": 1,
+   "fetched": 8,
+   "added": 3,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 5,
+   "added": 1,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 2,
+   "added": 0,
    "error": ""
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://www.justice.gov/news",
    "status": "ok",
    "fetched": 12,
-   "added": 9,
+   "added": 1,
    "error": ""
   },
   {
@@ -164,6 +164,66 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-05",
+   "title": "Joint Statement from the International Contact Group for the Great Lakes Region",
+   "title_cn": "大湖区联络小组发表联合声明，谴责刚果（金）东部战事升级",
+   "agency": "国务院",
+   "kind": "声明",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Joint Statement from the International Contact Group for the Great Lakes Region Media Note December 5, 2026 The United States, Belgium, Canada, Denmark, the European Union, France, Germany, the Netherlands, Sweden, Switzerland, and the United Kingdom, as members of the International Contact Group (ICG) for the Great Lakes region, chaired by France, issue the following state",
+   "brief": {
+    "at": "2026-12-05",
+    "tier": "news",
+    "body": "· 美国、欧盟及英法德等十一方以大湖区国际联络小组名义发表联合声明，由法国主持。\n· 声明谴责刚果（金）民族重建阵线在鲁济济平原发动攻势，要求其停止向乌维拉推进。\n· 声明要求卢旺达依安理会第2773、2808号决议停止对叛军的军事支持并从刚果（金）撤军。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
+   "title_cn": "特朗普签署行政令，将加州一国家森林与山峰以约翰·韦恩命名",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 行政令依16 U.S.C. 473授权，将加州圣贝纳迪诺国家森林更名为「约翰·韦恩国家森林」。\n· 行政令要求内政部长依43 U.S.C. 364等条款，将圣地亚哥峰更名为「约翰·韦恩峰」。\n· 行政令规定公告费用由农业部承担，并载明不影响各部门法定权限与拨款条件。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
+   "title_cn": "特朗普宣布2026年12月7日为全国珍珠港纪念日",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 公告称1941年12月7日日军两波空袭珍珠港，造成逾2400人死亡、逾1100人受伤。\n· 公告依国会第103-308号公法，宣布2026年12月7日为全国珍珠港纪念日。\n· 公告签署日为12月4日，文末称值美国独立第251年。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne’s Legacy Against Radicals Who Seek to Tear Down American Culture",
+   "title_cn": "白宫事实清单：特朗普保留约翰·韦恩地名与机场名称",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 事实清单称行政令将圣贝纳迪诺国家森林及橙县圣地亚哥峰以约翰·韦恩命名。\n· 该森林为韦恩两部电影取景地，圣地亚哥峰为橙县最高点、紧邻约翰·韦恩机场。\n· 清单称12月1日橙县监事会以3比2移除机场名称，联邦航空局将在航图上保留原名。"
+   }
+  },
   {
    "date": "2026-12-04",
    "title": "Presidential Message on Hanukkah",
@@ -342,6 +402,21 @@
     "at": "2026-12-04",
     "tier": "news",
     "body": "· 42岁前休斯敦实验室老板泰自越南被遣返，已在休斯敦首次出庭。\n· 其被控2019年12月至2022年5月提交约1.42亿美元虚假索赔。\n· 联邦医疗保险就该批基因检测索赔实付约9500万美元。"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "title": "DOJ, HHS Announce Temporary Schedule I Controls for Enhanced 7-OH and Related Opioids",
+   "title_cn": "司法部与卫生部宣布将7-OH等类阿片物质临时列入附表一",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/doj-hhs-announce-temporary-schedule-i-controls-enhanced-7-oh-and-related-opioids",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-04",
+    "tier": "news",
+    "body": "· 司法部称缉毒局发布两项临时列管令，针对7-羟基米特拉吉宁及三种相关类阿片物质。\n· 含7-OH与MGPI的物质超过每克1毫克（液体每毫升1毫克）即适用附表一管制。\n· 另设含量比值标准，并为相关物质退出供应链留出至少三十天及登记窗口。"
    }
   },
   {
