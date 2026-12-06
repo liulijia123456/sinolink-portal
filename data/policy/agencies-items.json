@@ -1,9 +1,128 @@
 {
   "schema": 1,
   "board": "agencies",
-  "updated_at": "2026-12-05 10:15",
-  "count": 201,
+  "updated_at": "2026-12-06 09:27",
+  "count": 208,
   "items": [
+    {
+      "board": "agencies",
+      "date": "2026-12-07",
+      "title": "Notice of Proposals To Engage in or To Acquire Companies Engaged in Permissible Nonbanking Activities",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24791/notice-of-proposals-to-engage-in-or-to-acquire-companies-engaged-in-permissible-nonbanking",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-24791",
+      "title_cn": "美联储非银行活动提案通告：Bell Bank 收购加州投资顾问公司（通告）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "美联储依《银行控股公司法》第 4 条与 Y 条例，就一宗非银行活动提案征求公众意见。\n· 主体：北达科他州法戈的 State Bankshares, Inc. 经其子银行 Bell Bank，收购加州埃尔塞贡多 Alternative Access Funds, LLC 的表决权股份。\n· 业务：从事金融与投资顾问活动，依据 Y 条例 §225.28(b)(6)；除另有说明外，活动在全美开展。\n· 后续：目标实体将更名为 Bell Institutional Advisors, LLC，并迁址法戈。\n· 程序：明尼阿波利斯联邦储备银行辖区受理，意见截止 2026 年 12 月 22 日；理事会尚未作出决定。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-07",
+      "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24790/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-24790",
+      "title_cn": "美联储：Grumbles 家族控制集团保留 First Service 银行控股公司表决权股份（通告）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "美联储依《银行控制权变更法》第 7 段与 Y 条例 §225.41，公示一宗表决权股份保留申请。\n· 主体：阿肯色州格林布赖尔的 Grumbles 家族控制集团，为一致行动集团，含 Thomas H. Grumbles 个人及其三项家族信托的受托人身份，另有两名家族成员与本顿维尔的 Andrew T. Grumbles。\n· 标的：保留 First Service Bancshares, Inc. 表决权股份，间接收购 First Service Bank，两者均在该州格林布赖尔。\n· 程序：圣路易斯联邦储备银行辖区受理，意见截止 2026 年 12 月 22 日；理事会尚未作出决定。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-07",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24757/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-24757",
+      "title_cn": "FCC 无线麦克风频率使用信息采集（OMB 3060-1253）续期征求意见（通告）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "FCC 就一项现行信息采集的续期公开征求意见，属《文书削减法》例行程序。\n· 控制号：OMB 3060-1253，对应 47 CFR 74.803(c)、(d) 无线麦克风条款。\n· 内容：许可的低功率辅助电台可在 941.5–944 MHz、952.85–956.25 MHz、956.45–959.85 MHz、6875–6900 MHz 与 7100–7125 MHz 等新增频段运行，须满足相应协调要求。\n· 负担：65 家受访者、815 份回复，单次 0.5–2 小时，年负担 818 小时，年成本 55,313 美元。\n· 程序：意见截止 2027 年 2 月 5 日；60 天评论期后提交 OMB 申请三年期批准，采集义务本身未变。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-07",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24754/information-collection-being-reviewed-by-the-federal-communications-commission",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-24754",
+      "title_cn": "FCC 助听器兼容性信息采集（OMB 3060-0422）修订征求意见（通告）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "FCC 就助听器兼容性信息采集的修订公开征求意见。\n· 控制号：OMB 3060-0422，涉 CC 案卷 87-124 与 CG 案卷 13-46，含 47 CFR 68.5 豁免事项。\n· 范围：传统电话网有线话机与高级通信服务（如基于互联网协议的语音通话）终端设备的助听器兼容性要求，法定依据为《通信法》第 710 条。\n· 负担：331 家受访者、2,052 份回复，单次 0.25–24 小时，年负担 5,010 小时，年成本 375,000 美元。\n· 程序：意见截止 2027 年 2 月 5 日；采集类型为现行批准的修订，非新增义务。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-07",
+      "title": "Truck Bed Covers From China; Determination",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24773/truck-bed-covers-from-china-determination",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24773",
+      "title_cn": "USITC 卡车车厢盖板（中国）反补贴肯定性终裁（701-TA-789）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "USITC 就中国卡车车厢盖板反补贴调查作出肯定性终裁。\n· 结论：认定美国产业因中国受补贴进口而遭受实质损害，依据《1930 年关税法》第 705(b) 条，调查号 701-TA-789（终裁）。\n· 范围：HTS 8708.29.51 项下卡车车厢盖板；本次仅涉补贴，未含反倾销。\n· 程序：2026 年 2 月 25 日立案，商务部补贴初裁见 91 FR 66085（10 月 19 日），终局阶段日程见 91 FR 51509（8 月 10 日）；委员会 12 月 3 日表决并提交，意见载 USITC Pub 5815，两名委员未参加。\n· 后续：商务部据此签发反补贴令。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-07",
+      "title": "Certain Balloon Dilation Devices, Systems, and Components Thereof; Notice of a Final Determination Finding a Violation of Section 337; Issuance of a Limited Exclusion Order and a Cease and Desist Order; Termination of Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24723/certain-balloon-dilation-devices-systems-and-components-thereof-notice-of-a-final-determination",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24723",
+      "title_cn": "USITC 球囊扩张器械及组件 337 调查终裁认定侵权并发布有限排除令（337-TA-1449）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "USITC 就球囊扩张器械 337 调查作出终裁并终止调查。\n· 结论：德国 Fiagon GmbH、其美国子公司 Fiagon NA 与明尼苏达 Hemostasis 违反 337 条款，涉 '878、'472、'847 三项专利的指定权利要求。\n· 救济：签发有限排除令与禁止令，附 Cube Navigation Systems 豁免，须经认证不用于鼻窦扩张、且不与其他进口鼻窦球囊产品同售。\n· 保证金：总统审查期内按报关值 61% 计征，上述豁免产品为 0%。\n· 程序：2025 年 5 月立案，2026 年 6 月初裁认定侵权，9 月部分复审，12 月 2 日表决。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-07",
+      "title": "Oil Country Tubular Goods From Austria, Taiwan, and United Arab Emirates; Scheduling of the Final Phase of Countervailing Duty and Antidumping Duty Investigations",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24722/oil-country-tubular-goods-from-austria-taiwan-and-united-arab-emirates-scheduling-of-the-final-phase",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24722",
+      "title_cn": "USITC 油气井管材（奥地利、中国台湾、阿联酋）双反调查终局阶段日程（701-TA-791、731-TA-1779-1781）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "USITC 公布油气井管材双反调查终局阶段日程，属程序性通告。\n· 案件：701-TA-791（奥地利补贴）与 731-TA-1779-1781（奥地利、中国台湾、阿联酋倾销），商品为 7304、7305、7306 项下油气井管材。\n· 前提：商务部初裁肯定，认定存在补贴与低于公平价值销售，范围见 91 FR 69532（11 月 4 日）；申诉方为美国油气井管材制造商协会、美国钢铁及钢铁工人联合会，4 月 2 日提交。\n· 节点：预听证报告 2027 年 3 月 9 日入非公开记录，简报 3 月 16 日，出庭申请 3 月 17 日，预听证会议 3 月 22 日，听证 3 月 23 日，听证后简报 3 月 30 日，最终评论 4 月 15 日。\n· 边界：日程不含损害结论，以终裁为准。",
+        "tier": "note"
+      }
+    },
     {
       "board": "agencies",
       "date": "2026-12-04",
