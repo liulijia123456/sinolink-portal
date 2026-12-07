@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "board": "congress",
-  "updated_at": "2026-12-06 08:42",
+  "updated_at": "2026-12-07 09:52",
   "count": 2439,
   "items": [
     {
@@ -69,10 +69,6 @@
       },
       "title_cn": "空中交通态势感知增强法案",
       "domain": "交通",
-      "sponsor": "Tim Sheehy",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MT",
-      "committee": "Commerce, Science, and Transportation",
       "actions": [
         {
           "date": "2026-12-03",
@@ -100,7 +96,10 @@
           "tag": "提出/转交"
         }
       ],
-      "subcommittee": null
+      "sponsor": "Tim Sheehy",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MT",
+      "committee": "Commerce, Science, and Transportation"
     },
     {
       "board": "congress",
@@ -121,10 +120,6 @@
       },
       "title_cn": "《爱泼斯坦档案透明第二法案》",
       "domain": "政府运作",
-      "sponsor": "James P. McGovern",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MA-2",
-      "committee": "",
       "actions": [
         {
           "date": "2026-12-04",
@@ -171,7 +166,11 @@
           "text": "Introduced in House",
           "tag": "提出/转交"
         }
-      ]
+      ],
+      "sponsor": "James P. McGovern",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MA-2",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -253,10 +252,6 @@
       },
       "title_cn": "《被盗支票追回法案》",
       "domain": "财政/税收",
-      "sponsor": "Nicole Malliotakis",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NY-11",
-      "committee": "",
       "actions": [
         {
           "date": "2026-12-04",
@@ -303,7 +298,11 @@
           "text": "Introduced in House",
           "tag": "提出/转交"
         }
-      ]
+      ],
+      "sponsor": "Nicole Malliotakis",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NY-11",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -1214,10 +1213,6 @@
       },
       "title_cn": "《要求国防部长评估无创聚焦超声技术应用的法案》",
       "domain": "国防/安全",
-      "sponsor": "Hillary J. Scholten",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MI-3",
-      "committee": "Armed Services",
       "actions": [
         {
           "date": "2026-12-03",
@@ -1229,7 +1224,11 @@
           "text": "Introduced in House",
           "tag": "提出/转交"
         }
-      ]
+      ],
+      "sponsor": "Hillary J. Scholten",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MI-3",
+      "committee": "Armed Services"
     },
     {
       "board": "congress",
@@ -1250,10 +1249,6 @@
       },
       "title_cn": "《禁止对门诊儿科服务适用免赔额的法案》",
       "domain": "医疗/医药",
-      "sponsor": "Kim Schrier",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-WA-8",
-      "committee": "Energy and Commerce",
       "actions": [
         {
           "date": "2026-12-03",
@@ -1265,7 +1260,11 @@
           "text": "Introduced in House",
           "tag": "提出/转交"
         }
-      ]
+      ],
+      "sponsor": "Kim Schrier",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-WA-8",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -1286,10 +1285,6 @@
       },
       "title_cn": "《要求国防部长就神经影像技术诊断军人脑损伤开展研究的法案》",
       "domain": "国防/安全",
-      "sponsor": "Hillary J. Scholten",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MI-3",
-      "committee": "Armed Services",
       "actions": [
         {
           "date": "2026-12-03",
@@ -1301,7 +1296,11 @@
           "text": "Introduced in House",
           "tag": "提出/转交"
         }
-      ]
+      ],
+      "sponsor": "Hillary J. Scholten",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MI-3",
+      "committee": "Armed Services"
     },
     {
       "board": "congress",
@@ -1322,10 +1321,6 @@
       },
       "title_cn": "《儿童在线安全法案》",
       "domain": "科技/AI",
-      "sponsor": "Marsha Blackburn",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-TN",
-      "committee": "",
       "actions": [
         {
           "date": "2026-12-03",
@@ -1352,7 +1347,11 @@
           "text": "Introduced in Senate",
           "tag": "提出/转交"
         }
-      ]
+      ],
+      "sponsor": "Marsha Blackburn",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TN",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -1373,10 +1372,6 @@
       },
       "title_cn": "《青少年人工智能隐私法案》",
       "domain": "科技/AI",
-      "sponsor": "Edward J. Markey",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MA",
-      "committee": "",
       "actions": [
         {
           "date": "2026-12-03",
@@ -1403,7 +1398,11 @@
           "text": "Introduced in Senate",
           "tag": "提出/转交"
         }
-      ]
+      ],
+      "sponsor": "Edward J. Markey",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MA",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -1562,8 +1561,7 @@
       "sponsor": "Cory A. Booker",
       "sponsor_party": "D",
       "sponsor_tag": "D-NJ",
-      "committee": "Energy and Natural Resources",
-      "subcommittee": null
+      "committee": "Energy and Natural Resources"
     },
     {
       "board": "congress",
@@ -1584,10 +1582,6 @@
       },
       "title_cn": "《拯救巨杉法案》",
       "domain": "能源/环境",
-      "sponsor": "Alex Padilla",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-CA",
-      "committee": "Energy and Natural Resources",
       "actions": [
         {
           "date": "2026-12-03",
@@ -1615,7 +1609,10 @@
           "tag": "提出/转交"
         }
       ],
-      "subcommittee": null
+      "sponsor": "Alex Padilla",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA",
+      "committee": "Energy and Natural Resources"
     },
     {
       "board": "congress",
@@ -1708,10 +1705,6 @@
       },
       "title_cn": "《2026年美国储备现代化法案》",
       "domain": "金融/保险",
-      "sponsor": "Nicholas J. Begich",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-AK",
-      "committee": "",
       "actions": [
         {
           "date": "2026-11-24",
@@ -1733,7 +1726,11 @@
           "text": "Introduced in House",
           "tag": "提出/转交"
         }
-      ]
+      ],
+      "sponsor": "Nicholas J. Begich",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-AK",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -2000,10 +1997,6 @@
       },
       "title_cn": "跑道安全（SAFE-T）法案",
       "domain": "交通",
-      "sponsor": "Jerry Moran",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-KS",
-      "committee": "Commerce, Science, and Transportation",
       "actions": [
         {
           "date": "2026-12-03",
@@ -2031,7 +2024,10 @@
           "tag": "提出/转交"
         }
       ],
-      "subcommittee": null
+      "sponsor": "Jerry Moran",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-KS",
+      "committee": "Commerce, Science, and Transportation"
     },
     {
       "board": "congress",
@@ -2080,10 +2076,14 @@
       "kind": "众议院决议",
       "agency": "众议院 · Motion to reconsider laid on the table Agreed to without objection.",
       "official_no": "H.Res. 1504",
-      "sponsor": "Michael Guest",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MS-3",
-      "committee": "",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院决议 H.Res. 1504《关于认定迈克尔·约瑟夫藐视国会的决议》，由共和党议员 Michael Guest（R-MS-3）于2026年9月1日提出。\n决议基于众议院道德委员会第119-693号报告，建议认定该证人未按传票要求配合调查构成藐视国会。藐视认定属众议院行使监督权的程序性表态，本身不直接设定刑事处罚，后续如何处理由众议院另行决定。\n2026年9月1日经众议院以暂停议事规则方式口头表决通过，复议动议随后无异议搁置。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "first"
+      },
+      "title_cn": "《关于认定迈克尔·约瑟夫藐视国会的决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-09-01",
@@ -2101,14 +2101,10 @@
           "tag": "委员会"
         }
       ],
-      "title_cn": "《关于认定迈克尔·约瑟夫藐视国会的决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院决议 H.Res. 1504《关于认定迈克尔·约瑟夫藐视国会的决议》，由共和党议员 Michael Guest（R-MS-3）于2026年9月1日提出。\n决议基于众议院道德委员会第119-693号报告，建议认定该证人未按传票要求配合调查构成藐视国会。藐视认定属众议院行使监督权的程序性表态，本身不直接设定刑事处罚，后续如何处理由众议院另行决定。\n2026年9月1日经众议院以暂停议事规则方式口头表决通过，复议动议随后无异议搁置。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "first"
-      }
+      "sponsor": "Michael Guest",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MS-3",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -2121,10 +2117,14 @@
       "kind": "众议院决议",
       "agency": "众议院 · Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
       "official_no": "H.Res. 711",
-      "sponsor": "Chuck Edwards",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NC-11",
-      "committee": "Economic Development, Public Buildings, and Emergency Management",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院决议 H.Res. 711《纪念飓风“海伦妮”遇难者并向北卡罗来纳州西部受灾社区致以慰问的决议》，由共和党议员 Chuck Edwards（R-NC-11）于2025年9月15日提出。\n决议纪念2024年9月27日登陆的飓风“海伦妮”遇难者，向北卡罗来纳州西部受灾社区（含该州第11选区）表示慰问与支持。属悼念性表态，不含救灾拨款、重建授权或保险赔付条款。\n2025年9月16日转交众议院经济发展、公共建筑和应急管理小组委员会（隶属交通和基础设施委员会），尚无后续程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《纪念飓风“海伦妮”遇难者并向北卡罗来纳州西部受灾社区致以慰问的决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2025-09-16",
@@ -2142,14 +2142,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《纪念飓风“海伦妮”遇难者并向北卡罗来纳州西部受灾社区致以慰问的决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院决议 H.Res. 711《纪念飓风“海伦妮”遇难者并向北卡罗来纳州西部受灾社区致以慰问的决议》，由共和党议员 Chuck Edwards（R-NC-11）于2025年9月15日提出。\n决议纪念2024年9月27日登陆的飓风“海伦妮”遇难者，向北卡罗来纳州西部受灾社区（含该州第11选区）表示慰问与支持。属悼念性表态，不含救灾拨款、重建授权或保险赔付条款。\n2025年9月16日转交众议院经济发展、公共建筑和应急管理小组委员会（隶属交通和基础设施委员会），尚无后续程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      }
+      "sponsor": "Chuck Edwards",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NC-11",
+      "committee": "Economic Development, Public Buildings, and Emergency Management"
     },
     {
       "board": "congress",
@@ -2162,10 +2158,14 @@
       "kind": "众议院决议",
       "agency": "众议院 · Motion to reconsider laid on the table Agreed to without objection.",
       "official_no": "H.Res. 1505",
-      "sponsor": "Michael Guest",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MS-3",
-      "committee": "",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院决议 H.Res. 1505《关于认定赫克托·鲁斯藐视国会的决议》，由共和党议员 Michael Guest（R-MS-3）于2026年9月1日提出。\n决议基于众议院道德委员会第119-694号报告，建议认定该证人未按传票要求配合调查构成藐视国会。与同批提出的同类决议一致，其效力限于众议院内部的监督程序表态，不含处罚条款。\n2026年9月1日经众议院以暂停议事规则方式口头表决通过，复议动议随后无异议搁置。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "first"
+      },
+      "title_cn": "《关于认定赫克托·鲁斯藐视国会的决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-09-01",
@@ -2183,14 +2183,10 @@
           "tag": "委员会"
         }
       ],
-      "title_cn": "《关于认定赫克托·鲁斯藐视国会的决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院决议 H.Res. 1505《关于认定赫克托·鲁斯藐视国会的决议》，由共和党议员 Michael Guest（R-MS-3）于2026年9月1日提出。\n决议基于众议院道德委员会第119-694号报告，建议认定该证人未按传票要求配合调查构成藐视国会。与同批提出的同类决议一致，其效力限于众议院内部的监督程序表态，不含处罚条款。\n2026年9月1日经众议院以暂停议事规则方式口头表决通过，复议动议随后无异议搁置。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "first"
-      }
+      "sponsor": "Michael Guest",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MS-3",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -2203,10 +2199,14 @@
       "kind": "众议院决议",
       "agency": "众议院 · Referred to the House Committee on Education and Workforce.",
       "official_no": "H.Res. 851",
-      "sponsor": "Zachary Nunn",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-IA-3",
-      "committee": "Education and Workforce",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院决议 H.Res. 851《支持将2025年10月定为“全国寄养青年之声月”的决议》，由共和党议员 Zachary Nunn（R-IA-3）于2025年10月31日提出。\n决议支持将2025年10月定为“全国寄养青年之声月”，用于关注寄养体系中青少年的经历与表达渠道。属纪念性认定，不涉及寄养补贴标准、监护规则或拨款安排。\n2025年10月31日提出当日转交众议院教育和劳动力委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《支持将2025年10月定为“全国寄养青年之声月”的决议》",
+      "domain": "社会保障",
       "actions": [
         {
           "date": "2025-10-31",
@@ -2219,14 +2219,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《支持将2025年10月定为“全国寄养青年之声月”的决议》",
-      "domain": "社会保障",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院决议 H.Res. 851《支持将2025年10月定为“全国寄养青年之声月”的决议》，由共和党议员 Zachary Nunn（R-IA-3）于2025年10月31日提出。\n决议支持将2025年10月定为“全国寄养青年之声月”，用于关注寄养体系中青少年的经历与表达渠道。属纪念性认定，不涉及寄养补贴标准、监护规则或拨款安排。\n2025年10月31日提出当日转交众议院教育和劳动力委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Zachary Nunn",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-IA-3",
+      "committee": "Education and Workforce"
     },
     {
       "board": "congress",
@@ -2239,10 +2235,14 @@
       "kind": "众议院决议",
       "agency": "众议院 · Referred to the House Committee on Oversight and Government Reform.",
       "official_no": "H.Res. 574",
-      "sponsor": "Michael A. Rulli",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-OH-6",
-      "committee": "Oversight and Government Reform",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院决议 H.Res. 574《支持设立“信仰与抗争日”的决议》，由共和党议员 Michael A. Rulli（R-OH-6）于2025年7月10日提出。\n决议支持设立“信仰与抗争日”，纪念2024年7月13日竞选集会枪击事件遇难者，谴责政治暴力，并肯定特朗普总统任内的表现。属纪念性表态，不具法律约束力。\n2025年7月10日提出当日转交众议院监督和政府改革委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《支持设立“信仰与抗争日”的决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2025-07-10",
@@ -2255,14 +2255,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《支持设立“信仰与抗争日”的决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院决议 H.Res. 574《支持设立“信仰与抗争日”的决议》，由共和党议员 Michael A. Rulli（R-OH-6）于2025年7月10日提出。\n决议支持设立“信仰与抗争日”，纪念2024年7月13日竞选集会枪击事件遇难者，谴责政治暴力，并肯定特朗普总统任内的表现。属纪念性表态，不具法律约束力。\n2025年7月10日提出当日转交众议院监督和政府改革委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Michael A. Rulli",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-OH-6",
+      "committee": "Oversight and Government Reform"
     },
     {
       "board": "congress",
@@ -2275,10 +2271,14 @@
       "kind": "众议院决议",
       "agency": "众议院 · Referred to the House Committee on Rules.",
       "official_no": "H.Res. 730",
-      "sponsor": "Brian K. Fitzpatrick",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-PA-1",
-      "committee": "Rules",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院决议 H.Res. 730《关于审议参议院终结辩论五分之三门槛宪法修正案（H.J.Res.4）的规则决议》，由共和党议员 Brian K. Fitzpatrick（R-PA-1）于2025年9月17日提出。\n该规则决议为审议H.J.Res.4提供程序安排。H.J.Res.4拟修改宪法，规定参议院终结辩论须经至少五分之三参议员同意，即把现行60票门槛写入宪法条文；规则决议本身不涉及修宪内容。\n2025年9月17日提出当日转交众议院规则委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《关于审议参议院终结辩论五分之三门槛宪法修正案（H.J.Res.4）的规则决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2025-09-17",
@@ -2291,14 +2291,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《关于审议参议院终结辩论五分之三门槛宪法修正案（H.J.Res.4）的规则决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院决议 H.Res. 730《关于审议参议院终结辩论五分之三门槛宪法修正案（H.J.Res.4）的规则决议》，由共和党议员 Brian K. Fitzpatrick（R-PA-1）于2025年9月17日提出。\n该规则决议为审议H.J.Res.4提供程序安排。H.J.Res.4拟修改宪法，规定参议院终结辩论须经至少五分之三参议员同意，即把现行60票门槛写入宪法条文；规则决议本身不涉及修宪内容。\n2025年9月17日提出当日转交众议院规则委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Brian K. Fitzpatrick",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-PA-1",
+      "committee": "Rules"
     },
     {
       "board": "congress",
@@ -2311,10 +2307,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate.",
       "official_no": "H.R. 3633",
-      "sponsor": "J. French Hill",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-AR-2",
-      "committee": "",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 3633《数字资产市场清晰法案》，由共和党议员 J. French Hill（R-AR-2）于2025年5月29日提出。\n法案为数字商品建立监管框架，将依托区块链取得价值的数字资产界定为数字商品，一般由商品期货交易委员会监管其交易、经纪与做市活动；在交易平台挂牌须满足区块链成熟度或去中心化控制等条件。据国会研究服务局摘要，法案同时划分了证券与商品监管的边界。\n2026年9月15日参议院就推进该案的终结辩论动议未获通过（第234号记名表决），蒂利斯参议员提出复议动议并记入议事录。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n据国会研究服务局摘要整理。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《数字资产市场清晰法案》",
+      "domain": "金融/保险",
       "actions": [
         {
           "date": "2026-09-15",
@@ -2377,14 +2377,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《数字资产市场清晰法案》",
-      "domain": "金融/保险",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 3633《数字资产市场清晰法案》，由共和党议员 J. French Hill（R-AR-2）于2025年5月29日提出。\n法案为数字商品建立监管框架，将依托区块链取得价值的数字资产界定为数字商品，一般由商品期货交易委员会监管其交易、经纪与做市活动；在交易平台挂牌须满足区块链成熟度或去中心化控制等条件。据国会研究服务局摘要，法案同时划分了证券与商品监管的边界。\n2026年9月15日参议院就推进该案的终结辩论动议未获通过（第234号记名表决），蒂利斯参议员提出复议动议并记入议事录。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n据国会研究服务局摘要整理。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "J. French Hill",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-AR-2",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -2397,10 +2393,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Financial Services.",
       "official_no": "H.R. 2032",
-      "sponsor": "Nicholas Begich",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-AK",
-      "committee": "Financial Services",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 2032《比特币（BITCOIN）法案》，由共和党议员 Nicholas Begich（R-AK）于2025年3月11日提出。\n法案要求财政部在五年内购入100万枚比特币，作为战略比特币储备以信托方式为美国持有，并允许通过特定划转、罚没与捐赠增加持有量。据国会研究服务局摘要，储备资产的持有期限与处置条件由法案另行规定。\n2025年3月11日提出当日转交众议院金融服务委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n据国会研究服务局摘要整理。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《比特币（BITCOIN）法案》",
+      "domain": "金融/保险",
       "actions": [
         {
           "date": "2025-03-11",
@@ -2413,14 +2413,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《比特币（BITCOIN）法案》",
-      "domain": "金融/保险",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 2032《比特币（BITCOIN）法案》，由共和党议员 Nicholas Begich（R-AK）于2025年3月11日提出。\n法案要求财政部在五年内购入100万枚比特币，作为战略比特币储备以信托方式为美国持有，并允许通过特定划转、罚没与捐赠增加持有量。据国会研究服务局摘要，储备资产的持有期限与处置条件由法案另行规定。\n2025年3月11日提出当日转交众议院金融服务委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n据国会研究服务局摘要整理。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Nicholas Begich",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-AK",
+      "committee": "Financial Services"
     },
     {
       "board": "congress",
@@ -2433,10 +2429,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Agriculture.",
       "official_no": "H.R. 11239",
-      "sponsor": "Wesley Bell",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MO-1",
-      "committee": "Agriculture",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 11239《农业研究伙伴关系法案》，由民主党议员 Wesley Bell（D-MO-1）于2026年12月4日提出。\n法案标题为农业研究伙伴关系法案，指向农业研究领域合作机制的安排。官方尚未发布摘要，授权对象、资金规模与实施主体均无法核实，条文以 congress.gov 文本为准。\n2026年12月4日提出当日转交众议院农业委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《农业研究伙伴关系法案》",
+      "domain": "农业/食品",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2449,14 +2449,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《农业研究伙伴关系法案》",
-      "domain": "农业/食品",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 11239《农业研究伙伴关系法案》，由民主党议员 Wesley Bell（D-MO-1）于2026年12月4日提出。\n法案标题为农业研究伙伴关系法案，指向农业研究领域合作机制的安排。官方尚未发布摘要，授权对象、资金规模与实施主体均无法核实，条文以 congress.gov 文本为准。\n2026年12月4日提出当日转交众议院农业委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Wesley Bell",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MO-1",
+      "committee": "Agriculture"
     },
     {
       "board": "congress",
@@ -2469,10 +2465,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Transportation and Infrastructure, and in addition to the Committees on Energy and Commerce, and Homeland Security, for a period to be subsequently det",
       "official_no": "H.R. 11241",
-      "sponsor": "Doris O. Matsui",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-CA-7",
-      "committee": "Transportation and Infrastructure",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 11241《水系统网络安全防护法案》，由民主党议员 Doris O. Matsui（D-CA-7）于2026年12月4日提出。\n法案旨在强化饮用水与污水处理系统的网络安全防护。官方尚未发布摘要；从交付委员会看，条文涉及交通基础设施、能源商业与国土安全三个管辖方向。\n2026年12月4日提出当日转交众议院交通和基础设施委员会，并同时交付能源和商业委员会、国土安全委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《水系统网络安全防护法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2485,14 +2485,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《水系统网络安全防护法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 11241《水系统网络安全防护法案》，由民主党议员 Doris O. Matsui（D-CA-7）于2026年12月4日提出。\n法案旨在强化饮用水与污水处理系统的网络安全防护。官方尚未发布摘要；从交付委员会看，条文涉及交通基础设施、能源商业与国土安全三个管辖方向。\n2026年12月4日提出当日转交众议院交通和基础设施委员会，并同时交付能源和商业委员会、国土安全委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Doris O. Matsui",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-7",
+      "committee": "Transportation and Infrastructure"
     },
     {
       "board": "congress",
@@ -2505,10 +2501,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and the Judiciary, for a period to be subsequently determin",
       "official_no": "H.R. 11236",
-      "sponsor": "Anna Paulina Luna",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-FL-13",
-      "committee": "Oversight and Government Reform",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 11236《禁止国会议员、总统与联邦法官股票交易法案》，由共和党议员 Anna Paulina Luna（R-FL-13）于2026年12月4日提出。\n法案拟禁止国会议员、总统与副总统及联邦法官持有或买卖个股。官方尚未发布摘要，适用范围、豁免情形与过渡安排均无法核实；交付监督和政府改革、众议院行政与司法三个委员会。\n2026年12月4日提出当日转交众议院监督和政府改革委员会，并同时交付众议院行政委员会、司法委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《禁止国会议员、总统与联邦法官股票交易法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2521,14 +2521,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《禁止国会议员、总统与联邦法官股票交易法案》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 11236《禁止国会议员、总统与联邦法官股票交易法案》，由共和党议员 Anna Paulina Luna（R-FL-13）于2026年12月4日提出。\n法案拟禁止国会议员、总统与副总统及联邦法官持有或买卖个股。官方尚未发布摘要，适用范围、豁免情形与过渡安排均无法核实；交付监督和政府改革、众议院行政与司法三个委员会。\n2026年12月4日提出当日转交众议院监督和政府改革委员会，并同时交付众议院行政委员会、司法委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Anna Paulina Luna",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-FL-13",
+      "committee": "Oversight and Government Reform"
     },
     {
       "board": "congress",
@@ -2541,10 +2537,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and the Judiciary, for a period to be subsequently determin",
       "official_no": "H.R. 11235",
-      "sponsor": "Bryan Steil",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-WI-1",
-      "committee": "Oversight and Government Reform",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 11235《禁止内幕交易法案》，由共和党议员 Bryan Steil（R-WI-1）于2026年12月4日提出。\n法案针对公职人员利用非公开信息买卖证券的行为设限。与同批提出的股票交易禁令法案分属不同路径：该案聚焦内幕信息的利用，后者聚焦持股本身。具体构成要件与责任形式未发布摘要。\n2026年12月4日提出当日转交众议院监督和政府改革委员会，并同时交付众议院行政委员会、司法委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《禁止内幕交易法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2557,14 +2557,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《禁止内幕交易法案》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 11235《禁止内幕交易法案》，由共和党议员 Bryan Steil（R-WI-1）于2026年12月4日提出。\n法案针对公职人员利用非公开信息买卖证券的行为设限。与同批提出的股票交易禁令法案分属不同路径：该案聚焦内幕信息的利用，后者聚焦持股本身。具体构成要件与责任形式未发布摘要。\n2026年12月4日提出当日转交众议院监督和政府改革委员会，并同时交付众议院行政委员会、司法委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Bryan Steil",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-WI-1",
+      "committee": "Oversight and Government Reform"
     },
     {
       "board": "congress",
@@ -2577,10 +2573,14 @@
       "kind": "众院联合决议",
       "agency": "众议院 · Referred to the House Committee on House Administration.",
       "official_no": "H.J.Res. 223",
-      "sponsor": "Adrian Smith",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NE-3",
-      "committee": "House Administration",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众院联合决议 H.J.Res. 223《关于任命克里斯汀·乌德瓦尔-哈齐为史密森学会董事会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准克里斯汀·乌德瓦尔-哈齐出任史密森学会董事会公民董事。公民董事依规定由参众两院联合决议任命，属国会的人事确认程序，不涉及学会预算或馆藏政策。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《关于任命克里斯汀·乌德瓦尔-哈齐为史密森学会董事会公民董事的联合决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2593,14 +2593,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《关于任命克里斯汀·乌德瓦尔-哈齐为史密森学会董事会公民董事的联合决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众院联合决议 H.J.Res. 223《关于任命克里斯汀·乌德瓦尔-哈齐为史密森学会董事会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准克里斯汀·乌德瓦尔-哈齐出任史密森学会董事会公民董事。公民董事依规定由参众两院联合决议任命，属国会的人事确认程序，不涉及学会预算或馆藏政策。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Adrian Smith",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NE-3",
+      "committee": "House Administration"
     },
     {
       "board": "congress",
@@ -2613,10 +2609,14 @@
       "kind": "众院联合决议",
       "agency": "众议院 · Referred to the House Committee on House Administration.",
       "official_no": "H.J.Res. 226",
-      "sponsor": "Adrian Smith",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NE-3",
-      "committee": "House Administration",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众院联合决议 H.J.Res. 226《关于任命霍普·埃克尔斯为史密森学会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准霍普·埃克尔斯出任史密森学会董事会公民董事。此类联合决议仅处理单一席位的人事任命，不经总统签署，通过后即生效。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《关于任命霍普·埃克尔斯为史密森学会公民董事的联合决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2629,14 +2629,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《关于任命霍普·埃克尔斯为史密森学会公民董事的联合决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众院联合决议 H.J.Res. 226《关于任命霍普·埃克尔斯为史密森学会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准霍普·埃克尔斯出任史密森学会董事会公民董事。此类联合决议仅处理单一席位的人事任命，不经总统签署，通过后即生效。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Adrian Smith",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NE-3",
+      "committee": "House Administration"
     },
     {
       "board": "congress",
@@ -2649,10 +2645,14 @@
       "kind": "众院联合决议",
       "agency": "众议院 · Referred to the House Committee on House Administration.",
       "official_no": "H.J.Res. 225",
-      "sponsor": "Adrian Smith",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NE-3",
-      "committee": "House Administration",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众院联合决议 H.J.Res. 225《关于任命詹姆斯·迪克二世为史密森学会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准詹姆斯·迪克二世出任史密森学会董事会公民董事。属国会人事确认程序，与同批另外五份联合决议分别对应不同席位。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《关于任命詹姆斯·迪克二世为史密森学会公民董事的联合决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2665,14 +2665,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《关于任命詹姆斯·迪克二世为史密森学会公民董事的联合决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众院联合决议 H.J.Res. 225《关于任命詹姆斯·迪克二世为史密森学会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准詹姆斯·迪克二世出任史密森学会董事会公民董事。属国会人事确认程序，与同批另外五份联合决议分别对应不同席位。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Adrian Smith",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NE-3",
+      "committee": "House Administration"
     },
     {
       "board": "congress",
@@ -2685,10 +2681,14 @@
       "kind": "众院联合决议",
       "agency": "众议院 · Referred to the House Committee on House Administration.",
       "official_no": "H.J.Res. 228",
-      "sponsor": "Adrian Smith",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NE-3",
-      "committee": "House Administration",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众院联合决议 H.J.Res. 228《关于续任丹尼斯·奥利里为史密森学会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准丹尼斯·奥利里续任史密森学会董事会公民董事。续任与初任适用同一程序，均须两院联合决议，不涉及学会治理规则调整。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《关于续任丹尼斯·奥利里为史密森学会公民董事的联合决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2701,14 +2701,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《关于续任丹尼斯·奥利里为史密森学会公民董事的联合决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众院联合决议 H.J.Res. 228《关于续任丹尼斯·奥利里为史密森学会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准丹尼斯·奥利里续任史密森学会董事会公民董事。续任与初任适用同一程序，均须两院联合决议，不涉及学会治理规则调整。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Adrian Smith",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NE-3",
+      "committee": "House Administration"
     },
     {
       "board": "congress",
@@ -2721,10 +2717,14 @@
       "kind": "众院联合决议",
       "agency": "众议院 · Referred to the House Committee on House Administration.",
       "official_no": "H.J.Res. 224",
-      "sponsor": "Adrian Smith",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NE-3",
-      "committee": "House Administration",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众院联合决议 H.J.Res. 224《关于任命雷切尔·布兰德为史密森学会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准雷切尔·布兰德出任史密森学会董事会公民董事。决议只涉人事，不含学会经费或馆藏管理内容。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《关于任命雷切尔·布兰德为史密森学会公民董事的联合决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2737,14 +2737,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《关于任命雷切尔·布兰德为史密森学会公民董事的联合决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众院联合决议 H.J.Res. 224《关于任命雷切尔·布兰德为史密森学会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准雷切尔·布兰德出任史密森学会董事会公民董事。决议只涉人事，不含学会经费或馆藏管理内容。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Adrian Smith",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NE-3",
+      "committee": "House Administration"
     },
     {
       "board": "congress",
@@ -2757,10 +2753,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Ways and Means.",
       "official_no": "H.R. 11238",
-      "sponsor": "Aaron Bean",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-FL-4",
-      "committee": "Ways and Means",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 11238《修订1986年国内税收法典以允许纳税人选择将特定支出资本化的法案》，由共和党议员 Aaron Bean（R-FL-4）于2026年12月4日提出。\n法案修订1986年国内税收法典，允许纳税人选择将特定支出作资本化处理，而非在当期全额扣除。适用支出的类别、摊销年限与生效年度未发布摘要，须以法案文本为准。\n2026年12月4日提出当日转交众议院筹款委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《修订1986年国内税收法典以允许纳税人选择将特定支出资本化的法案》",
+      "domain": "财政/税收",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2773,14 +2773,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《修订1986年国内税收法典以允许纳税人选择将特定支出资本化的法案》",
-      "domain": "财政/税收",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 11238《修订1986年国内税收法典以允许纳税人选择将特定支出资本化的法案》，由共和党议员 Aaron Bean（R-FL-4）于2026年12月4日提出。\n法案修订1986年国内税收法典，允许纳税人选择将特定支出作资本化处理，而非在当期全额扣除。适用支出的类别、摊销年限与生效年度未发布摘要，须以法案文本为准。\n2026年12月4日提出当日转交众议院筹款委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Aaron Bean",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-FL-4",
+      "committee": "Ways and Means"
     },
     {
       "board": "congress",
@@ -2793,10 +2789,14 @@
       "kind": "众院联合决议",
       "agency": "众议院 · Referred to the House Committee on House Administration.",
       "official_no": "H.J.Res. 227",
-      "sponsor": "Adrian Smith",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NE-3",
-      "committee": "House Administration",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众院联合决议 H.J.Res. 227《关于续任富兰克林·D·雷恩斯为史密森学会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准富兰克林·D·雷恩斯续任史密森学会董事会公民董事。属国会人事确认程序，通过后即生效，无需总统签署。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《关于续任富兰克林·D·雷恩斯为史密森学会公民董事的联合决议》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2809,14 +2809,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《关于续任富兰克林·D·雷恩斯为史密森学会公民董事的联合决议》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众院联合决议 H.J.Res. 227《关于续任富兰克林·D·雷恩斯为史密森学会公民董事的联合决议》，由共和党议员 Adrian Smith（R-NE-3）于2026年12月4日提出。\n联合决议批准富兰克林·D·雷恩斯续任史密森学会董事会公民董事。属国会人事确认程序，通过后即生效，无需总统签署。\n2026年12月4日提出当日转交众议院行政委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Adrian Smith",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NE-3",
+      "committee": "House Administration"
     },
     {
       "board": "congress",
@@ -2829,10 +2825,14 @@
       "kind": "众议院决议",
       "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
       "official_no": "H.Res. 1685",
-      "sponsor": "Debbie Dingell",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MI-6",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院决议 H.Res. 1685《支持将2026年11月10日定为“神经内分泌肿瘤日”的决议》，由民主党议员 Debbie Dingell（D-MI-6）于2026年12月4日提出。\n决议支持将2026年11月10日定为“神经内分泌肿瘤日”，提升对这类少见肿瘤的认知。属纪念性认定，不涉及医保覆盖范围、药品审批或研究拨款。\n2026年12月4日提出当日转交众议院能源和商业委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《支持将2026年11月10日定为“神经内分泌肿瘤日”的决议》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2845,14 +2845,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《支持将2026年11月10日定为“神经内分泌肿瘤日”的决议》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院决议 H.Res. 1685《支持将2026年11月10日定为“神经内分泌肿瘤日”的决议》，由民主党议员 Debbie Dingell（D-MI-6）于2026年12月4日提出。\n决议支持将2026年11月10日定为“神经内分泌肿瘤日”，提升对这类少见肿瘤的认知。属纪念性认定，不涉及医保覆盖范围、药品审批或研究拨款。\n2026年12月4日提出当日转交众议院能源和商业委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Debbie Dingell",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MI-6",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -2865,10 +2861,14 @@
       "kind": "众议院决议",
       "agency": "众议院 · Referred to the House Committee on Education and Workforce.",
       "official_no": "H.Res. 1686",
-      "sponsor": "Josh Gottheimer",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-NJ-5",
-      "committee": "Education and Workforce",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院决议 H.Res. 1686《支持将12月4日定为“老年人防诈骗日”的决议》，由民主党议员 Josh Gottheimer（D-NJ-5）于2026年12月4日提出。\n决议支持将12月4日定为“老年人防诈骗日”，呼吁关注针对老年群体的欺诈风险。属纪念性认定，不设定执法权限、量刑规则或资金安排。\n2026年12月4日提出当日转交众议院教育和劳动力委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《支持将12月4日定为“老年人防诈骗日”的决议》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2881,14 +2881,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《支持将12月4日定为“老年人防诈骗日”的决议》",
-      "domain": "司法/执法",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院决议 H.Res. 1686《支持将12月4日定为“老年人防诈骗日”的决议》，由民主党议员 Josh Gottheimer（D-NJ-5）于2026年12月4日提出。\n决议支持将12月4日定为“老年人防诈骗日”，呼吁关注针对老年群体的欺诈风险。属纪念性认定，不设定执法权限、量刑规则或资金安排。\n2026年12月4日提出当日转交众议院教育和劳动力委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Josh Gottheimer",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NJ-5",
+      "committee": "Education and Workforce"
     },
     {
       "board": "congress",
@@ -2901,10 +2897,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on the Judiciary.",
       "official_no": "H.R. 11237",
-      "sponsor": "Becca Balint",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-VT",
-      "committee": "the Judiciary",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 11237《修订〈克莱顿法〉以规定特定交易剥离的法案》，由民主党议员 Becca Balint（D-VT）于2026年12月4日提出。\n法案修订《克莱顿法》，就特定交易规定剥离救济，即要求合并或收购完成后拆分相关资产或业务。触发标准、剥离范围与执行机关未发布摘要，须以文本为准。\n2026年12月4日提出当日转交众议院司法委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《修订〈克莱顿法〉以规定特定交易剥离的法案》",
+      "domain": "产业/企业",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2917,14 +2917,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《修订〈克莱顿法〉以规定特定交易剥离的法案》",
-      "domain": "产业/企业",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 11237《修订〈克莱顿法〉以规定特定交易剥离的法案》，由民主党议员 Becca Balint（D-VT）于2026年12月4日提出。\n法案修订《克莱顿法》，就特定交易规定剥离救济，即要求合并或收购完成后拆分相关资产或业务。触发标准、剥离范围与执行机关未发布摘要，须以文本为准。\n2026年12月4日提出当日转交众议院司法委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Becca Balint",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-VT",
+      "committee": "the Judiciary"
     },
     {
       "board": "congress",
@@ -2937,10 +2933,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Energy and Commerce, and in addition to the Committees on Agriculture, Veterans' Affairs, and Ways and Means, for a period to be subsequently determine",
       "official_no": "H.R. 11240",
-      "sponsor": "H. Morgan Griffith",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-VA-9",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 11240《修订1946年〈农业营销法〉以修改“工业大麻”定义的法案》，由共和党议员 H. Morgan Griffith（R-VA-9）于2026年12月4日提出。\n法案修订1946年《农业营销法》，调整“工业大麻”的定义，从而改变相关种植、加工与流通的适用范围。新定义的具体阈值与生效安排未发布摘要。\n2026年12月4日提出当日转交众议院能源和商业委员会，并同时交付农业委员会、退伍军人事务委员会、筹款委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《修订1946年〈农业营销法〉以修改“工业大麻”定义的法案》",
+      "domain": "农业/食品",
       "actions": [
         {
           "date": "2026-12-04",
@@ -2953,14 +2953,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《修订1946年〈农业营销法〉以修改“工业大麻”定义的法案》",
-      "domain": "农业/食品",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 11240《修订1946年〈农业营销法〉以修改“工业大麻”定义的法案》，由共和党议员 H. Morgan Griffith（R-VA-9）于2026年12月4日提出。\n法案修订1946年《农业营销法》，调整“工业大麻”的定义，从而改变相关种植、加工与流通的适用范围。新定义的具体阈值与生效安排未发布摘要。\n2026年12月4日提出当日转交众议院能源和商业委员会，并同时交付农业委员会、退伍军人事务委员会、筹款委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "H. Morgan Griffith",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-VA-9",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -2973,10 +2969,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Forwarded by Subcommittee to Full Committee by Voice Vote.",
       "official_no": "H.R. 1423",
-      "sponsor": "Mike Levin",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-CA-49",
-      "committee": "",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 1423《国民警卫队与预备役人员教育福利平等法案》，由民主党议员 Mike Levin（D-CA-49）于2025年2月18日提出。\n法案扩大《后9·11退伍军人教育援助》的资格范围，把非现役训练、年度训练、全职国民警卫队勤务等服役形态计入资格认定。据国会研究服务局摘要，现行法律一般只承认联邦现役服役期。\n2025年4月9日由众议院退伍军人事务委员会经济机会小组委员会以口头表决报送全体委员会，尚未进入全院程序。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n据国会研究服务局摘要整理。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《国民警卫队与预备役人员教育福利平等法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2025-04-09",
@@ -2999,14 +2999,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《国民警卫队与预备役人员教育福利平等法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 1423《国民警卫队与预备役人员教育福利平等法案》，由民主党议员 Mike Levin（D-CA-49）于2025年2月18日提出。\n法案扩大《后9·11退伍军人教育援助》的资格范围，把非现役训练、年度训练、全职国民警卫队勤务等服役形态计入资格认定。据国会研究服务局摘要，现行法律一般只承认联邦现役服役期。\n2025年4月9日由众议院退伍军人事务委员会经济机会小组委员会以口头表决报送全体委员会，尚未进入全院程序。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n据国会研究服务局摘要整理。",
-        "tier": "note",
-        "stage": "committee"
-      }
+      "sponsor": "Mike Levin",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-49",
+      "committee": ""
     },
     {
       "board": "congress",
@@ -3019,10 +3015,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Agriculture.",
       "official_no": "H.R. 10680",
-      "sponsor": "George Latimer",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-NY-16",
-      "committee": "Agriculture",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 10680《社区健康中心食品获取法案》，由民主党议员 George Latimer（D-NY-16）于2026年10月1日提出。\n法案拟在社区卫生中心建立食品获取渠道，把营养支持与基层医疗服务结合。官方尚未发布摘要，具体机制、资金来源与适用人群无法核实。\n2026年10月1日提出当日转交众议院农业委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《社区健康中心食品获取法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2026-10-01",
@@ -3035,14 +3035,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《社区健康中心食品获取法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 10680《社区健康中心食品获取法案》，由民主党议员 George Latimer（D-NY-16）于2026年10月1日提出。\n法案拟在社区卫生中心建立食品获取渠道，把营养支持与基层医疗服务结合。官方尚未发布摘要，具体机制、资金来源与适用人群无法核实。\n2026年10月1日提出当日转交众议院农业委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "George Latimer",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY-16",
+      "committee": "Agriculture"
     },
     {
       "board": "congress",
@@ -3055,10 +3051,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for co",
       "official_no": "H.R. 2343",
-      "sponsor": "Maria Elvira Salazar",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-FL-27",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 2343《约翰·W·沃尔什α-1居家输注法案》，由共和党议员 Maria Elvira Salazar（R-FL-27）于2025年3月25日提出。\n法案为严重遗传性α-1抗胰蛋白酶缺乏症所致肺气肿患者提供居家增强治疗的联邦医保覆盖：治疗须由合格居家输注供应商提供，患者须在医师、执业护士或助理医师照护下接受。据国会研究服务局摘要，法案仅调整覆盖条件。\n2025年3月25日提出当日转交众议院能源和商业委员会，并同时交付筹款委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n据国会研究服务局摘要整理。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《约翰·W·沃尔什α-1居家输注法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2025-03-25",
@@ -3071,14 +3071,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《约翰·W·沃尔什α-1居家输注法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 2343《约翰·W·沃尔什α-1居家输注法案》，由共和党议员 Maria Elvira Salazar（R-FL-27）于2025年3月25日提出。\n法案为严重遗传性α-1抗胰蛋白酶缺乏症所致肺气肿患者提供居家增强治疗的联邦医保覆盖：治疗须由合格居家输注供应商提供，患者须在医师、执业护士或助理医师照护下接受。据国会研究服务局摘要，法案仅调整覆盖条件。\n2025年3月25日提出当日转交众议院能源和商业委员会，并同时交付筹款委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n据国会研究服务局摘要整理。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Maria Elvira Salazar",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-FL-27",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -3091,10 +3087,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
       "official_no": "H.R. 10146",
-      "sponsor": "Seth Magaziner",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-RI-2",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 10146《人工智能广告披露法案》，由民主党议员 Seth Magaziner（D-RI-2）于2026年8月24日提出。\n法案要求对人工智能生成或深度参与的广告作显著披露。官方尚未发布摘要，披露方式、适用媒体范围与执法机关均无法核实。\n2026年8月24日提出当日转交众议院能源和商业委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《人工智能广告披露法案》",
+      "domain": "科技/AI",
       "actions": [
         {
           "date": "2026-08-24",
@@ -3107,14 +3107,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《人工智能广告披露法案》",
-      "domain": "科技/AI",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 10146《人工智能广告披露法案》，由民主党议员 Seth Magaziner（D-RI-2）于2026年8月24日提出。\n法案要求对人工智能生成或深度参与的广告作显著披露。官方尚未发布摘要，披露方式、适用媒体范围与执法机关均无法核实。\n2026年8月24日提出当日转交众议院能源和商业委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Seth Magaziner",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-RI-2",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -3127,10 +3123,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on the Judiciary.",
       "official_no": "H.R. 3696",
-      "sponsor": "Bradley Scott Schneider",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-IL-10",
-      "committee": "the Judiciary",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 3696《公平平等住房法案》，由民主党议员 Bradley Scott Schneider（D-IL-10）于2025年6月3日提出。\n法案修订联邦公平住房法律，把禁止歧视的适用范围扩展至性取向与性别认同。官方尚未发布摘要，具体条文与救济程序以文本为准。\n2025年6月3日提出当日转交众议院司法委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《公平平等住房法案》",
+      "domain": "住房",
       "actions": [
         {
           "date": "2025-06-03",
@@ -3143,14 +3143,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《公平平等住房法案》",
-      "domain": "住房",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 3696《公平平等住房法案》，由民主党议员 Bradley Scott Schneider（D-IL-10）于2025年6月3日提出。\n法案修订联邦公平住房法律，把禁止歧视的适用范围扩展至性取向与性别认同。官方尚未发布摘要，具体条文与救济程序以文本为准。\n2025年6月3日提出当日转交众议院司法委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Bradley Scott Schneider",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-IL-10",
+      "committee": "the Judiciary"
     },
     {
       "board": "congress",
@@ -3163,6 +3159,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Subcommittee on Water Resources and Environment.",
       "official_no": "H.R. 3184",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 3184《全氟和多氟烷基物质替代品法案》，由民主党议员 Debbie Dingell（D-MI-6）于2025年5月5日提出。\n法案设立替代全氟和多氟烷基物质（PFAS）的研发与推广安排，降低相关化学品在消防、纺织等领域的依赖。官方尚未发布摘要，授权额度与实施机构无法核实。\n2025年5月6日转交众议院水资源和环境小组委员会（隶属交通和基础设施委员会），尚无后续程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《全氟和多氟烷基物质替代品法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2025-05-06",
@@ -3183,15 +3187,7 @@
       "sponsor": "Debbie Dingell",
       "sponsor_party": "D",
       "sponsor_tag": "D-MI-6",
-      "committee": "Water Resources and Environment",
-      "title_cn": "《全氟和多氟烷基物质替代品法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 3184《全氟和多氟烷基物质替代品法案》，由民主党议员 Debbie Dingell（D-MI-6）于2025年5月5日提出。\n法案设立替代全氟和多氟烷基物质（PFAS）的研发与推广安排，降低相关化学品在消防、纺织等领域的依赖。官方尚未发布摘要，授权额度与实施机构无法核实。\n2025年5月6日转交众议院水资源和环境小组委员会（隶属交通和基础设施委员会），尚无后续程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      }
+      "committee": "Water Resources and Environment"
     },
     {
       "board": "congress",
@@ -3204,10 +3200,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Energy and Commerce, and in addition to the Committees on Oversight and Government Reform, Ways and Means, Veterans' Affairs, Armed Services, Natural R",
       "official_no": "H.R. 7853",
-      "sponsor": "Mark Takano",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-CA-39",
-      "committee": "Energy and Commerce",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 7853《暴露前预防用药可及与承保法案》，由民主党议员 Mark Takano（D-CA-39）于2026年3月5日提出。\n法案拟扩大暴露前预防用药（PrEP）的可及性与保险覆盖，涉及联邦医保、退伍军人医疗与商业保险等多条支付渠道。官方尚未发布摘要，覆盖范围与费用分担比例以文本为准。\n2026年3月5日提出当日转交众议院能源和商业委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《暴露前预防用药可及与承保法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2026-03-05",
@@ -3220,14 +3220,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《暴露前预防用药可及与承保法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 7853《暴露前预防用药可及与承保法案》，由民主党议员 Mark Takano（D-CA-39）于2026年3月5日提出。\n法案拟扩大暴露前预防用药（PrEP）的可及性与保险覆盖，涉及联邦医保、退伍军人医疗与商业保险等多条支付渠道。官方尚未发布摘要，覆盖范围与费用分担比例以文本为准。\n2026年3月5日提出当日转交众议院能源和商业委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Mark Takano",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-39",
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -3240,10 +3236,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Ways and Means.",
       "official_no": "H.R. 9289",
-      "sponsor": "Gwen Moore",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-WI-4",
-      "committee": "Ways and Means",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 9289《将公共资金保留在公立学校法案》，由民主党议员 Gwen Moore（D-WI-4）于2026年6月11日提出。\n法案拟限制将公共资金用于非公立学校，保留公立学校的经费来源。官方尚未发布摘要；从交付委员会看，条文涉及税收抵免或拨款条件的调整。\n2026年6月11日提出当日转交众议院筹款委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《将公共资金保留在公立学校法案》",
+      "domain": "教育/劳动",
       "actions": [
         {
           "date": "2026-06-11",
@@ -3256,14 +3256,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《将公共资金保留在公立学校法案》",
-      "domain": "教育/劳动",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 9289《将公共资金保留在公立学校法案》，由民主党议员 Gwen Moore（D-WI-4）于2026年6月11日提出。\n法案拟限制将公共资金用于非公立学校，保留公立学校的经费来源。官方尚未发布摘要；从交付委员会看，条文涉及税收抵免或拨款条件的调整。\n2026年6月11日提出当日转交众议院筹款委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Gwen Moore",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-WI-4",
+      "committee": "Ways and Means"
     },
     {
       "board": "congress",
@@ -3276,10 +3272,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on the Judiciary.",
       "official_no": "H.R. 9688",
-      "sponsor": "Jamie Raskin",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MD-8",
-      "committee": "the Judiciary",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 9688《最高法院收礼禁令法案》，由民主党议员 Jamie Raskin（D-MD-8）于2026年7月14日提出。\n法案拟禁止最高法院大法官接受礼品、馈赠与差旅资助，并规定申报与回避要求。官方尚未发布摘要，适用范围与执行机制以文本为准。\n2026年7月14日提出当日转交众议院司法委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《最高法院收礼禁令法案》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2026-07-14",
@@ -3292,14 +3292,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《最高法院收礼禁令法案》",
-      "domain": "司法/执法",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 9688《最高法院收礼禁令法案》，由民主党议员 Jamie Raskin（D-MD-8）于2026年7月14日提出。\n法案拟禁止最高法院大法官接受礼品、馈赠与差旅资助，并规定申报与回避要求。官方尚未发布摘要，适用范围与执行机制以文本为准。\n2026年7月14日提出当日转交众议院司法委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Jamie Raskin",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MD-8",
+      "committee": "the Judiciary"
     },
     {
       "board": "congress",
@@ -3312,10 +3308,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each ",
       "official_no": "H.R. 10807",
-      "sponsor": "Rashida Tlaib",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MI-12",
-      "committee": "Oversight and Government Reform",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 10807《将“Flock”车牌识别设备移出社区法案》，由民主党议员 Rashida Tlaib（D-MI-12）于2026年10月13日提出。\n法案针对地方政府与执法机构采购的自动车牌识别设备设定限制，案名指向 Flock 类车牌识别系统，条文涉及数据留存与跨机构共享。官方尚未发布摘要，禁令范围无法核实。\n2026年10月13日提出当日转交众议院监督和政府改革委员会，并同时交付司法委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《将“Flock”车牌识别设备移出社区法案》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2026-10-13",
@@ -3328,14 +3328,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《将“Flock”车牌识别设备移出社区法案》",
-      "domain": "司法/执法",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 10807《将“Flock”车牌识别设备移出社区法案》，由民主党议员 Rashida Tlaib（D-MI-12）于2026年10月13日提出。\n法案针对地方政府与执法机构采购的自动车牌识别设备设定限制，案名指向 Flock 类车牌识别系统，条文涉及数据留存与跨机构共享。官方尚未发布摘要，禁令范围无法核实。\n2026年10月13日提出当日转交众议院监督和政府改革委员会，并同时交付司法委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Rashida Tlaib",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MI-12",
+      "committee": "Oversight and Government Reform"
     },
     {
       "board": "congress",
@@ -3348,10 +3344,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Education and Workforce.",
       "official_no": "H.R. 3139",
-      "sponsor": "Christopher R. Deluzio",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-PA-17",
-      "committee": "Education and Workforce",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 3139《公共服务工作者保护法案》，由民主党议员 Christopher R. Deluzio（D-PA-17）于2025年5月1日提出。\n法案拟加强对公共服务领域从业者的职业保护，涉及解雇程序与申诉渠道。官方尚未发布摘要，适用人群与具体保护措施以文本为准。\n2025年5月1日提出当日转交众议院教育和劳动力委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《公共服务工作者保护法案》",
+      "domain": "教育/劳动",
       "actions": [
         {
           "date": "2025-05-01",
@@ -3364,14 +3364,10 @@
           "tag": "提出/转交"
         }
       ],
-      "title_cn": "《公共服务工作者保护法案》",
-      "domain": "教育/劳动",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 3139《公共服务工作者保护法案》，由民主党议员 Christopher R. Deluzio（D-PA-17）于2025年5月1日提出。\n法案拟加强对公共服务领域从业者的职业保护，涉及解雇程序与申诉渠道。官方尚未发布摘要，适用人群与具体保护措施以文本为准。\n2025年5月1日提出当日转交众议院教育和劳动力委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "sponsor": "Christopher R. Deluzio",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-PA-17",
+      "committee": "Education and Workforce"
     },
     {
       "board": "congress",
@@ -3384,6 +3380,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and the Judiciary, for a period to be subsequently determin",
       "official_no": "H.R. 9429",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 9429《公共服务问责法案》，由民主党议员 Maggie Goodlander（D-NH-2）于2026年6月24日提出。\n法案拟对联邦公共服务人员建立问责机制，涉及考评、处分与解职程序。官方尚未发布摘要，制度设计与适用对象无法核实。\n2026年6月24日提出当日转交众议院监督和政府改革委员会，并同时交付众议院行政委员会、司法委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《公共服务问责法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-06-24",
@@ -3399,15 +3403,7 @@
       "sponsor": "Maggie Goodlander",
       "sponsor_party": "D",
       "sponsor_tag": "D-NH-2",
-      "committee": "Oversight and Government Reform",
-      "title_cn": "《公共服务问责法案》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 9429《公共服务问责法案》，由民主党议员 Maggie Goodlander（D-NH-2）于2026年6月24日提出。\n法案拟对联邦公共服务人员建立问责机制，涉及考评、处分与解职程序。官方尚未发布摘要，制度设计与适用对象无法核实。\n2026年6月24日提出当日转交众议院监督和政府改革委员会，并同时交付众议院行政委员会、司法委员会，其后无新的程序动作。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "committee": "Oversight and Government Reform"
     },
     {
       "board": "congress",
@@ -3420,6 +3416,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 757.",
       "official_no": "S. 791",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "【政策背景】美国国家公园管理局除管理国家公园等正式单元外，另设“附属区”一类合作单元：区域不在联邦土地范围内，由州、地方或非营利实体保有与运营，国家公园管理局通过技术援助、规划指导与解说标识予以支持，不承担日常管理经费。以人物命名、兼具民权教育功能的历史校舍，是近年附属区申报的常见类型。该案由马里兰州民主党参议员范霍伦于2025年2月27日提出，交付参议院能源和自然资源委员会。\n【核心内容】法案为设立“瑟古德·马歇尔法官学校附属区”提供法定依据，将相关校舍纳入国家公园管理局附属区体系，并授权内政部在规划、保护与解说方面提供技术协助。法案不改变土地权属，也不构成对国家公园系统正式单元的增设。具体边界、合作主体与授权额度，官方尚未发布摘要，须以 congress.gov 所载文本为准。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日以替代性修正案报送，12月3日由参议员李代表委员会报送并列入参议院立法日程第757号，下一步取决于全院是否安排审议。附属区类法案通常以一致同意方式推进，但本届会期剩余时间有限，能否进入全院表决尚不确定。若成法，其效果主要落在遗产保护与解说教育层面，不涉及联邦土地征收或拨款规模调整。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《瑟古德·马歇尔法官学校附属区设立法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-12-03",
@@ -3450,15 +3454,7 @@
       "sponsor": "Chris Van Hollen",
       "sponsor_party": "D",
       "sponsor_tag": "D-MD",
-      "committee": "",
-      "title_cn": "《瑟古德·马歇尔法官学校附属区设立法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "【政策背景】美国国家公园管理局除管理国家公园等正式单元外，另设“附属区”一类合作单元：区域不在联邦土地范围内，由州、地方或非营利实体保有与运营，国家公园管理局通过技术援助、规划指导与解说标识予以支持，不承担日常管理经费。以人物命名、兼具民权教育功能的历史校舍，是近年附属区申报的常见类型。该案由马里兰州民主党参议员范霍伦于2025年2月27日提出，交付参议院能源和自然资源委员会。\n【核心内容】法案为设立“瑟古德·马歇尔法官学校附属区”提供法定依据，将相关校舍纳入国家公园管理局附属区体系，并授权内政部在规划、保护与解说方面提供技术协助。法案不改变土地权属，也不构成对国家公园系统正式单元的增设。具体边界、合作主体与授权额度，官方尚未发布摘要，须以 congress.gov 所载文本为准。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日以替代性修正案报送，12月3日由参议员李代表委员会报送并列入参议院立法日程第757号，下一步取决于全院是否安排审议。附属区类法案通常以一致同意方式推进，但本届会期剩余时间有限，能否进入全院表决尚不确定。若成法，其效果主要落在遗产保护与解说教育层面，不涉及联邦土地征收或拨款规模调整。",
-        "tier": "full",
-        "stage": "committee"
-      }
+      "committee": ""
     },
     {
       "board": "congress",
@@ -3471,6 +3467,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "official_no": "S. 5831",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "参议院法案 S. 5831《心理健康人才与语言服务法案》，由民主党参议员 Martin Heinrich（D-NM）于2026年12月1日提出。\n法案拟扩充心理健康服务队伍并改善语言可及性，涉及双语从业者培养与报销安排。官方尚未发布摘要，具体条款与授权额度以文本为准。\n2026年12月1日参议院二读后转交卫生、教育、劳工和养老金委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《心理健康人才与语言服务法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2026-12-01",
@@ -3486,15 +3490,7 @@
       "sponsor": "Martin Heinrich",
       "sponsor_party": "D",
       "sponsor_tag": "D-NM",
-      "committee": "Health, Education, Labor, and Pensions",
-      "title_cn": "《心理健康人才与语言服务法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "参议院法案 S. 5831《心理健康人才与语言服务法案》，由民主党参议员 Martin Heinrich（D-NM）于2026年12月1日提出。\n法案拟扩充心理健康服务队伍并改善语言可及性，涉及双语从业者培养与报销安排。官方尚未发布摘要，具体条款与授权额度以文本为准。\n2026年12月1日参议院二读后转交卫生、教育、劳工和养老金委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "committee": "Health, Education, Labor, and Pensions"
     },
     {
       "board": "congress",
@@ -3507,6 +3503,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "official_no": "S. 5836",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "参议院法案 S. 5836《农业生物技术促进法案》，由共和党参议员 Ted Budd（R-NC）于2026年12月1日提出。\n法案拟推动农业生物技术研发与商业化应用，涉及监管审批路径与研发支持。官方尚未发布摘要，授权内容与实施机构无法核实。\n2026年12月1日参议院二读后转交农业、营养和林业委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《农业生物技术促进法案》",
+      "domain": "农业/食品",
       "actions": [
         {
           "date": "2026-12-01",
@@ -3522,15 +3526,7 @@
       "sponsor": "Ted Budd",
       "sponsor_party": "R",
       "sponsor_tag": "R-NC",
-      "committee": "Agriculture, Nutrition, and Forestry",
-      "title_cn": "《农业生物技术促进法案》",
-      "domain": "农业/食品",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "参议院法案 S. 5836《农业生物技术促进法案》，由共和党参议员 Ted Budd（R-NC）于2026年12月1日提出。\n法案拟推动农业生物技术研发与商业化应用，涉及监管审批路径与研发支持。官方尚未发布摘要，授权内容与实施机构无法核实。\n2026年12月1日参议院二读后转交农业、营养和林业委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "committee": "Agriculture, Nutrition, and Forestry"
     },
     {
       "board": "congress",
@@ -3543,6 +3539,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
       "official_no": "H.R. 11187",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 11187《支持美国仿制药生产法案》，由民主党议员 Jake Auchincloss（D-MA-4）于2026年12月2日提出。\n法案拟支持美国境内仿制药生产，涉及生产回流、审批优先与供应链保障。官方尚未发布摘要，激励工具与适用条件以文本为准。\n2026年12月2日提出当日转交众议院能源和商业委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《支持美国仿制药生产法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2026-12-02",
@@ -3558,15 +3562,7 @@
       "sponsor": "Jake Auchincloss",
       "sponsor_party": "D",
       "sponsor_tag": "D-MA-4",
-      "committee": "Energy and Commerce",
-      "title_cn": "《支持美国仿制药生产法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 11187《支持美国仿制药生产法案》，由民主党议员 Jake Auchincloss（D-MA-4）于2026年12月2日提出。\n法案拟支持美国境内仿制药生产，涉及生产回流、审批优先与供应链保障。官方尚未发布摘要，激励工具与适用条件以文本为准。\n2026年12月2日提出当日转交众议院能源和商业委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "committee": "Energy and Commerce"
     },
     {
       "board": "congress",
@@ -3579,6 +3575,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 766.",
       "official_no": "H.R. 1682",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "【政策背景】现行制度下，现役军人死亡后其遗属可领取死亡抚恤金或遗属补偿金；国家公园与联邦休闲用地则通过“美国美丽通行证”收取门票，现役军人及部分群体可免费或优惠进入。退伍军人团体长期主张，因服役死亡人员的遗属应获得终身免费通行资格，而非按年度续期。该案由科罗拉多州共和党众议员埃文斯于2025年2月27日提出，2026年12月由参议院能源和自然资源委员会报送。\n【核心内容】法案把免费终身国家公园及联邦休闲用地通行证的资格，扩展至符合两类条件的军人遗属：一是其死亡使遗属具备领取死亡抚恤金资格，如在现役或非现役训练期间死亡；二是具备领取遗属补偿金资格。通行证覆盖本人终身使用，申领程序与核验方式由内政部按现行通行证体系执行。据国会研究服务局摘要，法案未载明新增支出的资金来源与费用测算。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日无修正报送，12月3日列入参议院立法日程第766号，全院审议是下一观察节点。两院版本如无差异，参议院通过后即可送总统签署。该案属福利资格类立法，适用对象限于军人遗属群体，不改变公园门票的一般收费标准，也不涉及公园管理机构的经费安排。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《服役终身福利延续（BELO'S）法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-03",
@@ -3619,15 +3623,7 @@
       "sponsor": "Gabe Evans",
       "sponsor_party": "R",
       "sponsor_tag": "R-CO-8",
-      "committee": "",
-      "title_cn": "《服役终身福利延续（BELO'S）法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "【政策背景】现行制度下，现役军人死亡后其遗属可领取死亡抚恤金或遗属补偿金；国家公园与联邦休闲用地则通过“美国美丽通行证”收取门票，现役军人及部分群体可免费或优惠进入。退伍军人团体长期主张，因服役死亡人员的遗属应获得终身免费通行资格，而非按年度续期。该案由科罗拉多州共和党众议员埃文斯于2025年2月27日提出，2026年12月由参议院能源和自然资源委员会报送。\n【核心内容】法案把免费终身国家公园及联邦休闲用地通行证的资格，扩展至符合两类条件的军人遗属：一是其死亡使遗属具备领取死亡抚恤金资格，如在现役或非现役训练期间死亡；二是具备领取遗属补偿金资格。通行证覆盖本人终身使用，申领程序与核验方式由内政部按现行通行证体系执行。据国会研究服务局摘要，法案未载明新增支出的资金来源与费用测算。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日无修正报送，12月3日列入参议院立法日程第766号，全院审议是下一观察节点。两院版本如无差异，参议院通过后即可送总统签署。该案属福利资格类立法，适用对象限于军人遗属群体，不改变公园门票的一般收费标准，也不涉及公园管理机构的经费安排。",
-        "tier": "full",
-        "stage": "committee"
-      }
+      "committee": ""
     },
     {
       "board": "congress",
@@ -3640,6 +3636,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 767.",
       "official_no": "H.R. 2709",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "【政策背景】巨杉仅自然分布于加利福尼亚州内华达山脉西坡，近年受干旱、树皮甲虫与高强度野火叠加影响，多片巨杉林出现大面积死亡。在现行联邦土地管理框架下，紧急处置需逐项履行环境审查与许可程序，被批评为应对野火与虫害时节奏过慢。该案由加州共和党众议员方于2025年4月8日提出，2026年12月由参议院能源和自然资源委员会无修正报送。\n【核心内容】法案为“巨杉土地联盟”提供法定授权并界定其职责：联盟须提交并每年更新《巨杉健康与韧性评估》，公开评估结果与各巨杉林的可检索信息，并建立跟踪补植与修复进展及成本的数据库。法案在特定公共土地范围内宣布紧急状态，允许官员在紧急期内实施保护方案以应对野火、虫害与干旱，紧急状态七年后失效。内政部须制定并实施巨杉补植与修复战略，另设多项计划与资金支持巨杉保护；授权额度以文本为准。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日无修正报送，12月3日列入参议院立法日程第767号，待全院安排。法案的核心机制是以限时紧急状态换取处置速度，同时以评估、公开与战略文件约束执行。适用范围限于加州特定巨杉林，不改变国家公园与国有林的一般管理规则，也不改变野火扑救的联邦与州分工。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《拯救巨杉法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-12-03",
@@ -3695,15 +3699,7 @@
       "sponsor": "Vince Fong",
       "sponsor_party": "R",
       "sponsor_tag": "R-CA-20",
-      "committee": "",
-      "title_cn": "《拯救巨杉法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "【政策背景】巨杉仅自然分布于加利福尼亚州内华达山脉西坡，近年受干旱、树皮甲虫与高强度野火叠加影响，多片巨杉林出现大面积死亡。在现行联邦土地管理框架下，紧急处置需逐项履行环境审查与许可程序，被批评为应对野火与虫害时节奏过慢。该案由加州共和党众议员方于2025年4月8日提出，2026年12月由参议院能源和自然资源委员会无修正报送。\n【核心内容】法案为“巨杉土地联盟”提供法定授权并界定其职责：联盟须提交并每年更新《巨杉健康与韧性评估》，公开评估结果与各巨杉林的可检索信息，并建立跟踪补植与修复进展及成本的数据库。法案在特定公共土地范围内宣布紧急状态，允许官员在紧急期内实施保护方案以应对野火、虫害与干旱，紧急状态七年后失效。内政部须制定并实施巨杉补植与修复战略，另设多项计划与资金支持巨杉保护；授权额度以文本为准。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日无修正报送，12月3日列入参议院立法日程第767号，待全院安排。法案的核心机制是以限时紧急状态换取处置速度，同时以评估、公开与战略文件约束执行。适用范围限于加州特定巨杉林，不改变国家公园与国有林的一般管理规则，也不改变野火扑救的联邦与州分工。",
-        "tier": "full",
-        "stage": "committee"
-      }
+      "committee": ""
     },
     {
       "board": "congress",
@@ -3716,6 +3712,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 768.",
       "official_no": "H.R. 7257",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "【政策背景】州能源安全计划是各州取得联邦州能源保护项目资助的前置条件，州须向能源部提交符合要求的计划。现行做法中，能源部对计划的审批环节被视为行政负担，且计划内容对天气灾害、设备供应链与配电系统安全的覆盖不足。该案由俄亥俄州共和党众议员拉塔于2026年1月27日提出，2026年9月30日由参议院能源和自然资源委员会无修正报送。\n【核心内容】法案将州能源安全计划的实施期限延至2031财年，并调整相关要求：明确能源部不必审批各州计划，改为应州请求提供信息、技术援助及计划编制、实施与修订方面的协助；要求州在计划中增列天气相关威胁与脆弱性、发电输电配电设备供应链风险、地方配电系统与大容量电力系统安全等因素；要求政府问责局就州能源安全计划的实效向国会提交报告。法案将“地方配电系统”界定为电力企业在100千伏及以下电压等级拥有并运营的能源基础设施。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日无修正报送，12月3日列入参议院立法日程第768号，下一步为全院审议。法案以简化审批、强化风险覆盖为取向，不直接设定电网建设标准或联邦强制要求。其实际效果取决于各州如何更新计划，以及能源部技术援助的落实方式，法案本身未附带新增拨款条款。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《保障社区电网韧性升级（SECURE Grid）法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-12-03",
@@ -3766,15 +3770,7 @@
       "sponsor": "Robert E. Latta",
       "sponsor_party": "R",
       "sponsor_tag": "R-OH-5",
-      "committee": "",
-      "title_cn": "《保障社区电网韧性升级（SECURE Grid）法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "【政策背景】州能源安全计划是各州取得联邦州能源保护项目资助的前置条件，州须向能源部提交符合要求的计划。现行做法中，能源部对计划的审批环节被视为行政负担，且计划内容对天气灾害、设备供应链与配电系统安全的覆盖不足。该案由俄亥俄州共和党众议员拉塔于2026年1月27日提出，2026年9月30日由参议院能源和自然资源委员会无修正报送。\n【核心内容】法案将州能源安全计划的实施期限延至2031财年，并调整相关要求：明确能源部不必审批各州计划，改为应州请求提供信息、技术援助及计划编制、实施与修订方面的协助；要求州在计划中增列天气相关威胁与脆弱性、发电输电配电设备供应链风险、地方配电系统与大容量电力系统安全等因素；要求政府问责局就州能源安全计划的实效向国会提交报告。法案将“地方配电系统”界定为电力企业在100千伏及以下电压等级拥有并运营的能源基础设施。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日无修正报送，12月3日列入参议院立法日程第768号，下一步为全院审议。法案以简化审批、强化风险覆盖为取向，不直接设定电网建设标准或联邦强制要求。其实际效果取决于各州如何更新计划，以及能源部技术援助的落实方式，法案本身未附带新增拨款条款。",
-        "tier": "full",
-        "stage": "committee"
-      }
+      "committee": ""
     },
     {
       "board": "congress",
@@ -3787,6 +3783,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 765.",
       "official_no": "H.R. 900",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "【政策背景】天坑主要由可溶性岩层在地下水位变动、强降雨或长期干旱条件下溶蚀塌陷形成，佛罗里达、田纳西、宾夕法尼亚等州分布集中。联邦层面此前缺乏统一的天坑风险测绘产品，地方规划与应急部门多依赖州级零散数据。该案由佛罗里达州民主党众议员索托于2025年1月31日提出，2026年12月由参议院能源和自然资源委员会无修正报送。\n【核心内容】法案要求美国地质调查局设立专门计划，研究天坑形成的短期与长期机制，涵盖极端风暴、长期干旱引起的水管理方式变化、含水层枯竭及其他重大用水变化；利用三维高程数据编制标示天坑高风险区域的地图；建立公开网站，展示上述地图及社区规划者与应急管理者所需的其他信息。据国会研究服务局摘要，法案未列明授权额度与完成时限，实施节奏由地质调查局自行安排。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日无修正报送，12月3日列入参议院立法日程第765号，待全院安排。法案属测绘与信息供给类立法，不设土地利用管制，也不改变财产保险或灾害救助规则。其作用取决于州与地方是否把联邦地图纳入规划审查与应急准备流程。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《天坑测绘法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-12-03",
@@ -3837,15 +3841,7 @@
       "sponsor": "Darren Soto",
       "sponsor_party": "D",
       "sponsor_tag": "D-FL-9",
-      "committee": "",
-      "title_cn": "《天坑测绘法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "【政策背景】天坑主要由可溶性岩层在地下水位变动、强降雨或长期干旱条件下溶蚀塌陷形成，佛罗里达、田纳西、宾夕法尼亚等州分布集中。联邦层面此前缺乏统一的天坑风险测绘产品，地方规划与应急部门多依赖州级零散数据。该案由佛罗里达州民主党众议员索托于2025年1月31日提出，2026年12月由参议院能源和自然资源委员会无修正报送。\n【核心内容】法案要求美国地质调查局设立专门计划，研究天坑形成的短期与长期机制，涵盖极端风暴、长期干旱引起的水管理方式变化、含水层枯竭及其他重大用水变化；利用三维高程数据编制标示天坑高风险区域的地图；建立公开网站，展示上述地图及社区规划者与应急管理者所需的其他信息。据国会研究服务局摘要，法案未列明授权额度与完成时限，实施节奏由地质调查局自行安排。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日无修正报送，12月3日列入参议院立法日程第765号，待全院安排。法案属测绘与信息供给类立法，不设土地利用管制，也不改变财产保险或灾害救助规则。其作用取决于州与地方是否把联邦地图纳入规划审查与应急准备流程。",
-        "tier": "full",
-        "stage": "committee"
-      }
+      "committee": ""
     },
     {
       "board": "congress",
@@ -3858,6 +3854,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Agriculture, Armed Services, and Energy and Commerce, for a period to be subsequen",
       "official_no": "H.R. 11195",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "众议院法案 H.R. 11195《天然色素研究协调法案》，由共和党议员 Derek Schmidt（R-KS-2）于2026年12月2日提出。\n法案拟协调天然食用色素的科研工作，降低对合成色素的依赖，涉及跨部门研究分工与产业化支持。官方尚未发布摘要，具体条款以文本为准。\n2026年12月2日提出当日转交众议院科学、太空和技术委员会，并同时交付农业委员会、军事委员会、能源和商业委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《天然色素研究协调法案》",
+      "domain": "农业/食品",
       "actions": [
         {
           "date": "2026-12-02",
@@ -3873,15 +3877,7 @@
       "sponsor": "Derek Schmidt",
       "sponsor_party": "R",
       "sponsor_tag": "R-KS-2",
-      "committee": "Science, Space, and Technology",
-      "title_cn": "《天然色素研究协调法案》",
-      "domain": "农业/食品",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "众议院法案 H.R. 11195《天然色素研究协调法案》，由共和党议员 Derek Schmidt（R-KS-2）于2026年12月2日提出。\n法案拟协调天然食用色素的科研工作，降低对合成色素的依赖，涉及跨部门研究分工与产业化支持。官方尚未发布摘要，具体条款以文本为准。\n2026年12月2日提出当日转交众议院科学、太空和技术委员会，并同时交付农业委员会、军事委员会、能源和商业委员会，尚无后续程序动作。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      }
+      "committee": "Science, Space, and Technology"
     },
     {
       "board": "congress",
@@ -3894,6 +3890,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 758.",
       "official_no": "S. 2644",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "【政策背景】美国独立战争南方战场遗址中，南卡罗来纳州卡姆登一带的1780年交战是英军取得的重要胜利之一。国家公园管理局在增设正式单元前，通常先开展特别资源研究，评估资源价值、可行性与管理成本，再由国会立法决定是否设立。该案由南卡罗来纳州共和党参议员格雷厄姆于2025年8月1日提出，2026年12月3日列入参议院立法日程。\n【核心内容】法案要求内政部就设立“卡姆登国家战场公园”开展研究，评估相关战场遗址的历史资源、边界范围、管理方案与成本，并向国会提交结论。研究类法案不直接设立公园单元，也不改变土地权属；是否最终设立须另经立法。官方尚未发布摘要，研究范围与时限以 congress.gov 所载文本为准。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日无修正报送，12月3日由参议员李代表委员会报送并列入参议院立法日程第758号，待全院审议。若研究结论支持设立，后续仍需单独的设立法案并明确边界与经费来源。本轮进展仅完成委员会阶段，不构成国家公园单元的设立，也不产生新的用地限制。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《卡姆登国家战场公园研究法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-12-03",
@@ -3924,15 +3928,7 @@
       "sponsor": "Lindsey Graham",
       "sponsor_party": "R",
       "sponsor_tag": "R-SC",
-      "committee": "",
-      "title_cn": "《卡姆登国家战场公园研究法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "【政策背景】美国独立战争南方战场遗址中，南卡罗来纳州卡姆登一带的1780年交战是英军取得的重要胜利之一。国家公园管理局在增设正式单元前，通常先开展特别资源研究，评估资源价值、可行性与管理成本，再由国会立法决定是否设立。该案由南卡罗来纳州共和党参议员格雷厄姆于2025年8月1日提出，2026年12月3日列入参议院立法日程。\n【核心内容】法案要求内政部就设立“卡姆登国家战场公园”开展研究，评估相关战场遗址的历史资源、边界范围、管理方案与成本，并向国会提交结论。研究类法案不直接设立公园单元，也不改变土地权属；是否最终设立须另经立法。官方尚未发布摘要，研究范围与时限以 congress.gov 所载文本为准。\n【要点提炼】程序上，参议院能源和自然资源委员会于2026年12月1日无修正报送，12月3日由参议员李代表委员会报送并列入参议院立法日程第758号，待全院审议。若研究结论支持设立，后续仍需单独的设立法案并明确边界与经费来源。本轮进展仅完成委员会阶段，不构成国家公园单元的设立，也不产生新的用地限制。",
-        "tier": "full",
-        "stage": "committee"
-      }
+      "committee": ""
     },
     {
       "board": "congress",
@@ -3945,6 +3941,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 754.",
       "official_no": "S. 4407",
+      "brief": {
+        "at": "2026-12-06",
+        "body": "【政策背景】对话式人工智能在未成年人群体中快速普及，围绕其与未成年用户交互时的内容边界、数据收集与情感依赖问题，国会两院已提出多项议案，参议院商务、科学和交通委员会对相关议题有管辖权。该案由得克萨斯州共和党参议员克鲁兹于2026年4月28日提出，2026年12月3日列入参议院立法日程。\n【核心内容】法案案名以“聊天机器人”（CHATBOT）缩写命名，指向对话式人工智能服务的规范。委员会以替代性修正案报送并附书面报告，说明条文在审议过程中经过改写。官方尚未发布摘要，法案的适用范围、义务主体与执法安排无法核实，须以 congress.gov 所载文本及委员会报告为准。\n【要点提炼】程序上，参议院商务、科学和交通委员会于2026年8月5日以替代性修正案报送，12月3日由参议员克鲁兹代表委员会报送并列入参议院立法日程第754号，下一步为全院审议。委员会阶段形成的书面报告是核对条文的直接依据；该案尚未进入全院表决，推进节奏取决于会期安排，现阶段不宜据案名推定具体义务内容。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《聊天机器人（CHATBOT）法案》",
+      "domain": "科技/AI",
       "actions": [
         {
           "date": "2026-12-03",
@@ -3975,15 +3979,7 @@
       "sponsor": "Ted Cruz",
       "sponsor_party": "R",
       "sponsor_tag": "R-TX",
-      "committee": "",
-      "title_cn": "《聊天机器人（CHATBOT）法案》",
-      "domain": "科技/AI",
-      "brief": {
-        "at": "2026-12-06",
-        "body": "【政策背景】对话式人工智能在未成年人群体中快速普及，围绕其与未成年用户交互时的内容边界、数据收集与情感依赖问题，国会两院已提出多项议案，参议院商务、科学和交通委员会对相关议题有管辖权。该案由得克萨斯州共和党参议员克鲁兹于2026年4月28日提出，2026年12月3日列入参议院立法日程。\n【核心内容】法案案名以“聊天机器人”（CHATBOT）缩写命名，指向对话式人工智能服务的规范。委员会以替代性修正案报送并附书面报告，说明条文在审议过程中经过改写。官方尚未发布摘要，法案的适用范围、义务主体与执法安排无法核实，须以 congress.gov 所载文本及委员会报告为准。\n【要点提炼】程序上，参议院商务、科学和交通委员会于2026年8月5日以替代性修正案报送，12月3日由参议员克鲁兹代表委员会报送并列入参议院立法日程第754号，下一步为全院审议。委员会阶段形成的书面报告是核对条文的直接依据；该案尚未进入全院表决，推进节奏取决于会期安排，现阶段不宜据案名推定具体义务内容。",
-        "tier": "full",
-        "stage": "committee"
-      }
+      "committee": ""
     },
     {
       "board": "congress",
@@ -10714,7 +10710,19 @@
         "body": "众议院法案 H.R. 11225《修订〈美国法典〉第十八编禁止非法获取车牌识别系统所收集信息的法案》，由民主党众议员 Scott H. Peters（CA-50）于2026 年 12 月 3 日提出。\n案名明确要求修订《美国法典》第十八编，禁止非法获取自动车牌识别系统所收集的信息。第十八编为联邦刑事法。队列未提供官方摘要，罪名构成、例外情形与刑罚幅度无法核实，具体以 congress.gov 文本为准。\n最新行动为 2026 年 12 月 3 日，交付众议院司法委员会。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
         "tier": "note",
         "stage": "introduced"
-      }
+      },
+      "actions": [
+        {
+          "date": "2026-12-03",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ]
     },
     {
       "board": "congress",
@@ -10738,7 +10746,19 @@
         "body": "参议院法案 S. 1232《医疗卫生与社会服务工作者工作场所暴力预防法案》，由民主党参议员 Tammy Baldwin（WI）于2025 年 4 月 1 日提出。\n案名指向为医疗卫生与社会服务工作者设定工作场所暴力预防义务，涉及雇主风险评估、防范计划与事件记录。队列未提供官方摘要，义务主体与执法机关（劳工部职业安全与健康管理局或州计划）无法核实。\n最新行动为 2025 年 4 月 1 日，参议院二读并交付卫生、教育、劳工和养老金委员会；本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
         "tier": "note",
         "stage": "introduced"
-      }
+      },
+      "actions": [
+        {
+          "date": "2025-04-01",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-04-01",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ]
     },
     {
       "board": "congress",
@@ -10762,7 +10782,19 @@
         "body": "参议院法案 S. 3776《联邦拨款中立法案》，由民主党参议员 Cory A. Booker（NJ）于2026 年 2 月 4 日提出。\n案名指向联邦拨款分配的中立性要求，已交付参议院司法委员会。队列未提供官方摘要，所指「中立」的具体含义（是否禁止按政治倾向、地理或身份因素分配）无法核实，具体以 congress.gov 文本为准。\n最新行动为 2026 年 2 月 4 日，参议院二读并交付司法委员会；本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
         "tier": "note",
         "stage": "introduced"
-      }
+      },
+      "actions": [
+        {
+          "date": "2026-02-04",
+          "text": "Read twice and referred to the Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-02-04",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ]
     },
     {
       "board": "congress",
@@ -10786,7 +10818,19 @@
         "body": "参议院法案 S. 3824《州保护公民权利权能法案》，由民主党参议员 Cory A. Booker（NJ）于2026 年 2 月 10 日提出。\n案名指向州在保护公民权利方面的权能，已交付参议院司法委员会。队列未提供官方摘要，是否涉及对联邦民权法救济途径或州检察长诉权的调整无法核实，具体以 congress.gov 文本为准。\n最新行动为 2026 年 2 月 10 日，参议院二读并交付司法委员会；本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
         "tier": "note",
         "stage": "introduced"
-      }
+      },
+      "actions": [
+        {
+          "date": "2026-02-10",
+          "text": "Read twice and referred to the Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-02-10",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ]
     },
     {
       "board": "congress",
@@ -10810,7 +10854,34 @@
         "body": "【政策背景】\n美国西部水利项目的联邦参与通常须经国会逐案授权，明确定义项目范围、联邦份额与成本分摊，再进入拨款程序。蒙大拿州干涸—红水区域的相关项目属此类待授权事项，涉及区域供水与流域管理，具体构成须以项目报告与法案文本为准。\n\n【核心内容】\n案名指向对蒙大拿州干涸—红水区域水利项目的联邦授权。队列未提供官方摘要，法案是否涉及乡镇供水、灌溉输配、鱼类与野生动物栖息地改善或流域综合治理，以及授权额度、联邦与地方成本分摊比例、建设主体与运营责任归属，均无法核实。本条目不对条款内容作推定。\n\n程序上，该案于 2026 年 5 月 12 日提出，12 月 3 日列入参议院立法日程第 762 号。\n\n【要点提炼】\n1. 程序阶段：已列入参议院立法日程，表明委员会审议环节已完成，待全院安排表决。\n2. 法案文本尚未由政府印刷局发布，条款内容不可核实，本速览仅记录程序事实。\n3. 水利授权法案通常附带成本分摊与效益评估要求，本案是否含此类条款须以正式文本为准。\n4. 下一观察节点为参议院全院排期；如获通过，须与众议院对应立法协调后方可进入拨款环节。",
         "tier": "full",
         "stage": "committee"
-      }
+      },
+      "actions": [
+        {
+          "date": "2026-12-03",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 762.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-05-12",
+          "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-05-12",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ]
     },
     {
       "board": "congress",
@@ -10834,7 +10905,19 @@
         "body": "参议院法案 S. 1805《促进糖尿病鞋获取法案》，由共和党参议员 Susan M. Collins（ME）于2025 年 5 月 19 日提出。\n据国会研究服务局摘要，该案允许执业护士与医师助理满足联邦医疗保险对糖尿病患者特制鞋具覆盖的文件要求。现行法下该类文件仅可由医师出具。条文属供给端资质口径调整。\n最新行动为 2025 年 5 月 19 日，参议院二读并交付财政委员会；本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n上述依据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
         "tier": "note",
         "stage": "introduced"
-      }
+      },
+      "actions": [
+        {
+          "date": "2025-05-19",
+          "text": "Read twice and referred to the Committee on Finance. (Sponsor introductory remarks on measure: CR S2973-2974)",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-05-19",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ]
     },
     {
       "board": "congress",
