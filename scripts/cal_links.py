@@ -231,6 +231,12 @@ OVERRIDES = {
         ('H.R.6500 立法进程（congress.gov）', 'https://www.congress.gov/bill/119th-congress/house-bill/6500'),
         ('The Hill 11-25（三处卡点：大麻禁令、对伊经费、国防追加）', 'https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline'),
     ],
+    ('2026-12-06', '美股 23/5 延长交易时段启动'): [
+        ('联邦公报 2026-07259（SEC 批准令，91 FR 20222）',
+         'https://www.federalregister.gov/d/2026-07259'),
+        ('联邦公报 2026-24709（NYSE Arca 隔夜时段安排，91 FR 80040）',
+         'https://www.federalregister.gov/d/2026-24709'),
+    ],
     ('2026-11-19', '中美元首双边会晤（深圳）'): [
         ('中国外交部通稿 11-19', 'https://www.mfa.gov.cn/zyxw/202611/t20261119_12062924.shtml'),
         ('中国外交部英文通稿 11-19', 'https://www.mfa.gov.cn/eng/xw/zyxw/202611/t20261119_12063139.html'),
