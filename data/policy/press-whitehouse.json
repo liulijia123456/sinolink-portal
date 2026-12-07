@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-06T08:28:20+08:00",
+ "updated_at": "2026-12-07T09:43:26+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 8,
-   "added": 3,
+   "fetched": 6,
+   "added": 0,
    "error": ""
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://www.justice.gov/news",
    "status": "ok",
    "fetched": 12,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -164,6 +164,21 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-06",
+   "title": "Finland National Day",
+   "title_cn": "美国祝贺芬兰独立109周年，强调防务与供应链合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/finland-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Finland National Day Press Statement December 6, 2026 On behalf of the United States of America, I congratulate the people of Finland as you commemorate the 109th anniversary of your independence. Finland is one of America’s most trusted and capable allies – leading on European defense and bringing real capabilities to our shared security. Finland sets an example on",
+   "brief": {
+    "at": "2026-12-06",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥就芬兰独立109周年发表新闻稿，代表美国向芬兰人民致贺。\n· 声明称芬兰是美国最可信赖的盟友之一，在欧洲防务与责任分担上树立典范。\n· 芬兰今年接收首架F-35战机，双方并在硅基和平等三框架下共建关键矿产供应链。"
+   }
+  },
   {
    "date": "2026-12-05",
    "title": "Joint Statement from the International Contact Group for the Great Lakes Region",
@@ -4987,7 +5002,12 @@
    "kind": "新闻稿",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/u-s-department-of-state-announces-selection-for-the-2027-venice-architecture-biennale/",
    "source": "State Department",
-   "summary": "Office of the Spokesman U.S. Department of State Announces Selection for the 2027 Venice Architecture Biennale Media Note November 6, 2026 Today, the Department of State announced the selection of The University of Miami School of Architecture to represent the United States at the 20th Venice Architecture Biennale. The 2027 U.S. Pavilion exhibition, Earth Craft , is organized by Lead Curator Germa"
+   "summary": "Office of the Spokesman U.S. Department of State Announces Selection for the 2027 Venice Architecture Biennale Media Note November 6, 2026 Today, the Department of State announced the selection of The University of Miami School of Architecture to represent the United States at the 20th Venice Architecture Biennale. The 2027 U.S. Pavilion exhibition, Earth Craft , is organized by Lead Curator Germa",
+   "brief": {
+    "at": "2026-11-06",
+    "tier": "news",
+    "body": "· 国务院宣布由迈阿密大学建筑学院代表美国参加第20届威尼斯建筑双年展。\n· 2027年美国馆展览名为「Earth Craft」，由该校副教授杰曼·巴恩斯担任主策展人。\n· 展览沿砖、夯土、土坯与混凝土砌块等材料线索，呈现美国建筑与土地的关系。"
+   }
   },
   {
    "date": "2026-11-06",
@@ -5032,22 +5052,32 @@
   {
    "date": "2026-11-06",
    "title": "Joint Statement on the Launch of Trilateral Technical Planning Groups to Advance the Trump Route for International Peace and Prosperity (TRIPP)",
-   "title_cn": "关于启动三方技术规划小组推进「特朗普国际和平与繁荣之路」的联合声明",
+   "title_cn": "关于启动推进特朗普国际和平与繁荣之路三方小组的联合声明",
    "agency": "国务院",
    "kind": "声明",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/joint-statement-on-the-launch-of-trilateral-technical-planning-groups-to-advance-the-trump-route-for-international-peace-and-prosperity-tripp/",
    "source": "State Department",
-   "summary": "Office of the Spokesman Joint Statement on the Launch of Trilateral Technical Planning Groups to Advance the Trump Route for International Peace and Prosperity (TRIPP) Media Note November 6, 2026 The following text was released by the Governments of the United States of America, Armenia, and Azerbaijan. Begin Text. Today, U.S. Assistant Secretary of State for European and Eurasian Affairs Brendan "
+   "summary": "Office of the Spokesman Joint Statement on the Launch of Trilateral Technical Planning Groups to Advance the Trump Route for International Peace and Prosperity (TRIPP) Media Note November 6, 2026 The following text was released by the Governments of the United States of America, Armenia, and Azerbaijan. Begin Text. Today, U.S. Assistant Secretary of State for European and Eurasian Affairs Brendan ",
+   "brief": {
+    "at": "2026-11-06",
+    "tier": "news",
+    "body": "· 美国、亚美尼亚与阿塞拜疆发表联合声明，启动三方技术规划小组推进TRIPP通道。\n· 美方由欧洲与欧亚事务助卿汉拉汉出席，亚方与阿方分别由副外长科斯塔尼扬、马马多夫出席。\n· 首批两个小组聚焦交通运输与电力输送，并重申落实2025年8月8日和平方针宣言。"
+   }
   },
   {
    "date": "2026-11-06",
    "title": "Congratulating Grenada’s Prime Minister Dickon Mitchell on his Reelection",
-   "title_cn": "祝贺格林纳达总理米切尔连任",
+   "title_cn": "美国祝贺格林纳达总理米切尔赢得连任",
    "agency": "国务院",
    "kind": "新闻稿",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/congratulating-grenadas-prime-minister-dickon-mitchell-on-his-reelection/",
    "source": "State Department",
-   "summary": "Marco Rubio, Secretary of State Congratulating Grenada’s Prime Minister Dickon Mitchell on his Reelection Press Statement November 6, 2026 The United States congratulates Prime Minister Dickon Mitchell on his electoral victory. We look forward to continuing our strong collaboration with the Government of Grenada on our shared priorities, including energy development, growing our transparent and re"
+   "summary": "Marco Rubio, Secretary of State Congratulating Grenada’s Prime Minister Dickon Mitchell on his Reelection Press Statement November 6, 2026 The United States congratulates Prime Minister Dickon Mitchell on his electoral victory. We look forward to continuing our strong collaboration with the Government of Grenada on our shared priorities, including energy development, growing our transparent and re",
+   "brief": {
+    "at": "2026-11-06",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥发表声明，祝贺格林纳达总理迪肯·米切尔赢得选举。\n· 声明表示愿继续在能源开发、透明可靠的贸易与投资伙伴关系上同格林纳达合作。\n· 双方还将共同促进地区安全与韧性，支持经济增长与能源安全。"
+   }
   },
   {
    "date": "2026-11-06",
