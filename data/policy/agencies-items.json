@@ -1,9 +1,43 @@
 {
   "schema": 1,
   "board": "agencies",
-  "updated_at": "2026-12-07 09:28",
-  "count": 208,
+  "updated_at": "2026-12-08 17:22",
+  "count": 210,
   "items": [
+    {
+      "board": "agencies",
+      "date": "2026-12-08",
+      "title": "Sunshine Act Meeting",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24886/sunshine-act-meeting",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-24886",
+      "title_cn": "美联储阳光法会议通告：讨论大型银行风险资本要求最终规则与 GSIB 附加费调整",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-08",
+        "body": "· 文种与主体：美联储理事会依《阳光法》发布的公开会议通告（91 FR 80180，第 91 卷第 234 号）。\n· 会议安排：2026 年 12 月 10 日（周四）上午 10 时，华盛顿特区美联储委员会 Martin 大楼，会议状态为公开。\n· 讨论议题：修订风险资本要求的最终规则，对象为规模最大、国际活跃度最高的银行机构，以及其他受资本规则约束的银行机构；并调整美国全球系统重要性银行（GSIB）附加费及相关报告。\n· 信息边界：通告仅为会议议程，未附规则文本，最终规则内容以美联储后续正式发布为准；会议材料于会前约 20 分钟在官网公布，录像与文字稿于会后提供。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-08",
+      "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From China; Scheduling of Expedited Five-Year Reviews",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24823/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-china-scheduling-of-expedited",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24823",
+      "title_cn": "USITC 无缝碳钢及合金钢管（中国）双反第三次五年复审加速复审日程（701-TA-469 / 731-TA-1168）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-08",
+        "body": "· 文种与主体：USITC 依关税法 §751(c)(3) 发布加速五年复审日程通告（91 FR 80197），涉中国无缝碳钢及合金钢管双反令，案号 701-TA-469、731-TA-1168（第三次复审）。\n· 程序由来：立案见 91 FR 48939（2026-08-03）；2026 年 11 月 6 日委员会认定国内利益方答复充分、应诉方不足，无须全面复审。\n· 后续节点：工作人员报告 2027-02-04 提供给行政保护令名单，公开版随后发布；书面评论截止 2027-02-11，不得含新事实信息。\n· 期限延长：委员会认定本案异常复杂，依 19 U.S.C. 1675(c)(5)(B) 延长复审期最多 90 天。\n· 信息边界：通告仅涉日程，不含裁决结论；双反令复审期间继续有效。",
+        "tier": "note"
+      }
+    },
     {
       "board": "agencies",
       "date": "2026-12-07",
