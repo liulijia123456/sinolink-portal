@@ -1,9 +1,153 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-07 10:41",
-  "count": 178,
+  "updated_at": "2026-12-08 17:29",
+  "count": 186,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-07",
+      "title": "Matterhorn Express Pipeline, L.L.C. v. FERC",
+      "url": "https://www.courtlistener.com/opinion/11306296/matterhorn-express-pipeline-llc-v-ferc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第五巡回上诉法院",
+      "summary": "Commission’s orders as contrary to law and arbitrary and capricious in violation of the APA. We hold",
+      "official_no": "",
+      "title_cn": "Matterhorn Express 管道公司诉联邦能源监管委员会（州内管道 §311 输送费率设计）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-08",
+        "body": "得州州内天然气管道运营商 Matterhorn Express 就联邦能源监管委员会（FERC）费率命令提起复审之诉，第五巡回上诉法院 2026 年 12 月 7 日判决。\n\nMatterhorn 依《天然气政策法》第 311 条提供跨州输送服务，按 18 C.F.R. § 284.123(b)(1) 选用经州备案的单一混合费率。FERC 以其未采用「直线固定可变」（SFV）方法且未说明理由而否决，责令改用 SFV。\n\n法院准许复审、撤销并发回：其一，FERC 的推定禁止政策与其规章 § 284.7(e) 冲突，该条定义 SFV 时明文排除第 311 条管道，实质改写规章却未经通告评论程序；其二，FERC 对至少 50 条同类管道准予非 SFV 费率，区别对待缺乏说明，事后合理化不被采纳。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-07",
+      "title": "Stephanie Scholl v. Illinois State Police",
+      "url": "https://www.courtlistener.com/opinion/11313674/stephanie-scholl-v-illinois-state-police/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第七巡回上诉法院",
+      "summary": "No. 25-1847 both a preliminary injunction barring the defendants from re- trieving",
+      "official_no": "",
+      "title_cn": "Scholl 诉伊利诺伊州警察局（高速公路自动车牌识别是否构成第四修正案搜查）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-08",
+        "body": "第七巡回上诉法院 2026 年 12 月 7 日就伊利诺伊州高速公路自动车牌识别（ALPR）系统作出判决，维持地区法院驳回起诉与拒绝初步禁令的裁定。\n\n两名库克县驾驶人依《美国法典》第 42 编第 1983 条起诉州警察局及州长、总检察长，主张依《塔玛拉·克莱顿高速公路摄像头法》布设的约 300 台摄像头持续拍摄车牌并汇入全国数据库，可回溯追踪车辆行踪，构成无令状搜查，违反第四修正案。\n\n法院认为，车牌系法律要求驾驶人公开、任何公众均可观察的信息，该系统的采集不揭示个人全部行踪，故不构成第四修正案意义上的搜查。判决同时明确，其结论限于该法项下摄像头系统在起诉所主张事实下的定性，并非认定车牌识别技术一律不构成搜查；因缺乏胜诉可能性，初步禁令请求亦被维持驳回。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-07",
+      "title": "FedEx Corporation v. United States",
+      "url": "https://www.courtlistener.com/opinion/11306310/fedex-corporation-v-united-states/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第六巡回上诉法院",
+      "summary": "it aside. Section 706 of the Administrative Procedure Act directs a “reviewing court [to] decide",
+      "official_no": "",
+      "title_cn": "联邦快递诉美国（境外所得税收抵免与财政部不予抵免规则）",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-08",
+        "body": "第六巡回上诉法院 2026 年 12 月 7 日就联邦快递境外所得外国税收抵免争议作出判决，维持地区法院支持纳税人的简易判决，认定财政部「不予抵免规则」违法。\n\n争议源于 2017 年《减税与就业法案》对受控外国公司所得课税方式的修改。联邦快递就第 960(a)(3) 条项下「冲抵收益」主张外国税收抵免，财政部依其制定的不予抵免规则予以否决，政府主张准许抵免背离税法目的。\n\n法院认为，第 960(a)(3) 条文本允许该抵免，行政机关不得以政策偏好替代法律文本，不予抵免规则因此超越授权。Bush 法官撰写多数意见，Murphy 法官协同；Stranch 法官异议，认为依第 960 条、第 904 条与第 965(g) 条的整体解释，冲抵收益不应享有抵免，并称涉案抵免额约 2.33 亿美元。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-07",
+      "title": "Texas Association v. Blanche",
+      "url": "https://www.courtlistener.com/opinion/11306294/texas-association-v-blanche/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第五巡回上诉法院",
+      "summary": "promulgated without notice and comment, and because the GTO is likely arbitrary and capricious, we affirm. We",
+      "official_no": "",
+      "title_cn": "得州货币服务企业协会诉布兰奇（FinCEN 地理定向令的通知评论程序）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-08",
+        "body": "第五巡回上诉法院 2026 年 12 月 7 日就得州货币服务企业挑战财政部金融犯罪执法网络（FinCEN）地理定向令（GTO）一案作出判决，维持地区法院针对原告的初步禁令，同时撤销其未依《行政程序法》第 705 条给予中止救济的部分，发回并指示中止该命令。\n\n涉案 GTO 依《银行保密法》第 5326 条发布，要求特定区域内货币服务企业就交易另行取得并报送信息。原告包括得州货币服务企业协会及多家兑换机构，主张该命令实为未经通告评论程序制定的规则，且内容武断任意。\n\n法院认定上述两项理由成立的可能性较高，故维持初步禁令；并指出依本院先例，第 705 条中止与第 706 条撤销均不应限于本案当事人，地区法院拒绝给予该救济属裁量错误。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-07",
+      "title": "Retn US LLC v. United States Department of Commerce",
+      "url": "https://www.courtlistener.com/opinion/11313676/retn-us-llc-v-united-states-department-of-commerce/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "1 (Compl.), ¶¶ 1, 13–14. They seek a preliminary injunction preventing the federal government from",
+      "official_no": "",
+      "title_cn": "RETN 美国公司诉商务部（涉 ICTS 禁令的诉讼文书封存范围）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-08",
+        "body": "哥伦比亚特区联邦地区法院首席法官 Boasberg 于 2026 年 12 月 7 日就 RETN 美国公司诉商务部案的文书封存申请作出裁定，部分准许、部分驳回。\n\n案件实体争议为商务部依信息和通信技术与服务（ICTS）审查程序作出的终局认定，案号 ICTS-2025-006，2026 年 12 月 1 日刊登于《联邦公报》，禁止该英国独立电信运营商在美国境内及与美国主体开展业务。原告请求初步禁令阻止该禁令生效。\n\n法院依 Hubbard 六因素逐项审查：涉及公司机密商业信息的部分准许涂黑；但披露行政机关作出禁令所依据的事实与法律理由涉及重大公共利益，四项因素不支持封存，故责令将机关初审与终局认定连同涂黑后的起诉书、禁令动议一并公开归档。本裁定仅处理封存范围，未触及禁令本身的合法性。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-07",
+      "title": "Association of American Universities v. U.S. Department of Education",
+      "url": "https://www.courtlistener.com/opinion/11311087/association-of-american-universities-v-us-department-of-education/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "U.S. institutions. Indeed, the court’s preliminary injunction and Section 705 stay presently forbid the",
+      "official_no": "",
+      "title_cn": "美国大学协会诉教育部（外国资助信息收集之诉的第三人介入）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-08",
+        "body": "哥伦比亚特区联邦地区法院法官 Chutkan 于 2026 年 12 月 7 日裁定，准许路易斯·布兰代斯中心打击反犹主义联盟依《联邦民事诉讼规则》第 24(a) 条作为权利事项介入美国大学协会诉教育部一案，并对其参与附加条件。\n\n实体争议为教育部收集并公布高校外国资助来源信息的做法。美国大学协会请求禁止该收集与公布，法院此前已发出初步禁令并依《行政程序法》第 705 条中止相关行为；介入人另行提起《信息自由法》之诉，请求强制公开同一批信息。\n\n法院认定介入申请适时、介入人对系争信息享有可受保护的利益，且现有当事人不能充分代表该利益，故准许作为权利事项介入，未再审理任意介入。附加条件包括仅得就现有请求提出主张、未经许可不得取证，并须按指定期限与页数提交答辩及交叉动议文书。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-07",
+      "title": "Lyde v. Department of Veterans Affairs",
+      "url": "https://www.courtlistener.com/opinion/11327713/lyde-v-department-of-veterans-affairs/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "III of his complaint. To be sure, the Administrative Procedure Act’s (“APA”) waiver of sovereign immunity",
+      "official_no": "",
+      "title_cn": "莱德诉退伍军人事务部（解雇与就业歧视请求的管辖及审理地）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-08",
+        "body": "哥伦比亚特区联邦地区法院法官 Moss 于 2026 年 12 月 7 日裁定，准予退伍军人事务部提出的驳回起诉动议，驳回为无偏驳回，并驳回原告的调阅证据、临时救济与强制提交报告等动议。\n\n原告系自行诉讼的退伍军人事务部前雇员，主张该部终止其雇佣、在平等就业机会委员会程序中作出虚假陈述、对其医疗状况故意漠视，并请求宣告与禁令救济。\n\n法院认为，对多数请求缺乏事项管辖权；唯一可援引联邦管辖的请求属《民权法案》第七章范畴，依其审理地规定应向其他法院提起。法院同时认定，被告代理人仅阅读诉状不构成「见证」相关事实，原告亦未指明存在明确义务或明确无争议的救济权利，故不支持依第 535(b) 条强制提交报告。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-07",
+      "title": "Ovintiv USA Inc. v. Haaland",
+      "url": "https://www.courtlistener.com/opinion/11307441/ovintiv-usa-inc-v-haaland/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "“such as cases alleging unreasonable delay of agency action or failure to comply with a statutory deadline",
+      "official_no": "",
+      "title_cn": "Ovintiv 美国公司诉内政部（油气特许权使用费退税的发回程序）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-08",
+        "body": "哥伦比亚特区联邦地区法院法官 Bates 于 2026 年 12 月 7 日就 Ovintiv 美国公司依《联邦民事诉讼规则》第 59(e) 条提出的变更判决动议作出裁定，部分准许、部分驳回。\n\n本案实体争议为 Ovintiv 请求退还在联邦油气租约项下已缴纳的特许权使用费。法院 2026 年 9 月 16 日的命令与备忘录意见处理了双方交叉简易判决动议，但两份文书对发回后由内政部土地上诉委员会还是自然资源收入办公室承接程序表述不一致。\n\n法院准许更正该不一致，以命令明确发回程序归属；对原告要求明确保留管辖权、责令定期提交进展报告，以及在意见中增列「未予审理事项」表述的请求均予驳回，认为不符合第 59(e) 条所定的明显错误或显失公正标准。本裁定不涉及退税请求的实体结论。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-04",
