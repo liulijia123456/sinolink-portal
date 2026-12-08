@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "built_at": "2026-12-08T08:56:17+08:00",
-  "source_fetched_at": "2026-12-08 08:55",
+  "built_at": "2026-12-08T17:20:04+08:00",
+  "source_fetched_at": "2026-12-08 17:05",
   "boards": {
+    "whitehouse": {
+      "count": 540,
+      "updated_at": "2026-12-08 08:55"
+    },
     "agencies": {
       "count": 208,
       "updated_at": "2026-12-07 09:28"
-    },
-    "congress": {
-      "count": 2439,
-      "updated_at": "2026-12-07 09:52"
     },
     "judicial": {
       "count": 178,
       "updated_at": "2026-12-07 10:41"
     },
-    "whitehouse": {
-      "count": 540,
-      "updated_at": "2026-12-08 08:55"
+    "congress": {
+      "count": 2496,
+      "updated_at": "2026-12-08 17:05"
     }
   }
 }
