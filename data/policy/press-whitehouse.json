@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-07T09:43:26+08:00",
+ "updated_at": "2026-12-08T12:54:17+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,7 +8,7 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 6,
+   "fetched": 5,
    "added": 0,
    "error": ""
   },
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 14,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
@@ -57,10 +57,10 @@
    "name": "Veterans Affairs",
    "type": "html",
    "url": "https://www.va.gov/opa/pressrel/",
-   "status": "ok",
-   "fetched": 10,
+   "status": "error",
+   "fetched": 0,
    "added": 0,
-   "error": ""
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "agency": "国土安全部",
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 0,
+   "added": 4,
    "error": ""
   },
   {
@@ -87,10 +87,10 @@
    "name": "Justice",
    "type": "html",
    "url": "https://www.justice.gov/news",
-   "status": "ok",
-   "fetched": 12,
+   "status": "error",
+   "fetched": 0,
    "added": 0,
-   "error": ""
+   "error": "RuntimeError: 渲染返回空页面"
   },
   {
    "agency": "农业部",
@@ -164,6 +164,96 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-07",
+   "title": "Secretary of State Marco Rubio at the Kennedy Center Honors Medallion Dinner",
+   "title_cn": "国务卿鲁比奥在肯尼迪中心荣誉奖章晚宴发表讲话",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-at-the-kennedy-center-honors-medallion-dinner/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Washington, D.C. Benjamin Franklin Room Secretary of State Marco Rubio at the Kennedy Center Honors Medallion Dinner Remarks December 6, 2026 SECRETARY RUBIO: Thank you. Thank you, Andrea. Thank you to you, to the trustees, to everyone, all the sponsors that made this possible tonight. One of the great things I just found out backstage is everyone here tonight will ",
+   "brief": {
+    "at": "2026-12-07",
+    "tier": "news",
+    "body": "· 12月6日，国务卿鲁比奥在华盛顿国务院本杰明·富兰克林厅出席肯尼迪中心荣誉奖章晚宴并致辞。\n· 鲁比奥称当晚旨在表彰美国艺术成就，并谈及美国音乐、影视与戏剧在全球的传播。\n· 他表示这是其任内第二次在该厅举办此项活动，并感谢国务院筹办团队与赞助方。"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Energy Department Releases National Petroleum Council Recommendations to Improve Natural Gas Storage and Produced Water Management",
+   "title_cn": "能源部发布国家石油委员会天然气储存与产出水管理建议",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-07",
+    "tier": "news",
+    "body": "· 12月7日，能源部发布国家石油委员会两项研究报告，分别涉及天然气储存与产出水管理。\n· 天然气储存研究建议改进区域储存评估、强化市场激励与燃料可靠性、简化许可审批流程。\n· 产出水研究以二叠纪盆地为重点，建议现代化监管并扩大回收利用与处理技术应用。"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "title": "WORST OF THE WORST: ICE Arrests Pedophiles, Sex Traffickers, and Violent Assailants Over the Weekend",
+   "title_cn": "国土安全部：ICE周末逮捕多名性犯罪与暴力犯罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/07/worst-worst-ice-arrests-pedophiles-sex-traffickers-and-violent-assailants-over",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-07",
+    "tier": "news",
+    "body": "· 12月7日，国土安全部通报移民与海关执法局在周末逮捕多名有犯罪记录的非法移民。\n· 通报列举涉儿童性侵、性贩运、持械袭击等罪名的被捕人员及各自案发州县。\n· 国土安全部长马林称此类犯罪可完全预防，并批评庇护政策阻碍执法。"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "title": "ICE Lodges Detainer for Illegal Alien Charged in Killing of Police Chief in Minnesota",
+   "title_cn": "国土安全部就明尼苏达州警察局长遇害案对嫌犯发出拘留令",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/07/ice-lodges-detainer-illegal-alien-charged-killing-police-chief-minnesota",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-07",
+    "tier": "news",
+    "body": "· 12月4日，明尼苏达州南明尼阿波利斯发生枪击，埃尔科新市场警察局长贝尔遇害。\n· 贝尔休班时制止一名试图撬车嫌疑人，遭枪击后送医不治身亡。\n· 嫌犯为墨西哥籍非法移民，当日被捕；ICE已对其发出拘留令。"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Dominican Alien Admitted Under Obama Kills Decorated NYPD Detective While Driving a Semi-Truck Under the Influence",
+   "title_cn": "国土安全部通报多米尼加籍移民毒驾撞死纽约警察局警探",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/07/dominican-alien-admitted-under-obama-kills-decorated-nypd-detective-while-driving",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-07",
+    "tier": "news",
+    "body": "· 12月2日，纽约警察局警探施雷肯斯坦在长岛驾车回家途中与一辆半挂卡车相撞身亡。\n· 涉事司机为多米尼加籍移民，奥巴马政府时期获准入境，案发时受药物影响。\n· 通报称该警探36岁、任职近13年，其妻子亦供职于纽约警察局。"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "title": "DEPORTED: ICE Removes Illegal Alien from Jamaica Convicted of Murder in New York",
+   "title_cn": "ICE遣返一名纽约谋杀罪成、曾两次被驱逐的牙买加籍移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/07/deported-ice-removes-illegal-alien-jamaica-convicted-murder-new-york",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-07",
+    "tier": "news",
+    "body": "· 11月19日，ICE将牙买加籍非法移民杰拉尔德·安东尼·金遣返，其此前已两次被驱逐。\n· 纽约州法院1994年两次裁定其犯谋杀、谋杀未遂及非法持有武器罪，判处25年至终身监禁。\n· 10月27日，执法与遣返行动局布法罗办公室在其刑满释放时将其逮捕。"
+   }
+  },
   {
    "date": "2026-12-06",
    "title": "Finland National Day",
