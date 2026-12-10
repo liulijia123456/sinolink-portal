@@ -1,9 +1,111 @@
 {
   "schema": 1,
   "board": "agencies",
-  "updated_at": "2026-12-08 17:22",
-  "count": 210,
+  "updated_at": "2026-12-10 18:28",
+  "count": 216,
   "items": [
+    {
+      "board": "agencies",
+      "date": "2026-12-10",
+      "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25066/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-25066",
+      "title_cn": "银行控股公司的组建、收购与合并",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "· 文种：美联储依据《1956 年银行控股公司法》及 Y 条例（12 CFR 225）发布的银行控股公司组建、收购与合并申请通告。\n· 本期仅一宗：南卡罗来纳州格林维尔 Commons Bancorp 申请成为银行控股公司，方式为收购俄亥俄州 New Richmond 的 New Richmond Bancorporation，并由此间接收购俄亥俄州 Milford 的 RiverHills Bank。\n· 受理机构为克利夫兰联邦储备银行；书面意见须于 2027-01-11 前送达该行或理事会秘书处。\n· 理事会依 12 U.S.C. 1842(c) 所列标准审查，申请材料公开部分可即时查阅。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-10",
+      "title": "Television Broadcasting Services Knoxville, Tennessee",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25072/television-broadcasting-services-knoxville-tennessee",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25072",
+      "title_cn": "田纳西州诺克斯维尔电视广播服务",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "· 文种：拟议规则（MB 26-335、RM-12035、DA 26-1283），拟修订委员会规则中的电视分配表。\n· 请求方为 WKNX-TV（田纳西州诺克斯维尔）持牌人 Tennessee TV, LLC。该公司持有 UHF 21 频道建设许可，但称未能在许可到期前完成建设，现申请以 VHF 7 频道替代该频道。\n· 委员会初步认为，按该台现行牌照技术参数替换，符合规则中的主要社区覆盖要求与技术条件，故公开征询意见。\n· 评论截止 2027-01-11，回复评论截止 2027-01-25。尚未形成最终规则。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-10",
+      "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25064",
+      "title_cn": "卫星频谱充裕；特殊空间活动频谱充裕",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "· 文种：两份进一步拟议规则通告合刊（FCC 26-65，2026-09-30 通过、10-01 公布），即 SB 25-180「卫星频谱充裕」与 SB 26-54「特殊空间活动频谱充裕」。\n· 前者拟为卫星通信释放约 1,450 兆赫 Ku、Ka 波段频谱及 D 波段 138.25 吉赫，含 13.75-14.0 GHz 放宽中继卫星逐案协调与天线口径限制、14.5-15.35 GHz 增列固定卫星业务上行分配等。\n· 后者就新兴太空作业的跟踪测控与数据传输征询意见，涉 2360-2395 MHz、13.25-13.4 GHz、100-300 GHz 三段。\n· 评论截止 2027-01-11，回复评论截止 2027-02-08。属拟议阶段。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-10",
+      "title": "Choline Salts From China; Scheduling of the Final Phase of Countervailing Duty and Antidumping Duty Investigations",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25068/choline-salts-from-china-scheduling-of-the-final-phase-of-countervailing-duty-and-antidumping-duty",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-25068",
+      "title_cn": "胆碱盐（中国）反补贴与反倾销调查终局阶段日程",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "· 文种：终局阶段日程通告（701-TA-798、731-TA-1794，Final），日程日期 2026-11-30，12-07 签发。\n· 背景：2026-06-24 BCP Ingredients（新泽西州 Montvale）提出申诉；商务部已肯定性初裁认定中国胆碱盐受补贴，倾销初裁尚待作出。\n· 节点：工作人员报告 2027-01-28 入非公开记录；预听证简报 2027-02-04；听证 2027-02-11 上午 9:30（出席申请截止 02-05）；听证后简报 2027-02-18；最终评论 2027-03-05。\n· 涉案产品为各类胆碱盐（HTS 2923.10.00），排除氢氧化胆碱与柳酸胆碱。属程序性日程，不含实体结论。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-09",
+      "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24990/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24990",
+      "title_cn": "337 调查申诉受理：蜂窝温湿度监测设备及组件（公共利益评论征询）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "· 文种：337 调查申诉受理与公共利益评论征询通告（DN 3959），2026-12-07 签发。\n· 申诉方 Sensored Life, LLC 于 2026-12-04 提交，指控涉案产品的进口及进口后销售违反 1930 年关税法第 337 条（19 U.S.C. 1337）。\n· 列名被申请人四家：YT Innovations LLC（纽约州）、ALAZUR CO., LTD（科罗拉多州）、ALAZUR CO., LIMITED（中国香港）、Youxi (Shanghai) Network Technology（中国）。\n· 请求救济为有限排除令、停止与终止令及其他法定救济。\n· 委员会尚未决定立案；公共利益书面意见须于公告后第 8 个日历日下班前提交，限 5 页。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-09",
+      "title": "Railway Tank Cars and Parts Thereof From Mexico; Determinations",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24911/railway-tank-cars-and-parts-thereof-from-mexico-determinations",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-24911",
+      "title_cn": "铁路罐车及部件（墨西哥）裁定",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "· 文种：初裁裁定通告（701-TA-809、731-TA-1810，Preliminary），2026-12-04 表决并提交，12-09 刊发。\n· 结论：有合理迹象表明，美国产业因墨西哥铁路罐车及部件（HTS 8606.10.00）的补贴进口与低于公平价值销售而实质受损，属肯定性初裁。\n· 背景：UTLX Manufacturing LLC（芝加哥）2026-09-30 申诉，10-05 立案公告（91 FR 63308），10-21 举行公开会议。\n· 委员会同步启动终局阶段，待商务部作出肯定性初裁或终裁后另发终局日程通告。委员会意见见 USITC 刊物 5827。",
+        "tier": "note"
+      }
+    },
     {
       "board": "agencies",
       "date": "2026-12-08",
@@ -13,13 +115,13 @@
       "kind": "通告",
       "agency": "美联储（Federal Reserve）",
       "official_no": "2026-24886",
-      "title_cn": "美联储阳光法会议通告：讨论大型银行风险资本要求最终规则与 GSIB 附加费调整",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-08",
         "body": "· 文种与主体：美联储理事会依《阳光法》发布的公开会议通告（91 FR 80180，第 91 卷第 234 号）。\n· 会议安排：2026 年 12 月 10 日（周四）上午 10 时，华盛顿特区美联储委员会 Martin 大楼，会议状态为公开。\n· 讨论议题：修订风险资本要求的最终规则，对象为规模最大、国际活跃度最高的银行机构，以及其他受资本规则约束的银行机构；并调整美国全球系统重要性银行（GSIB）附加费及相关报告。\n· 信息边界：通告仅为会议议程，未附规则文本，最终规则内容以美联储后续正式发布为准；会议材料于会前约 20 分钟在官网公布，录像与文字稿于会后提供。",
         "tier": "note"
-      }
+      },
+      "title_cn": "美联储阳光法会议通告：讨论大型银行风险资本要求最终规则与 GSIB 附加费调整",
+      "domain": "金融/保险"
     },
     {
       "board": "agencies",
@@ -30,13 +132,13 @@
       "kind": "通告",
       "agency": "国际贸易委员会 USITC",
       "official_no": "2026-24823",
-      "title_cn": "USITC 无缝碳钢及合金钢管（中国）双反第三次五年复审加速复审日程（701-TA-469 / 731-TA-1168）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-08",
         "body": "· 文种与主体：USITC 依关税法 §751(c)(3) 发布加速五年复审日程通告（91 FR 80197），涉中国无缝碳钢及合金钢管双反令，案号 701-TA-469、731-TA-1168（第三次复审）。\n· 程序由来：立案见 91 FR 48939（2026-08-03）；2026 年 11 月 6 日委员会认定国内利益方答复充分、应诉方不足，无须全面复审。\n· 后续节点：工作人员报告 2027-02-04 提供给行政保护令名单，公开版随后发布；书面评论截止 2027-02-11，不得含新事实信息。\n· 期限延长：委员会认定本案异常复杂，依 19 U.S.C. 1675(c)(5)(B) 延长复审期最多 90 天。\n· 信息边界：通告仅涉日程，不含裁决结论；双反令复审期间继续有效。",
         "tier": "note"
-      }
+      },
+      "title_cn": "USITC 无缝碳钢及合金钢管（中国）双反第三次五年复审加速复审日程（701-TA-469 / 731-TA-1168）",
+      "domain": "贸易/关税"
     },
     {
       "board": "agencies",
