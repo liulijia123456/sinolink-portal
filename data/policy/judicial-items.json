@@ -1,9 +1,207 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-08 17:29",
-  "count": 186,
+  "updated_at": "2026-12-10 18:41",
+  "count": 197,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-09",
+      "title": "Salazar v. Paramount Global",
+      "url": "https://www.courtlistener.com/opinion/11423500/salazar-v-paramount-global/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "美国最高法院",
+      "summary": "(Slip Opinion) OCTOBER TERM, 2026 1 Syllabus NOTE: Where it is feasible, a syllabus (headnote) will be released, as is being done in connection with this case, at the time the opinion is issued. The syllabus constitutes no part of the opinion of the Court but has been prepared by the Reporter of Decisions for the convenience of the reader. See United States v. Detroit Timber",
+      "official_no": "",
+      "title_cn": "Salazar 诉派拉蒙全球（涉《视频隐私保护法》「消费者」定义）",
+      "domain": "科技/AI",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "【政策背景】\n1988 年《视频隐私保护法》（VPPA）源于 1987 年大法官提名人 Robert Bork 的录像带租赁清单被录像店交予记者。该法禁止「录像带服务提供者」未经消费者知情书面同意故意披露与消费者有关的可识别个人信息，并设每次违法 2,500 美元法定赔偿。近年网站普遍嵌入追踪像素、将观看行为回传广告平台，相关集体诉讼增多。争点在「消费者」的定义，即「从录像带服务提供者处租用、购买或订阅商品或服务的任何租用人、购买人或订阅人」，是否限于视频商品或服务。\n\n【核心内容】\n最高法院 2026 年 12 月 9 日就 No. 25-459 判决，Gorsuch 大法官主笔，全院一致，Barrett 大法官协同。派拉蒙全球旗下 247Sports 为大学体育网站，视频中嵌入「Meta 像素」，用户若已登录 Facebook 并以同一浏览器打开视频，Facebook 即可识别该用户及其观看内容。原告 Salazar 曾访问该网站并订阅其电子邮件通讯，主张派拉蒙未经同意披露其可识别个人信息。地区法院认为「商品或服务」限于视频，因原告未主张租用、购买或订阅派拉蒙视频商品或服务而驳回起诉，第六巡回维持。\n\n法院认定：个人只要从录像带服务提供者处租用、购买或订阅任何商品或服务即属「消费者」，法律不要求标的本身为视频。理由为：该短语无专门法定含义，应按立法时通常含义理解；同一定义句中「可识别个人信息」被界定为识别个人「请求或获取特定视频材料或服务」的信息，足见国会知道如何限定于视频，其在「消费者」定义中省略该修饰语应推定为有意；介词「from」仅表来源而非性质；标题与章节名不得限缩明文。「仅购买糖果者亦成消费者」的异常不成立，因主体资格与受保护信息范围系两个独立要件。判决撤销并发回（133 F. 4th 642），并指派拉蒙未获审理的抗辩可于发回后主张。\n\n【要点提炼】\n其一，判决仅解决主体资格，未扩张受保护信息范围。其二，订阅非视频类服务的访客可落入该法，但是否构成违法披露仍取决于信息内容与其余要件。其三，判决未处理其余抗辩、损害赔偿与集体认证，实体责任未终局。",
+        "tier": "full"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-09",
+      "title": "Richard Stanley, Jr. v. Brown County Election Board",
+      "url": "https://www.courtlistener.com/opinion/11425817/richard-stanley-jr-v-brown-county-election-board/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第七巡回上诉法院",
+      "summary": "Stanley and Clark for summary judgment and a preliminary injunction. In ruling in the Board’s favor, the",
+      "official_no": "",
+      "title_cn": "Stanley 诉布朗县选举委员会（政党五年参选禁令合宪性）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "布朗县共和党人 Richard Stanley 与 Tim Clark 于 2024 年 12 月向县党申诉，指县党主席违反州党规则。2025 年 1 月州党官员听证后驳回申诉，却转而认定二人违规，禁止其五年内以共和党身份参选，布朗县选举委员会同意执行该禁令。\n\n2025 年 7 月二人起诉选举委员会，主张禁令侵犯第一与第十四修正案权利。地区法院认定二人具备起诉资格，但依第七巡回 Hero 诉莱克县选举委员会案（42 F. 4th 768）驳回起诉。\n\n第七巡回 2026 年 12 月 9 日维持（No. 26-1186，Scudder 主笔）：本案与 Hero 相同，州法在禁令期满前为二人保留其他进入选票的途径，且无证据显示禁令基于种族、宗教等恶意理由。判决未评价州党内部处分程序的合法性。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-09",
+      "title": "Skywave Networks, LLC v. William DiSomma",
+      "url": "https://www.courtlistener.com/opinion/11425679/skywave-networks-llc-v-william-disomma/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第七巡回上诉法院",
+      "summary": "FCC risk criminal penalties and administrative sanctions, including license revocation. See id. § 312(a)(1)",
+      "official_no": "",
+      "title_cn": "Skywave Networks 诉 DiSomma（FCC 实验牌照的 RICO 附带攻击）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "Skywave Networks 拟以短波网络从事高频交易，起诉 Jump Trading、Virtu Financial 等，指其与 10Band 公司构成 RICO 企业体，以虚假陈述取得 FCC 实验牌照商用。被告均不持牌照。\n\nSkywave 此前已就 10Band 牌照续展向 FCC 提复议申请，尚未获裁决。地区法院以缺乏事项管辖权驳回，认为该请求与 FCC 牌照决定不可分割地交织，依 § 402(b) 专属由特区巡回复审。\n\n第七巡回 2026 年 12 月 9 日维持（No. 26-1015，Scudder 主笔）：原告属受侵害之人；该条隐含排他；援引 RICO 不能规避；「被告不持牌」抗辩因原告自认企业体包含 10Band 而不成立。排除或属暂时，FCC 准予复议则可重返。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-09",
+      "title": "State of Washington v. Trump",
+      "url": "https://www.courtlistener.com/opinion/11425894/state-of-washington-v-trump/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第九巡回上诉法院",
+      "summary": "Ripeness / Separation of Powers / Preliminary Injunction The panel affirmed the",
+      "official_no": "",
+      "title_cn": "华盛顿州诉特朗普（性别肯定医疗联邦资助条件）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "华盛顿、俄勒冈、明尼苏达、科罗拉多四州及三名华盛顿大学医学院教授起诉特朗普政府，挑战第 14168 号与第 14187 号行政令，两令意图立即停止对性别肯定医疗的全部联邦资助。\n\n第九巡回 2026 年 12 月 9 日维持西区华盛顿联邦地区法院的初步禁令（No. 25-1922，McKeown 主笔，Bress 异议）。合议庭认定请求可予司法审查：原告面临资助丧失的现实风险，部分已实际失去资助。实体上原告很可能胜诉：以联邦资金条件设定国家政策属国会拨款权的典型事项，行政令构成对立法核心权力的正面侵入，不受非成文法越权审查之限；依面面无效标准，任何为执行该侵入而终止拨款的行为均不合法。其余初步禁令要素亦成立，州级禁令范围未滥用裁量。本案系初步禁令阶段裁判，未对两令最终效力作终局判断。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-09",
+      "title": "March for Our Lives Idaho v. McGrane",
+      "url": "https://www.courtlistener.com/opinion/11425685/march-for-our-lives-idaho-v-mcgrane/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第九巡回上诉法院",
+      "summary": "in a prior appeal from the denial of a preliminary injunction in Tully v. Okeson (“Tully I”), the Seventh",
+      "official_no": "",
+      "title_cn": "March for Our Lives 爱达荷州分部诉 McGrane（学生证不得用于投票身份核验）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "2023 年爱达荷州议会通过 H.B. 124 与 H.B. 340，分别取消学生证作为投票与选民登记的有效身份核验方式。March for Our Lives 爱达荷州分部与爱达荷退休美国人联盟起诉州务卿 McGrane，主张两法依第二十六修正案歧视年轻选民。\n\n第九巡回 2026 年 12 月 9 日撤销地区法院对州务卿的简易判决并发回（No. 24-6376，de Alba 主笔）。合议庭先认定原告组织具备第三条起诉资格：其成员此前依赖学生证登记与投票，两法迫使其重新配置人力与经费。实体上认为存在实质性事实争议：立法机关宣称的防欺诈目的，与州务卿自认未发现学生证相关选民欺诈实例之间的落差，足以支撑对年龄歧视意图的质疑，须进一步审理。判决仅属程序性发回，未认定两法违宪。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-09",
+      "title": "Epic Tech, LLC v. Pen-Tech Associates, Inc.",
+      "url": "https://www.courtlistener.com/opinion/11423499/epic-tech-llc-v-pen-tech-associates-inc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "联邦巡回上诉法院",
+      "summary": "trict of Georgia denying Pen-Tech’s motion for sanctions under Federal Rule of Civil Procedure 11 and",
+      "official_no": "",
+      "title_cn": "Epic Tech 诉 Pen-Tech（专利诉讼 Rule 11 制裁与律师费裁量说理）",
+      "domain": "科技/AI",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "Pen-Tech 上诉佐治亚北区地区法院驳回其第 11 条制裁动议及律师费请求。Epic Tech 诉其侵犯专利，地区法院依 § 101 认定权利要求无效；Pen-Tech 主张原告起诉前已收到通知：Alice 案判决、专利商标局对三件关联申请的驳回、关联专利被认定无效的 Fusion Skill 案裁定。\n\n联邦巡回 2026 年 12 月 9 日撤销并发回（No. 2025-1624，Moore 首席主笔）；本意见因全院复审的法庭之友意见修改重发。法院认定地区法院未就基于有效性的通知理论提供可供审查的说理：未回应 Alice 是否构成通知，将审查史误作权利要求限缩，对 Fusion Skill 仅称问题不完全相同。法院不裁断是否违反第 11 条，以说理不足发回，费用归 Pen-Tech。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-09",
+      "title": "Public Employees for Environmental Responsibility v. Environmental Protection Agency",
+      "url": "https://www.courtlistener.com/opinion/11426089/public-employees-for-environmental-responsibility-v-environmental/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "so-called “reverse-FOIA” suit under the Administrative Procedure Act. Canadian Com. Corp. v. Dep’t of Air",
+      "official_no": "",
+      "title_cn": "公共雇员环境责任组织诉美国环保局（TSCA 商业信息 FOIA 与反向 FOIA 合并审理）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "两案合并。环保局就 Inhance Technologies 塑料容器工艺中无意生成危险化学品向其索取信息，Inhance 依《有毒物质控制法》（TSCA）主张商业机密，PEER 与环境健康中心则依《信息自由法》（FOIA）请求公开。环保局公开大部分但保留部分，双方均不满：PEER 与环健中心请求披露，Inhance 提「反向 FOIA」之诉请求阻止披露。\n\n特区联邦地区法院 2026 年 12 月 9 日判决（Boasberg），认定环保局的平衡处置适当：已披露部分剥离语境后对竞争者助益有限，不属 TSCA 保护；并驳回 FOIA 原告「汇总数据均应披露」的主张。处置：反向 FOIA 案对环保局准予简易判决、驳回 Inhance；FOIA 案对环保局与 Inhance 准予、驳回原告。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-08",
+      "title": "Standard Wellness Utah, LLC v. DEA",
+      "url": "https://www.courtlistener.com/opinion/11397057/standard-wellness-utah-llc-v-dea/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区巡回上诉法院",
+      "summary": "28, 2026, the Acting Attorney General issued a final rule reclassifying certain medical marijuana products",
+      "official_no": "",
+      "title_cn": "Standard Wellness Utah 等诉缉毒局（医用大麻附表三过渡期交易中止）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "2026 年 4 月，缉毒局（DEA）规则首次将部分医用大麻产品由附表一调至附表三，并为 60 日内申请者设「及时申请」通道，允许其在申请待决期间依州牌照经营。2026 年 10 月 30 日，DEA 致函所有及时申请人，称其与注册者不得与既非及时申请人亦非注册者的实体从事附表三医用大麻活动，限 11 月 29 日前建立合规供应链。数家持州牌照企业请求中止该函件效力。\n\n特区巡回 2026 年 12 月 8 日发布合议庭命令（No. 26-1324），准予法庭之友参加，解除 11 月 25 日行政性中止，驳回紧急中止动议。法院未裁实体，假定申请人能证不可弥补损害，但衡平不利：即使申请人对该条解读正确，其交易对手仍违反联邦法；申请人业务多建立于违法期间；且该许可本身临时并受 DEA 裁量制约。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-08",
+      "title": "National Tps Alliance v. Mullin",
+      "url": "https://www.courtlistener.com/opinion/11397682/national-tps-alliance-v-mullin/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第九巡回上诉法院",
+      "summary": "office in January 2025, President Trump issued Executive Order (“EO”) No. 14159, entitled “Protecting the",
+      "official_no": "",
+      "title_cn": "全国 TPS 联盟诉 Mullin（委内瑞拉临时保护身份撤销之诉，最高法院发回重审）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "最高法院 2026 年 10 月 5 日准予调卷、撤销第九巡回判决并发回，要求依 Mullin 诉 Doe 案重审。该案认定 8 U.S.C. § 1254a(b)(5)(A) 剥夺法院受理针对国土安全部长就外国临时保护身份（TPS）指定、终止或延期所作任何决定的非宪法性主张的管辖权。\n\n第九巡回 2026 年 12 月 8 日重新判决（Nos. 25-5724、26-187，Wardlaw 主笔），维持地区法院部分简易判决及撤销委内瑞拉 TPS 撤销与终止的裁定。理由为：该管辖权条款不妨碍法院审理「国会从未授予部长撤销权」这一主张；TPS 条文未提及撤销权，撤销亦不同于条文明确规定的指定与终止；故先前认定不受动摇，部长撤销无授权，据此作出的终止亦属违法。行政性中止持续至本判决公布后七日。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-08",
+      "title": "Tennessee Citizens for Wilderness Planning v. U.S. Environmental Protection Agency",
+      "url": "https://www.courtlistener.com/opinion/11398861/tennessee-citizens-for-wilderness-planning-v-us-environmental-protection/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "law,” in violation of CERLCA and the Administrative Procedure Act (“APA”). Id. ¶¶ 3, 267–285.",
+      "official_no": "",
+      "title_cn": "田纳西荒野规划公民组织诉美国环保局（橡树岭保护区 CERCLA 清理，部分驳回并移送）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "原告就田纳西州橡树岭保护区危险废物清理起诉能源部与环保局。被告提部分驳回并移送管辖动议：请求驳回第 3 项诉因，该诉因主张被告未履行《综合环境反应、赔偿与责任法》（CERCLA）下清理危险废物的强制义务；其余诉因依 CERCLA 管辖条款移送田纳西东区联邦地区法院。\n\n哥伦比亚特区联邦地区法院 2026 年 12 月 8 日准许该动议（Civil Action No. 25-cv-2218，Kollar-Kotelly 法官）：第 3 项诉因驳回，其余诉因移送田纳西东区，并驳回原告修改起诉状的请求。\n\n需说明者，数据源将该条目题名为田纳西荒野规划公民组织诉美国环保局，判决书正文抬头将原告列为 Foundation for Global Sustainability 等，二者系同一文书。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-08",
+      "title": "Doe v. Rubio",
+      "url": "https://www.courtlistener.com/opinion/11425872/doe-v-rubio/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "claims for unreasonable delay under the Administrative Procedure Act and for mandamus. Id., ¶¶ 33–43.",
+      "official_no": "",
+      "title_cn": "Doe 诉鲁比奥（阿富汗特殊移民签证迟延之诉的匿名诉讼申请）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-10",
+        "body": "原告为在阿富汗为美军工作的阿富汗国民。2023 年 6 月申请《阿富汗盟友保护法》下特殊移民签证所需的「首席使命」批准；政府确认材料完备后逾三年未作决定。原告提起 pro se 之诉，依《行政程序法》主张不合理迟延并请求职务执行令。\n\n特区联邦地区法院 2026 年 12 月 8 日仅就匿名诉讼与封存动议裁定（Civil Action No. 26-4141，Boasberg 首席法官）。法院依特区巡回 In re Sealed Case 案五因素审查，认定四项支持匿名：事由敏感且高度私密；披露身份将使在塔利班控制下的亲属面临报复风险；被告为政府，诉讼仅求个别救济；被告已掌握原告档案。法院准予匿名立案并封存含身份信息的声明，但须提交脱敏版本。该裁定受随机分配法官再考虑，签证实体请求未审理。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-07",
@@ -86,13 +284,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "1 (Compl.), ¶¶ 1, 13–14. They seek a preliminary injunction preventing the federal government from",
       "official_no": "",
-      "title_cn": "RETN 美国公司诉商务部（涉 ICTS 禁令的诉讼文书封存范围）",
-      "domain": "电信/媒体",
       "brief": {
         "at": "2026-12-08",
         "body": "哥伦比亚特区联邦地区法院首席法官 Boasberg 于 2026 年 12 月 7 日就 RETN 美国公司诉商务部案的文书封存申请作出裁定，部分准许、部分驳回。\n\n案件实体争议为商务部依信息和通信技术与服务（ICTS）审查程序作出的终局认定，案号 ICTS-2025-006，2026 年 12 月 1 日刊登于《联邦公报》，禁止该英国独立电信运营商在美国境内及与美国主体开展业务。原告请求初步禁令阻止该禁令生效。\n\n法院依 Hubbard 六因素逐项审查：涉及公司机密商业信息的部分准许涂黑；但披露行政机关作出禁令所依据的事实与法律理由涉及重大公共利益，四项因素不支持封存，故责令将机关初审与终局认定连同涂黑后的起诉书、禁令动议一并公开归档。本裁定仅处理封存范围，未触及禁令本身的合法性。",
         "tier": "note"
-      }
+      },
+      "title_cn": "RETN 美国公司诉商务部（涉 ICTS 禁令的诉讼文书封存范围）",
+      "domain": "电信/媒体"
     },
     {
       "board": "judicial",
