@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-08T12:54:17+08:00",
+ "updated_at": "2026-12-10T15:45:17+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 5,
-   "added": 0,
+   "fetched": 4,
+   "added": 4,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 1,
+   "added": 5,
    "error": ""
   },
   {
@@ -27,10 +27,10 @@
    "name": "Treasury",
    "type": "html",
    "url": "https://home.treasury.gov/news/press-releases",
-   "status": "empty",
+   "status": "error",
    "fetched": 0,
    "added": 0,
-   "error": ""
+   "error": "URLError: <urlopen error [Errno 54] Connection reset by peer>"
   },
   {
    "agency": "内政部",
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 4,
+   "added": 10,
    "error": ""
   },
   {
@@ -87,10 +87,10 @@
    "name": "Justice",
    "type": "html",
    "url": "https://www.justice.gov/news",
-   "status": "error",
-   "fetched": 0,
-   "added": 0,
-   "error": "RuntimeError: 渲染返回空页面"
+   "status": "ok",
+   "fetched": 12,
+   "added": 12,
+   "error": ""
   },
   {
    "agency": "农业部",
@@ -165,6 +165,471 @@
  ],
  "items": [
   {
+   "date": "2026-12-10",
+   "title": "Secretary of State Marco Rubio Remarks to the Press",
+   "title_cn": "国务卿鲁比奥举行第二届年终记者会",
+   "agency": "国务院",
+   "kind": "讲话",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Washington, D.C. Press Briefing Room Secretary of State Marco Rubio Remarks to the Press Remarks December 9, 2026 SECRETARY RUBIO: All right. Welcome to the second annual end-of-year press conference. And last year I think we went two hours. So, I can’t promise you two hours today. Maybe. We’ll see. Well, it depends entirely on your questions. Just a couple points o",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥在国务院新闻发布厅举行第二届年终记者会。\n· 今年国务院签发护照2530万本，计划实现全程线上办理。\n· 与36国签署卫生合作备忘录，涉及项目逾270亿美元。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Providing An Order Of Succession Within The Department of Justice",
+   "title_cn": "总统签署司法部代理检察长继任顺序令",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 总统依据《1998年联邦职位空缺改革法》签署司法部继任顺序行政令。\n· 令文依次列出副部长、副总检察长、联邦总律师等十余位官员为代理顺序。\n· 第二条设例外条款，总统保留另行指定代理司法部长的裁量权。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law",
+   "title_cn": "总统签署锂电池安全等六项国会法案",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 总统于2026年12月9日签署六项国会法案成为法律。\n· 内容涉及锂电池消费安全标准、被盗退税支票补发与农村小企业融资。\n· 另含弱势成年人金融剥削防范、联邦合同学历要求及海外人质税务宽免。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Disrupting Cártel de Jalisco Nueva Generación’s Financial Network",
+   "title_cn": "美国制裁墨西哥哈利斯科新世代贩毒集团34个目标",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/disrupting-cartel-de-jalisco-nueva-generacions-financial-network/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Disrupting Cártel de Jalisco Nueva Generación’s Financial Network Press Statement December 9, 2026 Today, the United States is sanctioning 34 individuals and entities tied to the Mexico-based Cártel de Jalisco Nueva Generación (CJNG), a violent terrorist cartel that traffics deadly narcotic drugs into the United States, threatening our commun",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 美国对与哈利斯科新世代贩毒集团相关34名个人和实体实施制裁。\n· 对象包括集团头目「园丁」弗洛雷斯·席尔瓦的关联人员与腐败官员。\n· 措施依据第14059号与第13224号行政令，由财政部海外资产控制办公室执行。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Three Memphis Gang Members Sentenced for Racketeering, Robbery, Gun Crimes, and Drug Crimes",
+   "title_cn": "孟菲斯黑帮三名成员因敲诈抢劫等罪被判刑",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/three-memphis-gang-members-sentenced-racketeering-robbery-gun-crimes-and-drug-crimes",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 孟菲斯「青年帮」三名成员因敲诈共谋、抢劫、枪击致死与贩毒被判刑。\n· 尼尔森因2023年5月持械抢劫枪击致死等罪名获刑25年。\n· 史密斯与考克斯因敲诈共谋分别被判100个月和210个月监禁。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Justice Department Secures Agreement Ending Race and National Origin Discrimination in Housing Resources in Multnomah County, Oregon",
+   "title_cn": "司法部与俄勒冈州马尔特诺马县达成住房歧视和解",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-secures-agreement-ending-race-and-national-origin-discrimination-housing",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 俄勒冈州马尔特诺马县自愿和解司法部依《公平住房法》展开的调查。\n· 调查针对该县以「文化特定服务兴趣」加分的无家可归者住房筛查工具。\n· 和解要求取消种族与国籍相关评分、重新评分并接受监督。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Justice Department Files Complaint Against Manufacturers and Retailers of Allegedly Imminently Hazardous Immersion Water Heaters",
+   "title_cn": "司法部起诉14家中国浸入式热水器厂商与零售商",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-files-complaint-against-manufacturers-and-retailers-allegedly-imminently",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 司法部与消费品安全委员会起诉14家中国浸入式热水器制造商与零售商。\n· 诉状称产品离水通电后数分钟内过热起火，构成紧迫危险。\n· 委员会已收到224起火灾报告，并请求法院命令强制召回。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Illegal Alien Siblings from Honduras Plead Guilty to Alien Smuggling and Fraudulently Sponsoring Unaccompanied Alien Child",
+   "title_cn": "洪都拉斯籍兄妹承认走私儿童并虚假申请监护",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/illegal-alien-siblings-honduras-plead-guilty-alien-smuggling-and-fraudulently-sponsoring",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 洪都拉斯籍非法移民门多萨·丰塞卡31岁，认罪走私无人陪伴儿童。\n· 其25岁妹妹卡斯蒂略·丰塞卡已于10月13日就同项指控认罪。\n· 二人为一名15岁尼加拉瓜女孩提交虚假担保申请以取得监护。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Energy Department Announces $3 Billion Loan to Strengthen Grid Reliability and Energy Security in Hawaii",
+   "title_cn": "能源部向夏威夷电力公司提供30亿美元贷款",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 能源部能源主导融资办公室向夏威夷电力公司提供至多30亿美元有条件贷款。\n· 资金用于瓦亚乌电厂换装至多253兆瓦燃气轮机及毛伊岛40兆瓦储能。\n· 项目预计为夏威夷家庭与企业节省约22.5亿美元电费。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Sexual Predators",
+   "title_cn": "ICE逮捕五名杀人及性侵重罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/09/worst-worst-ice-arrests-murderers-pedophiles-and-sexual-predators",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 12月8日，移民与海关执法局在全国逮捕五名有重罪定罪的非法移民。\n· 五人来自墨西哥、危地马拉与萨尔瓦多，罪名含谋杀、贩毒与性侵未成年人。\n· 洛佩斯-克鲁斯因侵害13岁以下儿童在伊利诺伊州库克县被定罪。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "STICKY BANDIT: ICE Lodges Detainer for Illegal Alien Charged with More Than 20 Jewelry Robberies in Washington, D.C.",
+   "title_cn": "ICE就对华盛顿特区22起珠宝抢劫嫌犯发拘留令",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/09/sticky-bandit-ice-lodges-detainer-illegal-alien-charged-more-20-jewelry-robberies",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 委内瑞拉籍非法移民加拉维斯·阿尔图韦12月3日在华盛顿特区被捕。\n· 其被指在2026年实施22起珠宝抢劫，已就3起正式起诉、另19起依合理根据起诉。\n· 移民与海关执法局已于12月5日向联邦法警局递交拘留令。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "SANCTUARY INSANITY: DHS Condemns Governor Spanberger and Fairfax County, Virginia Sanctuary Politicians for RELEASING Illegal Alien Child Rapist from Jail",
+   "title_cn": "国安部谴责弗吉尼亚州费尔法克斯县释放强奸儿童嫌犯",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/09/sanctuary-insanity-dhs-condemns-governor-spanberger-and-fairfax-county-virginia",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 危地马拉籍非法移民塞哈-克韦多12月3日因持械抢劫与绑架被定罪。\n· 费尔法克斯巡回法院法官陈约翰驳回撤销保释请求，其当庭获释。\n· 该嫌犯有强奸12岁以下女童指控，县监狱曾两次拒绝执行拘留令。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Illegal Alien Arrested with Firearms After Obama-Appointed Judge Ordered Him Released from ICE Custody",
+   "title_cn": "法官下令释放后墨西哥籍非法移民再因持枪被捕",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/09/illegal-alien-arrested-firearms-after-obama-appointed-judge-ordered-him-released",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 墨西哥籍非法移民加拉维斯-纳赫拉5月28日在拉斯维加斯被逮捕。\n· 内华达联邦地区法院法官布卢沃8月28日准予人身保护令，次日获释。\n· 12月4日其因非法持枪再次被捕，移民部门同日发出拘留令。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
+   "title_cn": "第一夫人延续节日传统探访国家儿童医院",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 第一夫人梅拉尼娅探访华盛顿国家儿童医院，延续每年节日探访传统。\n· 她在心脏重症监护室看望患儿，并在医院中庭为儿童朗读绘本。\n· 她向医护人员致谢，称患儿与家属的坚韧令其深受感动。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
+   "title_cn": "第一夫人为住院患儿朗读《圣诞老鼠》绘本",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 第一夫人梅拉尼娅在国家儿童医院为中庭患儿朗读绘本《圣诞老鼠》。\n· 该绘本由迈克尔·布朗于1966年创作，讲述处境不定义个人潜能。\n· 她表示希望此次探访能为患儿和医护人员增添节日喜悦。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Secretary Rubio’s Call with Turkish Foreign Minister Fidan",
+   "title_cn": "国务卿鲁比奥与土耳其外长菲丹通话",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-turkish-foreign-minister-fidan-3/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Call with Turkish Foreign Minister Fidan Readout December 8, 2026 Secretary of State Marco Rubio spoke today with Turkish Foreign Minister Hakan Fidan. The Secretary and the Foreign Minister discussed regional dynamics and the importance of continued U.S.-Türkiye cooperation in support of peace and stability. They also discussed preparations for the upcomi",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥与土耳其外长菲丹通话，就地区形势交换意见。\n· 双方强调继续推进美土合作对地区和平与稳定的重要性。\n· 通话内容还包括即将举行的二十国集团峰会的筹备工作。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Secretary Rubio’s Call with Romania Foreign Minister Neculăescu",
+   "title_cn": "鲁比奥与罗马尼亚外长内库拉埃斯库通话",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Call with Romania Foreign Minister Neculăescu Readout December 8, 2026 Secretary of State Marco Rubio spoke with Romania Foreign Minister Dan Neculăescu to welcome him to office and to extend appreciation for Romania’s continued support as a reliable NATO ally. The Secretary and Foreign Minister also discussed regional security and reviewed opportunities t",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥与罗马尼亚外长内库拉埃斯库通话，祝贺其就任。\n· 鲁比奥感谢罗马尼亚作为可靠北约盟国提供的持续支持。\n· 双方讨论扩大防务、能源、基础设施与关键矿产领域合作。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Sanctioning the Baranskyi Iranian Oil Network and an Iranian Prison Responsible for Human Rights Abuses",
+   "title_cn": "美国制裁伊朗油运网络及拉坎监狱",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-the-baranskyi-iranian-oil-network-and-an-iranian-prison-responsible-for-human-rights-abuses/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Sanctioning the Baranskyi Iranian Oil Network and an Iranian Prison Responsible for Human Rights Abuses Press Statement December 8, 2026 Under Operation Economic Outcast, the United States is using every diplomatic and economic tool available to isolate the Iranian regime, sever its economic lifelines, and protect the United States, our partn",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 美国制裁俄罗斯籍人士巴兰斯基领导的伊朗石油非法航运网络。\n· 该网络以欧洲、中东与东亚家族企业掩护船东与货物来源。\n· 国务院同时认定拉什特市拉坎监狱严重侵犯人权并予制裁。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "U.S. Seizes More than 468,000 Kilograms of Meth Precursor Chemicals Sent from China Destined for Mexican Drug Cartels Following Homeland Security Task Force Investigation",
+   "title_cn": "美方查获自中国发往墨西哥贩毒集团的46.8万公斤制毒原料",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/us-seizes-more-468000-kilograms-meth-precursor-chemicals-sent-china-destined-mexican-drug",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 国土安全调查局今年查获逾46.8万公斤拟供墨西哥贩毒集团的制毒化学品。\n· 布兰奇与穆林12月8日在得州帕萨迪纳联合宣布，称可制逾20万公斤冰毒。\n· 行动代号「九头蛇」，依据四份恐怖主义没收令在公海实施查扣。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+   "title_cn": "司法部追加起诉三名向中国转运英伟达服务器人员",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 联邦大陪审团追加起诉中国籍邵某，指其共谋向中国转运英伟达服务器。\n· 同案廖某71岁美籍候审，张某53岁台湾籍与邵某在逃。\n· 三人被指以自有公司为掩护，为 Megaspeed 公司下单采购受管制芯片。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws",
+   "title_cn": "司法部起诉华盛顿州口罩禁令与庇护政策违宪",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 司法部起诉华盛顿州及州长弗格森、总检察长布朗等州官员。\n· 诉状指州法禁止联邦执法人员戴口罩并以诉讼追责，构成违宪规制。\n· 诉状称《保持华盛顿运转法》致犯罪嫌疑人获释而非移交移民部门。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Justice Department Finds Nashville Engaged in Racial Discrimination Through Contracting Program",
+   "title_cn": "司法部认定纳什维尔合同项目存在种族歧视",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-finds-nashville-engaged-racial-discrimination-through-contracting-program",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 司法部认定纳什维尔与戴维森县合同项目存在种族与国籍歧视。\n· 该项目自2019年起按种族设定分包目标，违反《1964年民权法》第六条。\n· 司法部已发出认定函，限其10日内自愿整改，否则将采取进一步行动。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Extradited Colombian National Pleads Guilty for Role in Human Smuggling Scheme Involving Disappearance of Boat Carrying 40 Aliens and 2 Captains",
+   "title_cn": "引渡至美的哥伦比亚籍蛇头认罪，涉40名偷渡者失踪",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/extradited-colombian-national-pleads-guilty-role-human-smuggling-scheme-involving",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 53岁哥伦比亚籍里韦拉·奥胡埃拉自哥伦比亚引渡后当庭认罪。\n· 其参与走私数百名移民，2024年一艘载40名移民与2名船长的船失踪。\n· 该案另一被告利内罗·平托亦已认罪，量刑日期尚未确定。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Chemical Company Pleads Guilty and Is Sentenced for Years of Environmental Crimes Committed at Multiple Locations",
+   "title_cn": "撒切尔化工承认多州环境犯罪并缴纳1100万美元罚金",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/chemical-company-pleads-guilty-and-sentenced-years-environmental-crimes-committed-multiple",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 撒切尔公司及三家子公司在犹他、佛州、纽约与亚利桑那实施环境犯罪。\n· 和解合计罚金1100万美元，并处五年缓刑与合规整改要求。\n· 调查始于盐湖城厂区二氧化硫泄漏，波及员工、邻企员工与过路司机。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Arizona Tax Preparer Sentenced for Filing False Tax Returns as Part of a Nationwide Abusive-Trust Tax Shelter Scheme",
+   "title_cn": "亚利桑那州75岁报税员因虚假信托避税获刑27个月",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/arizona-tax-preparer-sentenced-filing-false-tax-returns-part-nationwide-abusive-trust-tax",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 亚利桑那州75岁报税员埃尔斯沃思因协助制作虚假申报获刑27个月。\n· 2017至2023年间其为约60名客户制作逾500份虚假税表并隐匿收入。\n· 其协助隐匿收入逾6000万美元，致联邦税收损失约1700万美元。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "WOW.DHS.GOV: To Mark One Year Since Launch of Worst of the Worst Website, DHS Adds Another 5,000 Illegal Aliens to Site",
+   "title_cn": "国安部「最恶劣者」网站上线一周年新增五千人",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/08/wowdhsgov-mark-one-year-launch-worst-worst-website-dhs-adds-another-5000-illegal",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 「最恶劣者」网站上线满一年，新增5000名非法移民，总数逾4.5万人。\n· 网站于2025年12月8日启动，可检索移民执法局在全美逮捕者的犯罪记录。\n· 国安部称同期针对联邦执法人员的袭击增加逾1600%。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "WORST OF THE WORST: ICE Arrests Violent Assailants, Drug Traffickers, and Alien Smugglers",
+   "title_cn": "ICE逮捕暴力袭击、贩毒与走私人口的五名非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/08/worst-worst-ice-arrests-violent-assailants-drug-traffickers-and-alien-smugglers",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 12月7日，移民与海关执法局逮捕五名有重罪定罪的非法移民。\n· 其中四名来自墨西哥，一人来自亚美尼亚，罪名含严重袭击与贩毒。\n· 桑切斯-埃斯基韦尔在犹他州普罗沃法院被判三项持有危险药物罪。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "ICE Demands Accountability for Unauthorized Disclosure of Sealed Court Records",
+   "title_cn": "ICE要求追究旧金山纪事报披露封存庭审录像责任",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/08/ice-demands-accountability-unauthorized-disclosure-sealed-court-records",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 国安部谴责《旧金山纪事报》11月25日刊发封存的执法记录仪视频。\n· 该案为非法移民格雷罗·罗莫提起的人身保护令诉讼，视频由法院保管。\n· 政府已申请听证查明泄露责任，法官怀斯定于12月15日开庭。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "ICE, CBP, and Local Law Enforcement Apprehend French Alien Charged with Murder After Nearly Beheading Woman in Front of Children’s Center",
+   "title_cn": "法国籍嫌犯在奥马哈杀害儿童中心员工后机场被捕",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/08/ice-cbp-and-local-law-enforcement-apprehend-french-alien-charged-murder-after",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 法国籍人士坎马赫被控于11月24日在奥马哈一级谋杀22岁女子贝克尔。\n· 受害者为儿童中心员工，嫌犯在其上班途中持刀袭击并试图斩首。\n· 其在明尼阿波利斯-圣保罗机场被捕，11月30日对县监狱发拘留令。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Homeland Security Task Force Investigation Results in Seizure of 468,000 Kilograms of Meth Precursor in Major Disruption to Mexican Cartels",
+   "title_cn": "国土安全部通报查获46.8万公斤冰毒前体创纪录",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/08/homeland-security-task-force-investigation-results-seizure-468000-kilograms-meth",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 国土安全特别工作组查获逾46.8万公斤冰毒前体，较原纪录高出近五成。\n· 货物于2026年2月至6月由中国运往墨西哥锡那罗亚集团控制的制毒点。\n· 休斯敦工作组依四份没收令在公海与境外实施查扣，行动代号「九头蛇」。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "BEST OF THE BEST: Heroic Off-Duty ICE Officer Saves Multiple Lives Following Fatal Shooting in Texas",
+   "title_cn": "休班ICE执法官在得州枪击现场施救挽救三人",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/08/best-best-heroic-duty-ice-officer-saves-multiple-lives-following-fatal-shooting",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 休班移民执法局递解官阿雷瓦洛10月18日在得州汉布尔枪击现场施救。\n· 他先救治头部中弹的重伤员，再为其余三人施救，三人均生还。\n· 其中一名36岁、有三个孩子的父亲头部中弹，当场死亡。"
+   }
+  },
+  {
    "date": "2026-12-07",
    "title": "Secretary of State Marco Rubio at the Kennedy Center Honors Medallion Dinner",
    "title_cn": "国务卿鲁比奥在肯尼迪中心荣誉奖章晚宴发表讲话",
@@ -177,6 +642,21 @@
     "at": "2026-12-07",
     "tier": "news",
     "body": "· 12月6日，国务卿鲁比奥在华盛顿国务院本杰明·富兰克林厅出席肯尼迪中心荣誉奖章晚宴并致辞。\n· 鲁比奥称当晚旨在表彰美国艺术成就，并谈及美国音乐、影视与戏剧在全球的传播。\n· 他表示这是其任内第二次在该厅举办此项活动，并感谢国务院筹办团队与赞助方。"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material",
+   "title_cn": "科罗拉多州男子利用超级智能生成儿童性虐待材料获罪",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-07",
+    "tier": "news",
+    "body": "· 66岁科罗拉多州戈尔登市居民安德胡布经陪审团裁定六项罪名成立。\n· 其通过暗网获取儿童性虐待材料，并用超级智能工具生成露骨图像。\n· 案件由联邦调查局丹佛办事处侦办，属「安全童年计划」组成部分。"
    }
   },
   {
