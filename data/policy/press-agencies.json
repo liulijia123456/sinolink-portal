@@ -1,6 +1,6 @@
 {
  "board": "agencies",
- "updated_at": "2026-12-05T10:18:07+08:00",
+ "updated_at": "2026-12-10T18:37:27+08:00",
  "sources": [
   {
    "agency": "美联储（Federal Reserve）",
@@ -9,7 +9,7 @@
    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
    "status": "ok",
    "fetched": 20,
-   "added": 1,
+   "added": 2,
    "error": ""
   },
   {
@@ -54,6 +54,36 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-09",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "title_cn": "美联储发布12月8—9日FOMC会议经济预测",
+   "agency": "美联储（Federal Reserve）",
+   "kind": "新闻稿",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "source": "Federal Reserve",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 美联储理事会与联邦公开市场委员会12月9日发布经济预测材料。\n· 相关表格与图表汇总12月8日至9日FOMC会议参会者所作的经济预测。\n· 材料随会议声明一并公布，另提供PDF版本与无障碍格式材料。"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Federal Reserve issues FOMC statement",
+   "title_cn": "美联储12月会议发布FOMC声明",
+   "agency": "美联储（Federal Reserve）",
+   "kind": "声明",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": "Federal Reserve",
+   "summary": "Federal Reserve issues FOMC statement",
+   "brief": {
+    "at": "2026-12-09",
+    "tier": "news",
+    "body": "· 美联储12月9日发布联邦公开市场委员会声明，以12比0的表决结果通过。\n· 委员会将联邦基金利率目标区间上调25个基点，至4%至4.25%。\n· 声明称经济活动正强劲扩张，通胀仍处高位，将继续维持充足准备金政策。"
+   }
+  },
   {
    "date": "2026-12-04",
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
