@@ -1,6 +1,6 @@
 {
  "board": "agencies",
- "updated_at": "2026-12-10T18:37:27+08:00",
+ "updated_at": "2026-12-11T14:30:46+08:00",
  "sources": [
   {
    "agency": "美联储（Federal Reserve）",
@@ -9,7 +9,7 @@
    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
    "status": "ok",
    "fetched": 20,
-   "added": 2,
+   "added": 1,
    "error": ""
   },
   {
@@ -54,6 +54,21 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-10",
+   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "title_cn": "美联储等三机构发布资本监管框架最终规则",
+   "agency": "美联储（Federal Reserve）",
+   "kind": "新闻稿",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "source": "Federal Reserve",
+   "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 美联储、联邦存款保险公司与货币监理署12月10日联合发布该最终规则。\n· 规则精简风险资本要求，最大国际化银行由两套算法改为一套，落地巴塞尔III最后部分。\n· 资产1000亿美元以上银行须将部分证券未实现损益计入监管资本，2028年1月1日生效。"
+   }
+  },
   {
    "date": "2026-12-09",
    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
