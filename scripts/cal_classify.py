@@ -137,6 +137,9 @@ OVERRIDES = {
         {'cat': 'pol', 'topic': 'trade', 'actor': 'exec'},
     ('2027-07-01', 'USMCA 2027 年度联合审查'):
         {'cat': 'pol', 'topic': 'trade', 'actor': 'exec'},
+    # 规则类归 pol；所监管对象为联邦部门雇员申诉程序，故 topic=labor
+    ('2027-04-08', 'EEOC 联邦部门平等就业机会申诉规则生效'):
+        {'cat': 'pol', 'topic': 'labor', 'actor': 'agency'},
     ('2026-12-11', '联邦政府拨款截止日'):
         {'cat': 'pol', 'topic': 'fiscal', 'actor': 'congress'},
     ('2026-11-03', '2026 年中期选举日'):

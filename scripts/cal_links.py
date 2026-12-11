@@ -196,6 +196,10 @@ OVERRIDES = {
     ('2026-11-13', '中美贸易理事会首次会议'): [
         ('商务部新闻发言人栏目', 'https://www.mofcom.gov.cn/xwfb/xwfyrth/'),
     ],
+    ('2026-12-31', 'EXIM 出口信贷授权与 CTEP 计划届满'): [
+        ('众议员冈萨雷斯办公室新闻稿（重新授权条款已纳入 FY27 NDAA）', 'https://gonzalez.house.gov/media/press-releases/congressman-vicente-gonzalez-introduces-bill-increase-capital-small-businesses'),
+        ('H.R. 8800 立法进程（FY27 国防授权法，congress.gov）', 'https://www.congress.gov/bill/119th-congress/house-bill/8800'),
+    ],
     ('2026-12-14', 'G20 领导人峰会'): [
         ('G20 官网（美国主席国）', 'https://g20.org/'),
         ('政治报 11-18（多拉尔筹备通报）', 'https://www.politico.com/news/2026/11/18/florida-g20-doral-prep-traffic-protests-trump-01173712'),
@@ -227,9 +231,9 @@ OVERRIDES = {
         ('路透社 11-22（55 人投票与 28 票门槛，经 Internazionale 转载）', 'https://www.internazionale.it/ultime-notizie-reuters/2026/11/22/schumer-led-democrats-to-big-senate-win-now-some-say-they-need-a-new-leader'),
     ],
     ('2026-12-11', '联邦政府拨款截止日'): [
+        ('众议院拨款委员会 2026-12-09 新闻稿（众院通过 CR）', 'https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch'),
+        ('H.R.1520 立法进程（众院修正案与参院终结辩论动议）', 'https://www.congress.gov/bill/119th-congress/house-bill/1520'),
         ('公法 119-103 全文（govinfo）', 'https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf'),
-        ('H.R.6500 立法进程（congress.gov）', 'https://www.congress.gov/bill/119th-congress/house-bill/6500'),
-        ('The Hill 11-25（三处卡点：大麻禁令、对伊经费、国防追加）', 'https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline'),
     ],
     ('2026-12-06', '美股 23/5 延长交易时段启动'): [
         ('联邦公报 2026-07259（SEC 批准令，91 FR 20222）',
@@ -258,6 +262,7 @@ OVERRIDES = {
     ('2027-01-10', '中美关税休战延期期满'): [
         ('联邦公报 91 FR 72608（造船 301 暂停延至 2027-01-09）', 'https://www.federalregister.gov/citation/91-FR-72608'),
         ('联邦公报 91 FR 72610（178 项豁免延至 2027-01-09）', 'https://www.federalregister.gov/citation/91-FR-72610'),
+        ('路透社 2026-12-10（特朗普称将延长休战）', 'https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10'),
     ],
     ('2026-11-23', '中美农业工作组首次会议（北京）'): [
         ('商务部 11-25 日常新闻发布', 'https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_6e6ac6c48c544802b6f2b68e4ef07522.html'),
