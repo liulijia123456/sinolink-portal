@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-10T15:45:17+08:00",
+ "updated_at": "2026-12-11T14:39:21+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 4,
-   "added": 4,
+   "fetched": 7,
+   "added": 5,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 5,
+   "added": 4,
    "error": ""
   },
   {
@@ -27,10 +27,10 @@
    "name": "Treasury",
    "type": "html",
    "url": "https://home.treasury.gov/news/press-releases",
-   "status": "error",
+   "status": "empty",
    "fetched": 0,
    "added": 0,
-   "error": "URLError: <urlopen error [Errno 54] Connection reset by peer>"
+   "error": ""
   },
   {
    "agency": "内政部",
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 14,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -57,10 +57,10 @@
    "name": "Veterans Affairs",
    "type": "html",
    "url": "https://www.va.gov/opa/pressrel/",
-   "status": "error",
-   "fetched": 0,
-   "added": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "status": "ok",
+   "fetched": 11,
+   "added": 1,
+   "error": ""
   },
   {
    "agency": "国土安全部",
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 10,
+   "added": 3,
    "error": ""
   },
   {
@@ -166,6 +166,141 @@
  "items": [
   {
    "date": "2026-12-10",
+   "title": "Protecting Americans from Foreign Extremism",
+   "title_cn": "特朗普签署行政令强化签证审查限制极端分子入境",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 特朗普12月10日签署行政令，要求强化对外国人入境的安全审查。\n· 国务院签证官须审查申请人是否支持对妇女儿童的性犯罪等行为。\n· 行政令将《移民与国籍法》第215条a款权限授予国务卿执行。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Establishing the National Compact to Defeat Violent Crime",
+   "title_cn": "特朗普签署行政令设立全国打击暴力犯罪公约",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 特朗普12月10日签署行政令，与各州共建打击暴力犯罪全国公约。\n· 司法部长须在45天内拟定示范州法，含严重暴力罪30年强制最低刑。\n· 对三次重罪者判处不得假释的终身监禁，并清除州内全部犯罪帮派。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country",
+   "title_cn": "白宫发布事实清单说明外国极端分子入境限制措施",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 白宫12月10日发布事实清单，说明前一日签署的外国极端分子入境限制行政令。\n· 行政令要求国务院与公民及移民服务局采取额外措施防范相关人员入境。\n· 审查范围含性犯罪、危害执法人员、欺诈政府及敌视美国人等情形。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Fact Sheet: President Donald J. Trump Establishes The National Compact to Defeat Violent Crime",
+   "title_cn": "白宫发布事实清单介绍打击暴力犯罪公约内容",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 白宫12月10日发布事实清单，介绍同日签署的打击暴力犯罪公约行政令。\n· 公约由司法部长会同白宫政府间事务办公室与各州州长、议会共同推进。\n· 示范立法含30年至终身监禁、审前羁押及清除帮派等条款。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Congressional Bill H.R. 4624 Signed into Law",
+   "title_cn": "特朗普签署《穆罕默德·阿里美国拳击复兴法》",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 特朗普12月10日签署H.R. 4624《穆罕默德·阿里美国拳击复兴法》。\n· 法案设立统一拳击组织，实行反兴奋剂检测与反赌博政策。\n· 规定每回合最低报酬、合同最长期限及全行业医疗保险标准。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Terrorist Designation of AQAP Leaders",
+   "title_cn": "美国将两名阿拉伯半岛基地组织头目列为全球恐怖分子",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-aqap-leaders/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Terrorist Designation of AQAP Leaders Press Statement December 10, 2026 Today, the Department of State is designating al-Qa’ida in the Arabian Peninsula (AQAP) leaders Sa’ad bin Atef al-Awlaki and Ibrahim Ahmed Mahmoud al-Qosi, also known as Khubayb al-Sudani, as Specially Designated Global Terrorists. AQAP is responsible for numerous terrorist attacks including the",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 国务院12月10日将两名阿拉伯半岛基地组织头目列为特别认定全球恐怖分子。\n· 其中一人2024年出任该组织头目，公开号召袭击美国及盟友。\n· 另一人为该组织舒拉委员会成员，参与策划并督导对外行动。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Secretary Rubio’s Call with Jamaican Prime Minister Holness",
+   "title_cn": "国务卿鲁比奥与牙买加总理霍尔尼斯通话",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-jamaican-prime-minister-holness-3/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Call with Jamaican Prime Minister Holness Readout December 10, 2026 Secretary of State Marco Rubio spoke today with Jamaican Prime Minister Andrew Holness to reinforce the strong U.S.-Jamaica partnership and advance shared priorities.",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥12月10日与牙买加总理安德鲁·霍尔尼斯通话。\n· 双方重申美牙两国牢固的伙伴关系，并同意推进共同优先事项。\n· 该通话纪要由国务院发言人办公室于12月10日发布。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Secretary Rubio’s Call with Colombian President De La Espriella",
+   "title_cn": "国务卿鲁比奥与哥伦比亚总统德拉埃斯普列利亚通话",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-3/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Call with Colombian President De La Espriella Readout December 10, 2026 Secretary of State Marco Rubio spoke today with Colombian President Abelardo De La Espriella following his productive official visit to Barranquilla earlier this year. They both agreed to advance shared priorities.",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥12月10日与哥伦比亚总统德拉埃斯普列利亚通话。\n· 此次通话在今年哥伦比亚总统对巴兰基亚的正式访问之后举行。\n· 双方同意推进共同优先事项，通话纪要由国务院发言人办公室发布。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Secretary Rubio to Attend the G20 Leaders’ Summit in Miami",
+   "title_cn": "国务卿鲁比奥将赴迈阿密出席二十国集团领导人峰会",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-to-attend-the-g20-leaders-summit-in-miami/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio to Attend the G20 Leaders’ Summit in Miami Media Note December 10, 2026 Secretary of State Marco Rubio will travel to Miami, Florida from December 11–16 to participate in the G20 Leaders’ Summit . President Trump will host heads of state to drive economic growth and deliver prosperity for the American people. This Summit will conclude the U.S. host year. Und",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥12月11日至16日赴佛罗里达州迈阿密出席二十国集团领导人峰会。\n· 特朗普将在峰会接待各国元首，以推动经济增长、增进美国民众福祉。\n· 本届峰会结束美国主席国年度，G20回归促进经济繁荣的核心使命。"
+   }
+  },
+  {
+   "date": "2026-12-10",
    "title": "Secretary of State Marco Rubio Remarks to the Press",
    "title_cn": "国务卿鲁比奥举行第二届年终记者会",
    "agency": "国务院",
@@ -177,6 +312,231 @@
     "at": "2026-12-10",
     "tier": "news",
     "body": "· 国务卿鲁比奥在国务院新闻发布厅举行第二届年终记者会。\n· 今年国务院签发护照2530万本，计划实现全程线上办理。\n· 与36国签署卫生合作备忘录，涉及项目逾270亿美元。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Telemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme",
+   "title_cn": "佛州远程医疗公司业主因7.84亿美元医保欺诈被定罪",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/telemedicine-company-owner-convicted-784m-medicare-fraud-durable-medicine-equipment-scheme",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 新泽西联邦陪审团12月9日裁定佛州远程医疗公司业主哈里医保欺诈罪名成立。\n· 其通过境外呼叫中心诱使老年人接受不需要的矫形支具，向医保申报逾7.84亿美元。\n· 医保实际支付逾2.47亿美元，量刑定于4月22日在内瓦克举行。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Settlement with Carnival Corporation Addresses Nationwide Violations of the Clean Water Act by Cruise Ships that Illegally Discharged Wastewater in Coastal Waters Around the United States",
+   "title_cn": "嘉年华公司因邮轮非法排放废水与美国达成和解",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/settlement-carnival-corporation-addresses-nationwide-violations-clean-water-act-cruise-ships",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 司法部与环保署12月10日宣布与嘉年华公司就《清洁水法》违规达成和解。\n· 嘉年华须缴纳1010万美元民事罚款，并使全船队恢复合规。\n· 起诉书称2017年4月至2025年12月间88艘船在美国水域违规数千次。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme",
+   "title_cn": "佛州医疗人力公司业主因助1100万美元骗保获刑六个月",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/owner-medical-staffing-company-sentenced-6-months-prison-facilitating-11m-health-care-fraud",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 佛州医疗人力公司业主希勒12月9日被判六个月监禁。\n· 其公司向营销企业提供医生，促成约1.4万份不必要器械订单。\n· 医保因此支付1147万美元，其另须交出60.37万美元并赔偿同额款项。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "New Jersey Man Convicted of Terrorism Offenses Related to His Attempted Murder of Salman Rushdie Sentenced to 30 Years in Prison",
+   "title_cn": "袭击作家拉什迪的嫌犯因恐怖主义罪名获刑30年",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/new-jersey-man-convicted-terrorism-offenses-related-his-attempted-murder-salman-rushdie",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 新泽西州29岁男子马塔尔12月10日因恐怖主义罪名被判处30年监禁。\n· 其2022年8月12日在纽约州乔托夸研究所持刀袭击作家拉什迪。\n· 陪审团认定其向真主党提供物质支持并实施跨国界恐怖主义行为。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Kansas City Man Sentenced to 71 Months in Prison on Federal Dog Fighting and Firearms Charges; 53 Dogs Rescued",
+   "title_cn": "密苏里州男子因斗狗与枪支罪名获刑71个月",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/kansas-city-man-sentenced-71-months-prison-federal-dog-fighting-and-firearms-charges-53-dogs",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 密苏里州堪萨斯城男子威尔逊12月10日被判处71个月监禁及三年监督释放。\n· 其2025年5月17日在家中举办多场斗狗活动，并设奖项评比。\n· 执法人员在其住所查获16只斗狗，全案共解救53只比特犬类犬只。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Justice Department’s Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force",
+   "title_cn": "司法部在纽约南区设立医保欺诈特别工作组",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 司法部12月10日宣布在纽约南区设立医保欺诈特别工作组。\n· 工作组由纽约南区联邦检察官办公室与欺诈司医保欺诈处联合组建。\n· 该处执法力量由此增至十个，重点打击企业医保欺诈与洗钱。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Justice Department Announces Resolution of Investigation into Houston-Based Kodiak Gas Services Following Voluntary Self-Disclosure of Payments to Designated Terrorist Cartel and Local Officials",
+   "title_cn": "司法部结束对科迪亚克燃气公司涉恐付款调查并不予起诉",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-announces-resolution-investigation-houston-based-kodiak-gas-services",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 司法部12月10日宣布结束对休斯敦科迪亚克燃气服务公司的调查并不予起诉。\n· 该公司主动披露向被列名恐怖卡特尔及墨西哥公职人员付款。\n· 公司同意交出犯罪所得2,400,016美元，2025年9月出售墨西哥子公司。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Former U.S. Army Soldier Sentenced For Espionage Act Conspiracy to Obtain and Transmit National Defense Information to the People’s Republic of China",
+   "title_cn": "前美军士兵段某因向中国传递国防信息获刑70个月",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/former-us-army-soldier-sentenced-espionage-act-conspiracy-obtain-and-transmit-national",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 俄勒冈州41岁前陆军士兵段某12月10日被判处70个月监禁及三年监督释放。\n· 其2021年11月至2025年3月获取并传递涉HIMARS等装备的国防信息。\n· 其招募两名现役士兵，并通过中国账户收取逾5万美元。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Ecuadorian-U.S. Dual Citizen Charged in the United States for Providing Defense Services to the Chinese Military and Engaging in Money Laundering",
+   "title_cn": "美厄双国籍公民因向中国空军提供训练服务被起诉",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/ecuadorian-us-dual-citizen-charged-united-states-providing-defense-services-chinese-military",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 美国与厄瓜多尔双国籍公民雷耶斯·昆卡在厄瓜多尔被捕，美方已提出引渡请求。\n· 其被控未经许可向中国空军飞行员提供战斗机作战与战术训练。\n· 其2023年2月起在华任教，月酬约2.3万美元，最高面临20年监禁。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Cameroonian National Pleads Guilty to Conspiring to Provide Material Support to Armed Separatist Fighters to Murder, Kidnap, and Maim Cameroonian Civilians",
+   "title_cn": "喀麦隆籍男子承认资助武装分离主义分子",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/cameroonian-national-pleads-guilty-conspiring-provide-material-support-armed-separatist",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 居住在马里兰州的40岁喀麦隆籍男子塔陶12月10日认罪。\n· 其自2018年起为分离武装募资，并在社交平台煽动袭击平民。\n· 其面临最高15年监禁，量刑定于2027年3月23日。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "California Political Consultant and Former Public Official Sentenced for Conspiracy to Commit Fraud, Filing a False Tax Return, and Making False Statements",
+   "title_cn": "加州政治顾问威廉姆森因欺诈与虚假报税获刑两年",
+   "agency": "司法部",
+   "kind": "声明",
+   "url": "https://www.justice.gov/opa/pr/california-political-consultant-and-former-public-official-sentenced-conspiracy-commit-fraud",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 加州53岁政治顾问威廉姆森12月10日被判处两年监禁，须赔偿72.95万美元。\n· 其与他人从一名公职人员的休眠竞选账户侵吞22.5万美元。\n· 其2021至2023年度虚列约171.8万美元个人支出，造成税款损失约50.45万美元。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "California Owner of Drug Addiction Treatment Facilities Sentenced to 2 Years in Prison for Paying and Receiving Over $2M in Illegal Kickbacks for Patient Referrals",
+   "title_cn": "加州戒毒机构业主因收取逾200万美元回扣获刑两年",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/california-owner-drug-addiction-treatment-facilities-sentenced-2-years-prison-paying-and",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 加州54岁戒毒治疗机构业主海纳12月10日被判处两年监禁及三年监督释放。\n· 其2019年3月至2022年4月为转介患者支付约98.77万美元回扣。\n· 其与同伙收受回扣合计至少约229.6万美元，另须交出98.77万美元。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "WORST OF THE WORST: ICE Arrests Murderers, Violent Assailants, and Robbers",
+   "title_cn": "国安部通报ICE逮捕多名杀人抢劫等重罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/10/worst-worst-ice-arrests-murderers-violent-assailants-and-robbers",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 国安部12月10日通报，ICE前一日在全国逮捕五名有重罪定罪的非法移民。\n· 五人分别来自中国、洪都拉斯、危地马拉、厄瓜多尔和加纳。\n· 所涉罪名包括谋杀、恶意伤人、两次抢劫、危害儿童及邮件欺诈。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "DHS Terminates Temporary Protected Status for Lebanon",
+   "title_cn": "国安部宣布终止黎巴嫩临时保护身份认定",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/10/dhs-terminates-temporary-protected-status-lebanon",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 国安部12月10日宣布终止黎巴嫩的临时保护身份认定。\n· 该认定2024年11月27日设立，依据为黎巴嫩持续武装冲突。\n· 国安部称黎南部武装冲突已缓和，终止自《联邦公报》公告60天后生效。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Deadly Evasion: Illegal Aliens Evade Arrest by ICE Law Enforcement and Cause Fatal Crash that Kills Innocent Driver in Florida",
+   "title_cn": "两名非法移民逃避ICE抓捕酿车祸致一名美国公民死亡",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/10/deadly-evasion-illegal-aliens-evade-arrest-ice-law-enforcement-and-cause-fatal",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 12月8日ICE在佛罗里达州杰克逊维尔实施定点拦截，一名洪都拉斯籍男子驾车逃逸。\n· 其车辆撞上路口另一辆车致其翻滚多次，被撞车辆驾驶人当场死亡。\n· 嫌犯与同车人已被捕，面临车辆杀人等指控，ICE已发出拘留令。"
    }
   },
   {
@@ -627,6 +987,21 @@
     "at": "2026-12-08",
     "tier": "news",
     "body": "· 休班移民执法局递解官阿雷瓦洛10月18日在得州汉布尔枪击现场施救。\n· 他先救治头部中弹的重伤员，再为其余三人施救，三人均生还。\n· 其中一名36岁、有三个孩子的父亲头部中弹，当场死亡。"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "GSA and VA expand fleet partnership to save millions and support Veterans",
+   "title_cn": "总务署与退伍军人事务部扩大车队合作以节省开支",
+   "agency": "退伍军人事务部",
+   "kind": "新闻稿",
+   "url": "https://news.va.gov/press-room/gsa-and-va-expand-fleet-partnership-to-save-millions-and-support-veterans/",
+   "source": "Veterans Affairs",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-08",
+    "tier": "news",
+    "body": "· 总务署与退伍军人事务部12月8日签署协议，将VA车队管理统一交由总署承担。\n· VA现有逾2.66万辆车，其中约2.2万辆已由总务署管理。\n· 本轮再移交约4600辆，预计每年节省约800万美元。"
    }
   },
   {
