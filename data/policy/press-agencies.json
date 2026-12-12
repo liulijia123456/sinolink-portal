@@ -1,6 +1,6 @@
 {
  "board": "agencies",
- "updated_at": "2026-12-11T14:30:46+08:00",
+ "updated_at": "2026-12-12T18:33:40+08:00",
  "sources": [
   {
    "agency": "美联储（Federal Reserve）",
@@ -54,6 +54,21 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-11",
+   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "title_cn": "美联储对三家银行前雇员发布同意禁止令",
+   "agency": "美联储（Federal Reserve）",
+   "kind": "新闻稿",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "source": "Federal Reserve",
+   "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 美联储12月11日宣布对三名银行前雇员分别执行同意禁止令。\n· 三人分别在俄克拉何马州、夏威夷州与得克萨斯州的银行任职期间涉案。\n· 其中一人涉挪用客户资金，另两人涉银行雇员侵占，均被禁止从事银行业。"
+   }
+  },
   {
    "date": "2026-12-10",
    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
