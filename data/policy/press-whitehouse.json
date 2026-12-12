@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-11T14:39:21+08:00",
+ "updated_at": "2026-12-12T18:00:31+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -9,7 +9,7 @@
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
    "fetched": 7,
-   "added": 5,
+   "added": 3,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 4,
+   "added": 5,
    "error": ""
   },
   {
@@ -48,8 +48,8 @@
    "type": "html",
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
-   "fetched": 14,
-   "added": 0,
+   "fetched": 15,
+   "added": 3,
    "error": ""
   },
   {
@@ -57,10 +57,10 @@
    "name": "Veterans Affairs",
    "type": "html",
    "url": "https://www.va.gov/opa/pressrel/",
-   "status": "ok",
-   "fetched": 11,
-   "added": 1,
-   "error": ""
+   "status": "error",
+   "fetched": 0,
+   "added": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "agency": "国土安全部",
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 3,
+   "added": 2,
    "error": ""
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://www.justice.gov/news",
    "status": "ok",
    "fetched": 12,
-   "added": 12,
+   "added": 5,
    "error": ""
   },
   {
@@ -165,6 +165,261 @@
  ],
  "items": [
   {
+   "date": "2027-02-03",
+   "title": "FACT SHEET: President Trump's Ratepayer Protection Pledge Is Lowering Electricity Costs For Americans",
+   "title_cn": "事实清单：电费缴纳者保护承诺正降低全美电费",
+   "agency": "能源部",
+   "kind": "事实清单",
+   "url": "https://www.energy.gov/articles/fact-sheet-president-trumps-ratepayer-protection-pledge-lowering-electricity-costs",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2027-02-03",
+    "tier": "news",
+    "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Secretary Rubio and Secretary Burgum Launch the United States Foundation for Natural Security and Counterterrorism",
+   "title_cn": "鲁比奥与伯古姆启动美国自然安全与反恐基金会",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-and-secretary-burgum-launch-the-united-states-foundation-for-natural-security-and-counterterrorism/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio and Secretary Burgum Launch the United States Foundation for Natural Security and Counterterrorism Media Note December 11, 2026 Today, the Department of State announced the formal establishment of the Lindsey O. Graham United States Foundation for Natural Security and Counterterrorism (USFNSC). The USFNSC’s initial ex-officio board members, namely the Secret",
+   "brief": {
+    "at": "2026-12-12",
+    "tier": "news",
+    "body": "· 国务院12月11日宣布正式设立林赛·格雷厄姆美国自然安全与反恐基金会。\n· 当然理事为国务卿、内政部长与国家林务局局长，已通过章程与利益冲突政策等行政文件。\n· 鲁比奥任命沃尔顿、哈蒙德、塞姆萨尔与诺维任董事，任期四年，2027年1月1日生效。"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Kenya National Day",
+   "title_cn": "美国祝贺肯尼亚国庆日，承诺拓展经济机遇",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/kenya-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Kenya National Day Press Statement December 12, 2026 On behalf of the United States of America, I extend warm congratulations to the Republic of Kenya as it celebrates Jamhuri Day. On this occasion honoring Kenya’s independence, proud heritage, and bright future, we value the deep ties that connect our nations. As we step toward the future, the United States is comm",
+   "brief": {
+    "at": "2026-12-12",
+    "tier": "news",
+    "body": "· 12月12日，鲁比奥就肯尼亚共和国日发表声明，代表美国向肯尼亚致贺。\n· 声明称重视连接两国的深厚纽带，并称赞肯尼亚的独立历程与未来前景。\n· 美方表示将继续加强合作、创造新的经济机遇，为两国民众带来持久繁荣。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+   "title_cn": "特朗普下令12月24日联邦机构放假一天",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 特朗普12月11日签署行政令，宣布12月24日联邦各行政部门与机构关闭、雇员放假。\n· 各部门首长可因国家安全、国防或其他公共需要，决定部分机构开放、部分雇员到岗。\n· 该日纳入第11582号行政令及5 U.S.C. 5546、6103(b)的薪酬与休假规定范围。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
+   "title_cn": "特朗普批准亚利桑那州新建道格拉斯商用口岸",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 特朗普12月11日签发总统许可，授权总务署建设、维护并运营道格拉斯商用陆路口岸。\n· 口岸位于亚利桑那州道格拉斯与墨西哥阿瓜普列塔之间，在现卡斯特罗口岸以西4.5英里。\n· 开工前须取得国际边界与水资源委员会美方部门同意，并完成与墨西哥的外交照会。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "National Security Presidential Memorandum/NSPM-19",
+   "title_cn": "白宫发布第19号备忘录，强化超级智能时代网络安全",
+   "agency": "白宫",
+   "kind": "行政行动",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 特朗普12月11日签发第19号国家安全总统备忘录，主题为超级智能时代的美国网络安全。\n· 各文职机构须在30天内清点联网的信息技术与运营技术系统，90天内完成风险评估。\n· 备忘录要求12个月内淘汰或替换过时系统，并在60天内识别高影响系统。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Secretary of State Marco Rubio at the Fox Nation Patriot Awards",
+   "title_cn": "鲁比奥在福克斯国度爱国者奖颁奖礼发表讲话",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-at-the-fox-nation-patriot-awards/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Washington, DC DAR Constitution Hall Secretary of State Marco Rubio at the Fox Nation Patriot Awards Remarks December 10, 2026 SECRETARY RUBIO: (Cheers and applause.) Thank you. Thank you. Thank you. Thank you. Thank you. Thank you very much. Thank you. Thank you. Those videos — AUDIENCE: U.S.A.! U.S.A.! U.S.A.! SECRETARY RUBIO: Thank you. Well, that – those videos ",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 12月10日，鲁比奥在华盛顿宪法大厅举行的福克斯国度爱国者奖颁奖礼发表讲话。\n· 演讲以诺曼·洛克威尔1943年《言论自由》画作为例，阐释罗斯福提出的四项自由。\n· 他批评左翼极端主义主张取消边界与警察部门，并称技术变革将带来深刻变化。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Burkina Faso National Day",
+   "title_cn": "美国祝贺布基纳法索国庆，称逾六十年伙伴关系",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/burkina-faso-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Burkina Faso National Day Press Statement December 11, 2026 On behalf of the United States of America, I extend warm greetings from the American people to all Burkinabè as you celebrate your National Day on December 11. For more than six decades, our nations have built ties grounded in mutual respect. Today, the United States and Burkina Faso are expanding a partner",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 12月11日，鲁比奥就布基纳法索国庆日发表声明，代表美国人民向布基纳法索致贺。\n· 声明称两国六十余年来在相互尊重基础上建立纽带，正拓展基于共同利益的伙伴关系。\n· 声明称美国企业愿带去创新、资本与专业能力，创造惠及两国的就业与增长。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Sex Traffickers in Massachusetts and South Carolina Sentenced to Over a Decade in Prison",
+   "title_cn": "马萨诸塞与南卡性贩运案两主犯获刑15至17年",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/sex-traffickers-massachusetts-and-south-carolina-sentenced-over-decade-prison",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 帕克28岁、斯莫尔斯27岁，因性贩运共谋分别获刑15年与17年，各附加五年监督释放。\n· 两人2023年1至8月在福尔里弗以殴打、断睡、断粮等手段胁迫一名成年人与两名未成年人。\n· 斯莫尔斯2023年3月在南卡被捕后从狱中继续指挥，同案另有四人已被判刑。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Justice Department Supports Greek Orthodox Church’s Religious Discrimination Claims Against City of Norwalk, Connecticut",
+   "title_cn": "司法部支持康州希腊东正教会的宗教歧视主张",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 司法部12月11日就康涅狄格州诺沃克市希腊东正教会提起的诉讼提交利益声明。\n· 声明主张该市选择性执行区划条例，违反《宗教土地使用与被收容人员法》。\n· 教会称社区中心活动与宗教音乐被禁，区划申请遭预断，且程序偏离常规。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Florida Resident Convicted in Fundraising Scam Targeting Donors to 2024 Presidential Candidates",
+   "title_cn": "佛州男子设数十网站骗取2024年大选捐款获罪",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential-candidates-0",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 佛罗里达州奥兰多54岁的帕兰特经四天审理，被联邦陪审团裁定七项罪名成立。\n· 其运营数十个网站冒充2024年总统竞选募捐，涉拉马斯瓦米、德桑蒂斯、黑利、斯科特与特朗普。\n· 约70万美元捐款汇入同一政治行动委员会账户，未用于支持任何候选人。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Florida Man Sentenced for Strangling Spouse on Two Occasions and Lying to FBI",
+   "title_cn": "佛州男子两次勒颈妻子并欺骗联邦调查局获刑",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/florida-man-sentenced-strangling-spouse-two-occasions-and-lying-fbi",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 佛罗里达州彭萨科拉38岁的弗洛伊德因两次勒颈妻子并对联邦调查局作虚假陈述获刑40个月。\n· 两次作案分别在2025年1月与2026年4月，地点为日本三泽的友人住所与自家住宅。\n· 其妻为现役军人，弗洛伊德另否认2020年因殴打妻子被捕一事。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Federal Court of Appeals Affirms Former Cuban Military Sergeant’s Fraud and Money Laundering Convictions",
+   "title_cn": "第八巡回法院维持古巴前军士诈骗与洗钱定罪",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/federal-court-appeals-affirms-former-cuban-military-sergeants-fraud-and-money-laundering",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 第八巡回上诉法院维持古巴前军士谢罗的诈骗与洗钱定罪及四年监禁判决。\n· 谢罗49岁，居艾奥瓦州梅森城，被判定28项电信诈骗与洗钱罪。\n· 逾百名古巴移民虚假申领薪酬保护计划贷款逾400万美元，政府损失逾240万美元。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Reminder to Apply: DOE SBIR/STTR Phase I Pitch",
+   "title_cn": "能源部提醒提交小企业创新研究一期方案",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/cmei/fuels/articles/reminder-apply-doe-sbirsttr-phase-i-pitch",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 能源部提醒，2026年秋季小企业创新研究、技术转移一期方案征集12月16日下午2时截止。\n· 本轮多阶段可用资金超过2亿美元，面向具商业化潜力的美国小企业。\n· 每家企业最多可提交三份方案，主题涵盖电网技术、网络安全与核探测等。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
+   "title_cn": "能源部与科学基金会庆祝智利鲁宾天文台落成",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 能源部与国家科学基金会12月11日宣布，NSF-DOE薇拉·鲁宾天文台在智利正式落成。\n· 台址位于塞罗帕琼，配备8.4米西莫尼巡天望远镜与32亿像素LSST相机。\n· 时空遗产巡天2026年6月启动，为期十年，每晚向全球发布数百万条天文警报。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "WORST OF THE WORST: ICE Arrests Child Traffickers, Pedophiles, and Drug Dealers",
+   "title_cn": "移民执法局通报逮捕五名涉儿童贩运与毒品重罪犯",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/11/worst-worst-ice-arrests-child-traffickers-pedophiles-and-drug-dealers-0",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 移民与海关执法局本轮通报逮捕五名因重罪被定罪的非法移民。\n· 五人中墨西哥籍三人，萨尔瓦多籍与多米尼加籍各一人。\n· 罪名包括贩运未成年人、对未满9岁者加重性侵及持有并意图分销400克以上芬太尼。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Illegal Alien Tries to Delay Deportation Flight with Fake Bomb Threat",
+   "title_cn": "土耳其籍非法移民谎称机上有炸弹欲拖延遣返",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/11/illegal-alien-tries-delay-deportation-flight-fake-bomb-threat",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 12月9日，一架自洛杉矶国际机场飞往土耳其的航班因乘客谎称机上有炸弹被迫返航。\n· 涉事者为土耳其籍非法移民德利巴斯勒，2024年9月经加州入境，曾被边境巡逻队释放。\n· 移民法官已于2026年11月9日签发最终遣返令，其目前被羁押等待遣返。"
+   }
+  },
+  {
    "date": "2026-12-10",
    "title": "Protecting Americans from Foreign Extremism",
    "title_cn": "特朗普签署行政令强化签证审查限制极端分子入境",
@@ -237,6 +492,21 @@
     "at": "2026-12-10",
     "tier": "news",
     "body": "· 特朗普12月10日签署H.R. 4624《穆罕默德·阿里美国拳击复兴法》。\n· 法案设立统一拳击组织，实行反兴奋剂检测与反赌博政策。\n· 规定每回合最低报酬、合同最长期限及全行业医疗保险标准。"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "United States Convenes Fourth Meeting of the Contact Group on Countering Criminal Online Scams",
+   "title_cn": "美国在华盛顿召开第四次打击网络诈骗联络组会议",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-convenes-fourth-meeting-of-the-contact-group-on-countering-criminal-online-scams/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman United States Convenes Fourth Meeting of the Contact Group on Countering Criminal Online Scams Media Note December 10, 2026 Today, the Department of State hosted the fourth meeting of the Contact Group on Countering Criminal Online Scams in Southeast Asia in Washington, DC, building on President Trump’s March 6 Executive Order 14390, “Combating Cybercrime, Fraud, and Predat",
+   "brief": {
+    "at": "2026-12-10",
+    "tier": "news",
+    "body": "· 国务院12月10日在华盛顿主办第四次打击东南亚网络诈骗联络组会议。\n· 会议依据2026年3月6日第14390号行政令，讨论制裁、签证限制、悬赏与资产冻结等工具。\n· 该联络组由美国与澳、加、印尼、日、马、新西兰、菲、韩、新、泰、英、越共13国组成。"
    }
   },
   {
