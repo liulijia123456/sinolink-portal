@@ -306,6 +306,15 @@ OVERRIDES = {
         ('众议院书记官表决记录第 332 号（12-01 249-176）', 'https://clerk.house.gov/evs/2026/roll332.xml'),
         ('央视新闻 12-03（签署与主要内容）', 'https://news.cctv.com/2026/12/03/ARTIzM1HTe5XLzxPc4rSQGv4261203.shtml'),
     ],
+    # 2026-12-12 批次：白宫备忘录与新一轮拨款截止日，规则兜底只给机构首页，钉死原文。
+    ('2027-01-10', 'NSPM-19 联邦网络资产清点期限'): [
+        ('白宫 NSPM-19 全文（2026-12-11）', 'https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/'),
+    ],
+    ('2027-03-19', '联邦政府拨款截止日'): [
+        ('H.R.1520 立法进程（参院 12-11 通过）', 'https://www.congress.gov/bill/119th-congress/house-bill/1520'),
+        ('众议院拨款委员会 12-09 新闻稿（众院通过 CR）', 'https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch'),
+        ('公法 119-103 全文（govinfo）', 'https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf'),
+    ],
 }
 
 

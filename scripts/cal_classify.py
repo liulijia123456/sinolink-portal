@@ -449,6 +449,21 @@ OVERRIDES = {
         {'cat': 'pol', 'topic': 'money', 'actor': 'agency'},         # 事件合约上市范围，属金融监管
     ('2027-02-16', '劳工部 ERISA 另类资产受托责任规则生效'):
         {'cat': 'pol', 'topic': 'fiscal', 'actor': 'agency'},        # 雇员退休福利受托义务，循库内福利类口径
+    # 2026-12-12 批次：6 条。四条用工类监管规则（H-2B 增额、Head Start 替代、
+    # H-1B/PERM 工资、EEOC 报表撤销）兜底会被判 money/agency 或判空，按所监管
+    # 对象领域统一归 labor；NSPM-19 与新一轮拨款截止不匹配任何关键词，显式覆盖。
+    ('2026-12-10', 'H-2B 签证 FY2027 补充额度生效'):
+        {'cat': 'pol', 'topic': 'labor', 'actor': 'agency'},         # 临时非农劳工名额，属用工议题
+    ('2026-12-11', 'HHS 废止并替换 Head Start 绩效标准生效'):
+        {'cat': 'pol', 'topic': 'labor', 'actor': 'agency'},         # 与 2027-01-15 Head Start 同口径，归就业与薪酬
+    ('2027-01-10', 'NSPM-19 联邦网络资产清点期限'):
+        {'cat': 'pol', 'topic': 'tech', 'actor': 'exec'},            # 备忘录设定的联邦系统清点与替换节点，归科技
+    ('2027-02-09', '劳工部 H-1B 与 PERM 现行工资规则生效'):
+        {'cat': 'pol', 'topic': 'labor', 'actor': 'agency'},         # 现行工资计算，属用工与薪酬
+    ('2027-02-09', 'EEOC 取消 EEO-1 至 EEO-6 报表要求生效'):
+        {'cat': 'pol', 'topic': 'labor', 'actor': 'agency'},         # 雇主报送义务撤销，属用工合规
+    ('2027-03-19', '联邦政府拨款截止日'):
+        {'cat': 'pol', 'topic': 'fiscal', 'actor': 'congress'},      # 新 CR 届满日，同 2026-12-11 口径
 }
 
 # 统计发布的市场传导强度：同一指标族内部按「初值 > 修正 > 终值」「总量 > 分项」区分
