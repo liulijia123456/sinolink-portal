@@ -1,11 +1,15 @@
 {
   "schema": 1,
-  "built_at": "2026-12-11T15:06:09+08:00",
-  "source_fetched_at": "2026-12-11 14:46",
+  "built_at": "2026-12-12T17:55:54+08:00",
+  "source_fetched_at": "2026-12-12 17:51",
   "boards": {
     "whitehouse": {
-      "count": 587,
-      "updated_at": "2026-12-11 14:34"
+      "count": 603,
+      "updated_at": "2026-12-12 17:51"
+    },
+    "congress": {
+      "count": 2678,
+      "updated_at": "2026-12-11 14:46"
     },
     "agencies": {
       "count": 216,
@@ -14,10 +18,6 @@
     "judicial": {
       "count": 202,
       "updated_at": "2026-12-11 14:20"
-    },
-    "congress": {
-      "count": 2678,
-      "updated_at": "2026-12-11 14:46"
     }
   }
 }

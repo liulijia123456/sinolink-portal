@@ -1,9 +1,281 @@
 {
   "schema": 1,
   "board": "whitehouse",
-  "updated_at": "2026-12-11 14:34",
-  "count": 587,
+  "updated_at": "2026-12-12 17:51",
+  "count": 603,
   "items": [
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently Establishing Freestanding End-Stage Renal Disease (ESRD) Facilities as TRICARE-Authorized Institutional Providers With Reimbursement Methodology",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国防部",
+      "official_no": "2026-25273",
+      "title_cn": "TRICARE：撤销因 2019 冠状病毒病（COVID-19）实施的临时监管调整；将独立终末期肾病（ESRD）机构永久确立为 TRICARE 授权机构提供方并规定偿付方法（规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "【政策背景】\n国防部（规则文本中称“战争部”）发布最终规则，将 2023 年 1 月 12 日刊登于联邦公报的临时最终规则（IFR）中的部分内容转为永久安排。该 IFR 把独立运营的终末期肾病（ESRD）机构新增为 TRICARE 授权机构提供方的一个类别，并为此类机构建立了新的偿付方法。TRICARE 的法定要求是在可行范围内参照 Medicare 的偿付方式，上述调整使 TRICARE 对透析服务的覆盖与偿付更接近 Medicare 的 ESRD 前瞻性支付系统（PPS），以改善终末期肾病受益人的透析服务可及性。该 IFR 另含随疫情出台的临时条款，本次一并处置。\n【核心内容】\n规则作出两项处理。第一，终止对 Medicare 新增 COVID-19 技术附加支付（NCTAPs）的临时采用，即不再把该项与疫情直接挂钩的附加支付机制纳入 TRICARE 偿付。第二，将 2023 年 1 月 12 日 IFR 中确立的 ESRD 条款采纳为最终规则，且不作实质性变更。国防部明确，本次修订不改变 IFR 已确定的提供方资格标准、支付方法与受益人费用分担安排。规则重心在程序层面：把疫情期间临时生效的机构类别与偿付方法固化，撤出与疫情直接关联的附加支付条款，未重新设计透析服务付费结构。文件列为 91 FR 81391，联邦公报文档号 2026-25273，文种为规则（Rule）。\n【要点提炼】\n一、独立 ESRD 机构作为 TRICARE 授权机构提供方的地位由临时转为永久，IFR 确立的偿付方法一并延续。\n二、终止 TRICARE 对 Medicare 新增 COVID-19 技术附加支付的临时采用。\n三、提供方资格、支付方法与受益人费用分担均不因本次规则改变。\n四、生效日期为 2027 年 1 月 11 日；作为最终规则，未设公众评论期。\n五、法律依据为 TRICARE 在可行范围内参照 Medicare 偿付的法定要求，调整方向是使透析服务偿付与 Medicare 的 ESRD 前瞻性支付系统进一步对齐。",
+        "tier": "full"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Olives Grown in California; Decreased Assessment Rate",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25153/olives-grown-in-california-decreased-assessment-rate",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "农业部",
+      "official_no": "2026-25153",
+      "title_cn": "加州种植橄榄：下调摊款费率（拟议规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "农业部发布拟议规则，落实加州橄榄委员会（California Olive Committee）的建议，将 2026 财年及以后各财年加州种植可摊款橄榄的摊款费率由每吨 24 美元下调至 19 美元。\n拟议费率在经修改、中止或终止前持续有效，不设到期日。\n文种为拟议规则（Proposed Rule），公众评论截止 2027 年 1 月 11 日。\n文件列为 91 FR 81417，联邦公报文档号 2026-25153。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category January Through March Quota Transfer",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25218/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-january-through",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-25218",
+      "title_cn": "大西洋高度洄游鱼类：大西洋蓝鳍金枪鱼渔业；一般类别 1—3 月配额转移（规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "国家海洋渔业局（NMFS）调整大西洋蓝鳍金枪鱼一般类别 2027 年 1 月至 3 月时段分配额，从 2027 年 12 月时段转入 26 公吨。\n调整后，1 月至 3 月时段分配额合计 69.2 公吨，12 月时段分配额为 16.4 公吨。\n适用对象为大西洋金枪鱼一般类别（商业）持证船舶，以及持商业销售背书的 Highly Migratory Species 租船／头船持证船舶从事蓝鳍金枪鱼商业捕捞时。\n文种为规则（Rule），生效日期 2027 年 1 月 1 日；文件列为 91 FR 81406，文档号 2026-25218。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25215/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "商务部",
+      "official_no": "2026-25215",
+      "title_cn": "海洋哺乳动物附带捕获：佛罗里达州布劳沃德县埃弗格莱兹港航道改善项目附带捕获海洋哺乳动物（拟议规则）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "美国陆军工程兵团就佛罗里达州布劳沃德县埃弗格莱兹港航道改善项目申请授权，在生效日起 5 年内附带捕获少量海洋哺乳动物。\n依据《海洋哺乳动物保护法》（MMPA），国家海洋渔业局（NMFS）拟制定规章，规定允许的捕获方式、将对相关种群不利影响降至最低可行程度的缓解措施，以及捕获监测与报告要求。\nNMFS 将在就制定该规章作出最终决定前审议公众意见，评论截止 2027 年 1 月 11 日。\n文种为拟议规则（Proposed Rule），文件列为 91 FR 81920，文档号 2026-25215。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-25192",
+      "title_cn": "美国东北部渔业：新英格兰渔业管理委员会渔业管理计划综合管理灵活性修正案（规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "国家海洋渔业局（NMFS）实施新英格兰渔业管理委员会渔业管理计划的《综合管理灵活性修正案》，该修正案由委员会会同 NMFS 与中大西洋渔业管理委员会编制。\n规则落实委员会认定必要且适当的条款，涉及规格确定程序的调整、季内调整权限，以及委员会报告与审查的编制。\n行动目的在于提高管理灵活性，并增强委员会各渔业管理计划之间的一致性。\n文种为规则（Rule），生效日期 2027 年 1 月 11 日；文件列为 91 FR 81408，文档号 2026-25192。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25257",
+      "title_cn": "行使限时授权提高 2027 财政年度 H-2B 临时非农业工人项目名额上限（规则）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "国土安全部长经与劳工部长磋商，行使 2027 财年限时授权，在该财年额外签发不超过 64,716 份签证。\n补充签证仅面向经雇主举证正在遭受或即将遭受不可弥补损害（即永久且严重的财务损失）的美国企业，并限于指定国家的国民。\n签证按申请人用工起始日期分三批发放，覆盖至该财年结束。\n文种为规则（Rule），生效日期 2026 年 12 月 10 日；文件列为 91 FR 82100，文档号 2026-25257。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "劳工部",
+      "official_no": "2026-25225",
+      "title_cn": "加强对部分在美临时与永久就业外国国民的工资保护（规则）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "劳工部发布最终规则，采纳此前拟议规则中的修订，调整就业与培训管理局（ETA）关于现行工资的规章。\n适用范围为美国雇主通过 PERM 永久劳工证项目为外国工人申请 EB-2、EB-3 职业移民签证，或通过 H-1B、H-1B1、E-3 非移民签证雇用外国工人的岗位。\n修订把劳工部四级工资结构下各级别工资的计算，改为依据劳工统计局（BLS）的职业就业与工资统计（OEWS）调查。\n劳工部称，修订旨在使现行工资与同类岗位美国工人的工资对齐，抑制以外国工人替代美国工人，并确保美国工人的工资与工作条件不因上述签证项目受到不利影响。\n文种为最终规则，生效日期 2027 年 2 月 9 日；文件列为 91 FR 82032，文档号 2026-25225。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-25282",
+      "title_cn": "卫生数据、技术与互操作性：全国卫生信息技术协调办公室放松监管以释放繁荣（更正）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "卫生与公众服务部发布更正文件，修正 2026 年 10 月 28 日刊登于联邦公报的最终规则《卫生数据、技术与互操作性：全国卫生信息技术协调办公室放松监管以释放繁荣》规章文本中的一处技术性错误。\n该最终规则原定生效日期为 2026 年 12 月 28 日，本次更正不改变该生效日期。\n文种为规则（Rule），文件列为 91 FR 81404，文档号 2026-25282。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-25229",
+      "title_cn": "在标准化食品中使用盐替代品以降低钠含量：生效日期确认（规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "食品药品监督管理局（FDA）确认 2026 年 12 月 14 日为生效日期，涉及 2026 年 10 月 13 日联邦公报最终规则中对乳制品身份标准（dairy standards of identity）的修订。\n该最终规则涉及在标准化食品中使用盐替代品以降低钠含量，本次修订对象为乳制品身份标准。\n本文件为生效日期确认，不新增实体要求；生效日期 2026 年 12 月 14 日。\n文种为规则（Rule），文件列为 91 FR 81391，文档号 2026-25229。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Ensuring Program Integrity for Head Start Programs",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-25211",
+      "title_cn": "确保启智计划项目的项目完整性（拟议规则）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "卫生与公众服务部发布拟议规则，拟在启智计划（Head Start）项目绩效标准中新增项目受益人的公民身份与移民身份核验要求。该绩效标准最近一次修订于 2026 年。\n拟议标准要求仅美国公民、美国国民与合格外国人可通过启智计划获得公共福利。\n文种为拟议规则（Proposed Rule），公众评论截止 2027 年 1 月 11 日；文件列为 91 FR 81419，文档号 2026-25211。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-25172",
+      "title_cn": "减轻启智计划项目的联邦负担（规则）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "儿童与家庭管理局（ACF）发布最终规则，废止并替换启智计划项目绩效标准，被替换版本最近一次修订于 2024 年。\n规则称将显著减轻启智计划项目的联邦行政负担，在可行范围内遵从州政策，把较大自主权交还启智计划机构，并确认父母为子女的主要照护者与决策者。\n规则同时强调健康、营养与体育锻炼对幼儿的作用，并表示在维持法定服务质量与范围的同时，创造可能进一步提升两者的条件。\n文种为最终规则，生效日期 2026 年 12 月 11 日；文件列为 91 FR 81598，文档号 2026-25172。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25228/litigation-protections-for-system-safety-program-ssp-and-risk-reduction-program-rrp-information",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-25228",
+      "title_cn": "系统安全计划（SSP）与风险降低计划（RRP）信息的诉讼保护（拟议规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "联邦铁路管理局（FRA）发布拟议规则，修订其关于系统安全计划（SSP）与风险降低计划（RRP）信息免于在诉讼中使用的规章。\n修订内容为删除要求受保护信息必须“仅为”铁路安全风险降低计划目的而编制或收集的表述。\n文种为拟议规则（Proposed Rule），公众评论截止 2027 年 1 月 11 日；文件列为 91 FR 81432，文档号 2026-25228。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25227/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-25227",
+      "title_cn": "修订制动系统安全标准：规范使用电子空气制动滑移系统（EABS）的运行（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "联邦铁路管理局（FRA）修订制动系统安全标准，为使用电子空气制动滑移系统（eABS）的运行提供灵活性。该系统记录单节货车的机械检查与检验详细信息。\n规则延长持有效 eABS 记录的特定货车免停车制动试验的行驶距离。\n当列车全部由持有效 eABS 记录的货车组成时，铁路公司增挂或摘挂车辆无需另行进行制动试验。\nFRA 可获取 eABS 记录（含检查、里程与离风时间），据此对铁路公司遵守机械检查要求的情况实施更有效监督。\n文种为规则（Rule），生效日期 2027 年 2 月 9 日；文件列为 91 FR 82004，文档号 2026-25227。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-25193",
+      "title_cn": "特殊条件：Teledyne Controls 公司波音 757-200、-200CB、-200PF、-300 型飞机；防止未经授权外部访问的电子系统安全防护（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "联邦航空管理局就波音 757-200、-200CB、-200PF、-300 型飞机发布特殊条件。上述飞机经 Teledyne Controls 公司改装后，具备现行运输类飞机适航标准所设想技术状态之外的新颖或特殊设计特征。\n该特征为安装数字系统架构，使飞机此前隔离的电子资产（网络、系统与数据库）可与外部网络源连接并接受访问，包括运营人网络、无线设备、互联网连接、服务提供商卫星通信与电子飞行包等。\n现行适航规章对该设计特征缺乏适当安全标准，特殊条件据此补充管理局认为达到与现行适航标准等效安全水平所必需的安全标准。\n文种为规则（Rule），生效日期 2026 年 12 月 11 日，评论截止 2027 年 1 月 25 日；文件列为 91 FR 81379，文档号 2026-25193。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Special Local Regulation; Protestant Cay, St. Croix, USVI",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25251/special-local-regulation-protestant-cay-st-croix-usvi",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25251",
+      "title_cn": "特别地方规制：圣克罗伊岛新教礁，美属维尔京群岛（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "海岸警卫队为克里斯琴斯特德港部分水域设立临时特别地方规制，服务于美属维尔京群岛圣克罗伊岛圣诞船队游行与烟火表演。\n适用时段为 2026 年 12 月 12 日 17:00 至 21:30，目的为保障活动期间该可航水域的人命安全。\n规制期间，未经圣胡安分区港务长或其指定代表专门授权，人员与船舶不得进入规制水域。\n文种为规则（Rule），生效日期 2026 年 12 月 12 日；文件列为 91 FR 81395，文档号 2026-25251。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-11",
+      "title": "Safety Zone; Sandusky Bay, Sandusky, OH",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25174/safety-zone-sandusky-bay-sandusky-oh",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25174",
+      "title_cn": "安全区：俄亥俄州桑达斯基市桑达斯基湾（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "海岸警卫队为俄亥俄州桑达斯基市桑达斯基湾可航水域设立临时安全区，范围为北纬 41°27′33.1″、西经 82°42′51.9″ 半径 100 码水域。\n设立目的为保护人员、船舶与海洋环境免受水上烟火表演可能产生的危险。\n未经底特律分区港务长或其指定代表专门授权，船舶与人员不得进入该安全区。\n文种为规则（Rule），生效日期 2026 年 12 月 19 日；文件列为 91 FR 81396，文档号 2026-25174。",
+        "tier": "note"
+      }
+    },
     {
       "board": "whitehouse",
       "date": "2026-12-10",
@@ -96,7 +368,7 @@
       "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25107/information-collection-federal-acquisition-regulation-part-3-improper-business-practices-and",
       "source": "联邦公报",
       "kind": "通告",
-      "agency": "国防部",
+      "agency": "管理与预算办公室 OMB",
       "official_no": "2026-25107",
       "brief": {
         "at": "2026-12-10",
