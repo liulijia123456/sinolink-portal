@@ -1,9 +1,77 @@
 {
   "schema": 1,
   "board": "agencies",
-  "updated_at": "2026-12-11 14:27",
-  "count": 216,
+  "updated_at": "2026-12-12 18:28",
+  "count": 220,
   "items": [
+    {
+      "board": "agencies",
+      "date": "2026-12-11",
+      "title": "Eliminating Accessibility Barriers",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25281",
+      "title_cn": "消除无障碍壁垒：通信无障碍规则现代化（拟议规则）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "· 文种与主体：FCC 拟议规则通告（NPRM，FCC 26-76，2026-10-29 通过），合并 CG 案卷 10-213、03-123 与 GN 案卷 21-140。\n· 核心动作：拟修订《通信法》第 255 条、第 251(a)(2) 条及《二十一世纪通信与视频无障碍法》第 716、717、718 条对应的 47 CFR 第 6、7、14 部分规则，使其技术中立、面向融合市场。\n· 程序阶段：就现行绩效目标是否构成创新障碍、是否过度规范、合规确定性是否充分征询意见；拟删除 6.7(b)、7.7(b)、7.11(c)、7.3(n) 等过时条款，改由无障碍权利办公室网页发布指引。\n· 边界：法律禁止强制适用技术标准；评论截止 2027-01-11，回复评论 2027-02-09。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-11",
+      "title": "Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25272",
+      "title_cn": "频谱分割、拆分与转租等无线规则：信息采集要求 OMB 批准与生效日期公告（规则）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "【政策背景】\n依《1995 年文书减负法》（44 U.S.C. 3507）与 5 CFR 第 1320 部分，机构不得实施或赞助未标示现行有效管理与预算办公室（OMB）控制号的信息采集。联邦通信委员会（FCC）此前通过的四份报告与命令分别涉及频谱分割、拆分与转租（FCC 22-53，WT 19-38）、2.5 GHz 频段改造（FCC 26-9，WT 24-99）、5.850–5.925 GHz 频段使用（FCC 20-164，ET 19-138）与 896–901/935–940 MHz 频段规则复审（FCC 19-62，WT 18-120）。上述命令所附信息采集要求须经 OMB 批准方可执行，本文件即该批准与生效日期的公告。\n\n【核心内容】\nOMB 于 2026 年 11 月 2 日批准控制号 3060-0798 项下修订后的信息采集要求，有效期至 2029 年 11 月 30 日。原刊于 87 FR 57403（2022 年 9 月 20 日）的第 2 项修正指示（47 CFR 1.929）与第 4 项修正指示（47 CFR 1.950）自 2026-12-17 生效，FCC 同日启动采集实施。受约束条款为 47 CFR 1.929、1.950、27.1503、27.1504 与 27.1505，载体为 FCC 601 表（无线业务授权申请）。涉及主体含企业、个人与家庭、非营利机构及州与地方政府；申报量 256,577 家申报方、255,602 份回复，单份估计用时 0.25 至 30 小时，回复频率为不定期与定期报告、记录保存及第三方披露。\n\n【要点提炼】\n其一，本文件属信息采集生效日期公告，不新增实体监管义务，规则实体内容已于 2022 年公布。其二，生效时点为 2026-12-17，自此 FCC 可依控制号 3060-0798 实施采集，未标示有效控制号的采集不得强制执行。其三，覆盖无线业务授权申请及频谱租赁、分割拆分相关申报，主体以 FCC 601 表填报人为准。其四，公告未调整频段划分、牌照发放或拍卖安排，亦未改动上述四份命令的实体条款。",
+        "tier": "full"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-11",
+      "title": "Certain Electronic Control Units and Products Containing the Same; Notice of Institution of Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25180/certain-electronic-control-units-and-products-containing-the-same-notice-of-institution-of",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-25180",
+      "title_cn": "车用电子控制单元及含此产品 337 调查立案（337-TA-1530）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "· 文种与主体：USITC 就 Honeywell Aerospace（亚利桑那州凤凰城）2026-11-05 申诉立案，启动 337 调查（337-TA-1530）。\n· 标的：影响车辆导航、驾驶辅助、碰撞检测、互联或诊断功能的电子控制单元及搭载该单元的整车，明文列举 Lucid Air、Gravity 与 Rivian R1S、R1T、R2。\n· 依据：'053、'936、'522 三项美国专利特定权利要求，主张违反 337 条 (a)(1)(B)；请求签发有限排除令与停止令，主张美国境内已存在产业。\n· 状态：委员会 2026-12-07 立案，被申请人为 Lucid 系三家与 Rivian 系两家（均美国实体），答辩期为送达后 20 日；行政法官将就公共利益取证。立案不构成侵权认定。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-11",
+      "title": "Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Same, and Components Thereof; Notice of Institution of Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25179/certain-dynamic-random-access-memory-dram-devices-and-nand-flash-memory-devices-products-containing",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-25179",
+      "title_cn": "DRAM 与 NAND 闪存器件、含此产品及组件 337 调查立案（337-TA-1529）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "· 文种与主体：USITC 就 Netlist（加州尔湾）2026-11-05 申诉立案，启动 337 调查（337-TA-1529）。\n· 标的：DDR5 代 DIMM 等 DRAM 器件、企业级与工业级 SSD 等 NAND 闪存器件，及含此产品的服务器、工作站、计算与存储系统。\n· 依据：'731、'407、'120、'481 四项美国专利特定权利要求，主张违反 337 条 (a)(1)(B)；请求签发有限排除令与停止令。\n· 被申请人：Kingston 系六家（美国、中国台湾、中国大陆）、Lenovo 系六家（中国香港、北京、美国），及 CDW、Ingram Micro、Insight、Zones 四家分销商。\n· 状态：2026-12-07 立案，答辩期为送达后 20 日。",
+        "tier": "note"
+      }
+    },
     {
       "board": "agencies",
       "date": "2026-12-10",
