@@ -1,9 +1,117 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-11 14:20",
-  "count": 202,
+  "updated_at": "2026-12-12 18:37",
+  "count": 208,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-11",
+      "title": "Rafael Pons-Puig v. Director, Texas Service Center, U.S. Citizenship and Immigration Services",
+      "url": "https://www.courtlistener.com/opinion/11433003/rafael-pons-puig-v-director-texas-service-center-us-citizenship-and/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第十一巡回上诉法院",
+      "summary": "that process vi- olates the Administrative Procedure Act. A jurisdiction-stripping provision",
+      "official_no": "",
+      "title_cn": "庞斯-普伊格诉美国公民及移民服务局得州服务中心主任（涉 EB-1 杰出人才签证审理程序的司法审查）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "第十一巡回上诉法院 12 月 11 日就 EB-1「杰出人才」签证申请被拒后的司法审查作出判决，合议庭为 Branch、Brasher 两位巡回法官与借调地区法官 Sneed，Brasher 主笔。\n\n程序争点：8 U.S.C. § 1252(a)(2)(B)(i) 是否剥夺审查权；未走行政上诉是否影响「终局行政行为」认定。法院认为，签证申请被拒不属该条所指「关于 § 1255 身份调整救济授予」的判断，管辖未被剥夺，行政行为亦具终局性。\n\n实体上法院不同意申请人：认定移民局关于杰出人才审理程序的备忘录属解释性规则，与法条及 8 C.F.R. § 204.5(h) 相符，援引第五巡回 Amin 诉 Mayorkas 案，该程序不构成任意专断。故撤销地区法院判决并发回，指令按本意见作出判决。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-11",
+      "title": "Center for Food Safety v. United States Environmental Protection Agency",
+      "url": "https://www.courtlistener.com/opinion/11432910/center-for-food-safety-v-united-states-environmental-protection-agency/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第九巡回上诉法院",
+      "summary": "(“EPA”) asking the agency to draft and adopt a final rule concerning neonicotinoid-treated seeds to require",
+      "official_no": "",
+      "title_cn": "食品安全中心诉美国环境保护署（涉新烟碱包衣种子登记豁免的管辖归属）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "第九巡回上诉法院 12 月 11 日就农药包衣种子登记争议作出判决，合议庭为 Friedland、de Alba 两位巡回法官与借调的 Lasnik 地区法官，de Alba 主笔。\n\n原告食品安全中心等请求环保署就新烟碱类包衣种子制定规则、将其纳入《联邦杀虫剂、杀真菌剂和灭鼠剂法》（FIFRA）登记要求；环保署依「处理物品豁免」不予登记，经通告评论后驳回请愿。原告遂在地区法院起诉，主张该解释违反 FIFRA 且超越权限。地区法院以该法默示排除地区法院管辖为由驳回。\n\n上诉法院维持驳回但理由不同：依 7 U.S.C. § 136n(a)–(b) 的审查分工，该请愿驳回属「经公开听证后作出的命令」，挑战只能向上诉法院提出，且须于六十日内提起。农化行业介入方提出的删卷动议一并驳回。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-11",
+      "title": "Fayetteville Public Library v. Todd Murray",
+      "url": "https://www.courtlistener.com/opinion/11432906/fayetteville-public-library-v-todd-murray/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第八巡回上诉法院",
+      "summary": "-19- the fact situations to which its sanctions, assertedly, may not be applied.’” N.Y. State",
+      "official_no": "",
+      "title_cn": "费耶特维尔公共图书馆诉阿肯色州检察官默里（涉第 372 号法案限制未成年人读物条款的合宪性）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "第八巡回上诉法院 12 月 11 日就阿肯色州第 372 号法案作出判决，合议庭为 Colloton 首席法官、Erickson 与 Grasz 法官，Grasz 主笔，Colloton 另出具同意判决结果的意见。\n\n该法第一节将「向未成年人提供有害物品」入罪，第五节要求公共图书馆制定馆藏遴选、迁移、保留及异议处理政策。多家图书馆、书店与作者组织在生效前提起过度广泛与含义模糊两项合宪性挑战，地区法院支持原告，永久禁止两节执行并判付律师费。\n\n上诉法院撤销原判：原告对第五节缺乏起诉资格；对第一节，认定其双重「明知」要件已限缩适用范围，两项合宪性主张均不成立。永久禁令与律师费裁定一并撤销，法案得以执行。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-11",
+      "title": "California Department of Motor Vehicles v. DOT",
+      "url": "https://www.courtlistener.com/opinion/11432768/california-department-of-motor-vehicles-v-dot/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区巡回上诉法院",
+      "summary": "late September 2025, the FMCSA issued an Interim Final Rule amending the regulation controlling the expiration",
+      "official_no": "",
+      "title_cn": "加利福尼亚州机动车管理局诉美国交通部（涉非定居商业驾驶许可的联邦违规认定）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "哥伦比亚特区巡回上诉法院 12 月 11 日就加州向非定居者发放商业驾驶许可的联邦认定作出判决，合议庭为 Pillard、Garcia 两位巡回法官与 Ginsburg 资深法官，Ginsburg 主笔。\n\n联邦汽车运输安全管理局认定加州违反联邦规则——该规则要求商业驾驶许可有效期不得晚于非定居驾驶人合法居留文件的到期日，据此要求加州暂停发放此类许可，否则扣减公路资金。加州车管局请求复审。\n\n法院认为，2025 年 9 月临时最终规则出台前有效的联邦规则并无此项要求，加州未违反任何规则，故该终局认定与法律相悖。据此撤销认定：加州可恢复向外国国民发放非定居商业许可，不得因之扣减公路资金，已扣资金应即发还。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-11",
+      "title": "State of Arizona v. United States Internal Revenue Service",
+      "url": "https://www.courtlistener.com/opinion/11432907/state-of-arizona-v-united-states-internal-revenue-service/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第九巡回上诉法院",
+      "summary": "cause of action was brought under the Administrative Procedure Act (“APA”) and alleged that the IRS’s challenged",
+      "official_no": "",
+      "title_cn": "亚利桑那州诉美国国税局（涉州退税款项课税认定的起诉资格）",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "第九巡回上诉法院 12 月 11 日就亚利桑那州挑战国税局课税认定作出判决，合议庭为 Hawkins、Hurwitz、Collins 三位巡回法官，Collins 主笔。\n\n亚利桑那州 2023 年向部分纳税人发放一次性「亚利桑那家庭税收返还」，国税局认定该款项属联邦所得税意义上的「收入」。州政府提起禁令与确认之诉，主张该认定侵害其对本州税政的主权决定权，并另提出两项替代性损害理论。\n\n法院逐项否定三项起诉资格理论：主权特权受侵害不构成具体损害；州库因纳税人税负增加而间接受损属「泛化的经济损害」，依 Wyoming 诉 Oklahoma 与 Florida 诉 Mellon 先例不足以支撑资格；第三项理论同样不成立。据此维持地区法院以缺乏起诉资格驳回起诉的判决。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-11",
+      "title": "Mark Kelly v. Pete Hegseth",
+      "url": "https://www.courtlistener.com/opinion/11432767/mark-kelly-v-pete-hegseth/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区巡回上诉法院",
+      "summary": "district court granted Kelly’s request for a preliminary injunction, barring the government from effectuating",
+      "official_no": "",
+      "title_cn": "马克·凯利诉赫格塞思（涉对退役军人在职参议员的谴责与降衔程序的初步禁令）",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "哥伦比亚特区巡回上诉法院 12 月 11 日就国防部对参议员马克·凯利的谴责与降衔程序作出判决，合议庭为 Henderson、Pillard、Pan 三位巡回法官；Pan 主笔多数意见，Pillard 协同，Henderson 异议。\n\n凯利系海军退役上校，2025 年 11 月与五名国会议员共同发布视频，称军人「可以且必须拒绝非法命令」。国防部长向其发出谴责函并入军籍档案，海军启动程序拟重新审定其退役军衔与退役金。地区法院准予初步禁令，禁止诉讼期间执行谴责函与推进程序。\n\n上诉法院维持禁令：退役军人不在指挥链条中，第一修正案下的约束与现役不同，Parker 诉 Levy 案不当然适用；视频内容为拒绝非法命令，政府所称「劝诱拒绝合法命令」与记录不符，胜诉可能性成立。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-10",
@@ -14,13 +122,13 @@
       "agency": "第九巡回上诉法院",
       "summary": "Fourth, Aberha argues that it was arbitrary and capricious for the BIA to deem two of his arguments",
       "official_no": "",
-      "title_cn": "阿贝拉诉布兰奇（遣返：州性侵罪是否构成加重重罪强奸）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-11",
         "body": "第九巡回合议庭驳回埃塞俄比亚籍合法永久居民阿贝拉的复审申请。当事人 2013 年在拉斯维加斯因内华达州性侵罪（NRS §§200.364、200.366(1)(a)）定罪，移民法官与移民上诉委员会认定该罪构成《移民与国籍法》第 101(a)(43)(A) 条所列加重重罪「强奸」，据此应予遣返。\n合议庭按 Taylor 案类别比较法解释 1996 年立法时的通用含义，认定「强奸」涵盖以手指或器物实施的插入，并认为对被害人同意能力欠缺仅需过失心态，故州罪名与通用定义属类别匹配，维持移民上诉委员会认定。\n桑切斯法官异议，指四个兄弟巡回区一致认为通用定义排除器物插入，判决实质扩张了加重重罪范围。本案为对行政机关决定的司法复审，不涉及移民政策本身的合法性。",
         "tier": "note"
-      }
+      },
+      "title_cn": "阿贝拉诉布兰奇（遣返：州性侵罪是否构成加重重罪强奸）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -50,13 +158,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "motion for an order to show cause and for a preliminary injunction, ECF 18, is DENIED without prejudice.",
       "official_no": "",
-      "title_cn": "迪亚瓦拉诉国土安全部长马林（暂缓遣返令下的第三国转运）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-11",
         "body": "哥伦比亚特区联邦地区法院就马里公民迪亚瓦拉的紧急动议作出裁定：其请求签发说明理由令并发布初步禁令（ECF 18）被无偏见驳回，理由见同日备忘录意见（ECF 44）。\n原告主张 2012 年移民法官已依《移民与国籍法》第 1231(b)(3)(A) 条准予暂缓遣返至马里，其后政府先将其送往加纳，旋由加纳方面转送马里；据此提出违反暂缓遣返令、第五修正案正当程序、行政程序法、执行令与越权等七项请求，请求判令协助其返回美国并恢复移送前地位。\n法院认定对本案有管辖权、协助返回属可行救济，但双方就当日事实提交的材料相互矛盾，原告未达初步禁令所需的胜诉可能性，故予驳回且不影响实体另行主张，并安排状态会议。裁定未就第三国转运的合法性作终局判断。",
         "tier": "note"
-      }
+      },
+      "title_cn": "迪亚瓦拉诉国土安全部长马林（暂缓遣返令下的第三国转运）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -68,13 +176,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "That same day, TPF filed a motion for a preliminary injunction, seeking to enjoin the District from implementing",
       "official_no": "",
-      "title_cn": "票务政策论坛诉哥伦比亚特区（门票转售限价与原价披露法）",
-      "domain": "产业/企业",
       "brief": {
         "at": "2026-12-11",
         "body": "哥伦比亚特区联邦地区法院驳回两起挑战特区《2026 年遏制现场娱乐恶性倒票修正法》的初步禁令动议。该法对特定现场活动门票的转售价格与转售费用设定上限（均不得超过初始票价的 10%），并要求披露原始票价。原告一方为票务政策论坛及其会员平台，另一方为全国票务专业协会等机构，两案并行审理但未合并。\n法院逐项驳回四项宪法主张：条文虽欠精细，但结合《地方自治法》的属地限制，可认定仅适用于特区境内活动，不构成过度模糊；休眠商业条款与平等保护主张均未达胜诉可能；价格与费用上限属经济规制，依宽松审查不构成没收；原价披露适用 Zauderer 案的防止消费者受欺标准，属合规披露。\n四项主张均未获支持，动议驳回。本裁定为初步阶段判断，未就立法合宪性作终局认定。",
         "tier": "note"
-      }
+      },
+      "title_cn": "票务政策论坛诉哥伦比亚特区（门票转售限价与原价披露法）",
+      "domain": "产业/企业"
     },
     {
       "board": "judicial",
