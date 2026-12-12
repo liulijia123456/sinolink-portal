@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "built_at": "2026-12-12T17:55:54+08:00",
-  "source_fetched_at": "2026-12-12 17:51",
+  "built_at": "2026-12-12T18:25:03+08:00",
+  "source_fetched_at": "2026-12-12 18:06",
   "boards": {
     "whitehouse": {
       "count": 603,
       "updated_at": "2026-12-12 17:51"
     },
     "congress": {
-      "count": 2678,
-      "updated_at": "2026-12-11 14:46"
+      "count": 2780,
+      "updated_at": "2026-12-12 18:06"
     },
     "agencies": {
       "count": 216,
