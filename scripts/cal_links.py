@@ -268,7 +268,33 @@ OVERRIDES = {
         ('商务部 11-25 日常新闻发布', 'https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_6e6ac6c48c544802b6f2b68e4ef07522.html'),
         ('央视新闻 11-25（会期与议题）', 'https://ysxw.cctv.cn/article.html?item_id=8398948507474955782&channelId=1215'),
     ],
+    ('2026-12-11', 'HUD 混合身份住房规则被法院禁令暂缓生效'): [
+        ('美联社 2026-12-11（引墨菲法官裁定原文）',
+         'https://apnews.com/article/trump-administration-housing-lawsuit-mixed-status-649de21f693534fa7839eb653e5d8b6f'),
+        ('华盛顿邮报 2026-12-11（禁令与诉讼背景）',
+         'https://www.washingtonpost.com/politics/2026/12/11/trump-administration-housing-lawsuit-mixed-status/c7336cde-f5d0-11f1-86fa-1c77a3d526b5_story.html'),
+    ],
+    ('2026-12-12', 'H.R.1520 持续拨款法签署成法'): [
+        ('白宫 2026-12-12 签署声明',
+         'https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/'),
+        ('H.R.1520 立法进程（congress.gov）',
+         'https://www.congress.gov/bill/119th-congress/house-bill/1520'),
+    ],
     # 待定面板条目（键用 pending 的 from 日期）
+    ('2026-11-15', '2027 年北约领导人峰会（已取消）'): [
+        ('北约官网', 'https://www.nato.int/'),
+        ('美联社 2026-11-15（取消 2027 年峰会与缩减部长会）', 'https://apnews.com/'),
+    ],
+    ('2027-01-01', 'APEC 2027 领导人会议周（越南富国岛）'): [
+        ('APEC 2027 官网会议日历（领导人会议周列 11 月待确认）', 'https://apec2027.vn/en/meeting-calendar'),
+        ('APEC 官网', 'https://www.apec.org/'),
+        ('新华网（11-19 主办权移交）', 'http://www.news.cn/'),
+    ],
+    ('2026-12-14', '《2026 年农业、食品与国家安全法》参院表决'): [
+        ('H.R. 11270 农业法案立法进程（congress.gov）',
+         'https://www.congress.gov/bill/119th-congress/house-bill/11270'),
+        ('美国参议院每日新闻（12-11 院会与 12-14 表决安排）', 'https://www.dailypress.senate.gov/'),
+    ],
     ('2026-11-25', '301 条款产能过剩关税落地'): [
         ('USTR 11-25 新闻稿（14 个经济体裁定与拟征税率）', 'https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural'),
         ('USTR 301 结构产能过剩调查页', 'https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors'),
