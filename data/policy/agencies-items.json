@@ -1,9 +1,162 @@
 {
   "schema": 1,
   "board": "agencies",
-  "updated_at": "2026-12-12 18:28",
-  "count": 220,
+  "updated_at": "2026-12-13 13:26",
+  "count": 229,
   "items": [
+    {
+      "board": "agencies",
+      "date": "2026-12-14",
+      "title": "Notice of Suspension and Initiation of Debarment Proceeding",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25399/notice-of-suspension-and-initiation-of-debarment-proceeding",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25399",
+      "title_cn": "暂停参与普遍服务机制资格并启动除名程序（E-Rate，通告）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "· 文种与主体：FCC 执法局依 47 CFR 54.8 与 0.111(a)(14) 发布通告，暂停 Krandon Wenger 参与学校与图书馆普遍服务机制（E-Rate）及全部普遍服务机制的资格。\n· 核心动作：同步启动除名程序；暂停期间当事人不得继续从上述机制获取利益，直至除名程序终结。\n· 程序节点：暂停函 DA 26-1311 于 2026-12-14 发出并公开，异议须于收到函件后 30 日内或 2027-01-13 前提出（以先到者为准），执法局于 90 日内处理。\n· 信息边界：通告未载除名期限与最终结论，以执法局后续决定为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-14",
+      "title": "Information Collection Being Submitted for Review and Approval to Office of Management and Budget",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25300/information-collection-being-submitted-for-review-and-approval-to-office-of-management-and-budget",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25300",
+      "title_cn": "信息采集事项提交管理与预算办公室（OMB）审查批准：射频暴露环境影响评估（OMB 3060-0004，通告）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "· 文种与主体：FCC 就控制号 3060-0004 信息采集延展报请 OMB 审查，属 30 天公示。\n· 核心内容：涉 47 CFR 1.1307、1.1311 射频暴露环境影响评估指引，源于《1996 年电信法》关于射频排放环境影响的授权与《国家环境政策法》。\n· 规模：233,596 家申报方与回复，单份 5 分钟至 20 小时，年负担 26,005 小时，年成本约 196 万美元。\n· 程序节点：评论截止 2027-01-13；正文 Needs and Uses 段仍作「60 天评论期」表述，与所载截止日不一致，以公告日期为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-14",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25299/information-collection-being-reviewed-by-the-federal-communications-commission",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25299",
+      "title_cn": "信息采集审查通告：非联邦公共安全实体使用联邦互操作频道许可（OMB 3060-1257）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "· 文种与主体：FCC 就控制号 3060-1257 信息采集延展征询意见，属授权审查。\n· 核心内容：非联邦公共安全实体申请联邦互操作频道移动与便携台执照，须取得本州互操作协调人（SWIC）或州指定官员书面同意并随申请提交，依据为 DA 18-282 所采 47 CFR 90.25。\n· 规模：36,062 家申报方与回复，单份 0.25 小时，年负担 9,016 小时，无年成本；回复为一次性。\n· 程序节点：评论截止 2027-02-12，晚于同批其他采集通告，延展后拟取得三年期批准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-14",
+      "title": "Information Collection Being Submitted for Review and Approval to Office of Management and Budget",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25298/information-collection-being-submitted-for-review-and-approval-to-office-of-management-and-budget",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25298",
+      "title_cn": "信息采集事项提交管理与预算办公室（OMB）审查批准：非法短信拦截（OMB 3060-1322，通告）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "· 文种与主体：FCC 就控制号 3060-1322 信息采集延展报请 OMB 审查，属 30 天公示。\n· 核心内容：系《1991 年电话消费者保护法》下「打击与消除非法短信」采集，源于 2023 年短信拦截报告与命令（88 FR 21497），要求移动无线运营商在网络层拦截源自合理「未发起」清单号码的短信。\n· 规模：1,184 家申报方、14,208 份回复，单份 1 小时，年负担 14,208 小时，无年成本。\n· 程序节点：评论截止 2027-01-13。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-14",
+      "title": "Information Collections Being Reviewed by the Federal Communications Commission",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25293/information-collections-being-reviewed-by-the-federal-communications-commission",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25293",
+      "title_cn": "信息采集审查通告：海底电缆登陆许可与国际电路容量年报（OMB 3060-0944 及 3060-1156）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "· 文种与主体：FCC 就控制号 3060-0944、3060-1156 两项信息采集修订征询意见。\n· 核心内容：前者依《海底电缆登陆许可法》及 47 CFR 1.7000–1.70024、1.40001、1.40003，涉 SCL-LIC 等 10 类表格，其中转让、登陆点通知、修改、季报、续期、豁免 6 类为新设，531 家申报方，单份 1 至 180 小时。\n· 核心内容：后者为 47 CFR 43.82 国际电路容量年报，3,269 家申报方、6,538 份回复，单份 1 至 20 小时。\n· 程序节点：评论截止 2027-01-13。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-14",
+      "title": "Information Collections Being Reviewed by the Federal Communications Commission",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25292/information-collections-being-reviewed-by-the-federal-communications-commission",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25292",
+      "title_cn": "信息采集审查通告：上 C 频段清算所与 3.7 GHz 频段空间电台运营（OMB 3060-1275 及 3060-1281）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "· 文种与主体：FCC 就控制号 3060-1275、3060-1281 两项信息采集修订公开征询，属授权审查程序。\n· 核心内容：前者为上 C 频段清算所、搬迁协调人及 3.7 GHz 频段空间电台运营方申报，16,512 家申报方、34,871 份回复，年负担 123,465 小时、年成本约 1,071 万美元；后者为 3.7 GHz 业务持牌人与地球站运营方协议及工程分析，30 家申报方。\n· 政策来源：2026-07-22 的 FCC 26-46 上 C 频段报告与命令，拟迁出该频段既有固定卫星业务，使 3.98–4.14 GHz 共 160 兆赫可用于灵活地面无线业务。\n· 程序节点：评论截止 2027-01-13，两项采集均为现行批准事项的修订。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-14",
+      "title": "Information Collection Being Submitted for Review and Approval to Office of Management and Budget",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25290/information-collection-being-submitted-for-review-and-approval-to-office-of-management-and-budget",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25290",
+      "title_cn": "信息采集事项提交管理与预算办公室（OMB）审查批准：网际互联 VoIP 911 合规与 911 设施位置信息（OMB 3060-1085，通告）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "· 文种与主体：FCC 依《1995 年文书减负法》就控制号 3060-1085 项下信息采集延展报请 OMB 审查，属 30 天公示。\n· 核心内容：涉 47 CFR 9.11 网际互联 VoIP 的 E911 合规义务，及 9.12《2008 年 NET 911 改进法》关于向 911 与 E911 能力所有者、控制者索取位置信息的规定。\n· 规模：29 家申报方、8,445,716 份年度回复，单份约 0.09 小时，年负担 778,712 小时，年成本约 1.237 亿美元。\n· 程序节点：评论截止 2027-01-13，经 reginfo.gov 提交并抄送 FCC；同步征询对雇员少于 25 人小企业的减负方案。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-14",
+      "title": "Forged Steel Fittings From India and South Korea; Determinations",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25398/forged-steel-fittings-from-india-and-south-korea-determinations",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-25398",
+      "title_cn": "锻钢接头（印度、韩国）双反五年复审肯定性裁决（701-TA-631 / 731-TA-1463-1464）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "· 文种与主体：USITC 就 701-TA-631、731-TA-1463-1464 五年复审作出裁决，涉印度补贴及印度、韩国倾销三项命令下的锻钢接头。\n· 核心结论：认定撤销印度反补贴税令与印度、韩国反倾销税令，可能导致国内产业实质损害继续或再度发生，属肯定性裁决。\n· 程序历程：2025-11-03 立案（90 FR 55170），2026-03-06 决定全面复审（91 FR 13335），听证会已取消（91 FR 64399，2026-10-08）；裁决于 2026-12-10 作出并提交，见 USITC 第 5825 号出版物。\n· 后果：据《1930 年关税法》第 751(c) 条，涉案命令不予撤销，继续有效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-14",
+      "title": "Certain Glass Substrates for Liquid Crystal Displays, Products Containing the Same, and Methods for Manufacturing the Same; Notice of the Commission's Final Determination Finding a Violation of Section 337; Issuance of a Limited Exclusion Order; Termination of the Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25318/certain-glass-substrates-for-liquid-crystal-displays-products-containing-the-same-and-methods-for",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-25318",
+      "title_cn": "液晶显示器玻璃基板（中国）337 调查终裁认定违反 337 条款并签发十年有限排除令（337-TA-1433）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "· 文种与主体：USITC 就 337-TA-1433 作出终裁，申请人为康宁公司（Corning，纽约州）。\n· 核心结论：认定咸阳彩虹光电（Caihong Display）与咸阳彩虹（CHOT）不当获取商业秘密、违反 337 条款，签发为期十年的有限排除令，禁止使用涉案 11 项商业秘密（15.1、16.1 等）在境外制造并进口液晶显示器玻璃基板及含该产品；保证金 9.8%，调查终止。\n· 程序历程：2025-01-24 立案；专利侵权部分因撤诉分次终止；2026-07-23 初裁认定四家应诉方违反；委员会 2026-09-21 部分复审，CSOT 与 TCL 因和解终止；表决 2026-12-09。\n· 边界：排除令须经总统审查期，委员会认定公共利益因素不构成阻碍。",
+        "tier": "note"
+      }
+    },
     {
       "board": "agencies",
       "date": "2026-12-11",
@@ -13,13 +166,13 @@
       "kind": "拟议规则",
       "agency": "联邦通信委员会 FCC",
       "official_no": "2026-25281",
-      "title_cn": "消除无障碍壁垒：通信无障碍规则现代化（拟议规则）",
-      "domain": "电信/媒体",
       "brief": {
         "at": "2026-12-12",
         "body": "· 文种与主体：FCC 拟议规则通告（NPRM，FCC 26-76，2026-10-29 通过），合并 CG 案卷 10-213、03-123 与 GN 案卷 21-140。\n· 核心动作：拟修订《通信法》第 255 条、第 251(a)(2) 条及《二十一世纪通信与视频无障碍法》第 716、717、718 条对应的 47 CFR 第 6、7、14 部分规则，使其技术中立、面向融合市场。\n· 程序阶段：就现行绩效目标是否构成创新障碍、是否过度规范、合规确定性是否充分征询意见；拟删除 6.7(b)、7.7(b)、7.11(c)、7.3(n) 等过时条款，改由无障碍权利办公室网页发布指引。\n· 边界：法律禁止强制适用技术标准；评论截止 2027-01-11，回复评论 2027-02-09。",
         "tier": "note"
-      }
+      },
+      "title_cn": "消除无障碍壁垒：通信无障碍规则现代化（拟议规则）",
+      "domain": "电信/媒体"
     },
     {
       "board": "agencies",
@@ -30,13 +183,13 @@
       "kind": "规则",
       "agency": "联邦通信委员会 FCC",
       "official_no": "2026-25272",
-      "title_cn": "频谱分割、拆分与转租等无线规则：信息采集要求 OMB 批准与生效日期公告（规则）",
-      "domain": "电信/媒体",
       "brief": {
         "at": "2026-12-12",
         "body": "【政策背景】\n依《1995 年文书减负法》（44 U.S.C. 3507）与 5 CFR 第 1320 部分，机构不得实施或赞助未标示现行有效管理与预算办公室（OMB）控制号的信息采集。联邦通信委员会（FCC）此前通过的四份报告与命令分别涉及频谱分割、拆分与转租（FCC 22-53，WT 19-38）、2.5 GHz 频段改造（FCC 26-9，WT 24-99）、5.850–5.925 GHz 频段使用（FCC 20-164，ET 19-138）与 896–901/935–940 MHz 频段规则复审（FCC 19-62，WT 18-120）。上述命令所附信息采集要求须经 OMB 批准方可执行，本文件即该批准与生效日期的公告。\n\n【核心内容】\nOMB 于 2026 年 11 月 2 日批准控制号 3060-0798 项下修订后的信息采集要求，有效期至 2029 年 11 月 30 日。原刊于 87 FR 57403（2022 年 9 月 20 日）的第 2 项修正指示（47 CFR 1.929）与第 4 项修正指示（47 CFR 1.950）自 2026-12-17 生效，FCC 同日启动采集实施。受约束条款为 47 CFR 1.929、1.950、27.1503、27.1504 与 27.1505，载体为 FCC 601 表（无线业务授权申请）。涉及主体含企业、个人与家庭、非营利机构及州与地方政府；申报量 256,577 家申报方、255,602 份回复，单份估计用时 0.25 至 30 小时，回复频率为不定期与定期报告、记录保存及第三方披露。\n\n【要点提炼】\n其一，本文件属信息采集生效日期公告，不新增实体监管义务，规则实体内容已于 2022 年公布。其二，生效时点为 2026-12-17，自此 FCC 可依控制号 3060-0798 实施采集，未标示有效控制号的采集不得强制执行。其三，覆盖无线业务授权申请及频谱租赁、分割拆分相关申报，主体以 FCC 601 表填报人为准。其四，公告未调整频段划分、牌照发放或拍卖安排，亦未改动上述四份命令的实体条款。",
         "tier": "full"
-      }
+      },
+      "title_cn": "频谱分割、拆分与转租等无线规则：信息采集要求 OMB 批准与生效日期公告（规则）",
+      "domain": "电信/媒体"
     },
     {
       "board": "agencies",
@@ -47,13 +200,13 @@
       "kind": "通告",
       "agency": "国际贸易委员会 USITC",
       "official_no": "2026-25180",
-      "title_cn": "车用电子控制单元及含此产品 337 调查立案（337-TA-1530）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-12",
         "body": "· 文种与主体：USITC 就 Honeywell Aerospace（亚利桑那州凤凰城）2026-11-05 申诉立案，启动 337 调查（337-TA-1530）。\n· 标的：影响车辆导航、驾驶辅助、碰撞检测、互联或诊断功能的电子控制单元及搭载该单元的整车，明文列举 Lucid Air、Gravity 与 Rivian R1S、R1T、R2。\n· 依据：'053、'936、'522 三项美国专利特定权利要求，主张违反 337 条 (a)(1)(B)；请求签发有限排除令与停止令，主张美国境内已存在产业。\n· 状态：委员会 2026-12-07 立案，被申请人为 Lucid 系三家与 Rivian 系两家（均美国实体），答辩期为送达后 20 日；行政法官将就公共利益取证。立案不构成侵权认定。",
         "tier": "note"
-      }
+      },
+      "title_cn": "车用电子控制单元及含此产品 337 调查立案（337-TA-1530）",
+      "domain": "贸易/关税"
     },
     {
       "board": "agencies",
@@ -64,13 +217,13 @@
       "kind": "通告",
       "agency": "国际贸易委员会 USITC",
       "official_no": "2026-25179",
-      "title_cn": "DRAM 与 NAND 闪存器件、含此产品及组件 337 调查立案（337-TA-1529）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-12",
         "body": "· 文种与主体：USITC 就 Netlist（加州尔湾）2026-11-05 申诉立案，启动 337 调查（337-TA-1529）。\n· 标的：DDR5 代 DIMM 等 DRAM 器件、企业级与工业级 SSD 等 NAND 闪存器件，及含此产品的服务器、工作站、计算与存储系统。\n· 依据：'731、'407、'120、'481 四项美国专利特定权利要求，主张违反 337 条 (a)(1)(B)；请求签发有限排除令与停止令。\n· 被申请人：Kingston 系六家（美国、中国台湾、中国大陆）、Lenovo 系六家（中国香港、北京、美国），及 CDW、Ingram Micro、Insight、Zones 四家分销商。\n· 状态：2026-12-07 立案，答辩期为送达后 20 日。",
         "tier": "note"
-      }
+      },
+      "title_cn": "DRAM 与 NAND 闪存器件、含此产品及组件 337 调查立案（337-TA-1529）",
+      "domain": "贸易/关税"
     },
     {
       "board": "agencies",
