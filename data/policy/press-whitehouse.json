@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-12T18:00:31+08:00",
+ "updated_at": "2026-12-13T12:47:11+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -9,7 +9,7 @@
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
    "fetched": 7,
-   "added": 3,
+   "added": 2,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 5,
+   "added": 0,
    "error": ""
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 15,
-   "added": 3,
+   "added": 1,
    "error": ""
   },
   {
@@ -57,10 +57,10 @@
    "name": "Veterans Affairs",
    "type": "html",
    "url": "https://www.va.gov/opa/pressrel/",
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 11,
    "added": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": ""
   },
   {
    "agency": "国土安全部",
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 2,
+   "added": 0,
    "error": ""
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://www.justice.gov/news",
    "status": "ok",
    "fetched": 12,
-   "added": 5,
+   "added": 0,
    "error": ""
   },
   {
@@ -181,6 +181,36 @@
   },
   {
    "date": "2026-12-12",
+   "title": "Presidential Message on the Feast of Our Lady of Guadalupe",
+   "title_cn": "总统发表瓜达卢佩圣母节致辞，称其为美洲主保",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-12",
+    "tier": "news",
+    "body": "· 总统就瓜达卢佩圣母节向美国及西半球信众致意，称其为美洲主保。\n· 传统记载圣母于1531年12月9日与12日在特佩亚克山向胡安·迭戈显现。\n· 文告提及两天后在佛罗里达州多拉尔举行的二十国集团领导人峰会。"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Congressional Bill H.R. 1520 Signed into Law",
+   "title_cn": "总统签署H.R. 1520拨款法案，三领域获全年拨款",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-12",
+    "tier": "news",
+    "body": "· 总统于12月12日签署H.R. 1520《2027年进一步持续拨款法》。\n· 该法为立法部门、军事建设和退伍军人事务提供2027财年全年拨款。\n· 其余联邦机构按持续决议获得拨款至2027年3月19日，并延长多项到期授权。"
+   }
+  },
+  {
+   "date": "2026-12-12",
    "title": "Secretary Rubio and Secretary Burgum Launch the United States Foundation for Natural Security and Counterterrorism",
    "title_cn": "鲁比奥与伯古姆启动美国自然安全与反恐基金会",
    "agency": "国务院",
@@ -207,6 +237,21 @@
     "at": "2026-12-12",
     "tier": "news",
     "body": "· 12月12日，鲁比奥就肯尼亚共和国日发表声明，代表美国向肯尼亚致贺。\n· 声明称重视连接两国的深厚纽带，并称赞肯尼亚的独立历程与未来前景。\n· 美方表示将继续加强合作、创造新的经济机遇，为两国民众带来持久繁荣。"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Energy Secretary Keeps Northwest Coal Electric Generating Unit Online",
+   "title_cn": "能源部长发布紧急令，维持华盛顿州燃煤机组运行",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-12",
+    "tier": "news",
+    "body": "· 能源部长克里斯·赖特签发紧急令，要求中央利亚电厂2号机组保持可运行。\n· 该燃煤机组位于华盛顿州，装机至多729.9兆瓦，原定2025年底关停。\n· 紧急令自2026年12月12日生效至2027年3月11日，涉WECC西北区供电可靠性。"
    }
   },
   {
@@ -6392,7 +6437,12 @@
    "kind": "新闻稿",
    "url": "https://www.whitehouse.gov/presidential-actions/2026/11/establishment-of-the-oval-office-national-monument/",
    "source": "White House",
-   "summary": ""
+   "summary": "",
+   "brief": {
+    "at": "2026-11-05",
+    "tier": "news",
+    "body": "· 总统依《古迹法》发布公告，将椭圆形办公室设为国家纪念地。\n· 纪念地含椭圆形办公室110室、外椭圆办公室106与108室及内阁室105室。\n· 公告要求内政部长经国家公园管理局制定管理计划，并协调白宫保护委员会。"
+   }
   },
   {
    "date": "2026-11-05",
@@ -6402,7 +6452,12 @@
    "kind": "事实清单",
    "url": "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-establishes-the-oval-office-as-a-national-monument/",
    "source": "White House",
-   "summary": ""
+   "summary": "",
+   "brief": {
+    "at": "2026-11-05",
+    "tier": "news",
+    "body": "· 事实清单称公告确保椭圆形办公室获得应有的历史认定与保护。\n· 公告要求实质性改动或拆除前须留档、审查并评估替代方案。\n· 清单还列举首都整治成效：清理数百处涂鸦、修复逾2300件灯具。"
+   }
   },
   {
    "date": "2026-11-05",
@@ -6412,7 +6467,12 @@
    "kind": "新闻稿",
    "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unites-russia-and-ukraine-at-the-white-house-following-historic-ceasefire/",
    "source": "White House",
-   "summary": ""
+   "summary": "",
+   "brief": {
+    "at": "2026-11-05",
+    "tier": "news",
+    "body": "· 第一夫人将俄乌两国代表齐聚白宫，为美国历史上首次此类安排。\n· 其以「独家中间人」身份促成奥列什基停火，协助安全撤离近800人。\n· 泽连斯基授予其奥尔加公主勋章一等，其并向普京与泽连斯基递交信函。"
+   }
   },
   {
    "date": "2026-11-05",
