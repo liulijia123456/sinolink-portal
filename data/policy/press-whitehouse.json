@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-13T12:47:11+08:00",
+ "updated_at": "2026-12-14T08:19:23+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 7,
-   "added": 2,
+   "fetched": 8,
+   "added": 1,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 0,
+   "added": 2,
    "error": ""
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 15,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -177,6 +177,51 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Presidential Message on the 390th Birthday of the National Guard",
+   "title_cn": "总统就国民警卫队建军390周年发表文告",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-13",
+    "tier": "news",
+    "body": "· 文告称1636年12月13日马萨诸塞湾殖民地议会将地方民兵编为三个常设团，为北美首例。\n· 文告称国民警卫队为美国最古老军事力量，曾参加独立战争、葛底斯堡与诺曼底作战。\n· 文告称本届政府两年内重建军力、招募连续达标，并派警卫队员赴主要城市维持秩序。"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Secretary Rubio’s Meeting with Uzbekistan President Mirziyoyev",
+   "title_cn": "鲁比奥在迈阿密会晤乌兹别克斯坦总统米尔济约耶夫",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-meeting-with-uzbekistan-president-mirziyoyev/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Meeting with Uzbekistan President Mirziyoyev Readout December 13, 2026 Yesterday, Secretary of State Marco Rubio attended a dinner hosted by Ambassador Sergio Gor in honor of Uzbekistan President Shavkat Mirziyoyev in Miami, Florida ahead of the G20 Leaders’ Summit, which Uzbekistan will participate in for the first time. Secretary Rubio thanked President ",
+   "brief": {
+    "at": "2026-12-13",
+    "tier": "news",
+    "body": "· 12月13日发布消息，鲁比奥前一日在迈阿密出席驻乌大使戈尔为米尔济约耶夫所设晚宴。\n· 乌兹别克斯坦将首次参加G20领导人峰会，鲁比奥感谢其在撒马尔罕承办C5+1部长级会议。\n· 双方讨论扩大民用核能合作，并在交通与关键矿产领域开辟新的商业机会。"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Secretary Rubio’s Meeting with Kazakhstan President Tokayev",
+   "title_cn": "鲁比奥在迈阿密会晤哈萨克斯坦总统托卡耶夫",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-meeting-with-kazakhstan-president-tokayev-2/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Meeting with Kazakhstan President Tokayev Readout December 13, 2026 Today, ahead of the G20 Summit in Miami, Florida Secretary of State Marco Rubio attended a lunch in honor of Kazakhstan President Kassym-Jomart Tokayev to discuss strengthening the U.S.-Kazakhstan relationship and advancing shared priorities between our two countries. The two discussed opp",
+   "brief": {
+    "at": "2026-12-13",
+    "tier": "news",
+    "body": "· 12月13日发布消息，鲁比奥在迈阿密G20峰会前出席为托卡耶夫所设午宴。\n· 双方讨论深化经济联系，重点涉及战略产业、信息通信基础设施与能源安全。\n· 鲁比奥强调继续推进安全合作，并借助C5+1平台促进中亚连通、稳定与繁荣。"
    }
   },
   {
@@ -6492,7 +6537,12 @@
    "kind": "新闻稿",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/reward-offers-totaling-up-to-50-million-for-information-leading-to-arrests-and-or-convictions-of-leaders-of-foreign-terrorist-organization-tren-de-aragua/",
    "source": "State Department",
-   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Reward Offers Totaling Up to $50 Million for Information Leading to Arrests and/or Convictions of Leaders of Foreign Terrorist Organization Tren de Aragua Press Statement November 5, 2026 Today, the Department of State’s Bureau of International Narcotics and Law Enforcement Affairs, in coordination with the FBI, DEA, and Department of Justice"
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Reward Offers Totaling Up to $50 Million for Information Leading to Arrests and/or Convictions of Leaders of Foreign Terrorist Organization Tren de Aragua Press Statement November 5, 2026 Today, the Department of State’s Bureau of International Narcotics and Law Enforcement Affairs, in coordination with the FBI, DEA, and Department of Justice",
+   "brief": {
+    "at": "2026-11-05",
+    "tier": "news",
+    "body": "· 国务院悬赏项目对「阿拉瓜火车」三名最高头目悬赏合计最高5000万美元。\n· 罗梅罗悬赏由400万提至2000万美元，莫斯克拉·塞拉诺由500万提至1500万美元。\n· 里瓦斯·努涅斯新设1500万美元悬赏；三人于2026年7月29日在得州南区被追加起诉。"
+   }
   },
   {
    "date": "2026-11-05",
@@ -6502,7 +6552,12 @@
    "kind": "新闻稿",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/further-sanctions-on-the-cuban-regimes-foreign-military-support-and-illicit-revenue-networks/",
    "source": "State Department",
-   "summary": "Marco Rubio, Secretary of State Further Sanctions on the Cuban Regime’s Foreign Military Support and Illicit Revenue Networks Press Statement November 5, 2026 Cuba’s ruling elite is hoarding the island’s energy, shipping, and technology resources for its own enrichment, leaving the Cuban people to contend with blackouts, shortages, and a stagnant economy. The Marxist regime in Havana relies on a w"
+   "summary": "Marco Rubio, Secretary of State Further Sanctions on the Cuban Regime’s Foreign Military Support and Illicit Revenue Networks Press Statement November 5, 2026 Cuba’s ruling elite is hoarding the island’s energy, shipping, and technology resources for its own enrichment, leaving the Cuban people to contend with blackouts, shortages, and a stagnant economy. The Marxist regime in Havana relies on a w",
+   "brief": {
+    "at": "2026-11-05",
+    "tier": "news",
+    "body": "· 依据E.O. 14404，国务院制裁10个目标，含古巴精英、原油航运网络与境内军工供应商。\n· 另将5艘关联船舶认定为被冻结财产，财政部就电子、制造、海事与技术部门发布裁定。\n· 制裁对象含离岸航运网络成员罗德里格斯·洛佩斯·卡列哈，及已列名GAESA总裁之女。"
+   }
   },
   {
    "date": "2026-11-05",
@@ -6522,7 +6577,12 @@
    "kind": "新闻稿",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/dismantling-the-prince-group-transnational-criminal-organization/",
    "source": "State Department",
-   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Dismantling the Prince Group Transnational Criminal Organization Press Statement November 5, 2026 Today, the United States is sanctioning four individuals and 41 entities linked to the Cambodia-based Prince Group Transnational Criminal Organization (TCO), building on the October 2025 and June 2026 designations targeting the organization’s lea"
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Dismantling the Prince Group Transnational Criminal Organization Press Statement November 5, 2026 Today, the United States is sanctioning four individuals and 41 entities linked to the Cambodia-based Prince Group Transnational Criminal Organization (TCO), building on the October 2025 and June 2026 designations targeting the organization’s lea",
+   "brief": {
+    "at": "2026-11-05",
+    "tier": "news",
+    "body": "· 美国制裁与柬埔寨太子集团跨国犯罪组织相关的4名个人和41家企业。\n· 制裁由财政部外国资产控制办公室实施，延续2025年10月与2026年6月的列名行动。\n· 另制裁一名马来西亚籍人员，其管理马达加斯加诈骗网络，10月27日于哥伦比亚特区被起诉。"
+   }
   },
   {
    "date": "2026-11-05",
