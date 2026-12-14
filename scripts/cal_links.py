@@ -341,6 +341,15 @@ OVERRIDES = {
         ('众议院拨款委员会 12-09 新闻稿（众院通过 CR）', 'https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch'),
         ('公法 119-103 全文（govinfo）', 'https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf'),
     ],
+    # 2026-12-15 批次：G20 场边美越/美印贸易协定谈判实质完成，钉死白宫与 USTR 原文。
+    ('2026-12-14', '美越宣布互惠贸易协定谈判实质完成'): [
+        ('白宫事实清单（2026-12-14）', 'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/'),
+        ('白宫美越联合声明（2026-12-14）', 'https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/'),
+    ],
+    ('2026-12-14', '美印宣布临时双边贸易协定谈判实质完成'): [
+        ('USTR 格里尔声明（2026-12-14）', 'https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement'),
+        ('美印临时双边贸易协定联合声明（USTR PDF，2026-12-14）', 'https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf'),
+    ],
 }
 
 
