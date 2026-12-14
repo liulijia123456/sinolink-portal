@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "board": "congress",
-  "updated_at": "2026-12-13 12:55",
-  "count": 2821,
+  "updated_at": "2026-12-14 08:39",
+  "count": 2828,
   "items": [
     {
       "board": "congress",
@@ -55,6 +55,724 @@
       "sponsor_tag": "R-TX",
       "committee": "",
       "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2025-02-24",
+      "stage_date": "2026-12-11",
+      "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Presented to President.",
+      "official_no": "H.R. 1520",
+      "brief": {
+        "at": "2026-12-12",
+        "body": "文种与主体：H.R. 1520系众议院法案，提案人Kat Cammack（R-FL-3），2025-02-24 提出；政策领域标注为财政/税收。\n核心动作：据国会研究服务局摘要，法案为立法部门、军事建设与退伍军人事务提供 2027 财年全年拨款，其余联邦机构按现行水平获得持续拨款，并含相关延期条款。\n程序阶段：参议院 2026-11-19 以一致同意通过修正案；众议院 2026-12-09 就参议院修正案再作修正，2026-12-11 呈送总统。登记文本的更正另由 H.Con.Res. 128 处理。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "president"
+      },
+      "title_cn": "《2027年进一步持续拨款、立法部门、军事建设与退伍军人事务及延期法案》",
+      "domain": "财政/税收",
+      "actions": [
+        {
+          "date": "2026-12-11",
+          "text": "Presented to President.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+          "tag": "院会"
+        },
+        {
+          "date": "2025-06-24",
+          "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-23",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2858-2859)",
+          "tag": "院会"
+        },
+        {
+          "date": "2025-06-12",
+          "text": "Placed on the Union Calendar, Calendar No. 126.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2025-06-12",
+          "text": "Reported by the Committee on Energy and Commerce. H. Rept. 119-159.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-04-29",
+          "text": "Ordered to be Reported by the Yeas and Nays: 46 - 1.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-02-24",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-02-24",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Kat Cammack",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-FL-3",
+      "committee": "",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2026-11-10",
+      "stage_date": "2026-12-11",
+      "title": "A resolution recognizing the service and sacrifice of women veterans.",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/954",
+      "source": "国会官网",
+      "kind": "参议院决议",
+      "agency": "参议院 · Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+      "official_no": "S.Res. 954",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S.Res. 954系参议院决议，提案人Marsha Blackburn（R-TN），2026-11-10 提出；政策领域标注为国防/安全。\n核心动作：依官方案名，决议表彰女性退役军人的服役与奉献，属纪念性决议，不含实体授权或拨款条款。\n程序阶段：2026-11-10 提出（会议记录 S5416 载有文本）并交付退伍军人事务委员会；参议院 2026-12-11 以一致同意通过无修正、序言经修正的版本。参议院决议不须送交众议院，亦不呈送总统，程序至此完成。\n生效时点：参议院决议经参议院通过即告完成，不须呈送总统签署。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "first"
+      },
+      "title_cn": "《表彰女性退役军人服役与奉献决议》",
+      "domain": "国防/安全",
+      "actions": [
+        {
+          "date": "2026-12-11",
+          "text": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-11-10",
+          "text": "Referred to the Committee on Veterans' Affairs. (text: CR S5416)",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-10",
+          "text": "Submitted in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Marsha Blackburn",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TN",
+      "committee": "Veterans' Affairs",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2026-06-04",
+      "stage_date": "2026-12-11",
+      "title": "READ Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4689",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Message on Senate action sent to the House.",
+      "official_no": "S. 4689",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 4689系参议院法案，提案人Bill Cassidy（R-LA），2026-06-04 提出；政策领域标注为教育/劳动。\n核心动作：法案旨在提升全国学生读写水平，修订《综合读写州发展拨款计划》，并就研究、教师培养与循证教学设定联邦问责要求。\n程序阶段：2026-06-04 提出后交付卫生、教育、劳工与养老金委员会，7-30 令以替代文本报送，8-6 列入参议院日程第 549 号；12-11 参议院以一致同意通过修正案并通知众议院，尚未见众议院受理记录。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "both"
+      },
+      "title_cn": "《阅读卓越与成就发展（READ）法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-12-11",
+          "text": "Message on Senate action sent to the House.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-08-06",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 549.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-08-06",
+          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-30",
+          "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-06-04",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-06-04",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Bill Cassidy",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-LA",
+      "committee": "Health, Education, Labor, and Pensions",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2025-12-09",
+      "stage_date": "2026-12-11",
+      "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+      "official_no": "H.R. 6504",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "【政策背景】\nH.R. 6504 于 2025 年 12 月 9 日由共和党众议员 Gregory F. Murphy（R-NC-3）提出，初为《海地经济提升计划延长法案》，经众议院筹款委员会 2025 年 12 月 10 日以 41 票对 0 票令以替代文本报送，2026 年 1 月 12 日众议院以暂停议事规则、点名表决 345 票对 45 票通过。参议院财政委员会受理后，于 2026 年 12 月 11 日以一致同意通过修正案，并同时修正案名。此类「以修正案替换全文并改名」是参议院处理众议院来案的常规手法，本案即由海地关税优惠事项转为野火救助款项的税收定性事项。\n\n【核心内容】\n按参议院修正后的现行案名，法案规定：将因德克萨斯州烟熏屋溪火灾（Smokehouse Creek Fire）与温迪杜斯火灾（Windy Deuce Fire）取得的款项，按「合格野火救助付款」处理。该定性属《1986年国内税收法典》第 139 条项下的税收处理规则，即在该条界定的范围内不计入总收入。原案关于海地服装产品免税待遇（含关税优惠额度）、授权总统调整协调关税表、以及对 2025 年 9 月 30 日之后入境货物办理清算或重新清算并退税的条款，在参议院修正案下是否保留，须以修正案文本为准。\n\n程序上，众议院通过的是海地关税版本，参议院通过的是野火救助版本，两院文本不一致。\n\n【要点提炼】\n1. 程序阶段：参议院 2026 年 12 月 11 日通过修正案后，须回众议院处理参议院修正案；下一观察节点为众议院对修正案的动议与表决。两院就同一文本达成一致前，不进入呈送总统环节。\n2. 案名与实质内容经参议院整体替换，若仅按原始案名理解本案，会与现行文本完全脱节。\n3. 属税收定性条款，不涉及新增拨款，适用对象为特定两起德州火灾的受款人。\n4. 具体适用范围、付款主体与是否设追溯期间，官方摘要未更新，须以参议院修正案文本及 GPO 正式发布文本为准。",
+        "tier": "full",
+        "stage": "both"
+      },
+      "title_cn": "《将德克萨斯州烟熏屋溪火灾与温迪杜斯火灾相关款项按合格野火救助款项处理法案》",
+      "domain": "财政/税收",
+      "actions": [
+        {
+          "date": "2026-12-11",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-01-13",
+          "text": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-01-12",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 345 - 45 (Roll no. 15). (text: CR H642)",
+          "tag": "院会"
+        },
+        {
+          "date": "2025-12-30",
+          "text": "Placed on the Union Calendar, Calendar No. 364.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2025-12-10",
+          "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 41 - 0.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-12-09",
+          "text": "Referred to the House Committee on Ways and Means.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-12-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Gregory F. Murphy",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NC-3",
+      "committee": "Ways and Means",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2026-06-10",
+      "stage_date": "2026-12-11",
+      "title": "Major Richard Star Take Care of America’s Veterans Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Passed Senate with an amendment by Voice Vote.",
+      "official_no": "H.R. 9237",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "【政策背景】\nH.R. 9237 于 2026 年 6 月 10 日由共和党众议员 Mike Bost（R-IL-12）提出，交付退伍军人事务委员会，并另交武装部队委员会一段时间。该案以 2022 年成法的《理查德·斯塔尔少校关怀美国退伍军人法案》为名，属退伍军人福利、医疗与人事的综合包。众议院 2026 年 11 月 11 日以口头表决通过，11 月 18 日送参议院二读，参议院 2026 年 12 月 11 日以口头表决通过修正案。\n\n【核心内容】\n据国会研究服务局摘要，法案涉退伍军人福利、医疗、咨询、退伍军人事务部人事与基础设施，以及退伍军人社区护理计划（VCCP）。主要条款包括：允许特定具有战斗相关残疾的退役人员同时领取残疾补偿与军人退休金；将多项福利与服务扩展至再婚遗属；提高抚养与遗属补偿标准；为特定残疾退伍军人设立补充月度津贴。教育培训方面，调整退伍军人教育援助覆盖的独立学习项目范围，要求过渡援助计划咨询包含退伍军人事务部福利介绍，并提高学徒人员的住房补贴标准。\n\n医疗方面，扩大对家庭照护者的支持，延长 Parker Gordon Fox 中士自杀预防赠款计划，扩展退伍军人事务部心理健康研究范围；修订睡眠呼吸暂停与耳鸣的残疾评级；扩大纪念性墓碑或标记的适用对象；就 VCCP 的管理与资格标准作出规定并予法典化；为特定心理健康项目的优先或常规入院设立统一筛查流程。\n\n【要点提炼】\n1. 程序阶段：众议院已通过，参议院 2026 年 12 月 11 日通过修正案，两院文本不一致；下一观察节点为众议院处理参议院修正案，达成一致后方可呈送总统。\n2. 属综合性福利包，条款覆盖补偿、教育、医疗、人事与设施，非单一项目授权。\n3. 参议院修正案的具体增删内容，官方摘要未及反映，须以修正案文本为准。\n4. 法案文本由 GPO 发布前，条款细节存在变动可能，不宜据摘要推定最终适用范围。",
+        "tier": "full",
+        "stage": "both"
+      },
+      "title_cn": "《理查德·斯塔尔少校关怀美国退伍军人法案》",
+      "domain": "国防/安全",
+      "actions": [
+        {
+          "date": "2026-12-11",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-11-18",
+          "text": "Received in the Senate, read twice.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-11-11",
+          "text": "Passed/agreed to in House: On passage Passed by voice vote.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-06-10",
+          "text": "Referred to the Committee on Veterans' Affairs, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-06-10",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Mike Bost",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-IL-12",
+      "committee": "Veterans' Affairs",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2026-03-17",
+      "stage_date": "2026-12-11",
+      "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4109",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Message on Senate action sent to the House.",
+      "official_no": "S. 4109",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 4109系参议院法案，提案人Jack Reed（D-RI），2026-03-17 提出；政策领域标注为医疗/医药。\n核心动作：据摘要，法案将卫生资源与服务管理局的 C.W. Bill Young 细胞移植计划与国家脐带血库存计划重新授权至 2031 财年；库存目标由 15 万单位改为该局确定的充足供应量。\n程序阶段：2026-03-17 提出后交付卫生、教育、劳工与养老金委员会，6-17 令以替代文本报送，6-22 列入参议院日程第 443 号；12-11 参议院以一致同意通过修正案并通知众议院。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "both"
+      },
+      "title_cn": "《重新授权干细胞治疗与研究计划法案》",
+      "domain": "医疗/医药",
+      "actions": [
+        {
+          "date": "2026-12-11",
+          "text": "Message on Senate action sent to the House.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-06-22",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 443.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-06-22",
+          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-06-17",
+          "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-03-17",
+          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (Sponsor introductory remarks on measure: CR S1093)",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-03-17",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Jack Reed",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-RI",
+      "committee": "Health, Education, Labor, and Pensions",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2025-06-10",
+      "stage_date": "2025-06-10",
+      "title": "TRAPS Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2019",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "official_no": "S. 2019",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 2019系参议院法案，提案人Mike Crapo（R-ID），2025-06-10 提出；政策领域标注为金融/保险。\n核心动作：依官方案名，法案设立「识别与防范支付诈骗工作组」，统筹联邦机构对支付类诈骗的识别、预警与防范；成员构成、存续期限与报告要求以法案文本为准。\n程序阶段：2025-06-10 提出后二读并交付银行、住房与城市事务委员会，此后无新增程序动作；本条因 congress.gov 元数据回填进入本次抓取窗口，非当届新进展。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《识别与防范支付诈骗工作组（TRAPS）法案》",
+      "domain": "金融/保险",
+      "actions": [
+        {
+          "date": "2025-06-10",
+          "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-10",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Mike Crapo",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-ID",
+      "committee": "Banking, Housing, and Urban Affairs",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2026-06-22",
+      "stage_date": "2026-09-16",
+      "title": "PROTECT USA Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9385",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported by the Yeas and Nays: 25 - 20.",
+      "official_no": "H.R. 9385",
+      "brief": {
+        "at": "2026-10-29",
+        "body": "【政策背景】\n第 119 届国会在对外政策领域推进多项以「美国优先」为取向的立法，涉及对外援助、国际组织参与、出口管制与对外投资审查等维度。该案由威斯康星州共和党众议员斯科特·菲茨杰拉德于 2026 年 6 月 22 日提出，政策领域标注为国际事务。同批次法案多以口头表决或全票方式出委员会，本案是少数以点名表决通过的文本。\n\n【核心内容】\n官方摘要未取得，法案文本未由 GPO 发布，以下仅依据立法元数据，具体条款以 congress.gov 文本为准，本简报不据标题推测实体内容。\n2026 年 9 月 16 日，该案以点名表决方式报告通过，结果 25 票赞成、20 票反对。相较同批次其他法案的 38 比 0、40 比 0 等全票结果，本案分歧显著，反对票数接近半数。\n法案标题为缩写式（PROTECT USA），其全称与具体规制对象在元数据中未列明。按众议院程序，法案出委员会后进入全院排期队列，排期先后由多数党领袖决定，以微弱多数通过的文本通常排期优先级较低。\n\n【要点提炼】\n1. 票型是最重要信息：25 比 20 的微弱多数，说明委员会内部存在实质争议，跨党派共识缺失。\n2. 参议院前景不明：以微弱多数报告的法案在参议院通常面临更高程序门槛，需 60 票推进的惯例构成实质约束。\n3. 内容不确定：标题为缩写、无官方摘要，任何关于条款的推断均缺乏依据。\n4. 程序位置：已出委员会，待众议院全院排期，尚未进入表决环节。\n5. 时间约束：本届国会会期剩余有限，未排期的文本存在随会期结束失效的可能。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "保护美国（PROTECT USA）法案",
+      "domain": "国防/安全",
+      "actions": [
+        {
+          "date": "2026-09-16",
+          "text": "Ordered to be Reported by the Yeas and Nays: 25 - 20.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-06-22",
+          "text": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-06-22",
+          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-06-22",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Scott Fitzgerald",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-WI-5",
+      "committee": "",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2025-09-09",
+      "stage_date": "2026-12-09",
+      "title": "Skills-Based Federal Contracting Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5235",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Became Public Law No: 119-160.",
+      "official_no": "H.R. 5235",
+      "sponsor": "Nancy Mace",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-SC-1",
+      "committee": "Oversight and Government Reform",
+      "actions": [
+        {
+          "date": "2026-12-09",
+          "text": "Became Public Law No: 119-160.",
+          "tag": "总统"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Signed by President.",
+          "tag": "总统"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Presented to President.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5295)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-09-14",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 571.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-09-14",
+          "text": "Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-08-06",
+          "text": "Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-02-24",
+          "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-02-23",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2247)",
+          "tag": "院会"
+        },
+        {
+          "date": "2025-12-02",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 44 - 0.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-09-09",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-09-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "subcommittee": "",
+      "title_cn": "《基于技能的联邦合同授予法案》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-14",
+        "body": "众议院法案，共和党众议员南希·梅斯（R-SC-1）于 2025 年 9 月 9 日提出，已签署成为第 119-160 号公法。\n核心内容为禁止联邦合同招标对承包商人员设定最低学历要求，除非合同官就该要求作出说明；禁令覆盖可单纯以学历、或以学历与经验组合满足的学历条件。法案并要求白宫管理与预算办公室向联邦机构发布实施指南，指导合同官采用学历以外的替代评估标准。\n程序上，众议院监督与政府改革委员会 2025 年 12 月 2 日以 44 票对 0 票报送，2026 年 2 月 23 日众议院暂停议事规则口头表决通过，9 月 30 日参议院一致同意通过，12 月 9 日签署成法。\n生效时点：已生效，适用以公法文本与 OMB 实施指南为准。\n信息边界：依据 CRS 摘要与立法行动记录整理。",
+        "tier": "note",
+        "stage": "enact"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2025-03-04",
+      "stage_date": "2025-03-04",
+      "title": "Peace on the Korean Peninsula Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1841",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Foreign Affairs.",
+      "official_no": "H.R. 1841",
+      "sponsor": "Brad Sherman",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-32",
+      "committee": "Foreign Affairs",
+      "actions": [
+        {
+          "date": "2025-03-04",
+          "text": "Referred to the House Committee on Foreign Affairs.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-03-04",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "subcommittee": "",
+      "title_cn": "《朝鲜半岛和平法案》",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-14",
+        "body": "众议院法案，民主党众议员布拉德·舍曼（D-CA-32）于 2025 年 3 月 4 日提出，属第 119 届国会。\n按官方标题，法案要求审议现行赴朝鲜旅行限制，并呼吁正式结束朝鲜战争，另含其他相关事项。\n程序上，法案提出当日即转交众议院外交事务委员会，此后未见委员会审议、报送或全院表决记录，仍处提出阶段。本届国会法案提出后最终成案比例通常在一成以内，下一观察节点为外交事务委员会的审议与排期。\n信息边界：CRS 摘要尚未发布，条文细节以 congress.gov 所载法案文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2026-08-05",
+      "stage_date": "2026-08-05",
+      "title": "Enhancing North Korea Humanitarian Assistance Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5257",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "official_no": "S. 5257",
+      "sponsor": "Edward J. Markey",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MA",
+      "committee": "Banking, Housing, and Urban Affairs",
+      "actions": [
+        {
+          "date": "2026-08-05",
+          "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-08-05",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "subcommittee": "",
+      "title_cn": "《2026年加强对朝鲜人道主义援助法案》",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-14",
+        "body": "参议院法案，民主党参议员爱德华·马基（D-MA）于 2026 年 8 月 5 日提出，属第 119 届国会。\n按官方标题，法案旨在加快向朝鲜民众提供人道主义援助，包括救命的医疗服务，另含其他相关事项。\n程序上，法案经二读后转交参议院银行、住房与城市事务委员会，此后未见审议或表决记录，仍处提出阶段。该委员会管辖涉制裁与金融限制事项，人道援助的豁免安排通常在此环节处理，下一观察节点为委员会审议。\n信息边界：CRS 摘要尚未发布，条文细节以已提出的参议院文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2026-07-27",
+      "stage_date": "2026-07-27",
+      "title": "North Korean FAKER Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9963",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Foreign Affairs.",
+      "official_no": "H.R. 9963",
+      "sponsor": "Young Kim",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-CA-40",
+      "committee": "Foreign Affairs",
+      "actions": [
+        {
+          "date": "2026-07-27",
+          "text": "Referred to the House Committee on Foreign Affairs.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-27",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "subcommittee": "",
+      "title_cn": "《朝鲜欺诈申请人蓄意资助政权（FAKER）法案》",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-14",
+        "body": "众议院法案，共和党众议员金映玉（R-CA-40）于 2026 年 7 月 27 日提出，属第 119 届国会。\n官方短标题全称为「朝鲜欺诈申请人蓄意资助政权法案」，缩写 FAKER。按官方标题，法案授权国务卿与盟友及伙伴协调，侦测、归因并阻断朝鲜的特定活动，另含其他相关事项。\n程序上，法案提出当日转交众议院外交事务委员会，此后未见审议或表决记录，仍处提出阶段。下一观察节点为委员会审议，本届国会同类法案成案比例通常在一成以内。\n信息边界：CRS 摘要尚未发布，条文细节以已提出的众议院文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2025-11-06",
+      "stage_date": "2025-11-06",
+      "title": "A resolution expressing the sense of the Senate regarding the European Union's actions to diversify from Russian energy sources.",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/488",
+      "source": "国会官网",
+      "kind": "参议院决议",
+      "agency": "参议院 · Referred to the Committee on Foreign Relations.",
+      "official_no": "S.Res. 488",
+      "sponsor": "Jeanne Shaheen",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NH",
+      "committee": "Foreign Relations",
+      "actions": [
+        {
+          "date": "2025-11-06",
+          "text": "Referred to the Committee on Foreign Relations.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-11-06",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "subcommittee": "",
+      "title_cn": "《关于欧盟推动俄罗斯能源来源多元化行动的参议院意见决议》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-14",
+        "body": "参议院决议，民主党参议员珍妮·沙欣（D-NH）于 2025 年 11 月 6 日提出，属第 119 届国会。\n按官方标题，决议表达参议院对欧盟推动俄罗斯能源来源多元化行动的意见。意见决议用于表明议院立场，不设定权利义务，亦不具立法效力。\n程序上，决议提出当日转交参议院外交关系委员会，此后未见审议或表决记录，下一观察节点为委员会是否安排审议。\n信息边界：CRS 摘要尚未发布，决议具体表述以已提出的参议院文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-13",
+      "introduced": "2026-07-23",
+      "stage_date": "2026-07-23",
+      "title": "Stop EU Overreach Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9892",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Ways and Means.",
+      "official_no": "H.R. 9892",
+      "sponsor": "Craig A. Goldman",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TX-12",
+      "committee": "Ways and Means",
+      "actions": [
+        {
+          "date": "2026-07-23",
+          "text": "Referred to the House Committee on Ways and Means.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-07-23",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "subcommittee": "",
+      "title_cn": "《阻止欧盟越权法案》",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-14",
+        "body": "众议院法案，共和党众议员克雷格·戈德曼（R-TX-12）于 2026 年 7 月 23 日提出，属第 119 届国会。\n按官方标题，法案要求美国贸易代表依据 1974 年贸易法第 301 条对欧盟启动调查，另含其他相关事项。第 301 条授权贸易代表就外国贸易措施发起调查并据以采取措施，具体调查范围与诉求以法案文本为准。\n程序上，法案提出当日转交众议院筹款委员会，此后未见审议或表决记录，仍处提出阶段。下一观察节点为筹款委员会的审议与排期。\n信息边界：CRS 摘要尚未发布，条文细节以已提出的众议院文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
     },
     {
       "board": "congress",
@@ -443,83 +1161,6 @@
           "tag": "提出/转交"
         }
       ],
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-12",
-      "introduced": "2025-02-24",
-      "stage_date": "2026-12-11",
-      "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Presented to President.",
-      "official_no": "H.R. 1520",
-      "brief": {
-        "at": "2026-12-12",
-        "body": "文种与主体：H.R. 1520系众议院法案，提案人Kat Cammack（R-FL-3），2025-02-24 提出；政策领域标注为财政/税收。\n核心动作：据国会研究服务局摘要，法案为立法部门、军事建设与退伍军人事务提供 2027 财年全年拨款，其余联邦机构按现行水平获得持续拨款，并含相关延期条款。\n程序阶段：参议院 2026-11-19 以一致同意通过修正案；众议院 2026-12-09 就参议院修正案再作修正，2026-12-11 呈送总统。登记文本的更正另由 H.Con.Res. 128 处理。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "president"
-      },
-      "title_cn": "《2027年进一步持续拨款、立法部门、军事建设与退伍军人事务及延期法案》",
-      "domain": "财政/税收",
-      "actions": [
-        {
-          "date": "2026-12-11",
-          "text": "Presented to President.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-12-09",
-          "text": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-          "tag": "院会"
-        },
-        {
-          "date": "2025-06-24",
-          "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-06-23",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2858-2859)",
-          "tag": "院会"
-        },
-        {
-          "date": "2025-06-12",
-          "text": "Placed on the Union Calendar, Calendar No. 126.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2025-06-12",
-          "text": "Reported by the Committee on Energy and Commerce. H. Rept. 119-159.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-04-29",
-          "text": "Ordered to be Reported by the Yeas and Nays: 46 - 1.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-02-24",
-          "text": "Referred to the House Committee on Energy and Commerce.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-02-24",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Kat Cammack",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-FL-3",
-      "committee": "",
       "subcommittee": ""
     },
     {
@@ -1274,10 +1915,6 @@
       },
       "title_cn": "依据《战争权力决议》第5(c)条要求总统撤出在伊朗敌对行动中美军的共同决议",
       "domain": "国防/安全",
-      "sponsor": "Thomas Massie",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-KY-4",
-      "committee": "Foreign Relations",
       "actions": [
         {
           "date": "2026-12-11",
@@ -1300,6 +1937,10 @@
           "tag": "提出/转交"
         }
       ],
+      "sponsor": "Thomas Massie",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-KY-4",
+      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
@@ -2646,10 +3287,6 @@
       },
       "title_cn": "《就H.R. 1520登记入册文本作出更正的共同决议》",
       "domain": "政府运作",
-      "sponsor": "Dan Newhouse",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-WA-4",
-      "committee": "",
       "actions": [
         {
           "date": "2026-12-11",
@@ -2682,6 +3319,10 @@
           "tag": "院会"
         }
       ],
+      "sponsor": "Dan Newhouse",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-WA-4",
+      "committee": "",
       "subcommittee": ""
     },
     {
@@ -6628,10 +7269,6 @@
       },
       "title_cn": "《将佐治亚州玛丽埃塔市退伍军人事务部多专科诊所命名为“迈克尔·H·博伊斯上校退伍军人事务部多专科诊所”的法案》",
       "domain": "社会保障",
-      "sponsor": "Barry Loudermilk",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-GA-11",
-      "committee": "Veterans' Affairs",
       "actions": [
         {
           "date": "2026-12-11",
@@ -6674,6 +7311,10 @@
           "tag": "提出/转交"
         }
       ],
+      "sponsor": "Barry Loudermilk",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-GA-11",
+      "committee": "Veterans' Affairs",
       "subcommittee": ""
     },
     {
@@ -6695,10 +7336,6 @@
       },
       "title_cn": "《将新泽西州牛顿市退伍军人事务部社区门诊部命名为“安东尼·J·加洛波退伍军人诊所”的法案》",
       "domain": "社会保障",
-      "sponsor": "Josh Gottheimer",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-NJ-5",
-      "committee": "Veterans' Affairs",
       "actions": [
         {
           "date": "2026-12-11",
@@ -6741,6 +7378,10 @@
           "tag": "提出/转交"
         }
       ],
+      "sponsor": "Josh Gottheimer",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NJ-5",
+      "committee": "Veterans' Affairs",
       "subcommittee": ""
     },
     {
@@ -8240,48 +8881,6 @@
     {
       "board": "congress",
       "date": "2026-12-12",
-      "introduced": "2026-11-10",
-      "stage_date": "2026-12-11",
-      "title": "A resolution recognizing the service and sacrifice of women veterans.",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/954",
-      "source": "国会官网",
-      "kind": "参议院决议",
-      "agency": "参议院 · Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
-      "official_no": "S.Res. 954",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S.Res. 954系参议院决议，提案人Marsha Blackburn（R-TN），2026-11-10 提出；政策领域标注为国防/安全。\n核心动作：依官方案名，决议表彰女性退役军人的服役与奉献，属纪念性决议，不含实体授权或拨款条款。\n程序阶段：2026-11-10 提出（会议记录 S5416 载有文本）并交付退伍军人事务委员会；参议院 2026-12-11 以一致同意通过无修正、序言经修正的版本。参议院决议不须送交众议院，亦不呈送总统，程序至此完成。\n生效时点：参议院决议经参议院通过即告完成，不须呈送总统签署。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "first"
-      },
-      "title_cn": "《表彰女性退役军人服役与奉献决议》",
-      "domain": "国防/安全",
-      "actions": [
-        {
-          "date": "2026-12-11",
-          "text": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "Referred to the Committee on Veterans' Affairs. (text: CR S5416)",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "Submitted in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Marsha Blackburn",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-TN",
-      "committee": "Veterans' Affairs",
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-12",
       "introduced": "2026-02-20",
       "stage_date": "2026-12-11",
       "title": "American Battlefield Protection Program Amendments Act of 2026",
@@ -8443,130 +9042,6 @@
     {
       "board": "congress",
       "date": "2026-12-12",
-      "introduced": "2026-06-04",
-      "stage_date": "2026-12-11",
-      "title": "READ Act",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4689",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Message on Senate action sent to the House.",
-      "official_no": "S. 4689",
-      "actions": [
-        {
-          "date": "2026-12-11",
-          "text": "Message on Senate action sent to the House.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-12-11",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-08-06",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 549.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-08-06",
-          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-30",
-          "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-06-04",
-          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-06-04",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Bill Cassidy",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-LA",
-      "committee": "Health, Education, Labor, and Pensions",
-      "title_cn": "《阅读卓越与成就发展（READ）法案》",
-      "domain": "教育/劳动",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 4689系参议院法案，提案人Bill Cassidy（R-LA），2026-06-04 提出；政策领域标注为教育/劳动。\n核心动作：法案旨在提升全国学生读写水平，修订《综合读写州发展拨款计划》，并就研究、教师培养与循证教学设定联邦问责要求。\n程序阶段：2026-06-04 提出后交付卫生、教育、劳工与养老金委员会，7-30 令以替代文本报送，8-6 列入参议院日程第 549 号；12-11 参议院以一致同意通过修正案并通知众议院，尚未见众议院受理记录。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "both"
-      },
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-12",
-      "introduced": "2025-12-09",
-      "stage_date": "2026-12-11",
-      "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6504",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
-      "official_no": "H.R. 6504",
-      "actions": [
-        {
-          "date": "2026-12-11",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-01-13",
-          "text": "Received in the Senate and Read twice and referred to the Committee on Finance.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-01-12",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 345 - 45 (Roll no. 15). (text: CR H642)",
-          "tag": "院会"
-        },
-        {
-          "date": "2025-12-30",
-          "text": "Placed on the Union Calendar, Calendar No. 364.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2025-12-10",
-          "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 41 - 0.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-12-09",
-          "text": "Referred to the House Committee on Ways and Means.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-12-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Gregory F. Murphy",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NC-3",
-      "committee": "Ways and Means",
-      "title_cn": "《将德克萨斯州烟熏屋溪火灾与温迪杜斯火灾相关款项按合格野火救助款项处理法案》",
-      "domain": "财政/税收",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "【政策背景】\nH.R. 6504 于 2025 年 12 月 9 日由共和党众议员 Gregory F. Murphy（R-NC-3）提出，初为《海地经济提升计划延长法案》，经众议院筹款委员会 2025 年 12 月 10 日以 41 票对 0 票令以替代文本报送，2026 年 1 月 12 日众议院以暂停议事规则、点名表决 345 票对 45 票通过。参议院财政委员会受理后，于 2026 年 12 月 11 日以一致同意通过修正案，并同时修正案名。此类「以修正案替换全文并改名」是参议院处理众议院来案的常规手法，本案即由海地关税优惠事项转为野火救助款项的税收定性事项。\n\n【核心内容】\n按参议院修正后的现行案名，法案规定：将因德克萨斯州烟熏屋溪火灾（Smokehouse Creek Fire）与温迪杜斯火灾（Windy Deuce Fire）取得的款项，按「合格野火救助付款」处理。该定性属《1986年国内税收法典》第 139 条项下的税收处理规则，即在该条界定的范围内不计入总收入。原案关于海地服装产品免税待遇（含关税优惠额度）、授权总统调整协调关税表、以及对 2025 年 9 月 30 日之后入境货物办理清算或重新清算并退税的条款，在参议院修正案下是否保留，须以修正案文本为准。\n\n程序上，众议院通过的是海地关税版本，参议院通过的是野火救助版本，两院文本不一致。\n\n【要点提炼】\n1. 程序阶段：参议院 2026 年 12 月 11 日通过修正案后，须回众议院处理参议院修正案；下一观察节点为众议院对修正案的动议与表决。两院就同一文本达成一致前，不进入呈送总统环节。\n2. 案名与实质内容经参议院整体替换，若仅按原始案名理解本案，会与现行文本完全脱节。\n3. 属税收定性条款，不涉及新增拨款，适用对象为特定两起德州火灾的受款人。\n4. 具体适用范围、付款主体与是否设追溯期间，官方摘要未更新，须以参议院修正案文本及 GPO 正式发布文本为准。",
-        "tier": "full",
-        "stage": "both"
-      },
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-12",
       "introduced": "2026-12-11",
       "stage_date": "2026-12-11",
       "title": "A bill to amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
@@ -8575,6 +9050,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
       "official_no": "S. 5948",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5948系参议院法案，提案人Shelley Moore Capito（R-WV），2026-12-11 提出；政策领域标注为能源/环境。\n核心动作：修订《有毒物质控制法》，延长该法项下的收费授权，使环保局得以继续依化学品清单向相关制造商收取费用，用于该法实施所需支出。\n程序阶段：2026-12-11 提出、二读、审议并于三读后以一致同意无修正通过，属当日提出当日通过；尚未见送交众议院的行动记录。下一观察节点为众议院受理与委员会分配。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《修订〈有毒物质控制法〉延长收费授权法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-12-11",
@@ -8591,66 +9074,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-WV",
       "committee": "",
-      "title_cn": "《修订〈有毒物质控制法〉延长收费授权法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5948系参议院法案，提案人Shelley Moore Capito（R-WV），2026-12-11 提出；政策领域标注为能源/环境。\n核心动作：修订《有毒物质控制法》，延长该法项下的收费授权，使环保局得以继续依化学品清单向相关制造商收取费用，用于该法实施所需支出。\n程序阶段：2026-12-11 提出、二读、审议并于三读后以一致同意无修正通过，属当日提出当日通过；尚未见送交众议院的行动记录。下一观察节点为众议院受理与委员会分配。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-12",
-      "introduced": "2026-06-10",
-      "stage_date": "2026-12-11",
-      "title": "Major Richard Star Take Care of America’s Veterans Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Passed Senate with an amendment by Voice Vote.",
-      "official_no": "H.R. 9237",
-      "actions": [
-        {
-          "date": "2026-12-11",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-11-18",
-          "text": "Received in the Senate, read twice.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-11-11",
-          "text": "Passed/agreed to in House: On passage Passed by voice vote.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-06-10",
-          "text": "Referred to the Committee on Veterans' Affairs, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-06-10",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Mike Bost",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-IL-12",
-      "committee": "Veterans' Affairs",
-      "title_cn": "《理查德·斯塔尔少校关怀美国退伍军人法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "【政策背景】\nH.R. 9237 于 2026 年 6 月 10 日由共和党众议员 Mike Bost（R-IL-12）提出，交付退伍军人事务委员会，并另交武装部队委员会一段时间。该案以 2022 年成法的《理查德·斯塔尔少校关怀美国退伍军人法案》为名，属退伍军人福利、医疗与人事的综合包。众议院 2026 年 11 月 11 日以口头表决通过，11 月 18 日送参议院二读，参议院 2026 年 12 月 11 日以口头表决通过修正案。\n\n【核心内容】\n据国会研究服务局摘要，法案涉退伍军人福利、医疗、咨询、退伍军人事务部人事与基础设施，以及退伍军人社区护理计划（VCCP）。主要条款包括：允许特定具有战斗相关残疾的退役人员同时领取残疾补偿与军人退休金；将多项福利与服务扩展至再婚遗属；提高抚养与遗属补偿标准；为特定残疾退伍军人设立补充月度津贴。教育培训方面，调整退伍军人教育援助覆盖的独立学习项目范围，要求过渡援助计划咨询包含退伍军人事务部福利介绍，并提高学徒人员的住房补贴标准。\n\n医疗方面，扩大对家庭照护者的支持，延长 Parker Gordon Fox 中士自杀预防赠款计划，扩展退伍军人事务部心理健康研究范围；修订睡眠呼吸暂停与耳鸣的残疾评级；扩大纪念性墓碑或标记的适用对象；就 VCCP 的管理与资格标准作出规定并予法典化；为特定心理健康项目的优先或常规入院设立统一筛查流程。\n\n【要点提炼】\n1. 程序阶段：众议院已通过，参议院 2026 年 12 月 11 日通过修正案，两院文本不一致；下一观察节点为众议院处理参议院修正案，达成一致后方可呈送总统。\n2. 属综合性福利包，条款覆盖补偿、教育、医疗、人事与设施，非单一项目授权。\n3. 参议院修正案的具体增删内容，官方摘要未及反映，须以修正案文本为准。\n4. 法案文本由 GPO 发布前，条款细节存在变动可能，不宜据摘要推定最终适用范围。",
-        "tier": "full",
-        "stage": "both"
-      },
       "subcommittee": ""
     },
     {
@@ -8664,6 +9087,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Message on Senate action sent to the House.",
       "official_no": "S. 1954",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 1954系参议院法案，提案人Mike Lee（R-UT），2025-06-04 提出；政策领域标注为医疗/医药。\n核心动作：据摘要，法案将 FDA 许可的全部生物类似药一律视为与参照产品可互换，取消现行法关于证明可互换性的附加要求，使药师得依州法以之替代；首个可互换生物类似药专营期予以保留。\n程序阶段：2025-06-04 提出后交付卫生、教育、劳工与养老金委员会，2026-06-17 令以替代文本报送，7-27 列入参议院日程第 521 号；12-11 参议院以一致同意通过修正案并通知众议院。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "both"
+      },
+      "title_cn": "《生物类似药繁文缛节消除法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2026-12-11",
@@ -8705,76 +9136,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-UT",
       "committee": "Health, Education, Labor, and Pensions",
-      "title_cn": "《生物类似药繁文缛节消除法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 1954系参议院法案，提案人Mike Lee（R-UT），2025-06-04 提出；政策领域标注为医疗/医药。\n核心动作：据摘要，法案将 FDA 许可的全部生物类似药一律视为与参照产品可互换，取消现行法关于证明可互换性的附加要求，使药师得依州法以之替代；首个可互换生物类似药专营期予以保留。\n程序阶段：2025-06-04 提出后交付卫生、教育、劳工与养老金委员会，2026-06-17 令以替代文本报送，7-27 列入参议院日程第 521 号；12-11 参议院以一致同意通过修正案并通知众议院。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "both"
-      },
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-12",
-      "introduced": "2026-03-17",
-      "stage_date": "2026-12-11",
-      "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2025",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4109",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Message on Senate action sent to the House.",
-      "official_no": "S. 4109",
-      "actions": [
-        {
-          "date": "2026-12-11",
-          "text": "Message on Senate action sent to the House.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-12-11",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-06-22",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 443.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-06-22",
-          "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-06-17",
-          "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-03-17",
-          "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (Sponsor introductory remarks on measure: CR S1093)",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-03-17",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Jack Reed",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-RI",
-      "committee": "Health, Education, Labor, and Pensions",
-      "title_cn": "《重新授权干细胞治疗与研究计划法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 4109系参议院法案，提案人Jack Reed（D-RI），2026-03-17 提出；政策领域标注为医疗/医药。\n核心动作：据摘要，法案将卫生资源与服务管理局的 C.W. Bill Young 细胞移植计划与国家脐带血库存计划重新授权至 2031 财年；库存目标由 15 万单位改为该局确定的充足供应量。\n程序阶段：2026-03-17 提出后交付卫生、教育、劳工与养老金委员会，6-17 令以替代文本报送，6-22 列入参议院日程第 443 号；12-11 参议院以一致同意通过修正案并通知众议院。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "both"
-      },
       "subcommittee": ""
     },
     {
@@ -8788,6 +9149,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Agriculture.",
       "official_no": "H.R. 11316",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：H.R. 11316系众议院法案，提案人Christian D. Menefee（D-TX-18），2026-12-10 提出；政策领域标注为农业/食品。\n核心动作：依官方案名与文本标题，法案修订《2008年食品与营养法》，调整该法对「食品」的定义，涉及营养援助计划适用范围的界定；具体修订对象与适用范围以法案文本为准。\n程序阶段：2026-12-10 提出并交付众议院农业委员会，尚无后续程序动作。下一观察节点为委员会审议与排期；如获报送，将依次进入规则审议与众议院全院表决。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2026年热玉米饼法案》",
+      "domain": "农业/食品",
       "actions": [
         {
           "date": "2026-12-10",
@@ -8804,14 +9173,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-TX-18",
       "committee": "Agriculture",
-      "title_cn": "《2026年热玉米饼法案》",
-      "domain": "农业/食品",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：H.R. 11316系众议院法案，提案人Christian D. Menefee（D-TX-18），2026-12-10 提出；政策领域标注为农业/食品。\n核心动作：依官方案名与文本标题，法案修订《2008年食品与营养法》，调整该法对「食品」的定义，涉及营养援助计划适用范围的界定；具体修订对象与适用范围以法案文本为准。\n程序阶段：2026-12-10 提出并交付众议院农业委员会，尚无后续程序动作。下一观察节点为委员会审议与排期；如获报送，将依次进入规则审议与众议院全院表决。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -8825,6 +9186,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Financial Services.",
       "official_no": "H.R. 11268",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：H.R. 11268系众议院法案，提案人Nikema Williams（D-GA-5），2026-12-08 提出；政策领域标注为金融/保险。\n核心动作：依官方文本标题，法案修订《1934年证券交易法》，要求发行人就性侵害及特定类型骚扰、歧视争议所达成的和解付款作出披露；适用主体、披露口径与豁免安排以法案文本为准。\n程序阶段：2026-12-08 提出并交付众议院金融服务委员会，尚无后续程序动作。下一观察节点为委员会审议；本类证券披露条款通常须经委员会报送后方进入全院程序。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《职场骚扰阳光法案》",
+      "domain": "金融/保险",
       "actions": [
         {
           "date": "2026-12-08",
@@ -8841,14 +9210,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-GA-5",
       "committee": "Financial Services",
-      "title_cn": "《职场骚扰阳光法案》",
-      "domain": "金融/保险",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：H.R. 11268系众议院法案，提案人Nikema Williams（D-GA-5），2026-12-08 提出；政策领域标注为金融/保险。\n核心动作：依官方文本标题，法案修订《1934年证券交易法》，要求发行人就性侵害及特定类型骚扰、歧视争议所达成的和解付款作出披露；适用主体、披露口径与豁免安排以法案文本为准。\n程序阶段：2026-12-08 提出并交付众议院金融服务委员会，尚无后续程序动作。下一观察节点为委员会审议；本类证券披露条款通常须经委员会报送后方进入全院程序。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -8862,6 +9223,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on House Administration.",
       "official_no": "H.R. 11317",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：H.R. 11317系众议院法案，提案人Rudy Yakym（R-IN-2），2026-12-10 提出；政策领域标注为政府运作。\n核心动作：依官方文本标题，法案要求国会议员以电子方式提交财务披露报告，改变现行纸质或线下提交的做法；电子提交系统的承接机构、格式要求与生效时间以法案文本为准。\n程序阶段：2026-12-10 提出并交付众议院行政委员会，尚无后续程序动作。下一观察节点为委员会审议；该委员会对国会内部行政与议员披露事项有主要管辖。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《降低披露不透明法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-10",
@@ -8878,14 +9247,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-IN-2",
       "committee": "House Administration",
-      "title_cn": "《降低披露不透明法案》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：H.R. 11317系众议院法案，提案人Rudy Yakym（R-IN-2），2026-12-10 提出；政策领域标注为政府运作。\n核心动作：依官方文本标题，法案要求国会议员以电子方式提交财务披露报告，改变现行纸质或线下提交的做法；电子提交系统的承接机构、格式要求与生效时间以法案文本为准。\n程序阶段：2026-12-10 提出并交付众议院行政委员会，尚无后续程序动作。下一观察节点为委员会审议；该委员会对国会内部行政与议员披露事项有主要管辖。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -8899,6 +9260,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Referred to the House Committee on Education and Workforce.",
       "official_no": "H.R. 11269",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：H.R. 11269系众议院法案，提案人Frederica S. Wilson（D-FL-24），2026-12-08 提出；政策领域标注为教育/劳动。\n核心动作：依官方文本标题，法案修订《1965年高等教育法》第 496 条，就学生成就设立认证标准，并更新院校认证的审查程序；认证机构须满足的具体指标与过渡安排以法案文本为准。\n程序阶段：2026-12-08 提出并交付众议院教育与劳动力委员会，尚无后续程序动作。下一观察节点为委员会审议与报送。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2026年优质高等教育法案》",
+      "domain": "教育/劳动",
       "actions": [
         {
           "date": "2026-12-08",
@@ -8915,51 +9284,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-FL-24",
       "committee": "Education and Workforce",
-      "title_cn": "《2026年优质高等教育法案》",
-      "domain": "教育/劳动",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：H.R. 11269系众议院法案，提案人Frederica S. Wilson（D-FL-24），2026-12-08 提出；政策领域标注为教育/劳动。\n核心动作：依官方文本标题，法案修订《1965年高等教育法》第 496 条，就学生成就设立认证标准，并更新院校认证的审查程序；认证机构须满足的具体指标与过渡安排以法案文本为准。\n程序阶段：2026-12-08 提出并交付众议院教育与劳动力委员会，尚无后续程序动作。下一观察节点为委员会审议与报送。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-12",
-      "introduced": "2025-06-10",
-      "stage_date": "2025-06-10",
-      "title": "TRAPS Act",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2019",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "official_no": "S. 2019",
-      "actions": [
-        {
-          "date": "2025-06-10",
-          "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-06-10",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Mike Crapo",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-ID",
-      "committee": "Banking, Housing, and Urban Affairs",
-      "title_cn": "《识别与防范支付诈骗工作组（TRAPS）法案》",
-      "domain": "金融/保险",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 2019系参议院法案，提案人Mike Crapo（R-ID），2025-06-10 提出；政策领域标注为金融/保险。\n核心动作：依官方案名，法案设立「识别与防范支付诈骗工作组」，统筹联邦机构对支付类诈骗的识别、预警与防范；成员构成、存续期限与报告要求以法案文本为准。\n程序阶段：2025-06-10 提出后二读并交付银行、住房与城市事务委员会，此后无新增程序动作；本条因 congress.gov 元数据回填进入本次抓取窗口，非当届新进展。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -8973,6 +9297,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Message on Senate action sent to the House.",
       "official_no": "H.R. 7613",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：H.R. 7613系众议院法案，提案人Sam Graves（R-MO-6），2026-02-20 提出；政策领域标注为交通。\n核心动作：法案要求特定航空器配备防撞技术（ADS-B In/Out），改进直升机航线安全；国防部与运输部须就军机使用 ADS-B 达成协议。\n程序阶段：2026-02-20 提出并交两委员会，3-26 两委员会分别以 53-0、62-0 报送，4-14 众议院以 396-10 通过；12-10 参议院以口头表决通过替代文本修正案并改案名为《ROTOR 法案》。下一步为众议院处理修正案。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "first"
+      },
+      "title_cn": "《旋翼航空器运行透明与监督改革（ROTOR）法案》",
+      "domain": "交通",
       "actions": [
         {
           "date": "2026-12-10",
@@ -9034,14 +9366,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-MO-6",
       "committee": "Transportation and Infrastructure",
-      "title_cn": "《旋翼航空器运行透明与监督改革（ROTOR）法案》",
-      "domain": "交通",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：H.R. 7613系众议院法案，提案人Sam Graves（R-MO-6），2026-02-20 提出；政策领域标注为交通。\n核心动作：法案要求特定航空器配备防撞技术（ADS-B In/Out），改进直升机航线安全；国防部与运输部须就军机使用 ADS-B 达成协议。\n程序阶段：2026-02-20 提出并交两委员会，3-26 两委员会分别以 53-0、62-0 报送，4-14 众议院以 396-10 通过；12-10 参议院以口头表决通过替代文本修正案并改案名为《ROTOR 法案》。下一步为众议院处理修正案。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "first"
-      },
       "subcommittee": ""
     },
     {
@@ -9055,6 +9379,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Held at the desk.",
       "official_no": "S. 252",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 252系参议院法案，提案人Ron Johnson（R-WI），2025-01-24 提出；政策领域标注为政府运作。\n核心动作：据摘要，法案就机构指导文件的公布设定要求：须于发布之日上网公布，须在指定网站单一位置汇集全部现行有效文件，须设超链接指向该页面并标注已废止文件，文件须归类并划分子类。\n程序阶段：2025-01-24 提出后交付国土安全与政府事务委员会，2026-08-06 令以替代文本报送，9-14 列入参议院日程第 565 号；12-10 参议院以一致同意通过修正案，同日送众议院并置于案桌。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "both"
+      },
+      "title_cn": "《机构指导文件公开（GOOD）法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-10",
@@ -9101,14 +9433,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-WI",
       "committee": "Homeland Security and Governmental Affairs",
-      "title_cn": "《机构指导文件公开（GOOD）法案》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 252系参议院法案，提案人Ron Johnson（R-WI），2025-01-24 提出；政策领域标注为政府运作。\n核心动作：据摘要，法案就机构指导文件的公布设定要求：须于发布之日上网公布，须在指定网站单一位置汇集全部现行有效文件，须设超链接指向该页面并标注已废止文件，文件须归类并划分子类。\n程序阶段：2025-01-24 提出后交付国土安全与政府事务委员会，2026-08-06 令以替代文本报送，9-14 列入参议院日程第 565 号；12-10 参议院以一致同意通过修正案，同日送众议院并置于案桌。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "both"
-      },
       "subcommittee": ""
     },
     {
@@ -9122,6 +9446,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on the Judiciary. (text: CR S8509-8512)",
       "official_no": "S. 3348",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 3348系参议院法案，提案人Richard J. Durbin（D-IL），2025-12-04 提出；政策领域标注为司法/执法。\n核心动作：依官方案名，法案为《2025年梦想法案》，就特定未成年时期入境人员的临时保护身份、居留调整与入籍路径作出规定；适用条件、年龄与居留年限门槛以法案文本为准。\n程序阶段：2025-12-04 提出后二读并交付参议院司法委员会，此后无新增程序动作；本条因元数据回填进入抓取窗口，非当届新进展。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《2025年梦想法案》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2025-12-04",
@@ -9138,14 +9470,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Judiciary",
-      "title_cn": "《2025年梦想法案》",
-      "domain": "司法/执法",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 3348系参议院法案，提案人Richard J. Durbin（D-IL），2025-12-04 提出；政策领域标注为司法/执法。\n核心动作：依官方案名，法案为《2025年梦想法案》，就特定未成年时期入境人员的临时保护身份、居留调整与入籍路径作出规定；适用条件、年龄与居留年限门槛以法案文本为准。\n程序阶段：2025-12-04 提出后二读并交付参议院司法委员会，此后无新增程序动作；本条因元数据回填进入抓取窗口，非当届新进展。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9159,6 +9483,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Environment and Public Works.",
       "official_no": "S. 2315",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 2315系参议院法案，提案人Cindy Hyde-Smith（R-MS），2025-07-16 提出；政策领域标注为能源/环境。\n核心动作：依官方文本标题，法案设立赠款计划，通过部署与栖息地保护相配套的工具与做法，维持迁徙水禽物种种群；赠款对象、配套资金比例与绩效指标以法案文本为准。\n程序阶段：2025-07-16 提出后二读并交付环境与公共工程委员会，此后无新增程序动作；本条因 congress.gov 元数据回填进入本次抓取窗口，非当届新进展。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《立即加强栖息地法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2025-07-16",
@@ -9175,14 +9507,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-MS",
       "committee": "Environment and Public Works",
-      "title_cn": "《立即加强栖息地法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 2315系参议院法案，提案人Cindy Hyde-Smith（R-MS），2025-07-16 提出；政策领域标注为能源/环境。\n核心动作：依官方文本标题，法案设立赠款计划，通过部署与栖息地保护相配套的工具与做法，维持迁徙水禽物种种群；赠款对象、配套资金比例与绩效指标以法案文本为准。\n程序阶段：2025-07-16 提出后二读并交付环境与公共工程委员会，此后无新增程序动作；本条因 congress.gov 元数据回填进入本次抓取窗口，非当届新进展。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9196,6 +9520,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "official_no": "S. 3633",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 3633系参议院法案，提案人Cindy Hyde-Smith（R-MS），2026-01-14 提出；政策领域标注为电信/媒体。\n核心动作：据摘要，法案将农业部农村中程宽带基础设施计划重新授权至 2031 财年。中程设施指不直接连接终端用户的宽带设施，可含局间传输、回传、互联网接入或数据中心；计划以赠款、贷款与担保方式支持，2018 年设立但迄今未获拨款。\n程序阶段：2026-01-14 提出后交付农业、营养与林业委员会，此后无新增程序动作；本条因元数据回填进入抓取窗口，非当届新进展。下一节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《美国农村中程宽带法案》",
+      "domain": "电信/媒体",
       "actions": [
         {
           "date": "2026-01-14",
@@ -9212,14 +9544,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-MS",
       "committee": "Agriculture, Nutrition, and Forestry",
-      "title_cn": "《美国农村中程宽带法案》",
-      "domain": "电信/媒体",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 3633系参议院法案，提案人Cindy Hyde-Smith（R-MS），2026-01-14 提出；政策领域标注为电信/媒体。\n核心动作：据摘要，法案将农业部农村中程宽带基础设施计划重新授权至 2031 财年。中程设施指不直接连接终端用户的宽带设施，可含局间传输、回传、互联网接入或数据中心；计划以赠款、贷款与担保方式支持，2018 年设立但迄今未获拨款。\n程序阶段：2026-01-14 提出后交付农业、营养与林业委员会，此后无新增程序动作；本条因元数据回填进入抓取窗口，非当届新进展。下一节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9233,6 +9557,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 504.",
       "official_no": "S. 3900",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "【政策背景】\nS. 3900 于 2026 年 2 月 24 日由共和党参议员 David McCormick（R-PA）提出，二读后交付参议院对外关系委员会。该案以伊朗人权、互联网自由与问责为名，属对外关系委员会管辖的制裁与人权类立法。委员会于 2026 年 6 月 17 日令以替代文本报送，7 月 27 日由 Risch 报送，同日列入参议院立法日程（一般命令）第 504 号。\n\n【核心内容】\n法案针对伊朗的人权状况与互联网管控设定应对措施，案名指向三组事项：人权问责、互联网自由，以及对相关责任主体的追责。此类立法的通常构成包括：对实施人权侵害或网络封锁的个人与实体实施签证限制或财产冻结类制裁；授权或要求国务院与财政部就相关名单提交报告；支持向伊朗民众提供规避网络审查的技术手段；并要求行政部门就伊朗互联网管制状况提交定期评估。\n以上为案名与委员会管辖所对应的制度框架。本案的具体制裁对象范围、触发条件、豁免条款与报告频次，官方摘要未取得，须以参议院对外关系委员会报送文本及 GPO 正式发布文本为准，不宜据案名推定条款细节。\n\n【要点提炼】\n1. 程序阶段：委员会已报送并列入参议院立法日程第 504 号，尚未经参议院院会表决；下一观察节点为院会排期与表决，如获通过须送众议院，两院文本一致后方可呈送总统。\n2. 属制裁与人权类对外关系立法，与军事授权无关，不直接涉及兵力使用。\n3. 涉伊朗议题在第 119 届国会另有战争权力类共同决议在案，本条的制裁路径与军事撤出要求属不同法律轨道，不宜合并叙述。\n4. 条款细节须以正式文本核实，本条不作政治评价，仅陈述立法程序与文本结构。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《2026年伊朗人权、互联网自由与问责法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-07-27",
@@ -9264,14 +9596,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-PA",
       "committee": "Foreign Relations",
-      "title_cn": "《2026年伊朗人权、互联网自由与问责法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "【政策背景】\nS. 3900 于 2026 年 2 月 24 日由共和党参议员 David McCormick（R-PA）提出，二读后交付参议院对外关系委员会。该案以伊朗人权、互联网自由与问责为名，属对外关系委员会管辖的制裁与人权类立法。委员会于 2026 年 6 月 17 日令以替代文本报送，7 月 27 日由 Risch 报送，同日列入参议院立法日程（一般命令）第 504 号。\n\n【核心内容】\n法案针对伊朗的人权状况与互联网管控设定应对措施，案名指向三组事项：人权问责、互联网自由，以及对相关责任主体的追责。此类立法的通常构成包括：对实施人权侵害或网络封锁的个人与实体实施签证限制或财产冻结类制裁；授权或要求国务院与财政部就相关名单提交报告；支持向伊朗民众提供规避网络审查的技术手段；并要求行政部门就伊朗互联网管制状况提交定期评估。\n以上为案名与委员会管辖所对应的制度框架。本案的具体制裁对象范围、触发条件、豁免条款与报告频次，官方摘要未取得，须以参议院对外关系委员会报送文本及 GPO 正式发布文本为准，不宜据案名推定条款细节。\n\n【要点提炼】\n1. 程序阶段：委员会已报送并列入参议院立法日程第 504 号，尚未经参议院院会表决；下一观察节点为院会排期与表决，如获通过须送众议院，两院文本一致后方可呈送总统。\n2. 属制裁与人权类对外关系立法，与军事授权无关，不直接涉及兵力使用。\n3. 涉伊朗议题在第 119 届国会另有战争权力类共同决议在案，本条的制裁路径与军事撤出要求属不同法律轨道，不宜合并叙述。\n4. 条款细节须以正式文本核实，本条不作政治评价，仅陈述立法程序与文本结构。",
-        "tier": "full",
-        "stage": "committee"
-      },
       "subcommittee": ""
     },
     {
@@ -9285,6 +9609,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 372.",
       "official_no": "S. 545",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 545系参议院法案，提案人Catherine Cortez Masto（D-NV），2025-02-12 提出；政策领域标注为司法/执法。\n核心动作：据摘要，法案将赛拉嗪（俗称 tranq）及其盐类、异构体列入《管制物质法》附表三，禁止非法制造、分销、配发及相应意图持有，并要求交易在缉毒局药品报告系统中登记；依法配发用于动物的持有可豁免登记。\n程序阶段：2025-02-12 提出后交付司法委员会，2026-03-26 令以替代文本报送，4-15 列入参议院日程第 372 号，尚未经院会表决。下一节点为院会排期。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《打击非法赛拉嗪法案》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2026-04-15",
@@ -9316,14 +9648,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-NV",
       "committee": "Judiciary",
-      "title_cn": "《打击非法赛拉嗪法案》",
-      "domain": "司法/执法",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 545系参议院法案，提案人Catherine Cortez Masto（D-NV），2025-02-12 提出；政策领域标注为司法/执法。\n核心动作：据摘要，法案将赛拉嗪（俗称 tranq）及其盐类、异构体列入《管制物质法》附表三，禁止非法制造、分销、配发及相应意图持有，并要求交易在缉毒局药品报告系统中登记；依法配发用于动物的持有可豁免登记。\n程序阶段：2025-02-12 提出后交付司法委员会，2026-03-26 令以替代文本报送，4-15 列入参议院日程第 372 号，尚未经院会表决。下一节点为院会排期。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
       "subcommittee": ""
     },
     {
@@ -9337,6 +9661,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Passed Senate without amendment by Unanimous Consent.",
       "official_no": "H.R. 152",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：H.R. 152系众议院法案，提案人Mike Ezell（R-MS-4），2025-01-03 提出；政策领域标注为政府运作。\n核心动作：据摘要，法案要求联邦应急管理署简化灾害信息收集：须提出减轻申请人及受赠方填报负担的方案，制定联邦灾害援助信息定期收集与报告计划。\n程序阶段：2025-01-03 提出后交付运输与基础设施委员会，2025-01-13 众议院以 405-5 通过，1-14 送参议院二读并交付国土安全与政府事务委员会；2026-12-11 参议院以一致同意无修正通过。两院已通过同一文本，下一步为呈送总统。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "both"
+      },
+      "title_cn": "《联邦灾害援助协调法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9373,14 +9705,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-MS-4",
       "committee": "Transportation and Infrastructure",
-      "title_cn": "《联邦灾害援助协调法案》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：H.R. 152系众议院法案，提案人Mike Ezell（R-MS-4），2025-01-03 提出；政策领域标注为政府运作。\n核心动作：据摘要，法案要求联邦应急管理署简化灾害信息收集：须提出减轻申请人及受赠方填报负担的方案，制定联邦灾害援助信息定期收集与报告计划。\n程序阶段：2025-01-03 提出后交付运输与基础设施委员会，2025-01-13 众议院以 405-5 通过，1-14 送参议院二读并交付国土安全与政府事务委员会；2026-12-11 参议院以一致同意无修正通过。两院已通过同一文本，下一步为呈送总统。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "both"
-      },
       "subcommittee": ""
     },
     {
@@ -9394,6 +9718,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Passed Senate without amendment by Unanimous Consent.",
       "official_no": "H.R. 4284",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "【政策背景】\nH.R. 4284 于 2025 年 7 月 2 日由民主党众议员 Teresa Leger Fernandez（D-NM-3）提出，交付众议院自然资源委员会，并另交农业委员会一段时间；随后转联邦土地小组委员会。2025 年 12 月 17 日委员会以一致同意令报送，2026 年 1 月 14 日以第 119-454 号报告（第一部分）报送并列入联合日程第 389 号；2026 年 3 月 16 日众议院以暂停议事规则、口头表决通过修正案版本，3 月 17 日送参议院二读并交付农业、营养与林业委员会。参议院 2026 年 12 月 11 日以一致同意无修正通过。\n\n【核心内容】\n据国会研究服务局摘要，法案授权林务局将用作或曾用作公墓的土地，无偿、非以土地交换方式转让给对该公墓享有真实利益或历史主张的州政府、地方政府、印第安部落或特定社区土地赠予实体。适用范围为不超过 40 英亩的该类土地，另可含紧邻公墓用地的不超过 1 英亩土地。\n转让附用途限制：所转让土地须继续用作公墓；如改作他用，林务局可将土地及地上改良物复归美国。林务局在州政府、地方政府、印第安部落或社区土地赠予实体证明存在需要时，可免除部分转让费用。\n\n【要点提炼】\n1. 程序阶段：两院已于 2026 年 12 月 11 日通过同一文本，下一观察节点为呈送总统签署；如签署成法即完成立法程序。\n2. 属联邦土地处置类立法，采无偿转让并附用途限制与复归条款，不涉及拨款。\n3. 受让主体限于有真实利益或历史主张的政府、部落或社区土地赠予实体，非公开竞标。\n4. 面积上限、相邻地块范围与费用免除条件以正式文本为准；实际转让尚须行政行为落实。",
+        "tier": "full",
+        "stage": "both"
+      },
+      "title_cn": "《小型公墓转让法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9445,14 +9777,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-NM-3",
       "committee": "Natural Resources",
-      "title_cn": "《小型公墓转让法案》",
-      "domain": "能源/环境",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "【政策背景】\nH.R. 4284 于 2025 年 7 月 2 日由民主党众议员 Teresa Leger Fernandez（D-NM-3）提出，交付众议院自然资源委员会，并另交农业委员会一段时间；随后转联邦土地小组委员会。2025 年 12 月 17 日委员会以一致同意令报送，2026 年 1 月 14 日以第 119-454 号报告（第一部分）报送并列入联合日程第 389 号；2026 年 3 月 16 日众议院以暂停议事规则、口头表决通过修正案版本，3 月 17 日送参议院二读并交付农业、营养与林业委员会。参议院 2026 年 12 月 11 日以一致同意无修正通过。\n\n【核心内容】\n据国会研究服务局摘要，法案授权林务局将用作或曾用作公墓的土地，无偿、非以土地交换方式转让给对该公墓享有真实利益或历史主张的州政府、地方政府、印第安部落或特定社区土地赠予实体。适用范围为不超过 40 英亩的该类土地，另可含紧邻公墓用地的不超过 1 英亩土地。\n转让附用途限制：所转让土地须继续用作公墓；如改作他用，林务局可将土地及地上改良物复归美国。林务局在州政府、地方政府、印第安部落或社区土地赠予实体证明存在需要时，可免除部分转让费用。\n\n【要点提炼】\n1. 程序阶段：两院已于 2026 年 12 月 11 日通过同一文本，下一观察节点为呈送总统签署；如签署成法即完成立法程序。\n2. 属联邦土地处置类立法，采无偿转让并附用途限制与复归条款，不涉及拨款。\n3. 受让主体限于有真实利益或历史主张的政府、部落或社区土地赠予实体，非公开竞标。\n4. 面积上限、相邻地块范围与费用免除条件以正式文本为准；实际转让尚须行政行为落实。",
-        "tier": "full",
-        "stage": "both"
-      },
       "subcommittee": ""
     },
     {
@@ -9466,6 +9790,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on the Judiciary. (text: CR S6166-6168)",
       "official_no": "S. 5926",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5926系参议院法案，提案人Richard J. Durbin（D-IL），2026-12-10 提出；政策领域标注为司法/执法。\n核心动作：依官方文本标题，法案旨在通过强化对暴行实施者的民事与刑事追责，打击有罪不罚并保障受害者获得司法救济；追责路径、管辖依据与适用的罪行范围以法案文本为准。\n程序阶段：2026-12-10 提出后二读并交付参议院司法委员会（当日会议记录 S6166–6168 载有文本），尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《打击有罪不罚并强化暴行受害者司法救济法案》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2026-12-10",
@@ -9482,14 +9814,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Judiciary",
-      "title_cn": "《打击有罪不罚并强化暴行受害者司法救济法案》",
-      "domain": "司法/执法",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5926系参议院法案，提案人Richard J. Durbin（D-IL），2026-12-10 提出；政策领域标注为司法/执法。\n核心动作：依官方文本标题，法案旨在通过强化对暴行实施者的民事与刑事追责，打击有罪不罚并保障受害者获得司法救济；追责路径、管辖依据与适用的罪行范围以法案文本为准。\n程序阶段：2026-12-10 提出后二读并交付参议院司法委员会（当日会议记录 S6166–6168 载有文本），尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9503,6 +9827,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "official_no": "S. 5935",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5935系参议院法案，提案人Lisa Murkowski（R-AK），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案要求设立海岸警卫队北极打击队，以强化美国在北极海域的执法与行动存在；队伍编制、驻地、任务范围与经费来源以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付商务、科学与运输委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《要求设立海岸警卫队北极打击队法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9519,14 +9851,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-AK",
       "committee": "Commerce, Science, and Transportation",
-      "title_cn": "《要求设立海岸警卫队北极打击队法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5935系参议院法案，提案人Lisa Murkowski（R-AK），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案要求设立海岸警卫队北极打击队，以强化美国在北极海域的执法与行动存在；队伍编制、驻地、任务范围与经费来源以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付商务、科学与运输委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9540,6 +9864,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Armed Services.",
       "official_no": "S. 5936",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5936系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案授权国防部长就采购 F-15EX 战斗机签订多年期合同，以分批订货方式锁定生产与交付安排；合同期限、数量区间与终止责任条款以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议；多年期采购授权通常须与拨款法案衔接方能执行。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《授权国防部长为采购F-15EX战斗机签订多年期合同法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9556,14 +9888,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Armed Services",
-      "title_cn": "《授权国防部长为采购F-15EX战斗机签订多年期合同法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5936系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案授权国防部长就采购 F-15EX 战斗机签订多年期合同，以分批订货方式锁定生产与交付安排；合同期限、数量区间与终止责任条款以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议；多年期采购授权通常须与拨款法案衔接方能执行。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9614,6 +9938,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Finance.",
       "official_no": "S. 5944",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5944系参议院法案，提案人Mike Crapo（R-ID），2026-12-11 提出；政策领域标注为财政/税收。\n核心动作：依官方文本标题，法案修订《1986年国内税收法典》与《1974年雇员退休收入保障法》，就《2022年SECURE 2.0法》作技术性修正；修正条款的清单、适用纳税年度与溯及效力以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付参议院财政委员会，尚无后续程序动作。下一观察节点为委员会审议；技术性修正案通常以现行法条文表述缺陷为对象，不改变政策取向。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《对〈2022年SECURE 2.0法〉作技术性修正法案》",
+      "domain": "财政/税收",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9630,14 +9962,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-ID",
       "committee": "Finance",
-      "title_cn": "《对〈2022年SECURE 2.0法〉作技术性修正法案》",
-      "domain": "财政/税收",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5944系参议院法案，提案人Mike Crapo（R-ID），2026-12-11 提出；政策领域标注为财政/税收。\n核心动作：依官方文本标题，法案修订《1986年国内税收法典》与《1974年雇员退休收入保障法》，就《2022年SECURE 2.0法》作技术性修正；修正条款的清单、适用纳税年度与溯及效力以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付参议院财政委员会，尚无后续程序动作。下一观察节点为委员会审议；技术性修正案通常以现行法条文表述缺陷为对象，不改变政策取向。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9651,6 +9975,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Foreign Relations.",
       "official_no": "S. 5943",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5943系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案延长并调整「印太海上安全倡议」，涉及对该地区伙伴国家海上能力建设的资金与项目安排；延长年限、资金规模与受援对象条件以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付参议院对外关系委员会，尚无后续程序动作。下一观察节点为委员会审议与后续拨款衔接。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《延长与调整印太海上安全倡议法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9667,14 +9999,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Foreign Relations",
-      "title_cn": "《延长与调整印太海上安全倡议法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5943系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案延长并调整「印太海上安全倡议」，涉及对该地区伙伴国家海上能力建设的资金与项目安排；延长年限、资金规模与受援对象条件以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付参议院对外关系委员会，尚无后续程序动作。下一观察节点为委员会审议与后续拨款衔接。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9688,6 +10012,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
       "official_no": "S. 5946",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5946系参议院法案，提案人Katie Boyd Britt（R-AL），2026-12-11 提出；政策领域标注为政府运作。\n核心动作：依官方文本标题，法案授予第 761 坦克营集体国会金质奖章，以表彰该部在二战欧洲战场盟军作战中的作用，及其作为美军装甲部队首支黑人作战单位的意义；奖章设计方案与颁发安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付银行、住房与城市事务委员会，尚无后续程序动作。下一观察节点为委员会审议；同类奖章法案在本届国会另有单独立法在案。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《第761坦克营国会金质奖章法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9704,14 +10036,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-AL",
       "committee": "Banking, Housing, and Urban Affairs",
-      "title_cn": "《第761坦克营国会金质奖章法案》",
-      "domain": "政府运作",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5946系参议院法案，提案人Katie Boyd Britt（R-AL），2026-12-11 提出；政策领域标注为政府运作。\n核心动作：依官方文本标题，法案授予第 761 坦克营集体国会金质奖章，以表彰该部在二战欧洲战场盟军作战中的作用，及其作为美军装甲部队首支黑人作战单位的意义；奖章设计方案与颁发安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付银行、住房与城市事务委员会，尚无后续程序动作。下一观察节点为委员会审议；同类奖章法案在本届国会另有单独立法在案。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9725,6 +10049,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "official_no": "S. 5934",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5934系参议院法案，提案人Edward J. Markey（D-MA），2026-12-11 提出；政策领域标注为电信/媒体。\n核心动作：依官方文本标题，法案要求商务部通信与信息事务助理部长（NTIA 主管）实施赠款与循环贷款计划，为提升通信网络韧性与能效的项目提供资金；资助范围、利率与还款安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付商务、科学与运输委员会，尚无后续程序动作。下一观察节点为委员会审议；计划落地另须拨款支持。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《通信网络韧性与能效资助计划法案》",
+      "domain": "电信/媒体",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9741,14 +10073,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-MA",
       "committee": "Commerce, Science, and Transportation",
-      "title_cn": "《通信网络韧性与能效资助计划法案》",
-      "domain": "电信/媒体",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5934系参议院法案，提案人Edward J. Markey（D-MA），2026-12-11 提出；政策领域标注为电信/媒体。\n核心动作：依官方文本标题，法案要求商务部通信与信息事务助理部长（NTIA 主管）实施赠款与循环贷款计划，为提升通信网络韧性与能效的项目提供资金；资助范围、利率与还款安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付商务、科学与运输委员会，尚无后续程序动作。下一观察节点为委员会审议；计划落地另须拨款支持。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9762,6 +10086,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "official_no": "S. 5930",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5930系参议院法案，提案人Tim Sheehy（R-MT），2026-12-11 提出；政策领域标注为教育/劳动。\n核心动作：依官方文本标题，法案修订《美国法典》第五编第三部分 G 分部分，为野地消防员设立创伤保险计划，属联邦雇员保险框架下的新增保障安排；参保条件、给付标准与费用分担以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付国土安全与政府事务委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《为野地消防员设立创伤保险计划法案》",
+      "domain": "教育/劳动",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9778,14 +10110,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-MT",
       "committee": "Homeland Security and Governmental Affairs",
-      "title_cn": "《为野地消防员设立创伤保险计划法案》",
-      "domain": "教育/劳动",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5930系参议院法案，提案人Tim Sheehy（R-MT），2026-12-11 提出；政策领域标注为教育/劳动。\n核心动作：依官方文本标题，法案修订《美国法典》第五编第三部分 G 分部分，为野地消防员设立创伤保险计划，属联邦雇员保险框架下的新增保障安排；参保条件、给付标准与费用分担以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付国土安全与政府事务委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9799,6 +10123,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Armed Services.",
       "official_no": "S. 5937",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5937系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案限制国防部长办公室差旅经费的可用范围，即以经费使用限制方式约束该办公室的差旅支出；限制对象、额度与例外情形以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《限制国防部长办公室差旅经费法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9815,14 +10147,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Armed Services",
-      "title_cn": "《限制国防部长办公室差旅经费法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5937系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案限制国防部长办公室差旅经费的可用范围，即以经费使用限制方式约束该办公室的差旅支出；限制对象、额度与例外情形以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9836,6 +10160,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Armed Services.",
       "official_no": "S. 5940",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5940系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案授权国防部长为国防部海外人员采购针对急性辐射综合征与热烧伤的医疗对策（medical countermeasures）；采购范围、数量与部署安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议与拨款衔接。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《授权国防部长为海外人员采购急性辐射综合征与热烧伤医疗对策法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9852,14 +10184,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Armed Services",
-      "title_cn": "《授权国防部长为海外人员采购急性辐射综合征与热烧伤医疗对策法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5940系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案授权国防部长为国防部海外人员采购针对急性辐射综合征与热烧伤的医疗对策（medical countermeasures）；采购范围、数量与部署安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议与拨款衔接。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9873,6 +10197,14 @@
       "kind": "参议院决议",
       "agency": "参议院 · Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
       "official_no": "S.Res. 1000",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S.Res. 1000系参议院决议，提案人Adam B. Schiff（D-CA），2026-12-11 提出；政策领域标注为其他。\n核心动作：依官方文本标题，决议指定 2026 年 11 月 17 日为「国家白头海雕杰基日」，属纪念性决议，不含实体授权或拨款条款。\n程序阶段：2026-12-11 参议院提出、审议并以一致同意无修正通过（序言经修正），同日完成参议院程序；参议院决议不须送交众议院，亦不呈送总统。\n生效时点：参议院决议经参议院通过即告完成，不须呈送总统签署。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "first"
+      },
+      "title_cn": "《指定2026年11月17日为“国家白头海雕杰基日”决议》",
+      "domain": "其他",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9884,14 +10216,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-CA",
       "committee": "",
-      "title_cn": "《指定2026年11月17日为“国家白头海雕杰基日”决议》",
-      "domain": "其他",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S.Res. 1000系参议院决议，提案人Adam B. Schiff（D-CA），2026-12-11 提出；政策领域标注为其他。\n核心动作：依官方文本标题，决议指定 2026 年 11 月 17 日为「国家白头海雕杰基日」，属纪念性决议，不含实体授权或拨款条款。\n程序阶段：2026-12-11 参议院提出、审议并以一致同意无修正通过（序言经修正），同日完成参议院程序；参议院决议不须送交众议院，亦不呈送总统。\n生效时点：参议院决议经参议院通过即告完成，不须呈送总统签署。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "first"
-      },
       "subcommittee": ""
     },
     {
@@ -9905,6 +10229,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "official_no": "S. 5932",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5932系参议院法案，提案人Mike Rounds（R-SD），2026-12-11 提出；政策领域标注为科技/AI。\n核心动作：依官方文本标题，法案授权国家标准与技术研究院（NIST）院长安排来自私营实体、高等教育机构与非营利组织的人工智能领域专家临时到院任职，以补充该院在 AI 标准与评测方面的技术力量；任职期限、利益冲突管理与薪酬安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付商务、科学与运输委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《授权国家标准与技术研究院临时聘用人工智能专家法案》",
+      "domain": "科技/AI",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9921,14 +10253,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-SD",
       "committee": "Commerce, Science, and Transportation",
-      "title_cn": "《授权国家标准与技术研究院临时聘用人工智能专家法案》",
-      "domain": "科技/AI",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5932系参议院法案，提案人Mike Rounds（R-SD），2026-12-11 提出；政策领域标注为科技/AI。\n核心动作：依官方文本标题，法案授权国家标准与技术研究院（NIST）院长安排来自私营实体、高等教育机构与非营利组织的人工智能领域专家临时到院任职，以补充该院在 AI 标准与评测方面的技术力量；任职期限、利益冲突管理与薪酬安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付商务、科学与运输委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9942,6 +10266,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Armed Services.",
       "official_no": "S. 5945",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5945系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案延长国防部与退伍军人事务部联合医疗设施示范基金（对应伊利诺伊州詹姆斯·A·洛弗尔上校健康中心）的经费与管理授权；延长年限与资金安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《延长国防部与退伍军人事务部联合医疗设施示范基金管理授权法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9958,14 +10290,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Armed Services",
-      "title_cn": "《延长国防部与退伍军人事务部联合医疗设施示范基金管理授权法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5945系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案延长国防部与退伍军人事务部联合医疗设施示范基金（对应伊利诺伊州詹姆斯·A·洛弗尔上校健康中心）的经费与管理授权；延长年限与资金安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -9979,6 +10303,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Armed Services.",
       "official_no": "S. 5938",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5938系参议院法案，提案人Cory A. Booker（D-NJ），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案旨在促进军官晋升制度的公平、透明与正当程序，涉及晋升审议程序、记录披露与申诉救济等环节；具体修订条文以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《促进军官晋升制度公平、透明与正当程序法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-11",
@@ -9995,14 +10327,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-NJ",
       "committee": "Armed Services",
-      "title_cn": "《促进军官晋升制度公平、透明与正当程序法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5938系参议院法案，提案人Cory A. Booker（D-NJ），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案旨在促进军官晋升制度的公平、透明与正当程序，涉及晋升审议程序、记录披露与申诉救济等环节；具体修订条文以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -10016,6 +10340,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Armed Services.",
       "official_no": "S. 5942",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5942系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案修订《2022财年国防授权法》，调整阿富汗战争委员会最终报告提交期限；新期限与是否附带延期说明要求以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《修订〈2022财年国防授权法〉调整阿富汗战争委员会最终报告期限法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-11",
@@ -10032,14 +10364,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Armed Services",
-      "title_cn": "《修订〈2022财年国防授权法〉调整阿富汗战争委员会最终报告期限法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5942系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案修订《2022财年国防授权法》，调整阿富汗战争委员会最终报告提交期限；新期限与是否附带延期说明要求以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -10053,6 +10377,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Armed Services.",
       "official_no": "S. 5941",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5941系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案修订《美国法典》第十编，调整对国防部文职岗位非自愿且大幅削减的限制；触发门槛、报批程序与豁免情形以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《修订〈美国法典〉第十编限制国防部文职岗位非自愿大幅削减法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-11",
@@ -10069,14 +10401,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Armed Services",
-      "title_cn": "《修订〈美国法典〉第十编限制国防部文职岗位非自愿大幅削减法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5941系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案修订《美国法典》第十编，调整对国防部文职岗位非自愿且大幅削减的限制；触发门槛、报批程序与豁免情形以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -10090,6 +10414,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Armed Services.",
       "official_no": "S. 5947",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5947系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案修订《美国法典》第十编，促进美军与伙伴国军队卫生人员在执业资格上的互通，以减少联合行动与演训中的资质障碍；互认范围与条件以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《修订〈美国法典〉第十编促进美军与伙伴国军队卫生人员执业互通法案》",
+      "domain": "国防/安全",
       "actions": [
         {
           "date": "2026-12-11",
@@ -10106,14 +10438,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Armed Services",
-      "title_cn": "《修订〈美国法典〉第十编促进美军与伙伴国军队卫生人员执业互通法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5947系参议院法案，提案人Tammy Duckworth（D-IL），2026-12-11 提出；政策领域标注为国防/安全。\n核心动作：依官方文本标题，法案修订《美国法典》第十编，促进美军与伙伴国军队卫生人员在执业资格上的互通，以减少联合行动与演训中的资质障碍；互认范围与条件以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付武装部队委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -10127,6 +10451,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Finance.",
       "official_no": "S. 5929",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5929系参议院法案，提案人Lisa Blunt Rochester（D-DE），2026-12-11 提出；政策领域标注为医疗/医药。\n核心动作：依官方文本标题，法案修订《社会保障法》第十九编，取消医疗补助计划项下的社区参与（community engagement）要求，并要求卫生与公众服务部长就受影响人员的参保与续保发布指导意见；取消范围与过渡安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付参议院财政委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《修订〈社会保障法〉第十九编取消医疗补助社区参与要求法案》",
+      "domain": "医疗/医药",
       "actions": [
         {
           "date": "2026-12-11",
@@ -10143,14 +10475,6 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-DE",
       "committee": "Finance",
-      "title_cn": "《修订〈社会保障法〉第十九编取消医疗补助社区参与要求法案》",
-      "domain": "医疗/医药",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5929系参议院法案，提案人Lisa Blunt Rochester（D-DE），2026-12-11 提出；政策领域标注为医疗/医药。\n核心动作：依官方文本标题，法案修订《社会保障法》第十九编，取消医疗补助计划项下的社区参与（community engagement）要求，并要求卫生与公众服务部长就受影响人员的参保与续保发布指导意见；取消范围与过渡安排以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付参议院财政委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -10164,6 +10488,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on Energy and Natural Resources.",
       "official_no": "S. 5931",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5931系参议院法案，提案人Tim Sheehy（R-MT），2026-12-11 提出；政策领域标注为社会保障。\n核心动作：依官方文本标题，法案要求野地消防服务局局长设立「野地消防员家庭福利基金」，为相关人员家庭提供抚恤与福利支持；基金资金来源、给付对象与管理办法以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付能源与自然资源委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《设立野地消防员家庭福利基金法案》",
+      "domain": "社会保障",
       "actions": [
         {
           "date": "2026-12-11",
@@ -10180,14 +10512,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-MT",
       "committee": "Energy and Natural Resources",
-      "title_cn": "《设立野地消防员家庭福利基金法案》",
-      "domain": "社会保障",
-      "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5931系参议院法案，提案人Tim Sheehy（R-MT），2026-12-11 提出；政策领域标注为社会保障。\n核心动作：依官方文本标题，法案要求野地消防服务局局长设立「野地消防员家庭福利基金」，为相关人员家庭提供抚恤与福利支持；基金资金来源、给付对象与管理办法以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付能源与自然资源委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
       "subcommittee": ""
     },
     {
@@ -10201,6 +10525,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Read twice and referred to the Committee on the Judiciary.",
       "official_no": "S. 5939",
+      "brief": {
+        "at": "2026-12-13",
+        "body": "文种与主体：S. 5939系参议院法案，提案人Richard J. Durbin（D-IL），2026-12-11 提出；政策领域标注为司法/执法。\n核心动作：依官方文本标题，法案改革联邦监狱局与美国法警局对单独监禁及其他限制性监禁（restrictive housing）的使用，涉及适用条件、期限上限、审查与救济程序；具体标准以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付参议院司法委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "《改革联邦监狱局与法警局单独监禁及限制性监禁使用法案》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2026-12-11",
@@ -10217,15 +10549,44 @@
       "sponsor_party": "D",
       "sponsor_tag": "D-IL",
       "committee": "Judiciary",
-      "title_cn": "《改革联邦监狱局与法警局单独监禁及限制性监禁使用法案》",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-12",
+      "introduced": "2026-12-11",
+      "stage_date": "2026-12-11",
+      "title": "A bill to prohibit the disclosure of intimate digital depictions, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5928",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Read twice and referred to the Committee on the Judiciary.",
+      "official_no": "S. 5928",
+      "actions": [
+        {
+          "date": "2026-12-11",
+          "text": "Read twice and referred to the Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Margaret Wood Hassan",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NH",
+      "committee": "Judiciary",
+      "subcommittee": "",
+      "title_cn": "《禁止披露私密数字影像法案》",
       "domain": "司法/执法",
       "brief": {
-        "at": "2026-12-13",
-        "body": "文种与主体：S. 5939系参议院法案，提案人Richard J. Durbin（D-IL），2026-12-11 提出；政策领域标注为司法/执法。\n核心动作：依官方文本标题，法案改革联邦监狱局与美国法警局对单独监禁及其他限制性监禁（restrictive housing）的使用，涉及适用条件、期限上限、审查与救济程序；具体标准以法案文本为准。\n程序阶段：2026-12-11 提出后二读并交付参议院司法委员会，尚无后续程序动作。下一观察节点为委员会审议。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；官方摘要未取得，具体条款以 congress.gov 文本为准。",
+        "at": "2026-12-14",
+        "body": "参议院法案，民主党参议员玛格丽特·哈桑（D-NH）于 2026 年 12 月 11 日提出，属第 119 届国会。\n按官方标题，法案旨在禁止披露私密数字影像，另含其他相关事项。官方标题未列明具体罪名、责任主体与罚则，不作推断。\n程序上，法案经二读后于提出当日转交参议院司法委员会，此后未见审议或表决记录，仍处提出阶段。下一观察节点为司法委员会审议。\n信息边界：法案文本尚未由美国政府出版局（GPO）发布，具体条款以 congress.gov 后续公布的文本为准。",
         "tier": "note",
         "stage": "introduced"
-      },
-      "subcommittee": ""
+      }
     },
     {
       "board": "congress",
@@ -109624,53 +109985,6 @@
         },
         {
           "date": "2026-05-12",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-10-28",
-      "title": "PROTECT USA Act of 2026",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9385",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Ordered to be Reported by the Yeas and Nays: 25 - 20.",
-      "title_cn": "保护美国（PROTECT USA）法案",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-10-29",
-        "body": "【政策背景】\n第 119 届国会在对外政策领域推进多项以「美国优先」为取向的立法，涉及对外援助、国际组织参与、出口管制与对外投资审查等维度。该案由威斯康星州共和党众议员斯科特·菲茨杰拉德于 2026 年 6 月 22 日提出，政策领域标注为国际事务。同批次法案多以口头表决或全票方式出委员会，本案是少数以点名表决通过的文本。\n\n【核心内容】\n官方摘要未取得，法案文本未由 GPO 发布，以下仅依据立法元数据，具体条款以 congress.gov 文本为准，本简报不据标题推测实体内容。\n2026 年 9 月 16 日，该案以点名表决方式报告通过，结果 25 票赞成、20 票反对。相较同批次其他法案的 38 比 0、40 比 0 等全票结果，本案分歧显著，反对票数接近半数。\n法案标题为缩写式（PROTECT USA），其全称与具体规制对象在元数据中未列明。按众议院程序，法案出委员会后进入全院排期队列，排期先后由多数党领袖决定，以微弱多数通过的文本通常排期优先级较低。\n\n【要点提炼】\n1. 票型是最重要信息：25 比 20 的微弱多数，说明委员会内部存在实质争议，跨党派共识缺失。\n2. 参议院前景不明：以微弱多数报告的法案在参议院通常面临更高程序门槛，需 60 票推进的惯例构成实质约束。\n3. 内容不确定：标题为缩写、无官方摘要，任何关于条款的推断均缺乏依据。\n4. 程序位置：已出委员会，待众议院全院排期，尚未进入表决环节。\n5. 时间约束：本届国会会期剩余有限，未排期的文本存在随会期结束失效的可能。",
-        "tier": "full",
-        "stage": "committee"
-      },
-      "official_no": "H.R. 9385",
-      "introduced": "2026-06-22",
-      "stage_date": "2026-09-16",
-      "sponsor": "Scott Fitzgerald",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-WI-5",
-      "committee": "",
-      "actions": [
-        {
-          "date": "2026-09-16",
-          "text": "Ordered to be Reported by the Yeas and Nays: 25 - 20.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-06-22",
-          "text": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-06-22",
-          "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-06-22",
           "text": "Introduced in House",
           "tag": "提出/转交"
         }
