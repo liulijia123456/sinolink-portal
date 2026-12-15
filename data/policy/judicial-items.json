@@ -1,9 +1,63 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-14 09:58",
-  "count": 210,
+  "updated_at": "2026-12-15 09:46",
+  "count": 213,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-14",
+      "title": "LA Pub Svc Cmsn v. FERC",
+      "url": "https://www.courtlistener.com/opinion/11434952/la-pub-svc-cmsn-v-ferc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第五巡回上诉法院",
+      "summary": "owners to ‘file open access nondiscriminatory tariffs’ for wholesale transmission service.” Id. at 366",
+      "official_no": "",
+      "title_cn": "路易斯安那州及密西西比州公共服务委员会诉联邦能源监管委员会（MISO 并网队列上限，因原告资格不足驳回）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-15",
+        "body": "第五巡回上诉法院于2026年12月14日就路易斯安那州及密西西比州公共服务委员会对联邦能源监管委员会（FERC）的复审申请作出判决，认定两委员会未证明原告资格，驳回申请，未进入实体审查。\n本案争点源于FERC于2025年1月接受MISO提出的并网队列上限，将每轮研究的新增发电并网申请容量限制为区域峰值需求的50%，且未设州指定必要项目的豁免。两委员会据此主张FERC越权、命令并非公正合理且任意专断。\n法院认为队列积压早于该上限存在，申请书未指明具体受影响项目，且州监管机构本身不提交并网申请，故损害、因果关系与可救济性均未成立；发回重审亦无法使FERC依《联邦电力法》第205条自行设定州豁免。判决明示此前被拒的2024年改革令不在审理范围，ERAS程序的效果未予认定。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-14",
+      "title": "Mendoza Gutierrez v. Baltasar",
+      "url": "https://www.courtlistener.com/opinion/11434956/mendoza-gutierrez-v-baltasar/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第十巡回上诉法院",
+      "summary": "district court had authority to issue a preliminary injunction preventing the government from transferring",
+      "official_no": "",
+      "title_cn": "门多萨·古铁雷斯诉巴尔塔萨尔（移民拘留转押的集体禁令权限，撤销州外转押部分）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-15",
+        "body": "第十巡回上诉法院于2026年12月14日公布判决，维持地区法院关于保释听证的初步禁令部分，撤销禁止将集体成员转押至科罗拉多州外的集体救济部分并发回。政府方已提起上诉。\n地区法院2025年10月裁定：申请人于移民法官依8 U.S.C. §1226(a)举行保释听证前获释，且诉讼期间不得将拟议集体成员转押至科罗拉多州外的移民拘留设施。\n上诉法院依Santillan Quiroz v. Mullin案维持保释听证部分；但认定8 U.S.C. §1252(f)(1)禁止地区法院就第1221–1232条运作发出集体性禁令，且§1231(g)(1)赋予总检察长转押裁量，援引Van Dinh v. Reno等先例；《全令状法》不能凌驾具体法条，遂撤销州外转押禁令部分并发回。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-14",
+      "title": "McCuskey v. District of Columbia",
+      "url": "https://www.courtlistener.com/opinion/11434810/mccuskey-v-district-of-columbia/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "Clause and asks this Court for an expedited preliminary injunction to halt their enforcement. The State raises",
+      "official_no": "",
+      "title_cn": "麦卡斯基诉哥伦比亚特区（太阳能可再生能源信用额地域限制，初步禁令驳回）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-15",
+        "body": "哥伦比亚特区联邦地区法院于2026年12月14日作出备忘录命令，驳回西弗吉尼亚州（由总检察长麦卡斯基代表）针对特区可再生能源组合标准中太阳能信用额（SREC）地理限制提出的快速初步禁令动议，由McFadden法官署名。\n该州主张特区2011年及2024年修法将SREC资格限于特区及部分马里兰馈线设施、取消既有区外发电商资格，违反休眠商业条款。\n法院仅以不可弥补损害要件作出裁决：认定州方未能明确证明若无禁令将遭受急迫且不可弥补的损害，故未审理其余三项要件，亦未处理原告资格及最高法院专属管辖权问题；命令指出州方实体主张具有说服力，将在正常程序中审理。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-12",
