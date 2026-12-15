@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-14T08:19:23+08:00",
+ "updated_at": "2026-12-15T08:29:56+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 8,
-   "added": 1,
+   "fetched": 7,
+   "added": 3,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 0,
+   "added": 5,
    "error": ""
   },
   {
@@ -87,10 +87,10 @@
    "name": "Justice",
    "type": "html",
    "url": "https://www.justice.gov/news",
-   "status": "ok",
-   "fetched": 12,
+   "status": "error",
+   "fetched": 0,
    "added": 0,
-   "error": ""
+   "error": "RuntimeError: 渲染返回空页面"
   },
   {
    "agency": "农业部",
@@ -177,6 +177,126 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening American Workers",
+   "title_cn": "事实清单：美越达成对等贸易协定实质结论，签逾190亿美元协议",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-14",
+    "tier": "news",
+    "body": "· 12月14日，特朗普与越共总书记苏林在佛罗里达州多拉尔宣布美越对等贸易协定谈判达成实质结论。\n· 美方称越南将取消对几乎所有美国工业品和农产品出口的关税，并削减非关税壁垒。\n· 美越企业另签逾190亿美元协议，含波音出售至多20架777-9客机、越南采购3架C-130J。"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade",
+   "title_cn": "美越发表对等公平平衡贸易协定联合声明",
+   "agency": "白宫",
+   "kind": "声明",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-14",
+    "tier": "news",
+    "body": "· 声明称，12月14日美越领导人确认双方就《对等、公平和平衡贸易协定》谈判达成实质结论。\n· 该协定将补充2000年美越贸易协定与2007年贸易投资框架协定，双方将启动各自内部程序。\n· 声明以英文作准一式两份签署，并重申美越全面战略伙伴关系与双边友谊合作。"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "title": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
+   "title_cn": "第一夫人与IAEA合作推进核技术和平利用教育",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-14",
+    "tier": "news",
+    "body": "· 第一夫人梅拉尼娅与IAEA总干事格罗西宣布启动为期三年的核科学技术教育倡议。\n· 倡议依托IAEA教育资源，面向小学至大学学生提供适龄课程、虚拟实验与研修机会。\n· 双方目标到2030年激励美国及全球约100万青年了解核科学技术的和平应用。"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "title": "United States Expresses Condolences to the Victims of the Earthquake in China",
+   "title_cn": "美国就中国北部地震向受灾者家属致哀并慰问伤者",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expresses-condolences-to-the-victims-of-the-earthquake-in-china/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman United States Expresses Condolences to the Victims of the Earthquake in China Press Statement December 14, 2026 The United States extends its deepest condolences to the families and loved ones of those impacted by the earthquake in northern China. Our thoughts are with all those affected by this disaster, and we wish a swift recovery to the i",
+   "brief": {
+    "at": "2026-12-14",
+    "tier": "news",
+    "body": "· 12月14日，美国国务院发言人皮戈特发表声明，就中国北部地震向受灾者家属致哀。\n· 声明表示美方心系所有受影响民众，并祝愿伤者早日康复。\n· 声明提醒受影响地区美国公民关注当地新闻、遵从当地政府指引并登记STEP项目。"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "title": "WORST OF THE WORST: Over the Weekend, ICE Arrests Murderers, Pedophiles, and Child Abusers",
+   "title_cn": "最恶劣者：ICE周末逮捕15名犯谋杀、性侵等重罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/14/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-and-child-abusers",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-14",
+    "tier": "news",
+    "body": "· 国土安全部通报，ICE上周末在全国逮捕15名非法移民，涉谋杀、一级强奸儿童等罪行。\n· 被捕者来自墨西哥、萨尔瓦多、巴西、危地马拉、洪都拉斯、厄瓜多尔与古巴。\n· 部长马林表示ICE执法人员在周末继续执法，保护美国家庭免遭非法移民犯罪侵害。"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Trump Administration Delivers 19 Straight Months of Zero Releases at the Border",
+   "title_cn": "国土安全部：边境连续19个月实现零释放",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/14/trump-administration-delivers-19-straight-months-zero-releases-border",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-14",
+    "tier": "news",
+    "body": "· 国土安全部与CBP宣布，边境执法已连续19个月实现零释放，非法越境人数持续处于历史低位。\n· 11月全美边境录得27,596人次遭遇，较拜登政府月均低88%、较2023年12月峰值低93%。\n· 11月边境巡逻队西南边境逮捕8,867人次，日均296人次，当月假释释放为零。"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "title": "BAH, HUMBUG: ICE Lodges Detainer for Illegal Alien Burglar Who Got Stuck in Chimney",
+   "title_cn": "国土安全部：ICE对爬烟囱入室盗窃的非法移民发出拘留令",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/14/bah-humbug-ice-lodges-detainer-illegal-alien-burglar-who-got-stuck-chimney",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-14",
+    "tier": "news",
+    "body": "· 圣克拉拉县12月8日一名男子爬烟囱试图入室行窃被卡住，消防部门将其安全救出。\n· 涉事男子为墨西哥籍非法移民里维拉-埃斯科贝多，有多项在逃逮捕令及盗车、欺诈等前科。\n· ICE已发出拘留令要求地方配合；该男子2016年5月经得州非法入境被捕后曾被奥巴马政府释放。"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Angel Family Advent: Remembering Nikki Rash",
+   "title_cn": "国土安全部“天使家庭”圣诞季纪念被撞身亡长者拉什",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/14/angel-family-advent-remembering-nikki-rash",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-14",
+    "tier": "news",
+    "body": "· 国土安全部在将临期纪念“天使家庭”，缅怀2024年12月被墨西哥籍非法移民撞死的尼基·拉什。\n· 拉什在长滩市家附近开车赴杂货店时被闯红灯者撞伤，九天后因重度颅脑损伤去世。\n· 肇事者因肇事逃逸获刑两年、服刑不足一半即获释，最终于2026年11月19日被遣返墨西哥。"
    }
   },
   {
@@ -282,6 +402,21 @@
     "at": "2026-12-12",
     "tier": "news",
     "body": "· 12月12日，鲁比奥就肯尼亚共和国日发表声明，代表美国向肯尼亚致贺。\n· 声明称重视连接两国的深厚纽带，并称赞肯尼亚的独立历程与未来前景。\n· 美方表示将继续加强合作、创造新的经济机遇，为两国民众带来持久繁荣。"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "title": "26th Anniversary of the Algiers Agreement Between Ethiopia and Eritrea",
+   "title_cn": "美国纪念埃塞俄比亚与厄立特里亚《阿尔及尔协定》26周年",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/26th-anniversary-of-the-algiers-agreement-between-ethiopia-and-eritrea/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman 26th Anniversary of the Algiers Agreement Between Ethiopia and Eritrea Press Statement December 12, 2026 On the 26th anniversary of the 2000 Algiers Agreement, which ended the 1998-2000 border war between Ethiopia and Eritrea, the United States reiterates our support for the full implementation of the Agreement. It is important to begin the p",
+   "brief": {
+    "at": "2026-12-12",
+    "tier": "news",
+    "body": "· 12月12日，美国国务院就《阿尔及尔协定》签署26周年发表声明，纪念该协定结束两国边界战争。\n· 美方重申支持全面执行协定，强调应启动边界划界进程以确认两国领土完整。\n· 美方提醒埃塞俄比亚与厄立特里亚承诺不以武力相威胁或使用武力，并呼吁全面落实边界委员会裁决。"
    }
   },
   {
@@ -492,6 +627,21 @@
     "at": "2026-12-11",
     "tier": "news",
     "body": "· 移民与海关执法局本轮通报逮捕五名因重罪被定罪的非法移民。\n· 五人中墨西哥籍三人，萨尔瓦多籍与多米尼加籍各一人。\n· 罪名包括贩运未成年人、对未满9岁者加重性侵及持有并意图分销400克以上芬太尼。"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "WORST OF THE WORST: ICE Arrests Child Traffickers, Pedophiles, and Drug Dealers",
+   "title_cn": "最恶劣者：ICE逮捕涉贩运未成年人、性侵与贩毒非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/11/worst-worst-ice-arrests-child-traffickers-pedophiles-and-drug-dealers",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-11",
+    "tier": "news",
+    "body": "· 国土安全部通报，ICE逮捕5名被判犯有未成年人贩运、加重性侵及芬太尼贩运等罪行的非法移民。\n· 被捕者来自萨尔瓦多、墨西哥与多米尼加，其中两人分别涉性侵9岁以下儿童和分销400克以上芬太尼。\n· 部长马林表示，每一起由非法移民造成的悲剧都可预防，ICE将继续逮捕并遣返非法移民。"
    }
   },
   {
