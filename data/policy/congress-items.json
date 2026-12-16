@@ -1,9 +1,2219 @@
 {
   "schema": 1,
   "board": "congress",
-  "updated_at": "2026-12-15 08:54",
-  "count": 2875,
+  "updated_at": "2026-12-16 08:43",
+  "count": 2926,
   "items": [
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2026-12-08",
+      "stage_date": "2026-12-14",
+      "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Rules Committee Resolution H. Res. 1699 Reported to House. Rule provides for consideration of H.R. 11244 with 1 hour of general debate. Motion to recommit allowed. Bill is closed t",
+      "official_no": "H.R. 11244",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "【政策背景】\n国防授权法案为年度必立法案，为国防部及能源部国家安全项目设定授权与政策，并规定兵力规模、采购、人事与对外安全合作事项。2027 财年版以已故众议员 Michael D. Rogers 命名。此类法案通常先由两院军事委员会各自报送版本，再经院会表决与两院协调。\n\n【核心内容】\n据国会研究服务局摘要，法案为 2027 财年设定国防部项目与活动、军事建设、能源部国家安全项目、联邦政府情报及相关活动、国务院等机构政策：授权采购飞机、舰船与装甲车辆；规定现役与预备役兵力规模；规定军队医疗与薪酬政策；规范国防部采办与采办管理，含合同权限与采办队伍；规范国防部与外国交往，涉及中东、欧洲与印太；规范国防部网络安全与人工智能相关事项。\n\n【要点提炼】\n1. 程序阶段：2026 年 12 月 8 日提出并交付众议院军事委员会（另交预算委员会），12 月 14 日众议院规则委员会报送 H.Res.1699，为法案设定 1 小时一般辩论、允许提出重付动议、不接受修正案的审议规则，并安排处理 H.R. 2306 的参议院修正案；尚未表决。\n2. 摘要基于众议院提供的草案文本，授权总额、项目清单与兵力具体数字未在摘要中列明，须以正式文本为准。\n3. 后续观察节点为众议院院会表决、参议院对应版本报送与两院协调，最终文本以两院协商结果为准。",
+        "tier": "full",
+        "stage": "introduced"
+      },
+      "title_cn": "《2027财年迈克尔·D·罗杰斯国防授权法案》",
+      "domain": "国防/安全",
+      "sponsor": "Mike D. Rogers",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-AL-3",
+      "committee": "Armed Services",
+      "actions": [
+        {
+          "date": "2026-12-14",
+          "text": "Rules Committee Resolution H. Res. 1699 Reported to House. Rule provides for consideration of H.R. 11244 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments. The resolution provides for the disposition of the Senate amendment to H.R. 2306.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Referred to the Committee on Armed Services, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-03-24",
+      "stage_date": "2026-12-10",
+      "title": "Adams Memorial-Great American Heroes Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2306",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Message on Senate action sent to the House.",
+      "official_no": "H.R. 2306",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 John R. Moolenaar（R-MI-2），2025-03-24 提出；政策领域标注为政府运作。\n核心动作：据摘要，将亚当斯纪念委员会延期至 2033 年，以在华盛顿特区建立永久纪念设施纪念约翰·亚当斯；纪念设施须设于白宫以南、紧邻椭圆路一带，并须向国会提交最终设计报告。\n程序阶段：2025-12-09 众议院口头表决通过修正案版本；2026-12-10 参议院以一致同意通过修正案，同日将参议院行动消息送达众议院；12-14 众议院规则委员会报送 H.Res.1699，为处理该参议院修正案安排程序，尚待院会表决。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "first"
+      },
+      "title_cn": "《亚当斯纪念设施—美国英雄法案》",
+      "domain": "政府运作",
+      "actions": [
+        {
+          "date": "2026-12-10",
+          "text": "Message on Senate action sent to the House.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6117; text: CR S6117)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-11-12",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 713.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-11-12",
+          "text": "Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-09-30",
+          "text": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-07-13",
+          "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-12-10",
+          "text": "Received in the Senate.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-12-09",
+          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5083-5084)",
+          "tag": "院会"
+        },
+        {
+          "date": "2025-10-31",
+          "text": "Placed on the Union Calendar, Calendar No. 305.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2025-09-17",
+          "text": "Ordered to be Reported (Amended) by Unanimous Consent.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-07-09",
+          "text": "Referred to the Subcommittee on Federal Lands.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-03-24",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-03-24",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "John R. Moolenaar",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MI-2",
+      "committee": "Natural Resources",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2026-06-02",
+      "stage_date": "2026-12-14",
+      "title": "Protect College Sports Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Rules Committee Resolution H. Res. 1698 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Bill is closed to amendments. The resolution pr",
+      "official_no": "S. 4668",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：S. 4668系参议院法案，提案人Ted Cruz（R-TX），2026-06-02 提出；政策领域标注为教育/劳动。\n核心动作：据国会研究服务局摘要（基于众议院提供的草案文本），法案为大学生运动员的名称、形象与肖像（NIL）协议设定要求，并为学校与联盟集中销售特定大学体育媒体权利提供有限反垄断豁免。\n程序阶段：参议院 2026-09-28 以 77 比 22 通过修正案，10-05 送众议院；12-14 众议院规则委员会报送 H.Res.1698，设 1 小时一般辩论、不接受修正案，规则委员会报告所列修正案视为通过、法案按修正文本视为已宣读，并安排重付动议；尚待表决。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：条款以国会研究服务局摘要与 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      },
+      "title_cn": "2026年保护大学体育法案",
+      "domain": "教育/劳动",
+      "sponsor": "Ted Cruz",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TX",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-12-14",
+          "text": "Rules Committee Resolution H. Res. 1698 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Bill is closed to amendments. The resolution provides that the amendment printed in the Rules Committee report is considered adopted and the bill, as amended shall be considered as read. The resolution provides for a motion to commit.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-10-05",
+          "text": "Received in the House.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-09-28",
+          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote. 77 - 22. Record Vote Number: 250. (text: CR S5044-5063)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-06-24",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 449.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-06-24",
+          "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-06-18",
+          "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-06-02",
+          "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-06-02",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2026-12-08",
+      "stage_date": "2026-12-14",
+      "title": "Foreign Intelligence Accountability Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Rules Committee Resolution H. Res. 1700 Reported to House. Rule provides for consideration of H.R. 11245 with 1 hour of general debate. Motion to recommit allowed. Bill is closed t",
+      "official_no": "H.R. 11245",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "【政策背景】\n《1978 年外国情报监视法》第七编（含第 702 条）授权对境外非美国人的项目化监视，是美国信号情报的主要法律基础，其授权期限由国会定期延长。争议长期集中于附带采集美国人信息后的「查询」环节及监督程序。授权到期前须由国会立法续期，否则相关活动失去法定依据。\n\n【核心内容】\n据国会研究服务局摘要，法案将第七编授权延至 2029 年 12 月 31 日，并要求国家情报总监办公室与外国情报监视法院按月审查涉美国人的查询，同时扩大相关隐私与公民自由保护。摘要说明，第七编规范针对境外目标的电子监视与其他情报获取方式，涉美国人信息可能被附带采集，并在特定条件下被查询。\n\n【要点提炼】\n1. 程序阶段：2026 年 12 月 8 日提出，交付众议院司法委员会并另交常设情报特别委员会；12 月 14 日规则委员会报送 H.Res.1700 安排审议，设定 1 小时一般辩论、允许提出重付动议、不接受修正案，并规定规则委员会报告所列修正案视为通过；尚未表决。\n2. 法案属授权延期加程序强化，核心增量在查询审查频次与监督主体的报告义务，未在摘要中体现监视权限范围的扩张。\n3. 现行第七编授权到期日与过渡条款以现行法与正式文本为准；后续观察节点为院会表决、参议院对应版本与两院协调。",
+        "tier": "full",
+        "stage": "introduced"
+      },
+      "title_cn": "《外国情报问责法案》",
+      "domain": "国防/安全",
+      "sponsor": "Eric A. \"Rick\" Crawford",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-AR-1",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2026-12-14",
+          "text": "Rules Committee Resolution H. Res. 1700 Reported to House. Rule provides for consideration of H.R. 11245 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments. The resolution provides that the amendment printed in the Rules Committee report is considered adopted and the bill, as amended shall be considered as read.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2026-12-02",
+      "stage_date": "2026-12-02",
+      "title": "A resolution recognizing the 60th anniversary of the University of Missouri Research Reactor and its contributions to medicine, scientific research, education, national security, and the State of Missouri.",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/980",
+      "source": "国会官网",
+      "kind": "参议院决议",
+      "agency": "参议院 · Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5929; text: CR S5927)",
+      "official_no": "S.Res. 980",
+      "brief": {
+        "at": "2026-12-04",
+        "body": "参议院决议 S.Res. 980《纪念密苏里大学研究反应堆建成60周年决议》，由共和党参议员 Eric Schmitt（R-MO）于 2026 年 12 月 2 日提出。\n该决议为纪念性文本，祝贺密苏里大学研究反应堆建成 60 周年，肯定其在医学、科学研究、教育、国家安全及密苏里州发展方面的作用，不具立法效力。\n决议于 2026 年 12 月 2 日提交后，经参议院一致同意无修正通过并附序言。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "first"
+      },
+      "title_cn": "《纪念密苏里大学研究反应堆建成60周年决议》",
+      "domain": "科技/AI",
+      "actions": [
+        {
+          "date": "2026-12-02",
+          "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5929; text: CR S5927)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+          "tag": "院会"
+        }
+      ],
+      "sponsor": "Eric Schmitt",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MO",
+      "committee": "",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2026-12-14",
+      "stage_date": "2026-12-14",
+      "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699",
+      "source": "国会官网",
+      "kind": "众议院决议",
+      "agency": "众议院 · Placed on the House Calendar, Calendar No. 105.",
+      "official_no": "H.Res. 1699",
+      "sponsor": "Austin Scott",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-GA-8",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-12-14",
+          "text": "Placed on the House Calendar, Calendar No. 105.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "The House Committee on Rules reported an original measure, H. Rept. 119-932, by Mr. Scott, Austin.",
+          "tag": "委员会"
+        }
+      ],
+      "title_cn": "《规定审议〈2027财年国防授权法案〉并处理〈亚当斯纪念委员会重新授权法案〉参议院修正案的决议》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院决议，共和党众议员 Austin Scott（R-GA-8），2026-12-14 提出；政策领域标注为 政府运作。\n核心动作：为 H.R. 11244（2027 财年国防授权法案）设定审议规则：一般辩论 1 小时、允许提出重付动议、不接受修正案，并安排处理 H.R. 2306（亚当斯纪念委员会重新授权法案）的参议院修正案。\n程序阶段：众议院规则委员会 2026-12-14 作为原始措施报送（H. Rept. 119-932），同日列入众议院日程第 105 号；规则决议尚待院会表决。\n生效时点：决议经众议院通过即告完成，无需呈送总统签署。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2026-12-14",
+      "stage_date": "2026-12-14",
+      "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698",
+      "source": "国会官网",
+      "kind": "众议院决议",
+      "agency": "众议院 · Placed on the House Calendar, Calendar No. 104.",
+      "official_no": "H.Res. 1698",
+      "sponsor": "Brian Jack",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-GA-3",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-12-14",
+          "text": "Placed on the House Calendar, Calendar No. 104.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "The House Committee on Rules reported an original measure, H. Rept. 119-931, by Mr. Jack.",
+          "tag": "委员会"
+        }
+      ],
+      "title_cn": "《规定审议〈保护学生运动员姓名、形象与肖像权法案〉的决议》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院决议，共和党众议员 Brian Jack（R-GA-3），2026-12-14 提出；政策领域标注为 政府运作。\n核心动作：为 S. 4668（保护学生运动员姓名、形象与肖像权法案）设定审议规则：一般辩论 1 小时、不接受修正案；规则委员会报告所列修正案视为通过，法案按修正后文本视为已宣读，并安排重付动议。\n程序阶段：众议院规则委员会 2026-12-14 作为原始措施报送（H. Rept. 119-931），同日列入众议院日程第 104 号；尚待院会表决。\n生效时点：决议经众议院通过即告完成，无需呈送总统签署。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2026-12-14",
+      "stage_date": "2026-12-14",
+      "title": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1700",
+      "source": "国会官网",
+      "kind": "众议院决议",
+      "agency": "众议院 · Placed on the House Calendar, Calendar No. 106.",
+      "official_no": "H.Res. 1700",
+      "sponsor": "Austin Scott",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-GA-8",
+      "committee": "",
+      "actions": [
+        {
+          "date": "2026-12-14",
+          "text": "Placed on the House Calendar, Calendar No. 106.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "The House Committee on Rules reported an original measure, H. Rept. 119-933, by Mr. Scott, Austin.",
+          "tag": "委员会"
+        }
+      ],
+      "title_cn": "《规定审议〈1978年外国情报监视法第七编重新授权法案〉的决议》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院决议，共和党众议员 Austin Scott（R-GA-8），2026-12-14 提出；政策领域标注为 政府运作。\n核心动作：为 H.R. 11245（1978 年外国情报监视法第七编重新授权法案）设定审议规则：一般辩论 1 小时、允许提出重付动议、不接受修正案；规则委员会报告所列修正案视为通过，法案按修正后文本视为已宣读。\n程序阶段：众议院规则委员会 2026-12-14 作为原始措施报送（H. Rept. 119-933），同日列入众议院日程第 106 号；尚待院会表决。\n生效时点：决议经众议院通过即告完成，无需呈送总统签署。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-16",
+      "stage_date": "2025-07-16",
+      "title": "Unemployment Insurance Modernization and Recession Readiness Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4439",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on Ways and Means, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for considerati",
+      "official_no": "H.R. 4439",
+      "sponsor": "Donald S. Beyer",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-VA-8",
+      "committee": "Ways and Means",
+      "actions": [
+        {
+          "date": "2025-07-16",
+          "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-16",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《失业保险现代化与经济衰退准备法案》",
+      "domain": "社会保障",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Donald S. Beyer（D-VA-8），2025-07-16 提出；政策领域标注为 社会保障。\n核心动作：对失业保险补偿制度进行现代化改革，涉及待遇资格与给付安排（据官方标题）；具体条款与筹资机制未附官方摘要。\n程序阶段：2025-07-16 提出当日转交众议院筹款委员会，并同时交付预算委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-15",
+      "stage_date": "2025-07-15",
+      "title": "Joint Chiefs Reauthorization Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4412",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on Agriculture, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for conside",
+      "official_no": "H.R. 4412",
+      "sponsor": "Joe Neguse",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CO-2",
+      "committee": "Agriculture",
+      "actions": [
+        {
+          "date": "2025-07-15",
+          "text": "Referred to the Committee on Agriculture, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-15",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年联合酋长景观恢复伙伴关系重新授权法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Joe Neguse（D-CO-2），2025-07-15 提出；政策领域标注为 能源/环境。\n核心动作：重新授权“联合酋长景观恢复伙伴关系”计划（据官方标题）；授权期限、资金额度与合作部门安排未附官方摘要。\n程序阶段：2025-07-15 提出当日转交众议院农业委员会，并同时交付自然资源委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-14",
+      "stage_date": "2025-07-14",
+      "title": "District of Columbia Board of Zoning Adjustment Home Rule Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4378",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Oversight and Government Reform.",
+      "official_no": "H.R. 4378",
+      "sponsor": "Eleanor Holmes Norton",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-DC",
+      "committee": "Oversight and Government Reform",
+      "actions": [
+        {
+          "date": "2025-07-14",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-14",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《哥伦比亚特区分区调整委员会自治法案》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Eleanor Holmes Norton（D-DC），2025-07-14 提出；政策领域标注为 政府运作。\n核心动作：修订哥伦比亚特区分区调整委员会的组成规则（据官方标题）；具体席位与任命方式未附官方摘要。\n程序阶段：2025-07-14 提出当日转交众议院监督和政府改革委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-01-15",
+      "stage_date": "2025-01-15",
+      "title": "To prohibit the use of Federal funds to support or facilitate the participation of the Russian Federation in the Group of Seven, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/436",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Foreign Affairs.",
+      "official_no": "H.R. 436",
+      "sponsor": "William R. Keating",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MA-9",
+      "committee": "Foreign Affairs",
+      "actions": [
+        {
+          "date": "2025-01-15",
+          "text": "Referred to the House Committee on Foreign Affairs.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-01-15",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《禁止联邦资金支持俄罗斯参与七国集团法案》",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 William R. Keating（D-MA-9），2025-01-15 提出；政策领域标注为 国防/安全。\n核心动作：据摘要，禁止将联邦资金用于支持或便利俄罗斯参与七国集团（G-7）议事活动，或参与包含俄罗斯的重组八国集团（G-8）。\n程序阶段：2025-01-15 提出当日转交众议院外交事务委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-10",
+      "stage_date": "2025-07-11",
+      "title": "Border Water Quality Restoration and Protection Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4357",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Subcommittee on Water Resources and Environment.",
+      "official_no": "H.R. 4357",
+      "sponsor": "Juan Vargas",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-52",
+      "committee": "Water Resources and Environment",
+      "actions": [
+        {
+          "date": "2025-07-11",
+          "text": "Referred to the Subcommittee on Water Resources and Environment.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-07-10",
+          "text": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committees on Energy and Commerce, Natural Resources, Foreign Affairs, and the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-10",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《边境水质恢复与保护法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Juan Vargas（D-CA-52），2025-07-10 提出；政策领域标注为 能源/环境。\n核心动作：要求恢复并保护蒂华纳河与新河的水质（据官方标题）；具体治理措施、资金与跨部门分工未附官方摘要。\n程序阶段：2025-07-10 提出当日转交众议院交通和基础设施委员会，7 月 11 日交付水资源和环境小组委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-10",
+      "stage_date": "2025-07-10",
+      "title": "Renewable Energy for U.S. Territories Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4339",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on Agriculture, and in addition to the Committees on Science, Space, and Technology, and Energy and Commerce, for a period to be subsequently determined b",
+      "official_no": "H.R. 4339",
+      "sponsor": "Ted Lieu",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-36",
+      "committee": "Agriculture",
+      "actions": [
+        {
+          "date": "2025-07-10",
+          "text": "Referred to the Committee on Agriculture, and in addition to the Committees on Science, Space, and Technology, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-10",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《美国属地可再生能源法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Ted Lieu（D-CA-36），2025-07-10 提出；政策领域标注为 能源/环境。\n核心动作：据摘要，指示农业部设拨款计划，向符合条件的非营利组织提供资助，用于美国属地的可再生能源系统、能效、储能、智能电网或微电网项目，并培训属地居民；能源部国家实验室须提供技术援助，政府问责局须研究报告。\n程序阶段：2025-07-10 提出当日转交众议院农业委员会，并同时交付科学、太空和技术委员会及能源和商业委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-10",
+      "stage_date": "2025-07-10",
+      "title": "Restoring the Armed Career Criminal Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4334",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4334",
+      "sponsor": "David Kustoff",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TN-8",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-07-10",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-10",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《恢复〈武装职业罪犯法〉法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 David Kustoff（R-TN-8），2025-07-10 提出；政策领域标注为 司法/执法。\n核心动作：据摘要，修订《武装职业罪犯法》，将加重法定最低刑所依据的前科由“严重毒品犯罪或暴力重罪”改为“严重重罪定罪”，即法定最高刑十年以上的重罪，或同一程序中合并判处总刑期十年以上的多项定罪。\n程序阶段：2025-07-10 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-10",
+      "stage_date": "2025-07-10",
+      "title": "Building Civic Bridges Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4329",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Education and Workforce.",
+      "official_no": "H.R. 4329",
+      "sponsor": "Chrissy Houlahan",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-PA-6",
+      "committee": "Education and Workforce",
+      "actions": [
+        {
+          "date": "2025-07-10",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-10",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《建设公民桥梁法案》",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Chrissy Houlahan（D-PA-6），2025-07-10 提出；政策领域标注为 教育/劳动。\n核心动作：修订《1990年国家和社区服务法》，设立公民桥梁建设办公室（据官方标题）；机构设置、职能与拨款未附官方摘要。\n程序阶段：2025-07-10 提出当日转交众议院教育和劳动力委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-10",
+      "stage_date": "2025-07-10",
+      "title": "To amend the Energy Independence and Security Act of 2007 to reauthorize the Energy Efficiency and Conservation Block Grant Program, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4308",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
+      "official_no": "H.R. 4308",
+      "sponsor": "Greg Stanton",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-AZ-4",
+      "committee": "Energy and Commerce",
+      "actions": [
+        {
+          "date": "2025-07-10",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-10",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《重新授权能源效率与保护整笔拨款计划法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Greg Stanton（D-AZ-4），2025-07-10 提出；政策领域标注为 能源/环境。\n核心动作：修订《2007年能源独立与安全法》，重新授权能源效率与节约整笔拨款计划（据官方标题）；授权额度与期限未附官方摘要。\n程序阶段：2025-07-10 提出当日转交众议院能源和商业委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-07",
+      "stage_date": "2025-07-07",
+      "title": "Commission of Fine Arts District of Columbia Home Rule Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4300",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Oversight and Government Reform.",
+      "official_no": "H.R. 4300",
+      "sponsor": "Eleanor Holmes Norton",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-DC",
+      "committee": "Oversight and Government Reform",
+      "actions": [
+        {
+          "date": "2025-07-07",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-07",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-07",
+          "text": "Sponsor introductory remarks on measure. (CR E645)",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《美术委员会哥伦比亚特区自治法案》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Eleanor Holmes Norton（D-DC），2025-07-07 提出；政策领域标注为 政府运作。\n核心动作：修订《美国法典》第40编，禁止美术委员会对哥伦比亚特区行使职权（据官方标题）；具体权限调整范围未附官方摘要。\n程序阶段：2025-07-07 提出当日转交众议院监督和政府改革委员会，提案人作介绍发言；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-07",
+      "stage_date": "2025-07-07",
+      "title": "CROP for Farming Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4296",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Agriculture.",
+      "official_no": "H.R. 4296",
+      "sponsor": "Michael Lawler",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NY-17",
+      "committee": "Agriculture",
+      "actions": [
+        {
+          "date": "2025-07-07",
+          "text": "Referred to the House Committee on Agriculture.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-07",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《农业保护与再生优化实践（CROP for Farming）法案》",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Michael Lawler（R-NY-17），2025-07-07 提出；政策领域标注为 农业/食品。\n核心动作：修订《1985年食品安全法》，就特定温室气体排放与碳储存相关农业保护实践作出规定（据官方标题）；具体项目与支付标准未附官方摘要。\n程序阶段：2025-07-07 提出当日转交众议院农业委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-07-07",
+      "stage_date": "2025-07-07",
+      "title": "Wildfire Resilient Communities Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4295",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for conside",
+      "official_no": "H.R. 4295",
+      "sponsor": "Val T. Hoyle",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-OR-4",
+      "committee": "Natural Resources",
+      "actions": [
+        {
+          "date": "2025-07-07",
+          "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-07-07",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《野火韧性社区法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Val T. Hoyle（D-OR-4），2025-07-07 提出；政策领域标注为 能源/环境。\n核心动作：为特定联邦土地上的危险燃料削减项目提供强制性资金（据官方标题）；金额与适用地块未附官方摘要。\n程序阶段：2025-07-07 提出当日转交众议院自然资源委员会，并同时交付农业委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-30",
+      "stage_date": "2025-06-30",
+      "title": "Multiple Firearm Sales Reporting Modernization Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4270",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4270",
+      "sponsor": "Norma J. Torres",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-35",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-30",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-30",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年多支枪械销售报告现代化法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Norma J. Torres（D-CA-35），2025-06-30 提出；政策领域标注为 司法/执法。\n核心动作：修订《美国法典》第18编，将原本适用于部分枪械的多支枪械销售报告要求扩大至所有枪械（据官方标题）；报告门槛与频次未附官方摘要。\n程序阶段：2025-06-30 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-30",
+      "stage_date": "2025-06-30",
+      "title": "Remembering Our Local Heroes Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4268",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Natural Resources.",
+      "official_no": "H.R. 4268",
+      "sponsor": "Claudia Tenney",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NY-24",
+      "committee": "Natural Resources",
+      "actions": [
+        {
+          "date": "2025-06-30",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-30",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《铭记本地英雄法案》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Claudia Tenney（R-NY-24），2025-06-30 提出；政策领域标注为 政府运作。\n核心动作：指示内政部长设立拨款计划，资助纪念地方英雄的纪念设施（据官方标题）；拨款额度与纪念对象标准未附官方摘要。\n程序阶段：2025-06-30 提出当日转交众议院自然资源委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-27",
+      "stage_date": "2025-06-27",
+      "title": "Protect Children Through Safe Gun Ownership Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4225",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for",
+      "official_no": "H.R. 4225",
+      "sponsor": "Madeleine Dean",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-PA-4",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-27",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-27",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《通过安全持枪保护儿童法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Madeleine Dean（D-PA-4），2025-06-27 提出；政策领域标注为 司法/执法。\n核心动作：修订《美国法典》第18编第44章，要求未成年人在持有枪支前须有适当监督（据官方标题）；监督标准与例外未附官方摘要。\n程序阶段：2025-06-27 提出当日转交众议院司法委员会，并同时交付教育和劳动力委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-27",
+      "stage_date": "2025-06-27",
+      "title": "Background Check Point of Contact Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4224",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4224",
+      "sponsor": "Madeleine Dean",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-PA-4",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-27",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-27",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年背景调查联络点法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Madeleine Dean（D-PA-4），2025-06-27 提出；政策领域标注为 司法/执法。\n核心动作：通过司法部拨款计划，鼓励各州设立背景调查联络点（据官方标题）；拨款条件与联络点职责未附官方摘要。\n程序阶段：2025-06-27 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-27",
+      "stage_date": "2025-06-27",
+      "title": "Gun Records Restoration and Preservation Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4223",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4223",
+      "sponsor": "Madeleine Dean",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-PA-4",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-27",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-27",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《枪支记录恢复与保存法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Madeleine Dean（D-PA-4），2025-06-27 提出；政策领域标注为 司法/执法。\n核心动作：据摘要，移除对烟酒枪械爆炸物管理局执行联邦枪支法权限的限制，包括取消枪支溯源数据使用限制、数据披露限制、禁止要求枪械经销商实物盘点、禁止集中保存经销商记录，以及背景调查记录 24 小时内销毁等规定。\n程序阶段：2025-06-27 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-27",
+      "stage_date": "2025-06-27",
+      "title": "Fire Sale Loophole Closing Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4222",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4222",
+      "sponsor": "Madeleine Dean",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-PA-4",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-27",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-27",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年封堵“清仓出售”漏洞法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Madeleine Dean（D-PA-4），2025-06-27 提出；政策领域标注为 司法/执法。\n核心动作：据摘要，限制被撤销或拒绝发证的联邦枪械许可持有人转让库存枪械：禁止转入个人收藏或交予雇员，禁止被撤销许可后向非许可人转让，并禁止个人收藏中的原库存枪械一年内再转让；违者处一年以下有期徒刑（故意违者五年以下）或罚金。\n程序阶段：2025-06-27 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-27",
+      "stage_date": "2025-06-27",
+      "title": "Undetectable Firearms Modernization Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4221",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4221",
+      "sponsor": "Madeleine Dean",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-PA-4",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-27",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-27",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《不可探测枪支现代化法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Madeleine Dean（D-PA-4），2025-06-27 提出；政策领域标注为 司法/执法。\n核心动作：据摘要，强化联邦枪支不可探测标准：要求枪械在拆除主要部件以外所有部件后仍含可探测材料，即以 3.7 盎司不锈钢磁场强度为基准；并调整对美国政府持有或依政府合同生产的枪械的豁免。\n程序阶段：2025-06-27 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-01-15",
+      "stage_date": "2025-06-10",
+      "title": "Small Business Regulatory Flexibility Improvements Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/421",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 13 - 12.",
+      "official_no": "H.R. 421",
+      "sponsor": "Ben Cline",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-VA-6",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-10",
+          "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 13 - 12.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-01-15",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Small Business, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-01-15",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《小企业监管灵活性改进法案》",
+      "domain": "产业/企业",
+      "subcommittee": "",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Ben Cline（R-VA-6），2025-01-15 提出；政策领域标注为 产业/企业。\n核心动作：据摘要，修改《1980年监管灵活性法》与《1996年小企业监管执法公平法》：要求机构评估规则对小实体的经济影响，重大影响规则须列明替代方案，扩大影响分析范围，取消机构豁免并由小企业管理局辩护办公室制定合规规则。\n程序阶段：2025-01-15 提出，转交众议院司法委员会，另交小企业与监督和政府改革委员会；2025-06-10 司法委员会以 13 票对 12 票按替代性修正案报送；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-26",
+      "stage_date": "2025-06-26",
+      "title": "Clean Hands Firearm Procurement Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4198",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each ",
+      "official_no": "H.R. 4198",
+      "sponsor": "Jamie Raskin",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MD-8",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-26",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-26",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《“洁净之手”枪支采购法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Jamie Raskin（D-MD-8），2025-06-26 提出；政策领域标注为 司法/执法。\n核心动作：要求司法部长公开其许可被撤销或处罚的联邦枪支经销商名单（据官方标题）；名单标准与更新频率未附官方摘要。\n程序阶段：2025-06-26 提出当日转交众议院司法委员会，并同时交付监督和政府改革委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-01-15",
+      "stage_date": "2025-01-15",
+      "title": "Ensuring Accountability in Agency Rulemaking Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/418",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 418",
+      "sponsor": "Ben Cline",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-VA-6",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-01-15",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-01-15",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《确保机构规则制定问责法案》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Ben Cline（R-VA-6），2025-01-15 提出；政策领域标注为 政府运作。\n核心动作：据摘要，要求依通告评论程序制定的机构规则须由高级任命官员发起，并由经总统任命、参议院确认的官员签发；白宫信息与监管事务办公室须发布实施指南。\n程序阶段：2025-01-15 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-26",
+      "stage_date": "2025-06-26",
+      "title": "ATF DATA Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4174",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4174",
+      "sponsor": "Daniel S. Goldman",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY-10",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-26",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-26",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《烟酒枪械爆炸物管理局数据与反贩运问责（ATF DATA）法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Daniel S. Goldman（D-NY-10），2025-06-26 提出；政策领域标注为 司法/执法。\n核心动作：据摘要，指示烟酒枪械爆炸物管理局向国会报告并向公众公开枪支溯源数据的特定数据集。\n程序阶段：2025-06-26 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-26",
+      "stage_date": "2025-06-26",
+      "title": "Strengthening Protections for Domestic Violence and Stalking Survivors Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4166",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4166",
+      "sponsor": "Debbie Dingell",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MI-6",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-26",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-26",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年加强保护家庭暴力与跟踪骚扰受害者法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Debbie Dingell（D-MI-6），2025-06-26 提出；政策领域标注为 司法/执法。\n核心动作：据摘要，将联邦枪支与弹药限制扩展至更多跟踪骚扰及家庭暴力犯罪人：涵盖跟踪骚扰轻罪定罪者、受禁止骚扰跟踪或威胁现任或前任约会伴侣的保护令约束者，以及对现任或近期前任约会伴侣子女实施家暴轻罪者。\n程序阶段：2025-06-26 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-25",
+      "stage_date": "2025-06-25",
+      "title": "NRC Office of Public Engagement and Participation Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4136",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Energy and Commerce.",
+      "official_no": "H.R. 4136",
+      "sponsor": "Mike Levin",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-49",
+      "committee": "Energy and Commerce",
+      "actions": [
+        {
+          "date": "2025-06-25",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-25",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年核管理委员会公众参与办公室法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Mike Levin（D-CA-49），2025-06-25 提出；政策领域标注为 能源/环境。\n核心动作：据摘要，在核管理委员会内设独立办公室，代表公众倡导并支持公众参与核管会程序与活动；并授权核管会在参与将造成重大经济困难等情形下补偿合理律师费、专家证人费及其他参与费用。\n程序阶段：2025-06-25 提出当日转交众议院能源和商业委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-23",
+      "stage_date": "2025-06-23",
+      "title": "District of Columbia Zoning Commission Home Rule Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4088",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Oversight and Government Reform.",
+      "official_no": "H.R. 4088",
+      "sponsor": "Eleanor Holmes Norton",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-DC",
+      "committee": "Oversight and Government Reform",
+      "actions": [
+        {
+          "date": "2025-06-23",
+          "text": "Referred to the House Committee on Oversight and Government Reform.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-23",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-23",
+          "text": "Sponsor introductory remarks on measure. (CR E605)",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《哥伦比亚特区分区委员会自治法案》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Eleanor Holmes Norton（D-DC），2025-06-23 提出；政策领域标注为 政府运作。\n核心动作：修订哥伦比亚特区分区委员会的组成，使委员会由特定成员构成（据官方标题）；具体席位数与任命方式未附官方摘要。\n程序阶段：2025-06-23 提出当日转交众议院监督和政府改革委员会，提案人作介绍发言；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-23",
+      "stage_date": "2025-06-23",
+      "title": "Pro Codes Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4072",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4072",
+      "sponsor": "Darrell Issa",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-CA-48",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-23",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-23",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年保护与增进法典公众获取（Pro Codes）法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Darrell Issa（R-CA-48），2025-06-23 提出；政策领域标注为 司法/执法。\n核心动作：修订《美国法典》第17编，重申并入法规或标准的作品著作权保护重要性并设定要求（据官方标题）；具体适用条件与责任规则未附官方摘要。\n程序阶段：2025-06-23 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-17",
+      "stage_date": "2025-06-17",
+      "title": "Advancing Skills-Based Hiring Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4050",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Education and Workforce.",
+      "official_no": "H.R. 4050",
+      "sponsor": "Elise M. Stefanik",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NY-21",
+      "committee": "Education and Workforce",
+      "actions": [
+        {
+          "date": "2025-06-17",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-17",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年推进基于技能招聘法案》",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Elise M. Stefanik（R-NY-21），2025-06-17 提出；政策领域标注为 教育/劳动。\n核心动作：在平等就业机会委员会设立自愿合规协助计划，涉及雇主使用基于技能的招聘做法（据官方标题）；计划内容与参与条件未附官方摘要。\n程序阶段：2025-06-17 提出当日转交众议院教育和劳动力委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-17",
+      "stage_date": "2025-06-17",
+      "title": "Coastal Communities Ocean Acidification Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4047",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Science, Space, and Technology.",
+      "official_no": "H.R. 4047",
+      "sponsor": "Chellie Pingree",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-ME-1",
+      "committee": "Science, Space, and Technology",
+      "actions": [
+        {
+          "date": "2025-06-17",
+          "text": "Referred to the House Committee on Science, Space, and Technology.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-17",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年沿海社区海洋酸化法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Chellie Pingree（D-ME-1），2025-06-17 提出；政策领域标注为 能源/环境。\n核心动作：修订《2009年联邦海洋酸化研究与监测法》，要求商务部长会同相关机构就沿海社区海洋酸化监测与应对采取行动（据官方标题）；具体职责与期限未附官方摘要。\n程序阶段：2025-06-17 提出当日转交众议院科学、太空和技术委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-17",
+      "stage_date": "2025-06-17",
+      "title": "SALONS Stories Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4040",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4040",
+      "sponsor": "Laurel M. Lee",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-FL-15",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-17",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-17",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《通过了解应对幸存者经历的选择支持受虐者（SALONS Stories）法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Laurel M. Lee（R-FL-15），2025-06-17 提出；政策领域标注为 司法/执法。\n核心动作：修订《1968年综合犯罪控制与安全街道法》，增加对州及地方应对家庭暴力项目的拨款（据官方标题）；授权额度与用途未附官方摘要。\n程序阶段：2025-06-17 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-17",
+      "stage_date": "2025-07-22",
+      "title": "Sturgeon Conservation and Sustainability Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4033",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Subcommittee Hearings Held",
+      "official_no": "H.R. 4033",
+      "sponsor": "Randy Fine",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-FL-6",
+      "committee": "Natural Resources",
+      "actions": [
+        {
+          "date": "2025-07-22",
+          "text": "Subcommittee Hearings Held",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-07-16",
+          "text": "Referred to the Subcommittee on Water, Wildlife and Fisheries.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-06-17",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-17",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年鲟鱼保护与可持续性法案》",
+      "domain": "能源/环境",
+      "subcommittee": "Water, Wildlife and Fisheries",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Randy Fine（R-FL-6），2025-06-17 提出；政策领域标注为 能源/环境。\n核心动作：修订《1973年濒危物种法》，允许对特定人工饲养鲟鱼开展相关活动（据官方标题）；适用物种、场所与许可条件未附官方摘要。\n程序阶段：2025-06-17 提出当日转交众议院自然资源委员会，后交付水、野生动物和渔业小组委员会；2025-07-22 举行小组委员会听证会；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-13",
+      "stage_date": "2025-06-13",
+      "title": "Safe and Open Streets Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4015",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4015",
+      "sponsor": "David Rouzer",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NC-7",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-13",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-13",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《安全开放街道法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 David Rouzer（R-NC-7），2025-06-13 提出；政策领域标注为 司法/执法。\n核心动作：修订《美国法典》第18编，对以阻塞公共道路等方式妨碍商业的行为设定刑事处罚（据官方标题）；刑期与入罪门槛未附官方摘要。\n程序阶段：2025-06-13 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-13",
+      "stage_date": "2025-06-13",
+      "title": "To amend title 4, United States Code, to permit the flag of the United States to be flown at half-staff in the event of the death of the Mayor of the District of Columbia.",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4013",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 4013",
+      "sponsor": "Eleanor Holmes Norton",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-DC",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-13",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-13",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-13",
+          "text": "Sponsor introductory remarks on measure. (CR E575)",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《修订〈美国法典〉第4编关于哥伦比亚特区市长逝世纪念下半旗规定法案》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Eleanor Holmes Norton（D-DC），2025-06-13 提出；政策领域标注为 政府运作。\n核心动作：修订《美国法典》第4编，允许在哥伦比亚特区市长逝世时降半旗（据官方标题）；具体执行安排未附官方摘要。\n程序阶段：2025-06-13 提出当日转交众议院司法委员会，提案人作介绍发言；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-01-14",
+      "stage_date": "2026-05-20",
+      "title": "Geothermal Cost-Recovery Authority Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/398",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 569.",
+      "official_no": "H.R. 398",
+      "sponsor": "Alexandria Ocasio-Cortez",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NY-14",
+      "committee": "Natural Resources",
+      "actions": [
+        {
+          "date": "2026-05-20",
+          "text": "Placed on the Union Calendar, Calendar No. 569.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-05-20",
+          "text": "Reported by the Committee on Natural Resources. H. Rept. 119-655.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-03-05",
+          "text": "Ordered to be Reported by Unanimous Consent.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-12-09",
+          "text": "Referred to the Subcommittee on Energy and Mineral Resources.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-01-14",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-01-14",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年地热成本回收授权法案》",
+      "domain": "能源/环境",
+      "subcommittee": "",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "【政策背景】\n联邦土地上的地热资源开发依《1970年地热蒸汽法》管理，由内政部负责办理地热租约及相关许可，并监督检查勘查与开发活动。该法赋予内政部租赁管理权限，就行政审批与监管成本的收费回收作出明确授权，是国会本次修订聚焦的事项。该案由民主党众议员 Alexandria Ocasio-Cortez（D-NY-14）于 2025-01-14 提出，属第 119 届国会立法。\n\n【核心内容】\n据国会研究服务局摘要，法案修订《1970年地热蒸汽法》，授权内政部在 2032 年 9 月 30 日前，向地热租约申请人或持有人收取特定费用，以补偿联邦政府支出的成本：一是办理联邦土地地热租约申请（含地热钻探许可申请）的审查成本，二是检查与监测地热勘查、开发活动（含土地复垦）的成本。内政部可在全额收费将造成经济困难，或部分收费有助于促进地热资源最充分利用时下调收费。收取的费用仅在国会预先拨款范围内用于上述两类活动。法案并要求内政部在法律颁布后五年内向国会提交报告，评估收费对内政部地热租赁计划的影响，并就费率与计划更新提出建议。\n\n【要点提炼】\n1. 程序阶段：法案 2025-01-14 提出并交付众议院自然资源委员会；2025-12-09 交付能源与矿产小组委员会；2026-03-05 委员会以一致同意方式报送；2026-05-20 委员会正式报送（H. Rept. 119-655）并列入联合日程第 569 号。尚待众议院院会审议与表决。\n2. 制度要点：收费属成本补偿性质，设困难减免与促进利用的裁量条款，且受年度拨款约束，未改变地热租约的审批事权归属。\n3. 信息边界：本条系元数据更新重新进入抓取窗口，非新增立法行动；具体费率标准与实施细节以正式文本为准。",
+        "tier": "full",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-12",
+      "stage_date": "2025-06-12",
+      "title": "Domestic Workers Bill of Rights Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3971",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, Energy and Commerce, Ways and Means, Oversight and Government Refor",
+      "official_no": "H.R. 3971",
+      "sponsor": "Pramila Jayapal",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-WA-7",
+      "committee": "Education and Workforce",
+      "actions": [
+        {
+          "date": "2025-06-12",
+          "text": "Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, Energy and Commerce, Ways and Means, Oversight and Government Reform, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-12",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《家政工人权利法案》",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Pramila Jayapal（D-WA-7），2025-06-12 提出；政策领域标注为 教育/劳动。\n核心动作：修订联邦劳动法以加强对家政雇员权利的保障（据官方标题）；具体适用范围与执行机制未附官方摘要。\n程序阶段：2025-06-12 提出当日转交众议院教育和劳动力委员会，并同时交付众议院行政、能源和商业、筹款、监督和政府改革等委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-12",
+      "stage_date": "2025-06-12",
+      "title": "Offshore Pipeline Safety Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3948",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Natural Resources.",
+      "official_no": "H.R. 3948",
+      "sponsor": "Julia Brownley",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-26",
+      "committee": "Natural Resources",
+      "actions": [
+        {
+          "date": "2025-06-12",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-12",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《海上管道安全法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Julia Brownley（D-CA-26），2025-06-12 提出；政策领域标注为 能源/环境。\n核心动作：要求安全与环境执法局进一步制定、完成并实施近海管道安全更新法规（据官方标题）；法规内容与时限未附官方摘要。\n程序阶段：2025-06-12 提出当日转交众议院自然资源委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-11",
+      "stage_date": "2025-06-11",
+      "title": "Stop the Baseline Bloat Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3912",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Budget.",
+      "official_no": "H.R. 3912",
+      "sponsor": "Glenn Grothman",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-WI-6",
+      "committee": "the Budget",
+      "actions": [
+        {
+          "date": "2025-06-11",
+          "text": "Referred to the House Committee on the Budget.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-11",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年停止基准膨胀法案》",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Glenn Grothman（R-WI-6），2025-06-11 提出；政策领域标注为 财政/税收。\n核心动作：据摘要，修改国会预算局对可自由支配开支基准的假设，将列为紧急需求的资源和补充拨款法提供的资源排除在基准之外。\n程序阶段：2025-06-11 提出当日转交众议院预算委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-11",
+      "stage_date": "2025-06-13",
+      "title": "FUELS Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3909",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Subcommittee on Water Resources and Environment.",
+      "official_no": "H.R. 3909",
+      "sponsor": "Eric A. \"Rick\" Crawford",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-AR-1",
+      "committee": "Water Resources and Environment",
+      "actions": [
+        {
+          "date": "2025-06-13",
+          "text": "Referred to the Subcommittee on Water Resources and Environment.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-06-11",
+          "text": "Referred to the House Committee on Transportation and Infrastructure.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-11",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《农民承担环境土地管护（FUELS）法案》",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Eric A. \"Rick\" Crawford（R-AR-1），2025-06-11 提出；政策领域标注为 农业/食品。\n核心动作：修订《2014年水资源改革与发展法》，调整农场适用《溢油预防、控制与应对条例》的规定（据官方标题）；具体豁免条件与范围未附官方摘要。\n程序阶段：2025-06-11 提出当日转交众议院交通和基础设施委员会，6 月 13 日交付水资源和环境小组委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-10",
+      "stage_date": "2025-06-10",
+      "title": "Washington, D.C. Residents Voting Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3877",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, and Armed Services, for a period to be subsequently determined by ",
+      "official_no": "H.R. 3877",
+      "sponsor": "H. Morgan Griffith",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-VA-9",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-10",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, and Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-10",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《华盛顿哥伦比亚特区居民投票法案》",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 H. Morgan Griffith（R-VA-9），2025-06-10 提出；政策领域标注为 政府运作。\n核心动作：规定将哥伦比亚特区交还马里兰州的程序（据官方标题）；具体移交范围与过渡安排未附官方摘要。\n程序阶段：2025-06-10 提出当日转交众议院司法委员会，并同时交付监督和政府改革委员会及军事委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-10",
+      "stage_date": "2025-06-10",
+      "title": "Rim of the Valley Corridor Preservation Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3874",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Natural Resources.",
+      "official_no": "H.R. 3874",
+      "sponsor": "Laura Friedman",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-CA-30",
+      "committee": "Natural Resources",
+      "actions": [
+        {
+          "date": "2025-06-10",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-10",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《谷缘走廊保护法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Laura Friedman（D-CA-30），2025-06-10 提出；政策领域标注为 能源/环境。\n核心动作：调整圣莫尼卡山脉国家游憩区边界，将谷缘走廊纳入其中（据官方标题）；新增区域面积与边界细节未附官方摘要。\n程序阶段：2025-06-10 提出当日转交众议院自然资源委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-10",
+      "stage_date": "2025-06-10",
+      "title": "Enhanced Background Checks Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3868",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 3868",
+      "sponsor": "James E. Clyburn",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-SC-6",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-10",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-10",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年强化背景调查法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 James E. Clyburn（D-SC-6），2025-06-10 提出；政策领域标注为 司法/执法。\n核心动作：据摘要，将未完成背景调查时的等待期由 3 个工作日延长至至少 10 个工作日；届满仍未完成的，购枪人可申请最终资格认定，再过 10 日未获认定方可完成转让；并要求政府问责局、联邦调查局与司法部提交评估报告。\n程序阶段：2025-06-10 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-09",
+      "stage_date": "2025-06-09",
+      "title": "District of Columbia Non-Discrimination Home Rule Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3850",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 3850",
+      "sponsor": "Eleanor Holmes Norton",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-DC",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-09",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-09",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-09",
+          "text": "Sponsor introductory remarks on measure. (CR E542)",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年哥伦比亚特区反歧视自治法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Eleanor Holmes Norton（D-DC），2025-06-09 提出；政策领域标注为 司法/执法。\n核心动作：修订《1993年宗教自由恢复法》，取消其适用于哥伦比亚特区（据官方标题）；具体修改与例外未附官方摘要。\n程序阶段：2025-06-09 提出当日转交众议院司法委员会，提案人作介绍发言；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-06",
+      "stage_date": "2025-06-13",
+      "title": "Reducing Regulatory Burdens Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3824",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Subcommittee on Water Resources and Environment.",
+      "official_no": "H.R. 3824",
+      "sponsor": "David Rouzer",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NC-7",
+      "committee": "Water Resources and Environment",
+      "actions": [
+        {
+          "date": "2025-06-13",
+          "text": "Referred to the Subcommittee on Water Resources and Environment.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-06-06",
+          "text": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-06",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年减轻监管负担法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 David Rouzer（R-NC-7），2025-06-06 提出；政策领域标注为 能源/环境。\n核心动作：修订《联邦杀虫剂、杀菌剂和灭鼠剂法》与《联邦水污染控制法》，明确相关许可要求（据官方标题）；具体条款与适用范围未附官方摘要。\n程序阶段：2025-06-06 提出当日转交众议院交通和基础设施委员会，6 月 13 日交付水资源和环境小组委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-06",
+      "stage_date": "2025-06-06",
+      "title": "TRACE Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3823",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on the Judiciary.",
+      "official_no": "H.R. 3823",
+      "sponsor": "Mike Quigley",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-IL-5",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-06-06",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-06",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《减少贩运与刑事执法（TRACE）法案》",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，民主党众议员 Mike Quigley（D-IL-5），2025-06-06 提出；政策领域标注为 司法/执法。\n核心动作：预防枪支非法销售（据官方标题）；具体罪名设定、执法权限与处罚未附官方摘要。\n程序阶段：2025-06-06 提出当日转交众议院司法委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-06",
+      "stage_date": "2025-06-07",
+      "title": "PROTECT Florida Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3819",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Subcommittee on Water Resources and Environment.",
+      "official_no": "H.R. 3819",
+      "sponsor": "Brian J. Mast",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-FL-21",
+      "committee": "Water Resources and Environment",
+      "actions": [
+        {
+          "date": "2025-06-07",
+          "text": "Referred to the Subcommittee on Water Resources and Environment.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-06-06",
+          "text": "Referred to the House Committee on Transportation and Infrastructure.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-06",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《佛罗里达优先调整作业消除蓝藻毒素（PROTECT Florida）法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Brian J. Mast（R-FL-21），2025-06-06 提出；政策领域标注为 能源/环境。\n核心动作：修改佛罗里达中部和南部水利项目，纳入公共卫生考量（据官方标题）；具体操作调整与评估标准未附官方摘要。\n程序阶段：2025-06-06 提出当日转交众议院交通和基础设施委员会，6 月 7 日交付水资源和环境小组委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-06-06",
+      "stage_date": "2025-06-07",
+      "title": "Stop Poisoning Florida Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3818",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the Subcommittee on Water Resources and Environment.",
+      "official_no": "H.R. 3818",
+      "sponsor": "Brian J. Mast",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-FL-21",
+      "committee": "Water Resources and Environment",
+      "actions": [
+        {
+          "date": "2025-06-07",
+          "text": "Referred to the Subcommittee on Water Resources and Environment.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-06-06",
+          "text": "Referred to the House Committee on Transportation and Infrastructure.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-06-06",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《停止毒害佛罗里达法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Brian J. Mast（R-FL-21），2025-06-06 提出；政策领域标注为 能源/环境。\n核心动作：要求陆军工程兵团禁止特定奥基乔比湖排水行为（据官方标题）；具体水量、时限与例外未附官方摘要。\n程序阶段：2025-06-06 提出当日转交众议院交通和基础设施委员会，6 月 7 日交付水资源和环境小组委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-01-14",
+      "stage_date": "2025-01-14",
+      "title": "Historic Roadways Protection Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/376",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Referred to the House Committee on Natural Resources.",
+      "official_no": "H.R. 376",
+      "sponsor": "Mike Kennedy",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-UT-3",
+      "committee": "Natural Resources",
+      "actions": [
+        {
+          "date": "2025-01-14",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-01-14",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《历史道路保护法案》",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "文种与主体：众议院法案，共和党众议员 Mike Kennedy（R-UT-3），2025-01-14 提出；政策领域标注为 能源/环境。\n核心动作：据摘要，禁止土地管理局在联邦法院就犹他州历史道路路权（R.S. 2477）相关诉讼作出裁决前，关闭犹他州特定区域公共土地上的历史道路；并限制动用联邦资金执行或实施相关旅行管理计划，直至土地管理局确认相关案件已裁决。\n程序阶段：2025-01-14 提出当日转交众议院自然资源委员会；其后无新的程序记录，本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "introduced"
+      }
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-15",
+      "introduced": "2025-05-23",
+      "stage_date": "2025-09-10",
+      "title": "Protect LNG Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3592",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Ordered to be Reported (Amended) by the Yeas and Nays: 14 - 9.",
+      "official_no": "H.R. 3592",
+      "sponsor": "Wesley Hunt",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TX-38",
+      "committee": "the Judiciary",
+      "actions": [
+        {
+          "date": "2025-09-10",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 14 - 9.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-05-23",
+          "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-05-23",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "title_cn": "《2025年保护液化天然气法案》",
+      "domain": "能源/环境",
+      "subcommittee": "",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "【政策背景】\n美国液化天然气（LNG）出口须经能源部依《天然气法》第 3 条授权，并取得联邦能源管理委员会等相关批准。项目相关司法诉讼可能延长审批与建设周期，进而影响出口申请的处理。法案由共和党众议员 Wesley Hunt（R-TX-38）于 2025-05-23 提出，官方标题为“应对诉讼对液化天然气出口申请的影响”，属第 119 届国会立法。\n\n【核心内容】\n官方尚未发布国会研究服务局摘要。据官方标题，法案旨在应对诉讼对液化天然气出口申请的影响；具体条款（如诉讼对申请审查时限、批准效力或司法审查范围的具体安排）无法从现有素材核实，不作推定。法案交付众议院司法委员会审查，并同时交付能源和商业委员会。2025-09-10 司法委员会以点名表决 14 票对 9 票按修正案版本决定报送。\n\n【要点提炼】\n1. 程序阶段：2025-05-23 提出，当日交付众议院司法委员会并同时交付能源和商业委员会；2025-09-10 司法委员会以 14 票对 9 票报送修正案版本。尚未提交院会表决。\n2. 信息边界：官方摘要与修正案文本未在本次队列素材中提供，条款以 congress.gov 文本及委员会报送文本为准。\n3. 本条系元数据更新重新进入抓取窗口，非新增立法行动。",
+        "tier": "full",
+        "stage": "committee"
+      }
+    },
     {
       "board": "congress",
       "date": "2026-12-14",
@@ -54,48 +2264,6 @@
       "sponsor_party": "R",
       "sponsor_tag": "R-PA-15",
       "committee": "Agriculture",
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-14",
-      "introduced": "2026-12-08",
-      "stage_date": "2026-12-09",
-      "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Rules Committee Resolution H. Res. 1691 Reported to House. Rule provides for consideration of H.R. 11244 and H.R. 11245. The resolution provides for consideration of H.R. 11244 and",
-      "official_no": "H.R. 11244",
-      "brief": {
-        "at": "2026-12-11",
-        "body": "【政策背景】\n国防授权法案为年度必立法案，为国防部及能源部国家安全项目设定授权与政策，并规定兵力规模、采购、人事与对外安全合作事项。2027 财年版以已故众议员 Michael D. Rogers 命名。此类法案通常先由两院军事委员会各自报送版本，再经院会表决与两院协调。\n\n【核心内容】\n据国会研究服务局摘要，法案为 2027 财年设定国防部项目与活动、军事建设、能源部国家安全项目、联邦政府情报及相关活动、国务院等机构政策：授权采购飞机、舰船与装甲车辆；规定现役与预备役兵力规模；规定军队医疗与薪酬政策；规范国防部采办与采办管理，含合同权限与采办队伍；规范国防部与外国交往，涉及中东、欧洲与印太；规范国防部网络安全与人工智能相关事项。\n\n【要点提炼】\n1. 程序阶段：2026 年 12 月 8 日提出并交付众议院军事委员会（另交预算委员会），12 月 9 日众议院规则委员会报送 H.Res.1691，为法案设定 1 小时一般辩论、不接受修正案的审议规则，尚未表决。\n2. 摘要基于众议院提供的草案文本，授权总额、项目清单与兵力具体数字未在摘要中列明，须以正式文本为准。\n3. 后续观察节点为众议院院会表决、参议院对应版本报送与两院协调，最终文本以两院协商结果为准。",
-        "tier": "full",
-        "stage": "introduced"
-      },
-      "title_cn": "《2027财年迈克尔·D·罗杰斯国防授权法案》",
-      "domain": "国防/安全",
-      "actions": [
-        {
-          "date": "2026-12-09",
-          "text": "Rules Committee Resolution H. Res. 1691 Reported to House. Rule provides for consideration of H.R. 11244 and H.R. 11245. The resolution provides for consideration of H.R. 11244 and H.R. 11245 under a closed rule with one hour of general debate and one motion to recommit.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-12-08",
-          "text": "Referred to the Committee on Armed Services, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-12-08",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Mike D. Rogers",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-AL-3",
-      "committee": "Armed Services",
       "subcommittee": ""
     },
     {
@@ -750,103 +2918,6 @@
         },
         {
           "date": "2025-04-09",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-14",
-      "introduced": "2025-03-24",
-      "stage_date": "2026-12-10",
-      "title": "Adams Memorial-Great American Heroes Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2306",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Message on Senate action sent to the House.",
-      "official_no": "H.R. 2306",
-      "brief": {
-        "at": "2026-12-15",
-        "body": "文种与主体：众议院法案，共和党众议员 John R. Moolenaar（R-MI-2），2025-03-24 提出；政策领域标注为政府运作。\n核心动作：据摘要，将亚当斯纪念委员会延期至 2033 年，以在华盛顿特区建立永久纪念设施纪念约翰·亚当斯；纪念设施须设于白宫以南、紧邻椭圆路一带，并须向国会提交最终设计报告。\n程序阶段：2025-12-09 众议院口头表决通过修正案版本；2026-12-10 参议院以一致同意通过修正案，同日将参议院行动消息送达众议院，下一步为两院文本协调。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：据国会研究服务局摘要与立法行动记录整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "first"
-      },
-      "title_cn": "《亚当斯纪念设施—美国英雄法案》",
-      "domain": "政府运作",
-      "sponsor": "John R. Moolenaar",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MI-2",
-      "committee": "Natural Resources",
-      "actions": [
-        {
-          "date": "2026-12-10",
-          "text": "Message on Senate action sent to the House.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-12-10",
-          "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6117; text: CR S6117)",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-12-10",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-11-12",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 713.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-11-12",
-          "text": "Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-09-30",
-          "text": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-07-13",
-          "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-12-10",
-          "text": "Received in the Senate.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-12-09",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5083-5084)",
-          "tag": "院会"
-        },
-        {
-          "date": "2025-10-31",
-          "text": "Placed on the Union Calendar, Calendar No. 305.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2025-09-17",
-          "text": "Ordered to be Reported (Amended) by Unanimous Consent.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-07-09",
-          "text": "Referred to the Subcommittee on Federal Lands.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-03-24",
-          "text": "Referred to the House Committee on Natural Resources.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-03-24",
           "text": "Introduced in House",
           "tag": "提出/转交"
         }
@@ -20401,73 +22472,6 @@
     {
       "board": "congress",
       "date": "2026-12-10",
-      "introduced": "2026-06-02",
-      "stage_date": "2026-12-09",
-      "title": "Protect College Sports Act of 2026",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Rules Committee Resolution H. Res. 1692 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to a",
-      "official_no": "S. 4668",
-      "brief": {
-        "at": "2026-12-11",
-        "body": "文种与主体：S. 4668系参议院法案，提案人Ted Cruz（R-TX），2026-06-02 提出；政策领域标注为教育/劳动。\n核心动作：据国会研究服务局摘要（基于众议院提供的草案文本），法案为大学生运动员的名称、形象与肖像（NIL）协议设定要求，并为学校与联盟集中销售特定大学体育媒体权利提供有限反垄断豁免。\n程序阶段：参议院 2026-09-28 以 77 比 22 点名表决通过修正案版本，10-05 送交众议院；12-09 众议院规则委员会报送 H.Res.1692，为法案设定 1 小时一般辩论、不接受修正案的审议规则，尚未表决。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "introduced"
-      },
-      "title_cn": "2026年保护大学体育法案",
-      "domain": "教育/劳动",
-      "sponsor": "Ted Cruz",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-TX",
-      "committee": "",
-      "actions": [
-        {
-          "date": "2026-12-09",
-          "text": "Rules Committee Resolution H. Res. 1692 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-10-05",
-          "text": "Received in the House.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-09-28",
-          "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote. 77 - 22. Record Vote Number: 250. (text: CR S5044-5063)",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-06-24",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 449.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-06-24",
-          "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. Without written report.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-06-18",
-          "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-06-02",
-          "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-06-02",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-10",
       "introduced": "2025-02-21",
       "stage_date": "2025-04-30",
       "title": "Quapaw Tribal Settlement Act of 2025",
@@ -20719,48 +22723,6 @@
         "body": "文种与主体：H.R. 1144系众议院法案，提案人Christopher H. Smith（R-NJ-4），2025-02-07 提出；政策领域标注为司法/执法。\n核心动作：据摘要，法案将国务院、国土安全部等机构打击国际人口贩运的项目重新授权至 2029 财年，续延《国际梅根法》，并授权卫生与公众服务部设立协助受害者重返社会的新项目。\n程序阶段：截至 2025-07-22，2025-02-07 提出并交付众议院外交事务委员会，2025-07-22 委员会以口头表决报送修正案版本，尚未列入日程。\n生效时点：法案须经两院通过并呈送总统签署后生效。\n信息边界：本条为第 119 届国会当届立法动态；条款以国会研究服务局摘要与 congress.gov 文本为准。",
         "tier": "note",
         "stage": "committee"
-      },
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-10",
-      "introduced": "2026-12-08",
-      "stage_date": "2026-12-09",
-      "title": "Foreign Intelligence Accountability Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Rules Committee Resolution H. Res. 1691 Reported to House. Rule provides for consideration of H.R. 11244 and H.R. 11245. The resolution provides for consideration of H.R. 11244 and",
-      "official_no": "H.R. 11245",
-      "sponsor": "Eric A. \"Rick\" Crawford",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-AR-1",
-      "committee": "the Judiciary",
-      "actions": [
-        {
-          "date": "2026-12-09",
-          "text": "Rules Committee Resolution H. Res. 1691 Reported to House. Rule provides for consideration of H.R. 11244 and H.R. 11245. The resolution provides for consideration of H.R. 11244 and H.R. 11245 under a closed rule with one hour of general debate and one motion to recommit.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-12-08",
-          "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-12-08",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "title_cn": "《外国情报问责法案》",
-      "domain": "国防/安全",
-      "brief": {
-        "at": "2026-12-11",
-        "body": "【政策背景】\n《1978 年外国情报监视法》第七编（含第 702 条）授权对境外非美国人的项目化监视，是美国信号情报的主要法律基础，其授权期限由国会定期延长。争议长期集中于附带采集美国人信息后的「查询」环节及监督程序。授权到期前须由国会立法续期，否则相关活动失去法定依据。\n\n【核心内容】\n据国会研究服务局摘要，法案将第七编授权延至 2029 年 12 月 31 日，并要求国家情报总监办公室与外国情报监视法院按月审查涉美国人的查询，同时扩大相关隐私与公民自由保护。摘要说明，第七编规范针对境外目标的电子监视与其他情报获取方式，涉美国人信息可能被附带采集，并在特定条件下被查询。\n\n【要点提炼】\n1. 程序阶段：2026 年 12 月 8 日提出，交付众议院司法委员会并另交常设情报特别委员会；12 月 9 日规则委员会报送 H.Res.1691 安排审议，尚未表决。\n2. 法案属授权延期加程序强化，核心增量在查询审查频次与监督主体的报告义务，未在摘要中体现监视权限范围的扩张。\n3. 现行第七编授权到期日与过渡条款以现行法与正式文本为准；后续观察节点为院会表决、参议院对应版本与两院协调。",
-        "tier": "full",
-        "stage": "introduced"
       },
       "subcommittee": ""
     },
@@ -33428,43 +35390,6 @@
         "tier": "full",
         "stage": "committee"
       },
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-04",
-      "introduced": "2026-12-02",
-      "stage_date": "2026-12-02",
-      "title": "A resolution recognizing the 60th anniversary of the University of Missouri Research Reactor and its contributions to medicine, scientific research, education, national security, and the State of Missouri.",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/980",
-      "source": "国会官网",
-      "kind": "参议院决议",
-      "agency": "参议院 · Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5929; text: CR S5927)",
-      "official_no": "S.Res. 980",
-      "brief": {
-        "at": "2026-12-04",
-        "body": "参议院决议 S.Res. 980《纪念密苏里大学研究反应堆建成60周年决议》，由共和党参议员 Eric Schmitt（R-MO）于 2026 年 12 月 2 日提出。\n该决议为纪念性文本，祝贺密苏里大学研究反应堆建成 60 周年，肯定其在医学、科学研究、教育、国家安全及密苏里州发展方面的作用，不具立法效力。\n决议于 2026 年 12 月 2 日提交后，经参议院一致同意无修正通过并附序言。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "first"
-      },
-      "title_cn": "《纪念密苏里大学研究反应堆建成60周年决议》",
-      "domain": "科技/AI",
-      "actions": [
-        {
-          "date": "2026-12-02",
-          "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5929; text: CR S5927)",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
-          "tag": "院会"
-        }
-      ],
-      "sponsor": "Eric Schmitt",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MO",
-      "committee": "",
       "subcommittee": ""
     },
     {
