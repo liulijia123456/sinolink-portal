@@ -1,9 +1,298 @@
 {
   "schema": 1,
   "board": "whitehouse",
-  "updated_at": "2026-12-15 08:19",
-  "count": 616,
+  "updated_at": "2026-12-16 08:17",
+  "count": 633,
   "items": [
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Protecting Americans From Foreign Extremism",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+      "source": "联邦公报",
+      "kind": "行政令",
+      "agency": "美国总统行政办公室",
+      "official_no": "2026-25588",
+      "title_cn": "保护美国人免受外国极端主义侵害（行政令 14442）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "【政策背景】\n《移民与国籍法》第 215(a) 条（8 U.S.C. 1185(a)）授权总统制定有关外国人入境与出境的规则。2026 年 12 月 9 日，总统签署第 14442 号行政令「保护美国人免受外国极端主义侵害」，要求签证裁定官员采取额外措施，阻止从事有害行为、信奉极端主义信念或威胁美国及其人民安全的人员入境；文件于 12 月 15 日刊载于《联邦公报》（91 FR 82959，文档号 2026-25588）。\n\n【核心内容】\n行政令依 3 U.S.C. 301 将第 215(a) 条权限在实施本令所需范围内授予国务卿，包括发布配套规则、政策与操作指南的权限。第三条要求领事官员在审理签证申请时，考虑申请人是否实施、煽动、教唆、威胁或以其他方式鼓励、背书、推动或表达对以下行为的支持：针对妇女或儿童的性犯罪；对儿童的化学或手术残割；人口或性贩运；针对妇女的暴力；针对执法人员或其他公职人员的暴力；为获取政府福利或欺诈纳税人而作虚假陈述；认为本人或其他在美人员（不论法律身份）有权获得政府或纳税人资助的主张；作为群体、民族或历史人民对美国人的敌意。移民签证另须考虑申请人是否对美国公民、文化、政府、制度或建国原则怀有敌意。第四条要求美国公民及移民服务局视必要调整依《移民与国籍法》第 103(a)(3) 条和第 245(a) 条发布的指南。第五条规定可分性；第六条为常规条款：不影响法律赋予行政部门及其首长的职权及管理与预算办公室主任的职能，须在法律范围内并以拨款到位为条件实施，不创设可由当事方主张的权利，刊登费用由国务院承担。\n\n【要点提炼】\n1. 权限基础为《移民与国籍法》第 215(a) 条，并经 3 U.S.C. 301 授予国务卿，国务院获发布配套规则与指南的授权；\n2. 领事官员须将八类行为或主张及对美敌意纳入签证审理考量；\n3. 美国公民及移民服务局须调整相关审理指南，与国务院的签证审查形成衔接；\n4. 本令未设定生效日期，未直接修改现有移民法规，落地取决于后续规则和指南；\n5. 签署日 2026 年 12 月 9 日，刊载日 12 月 15 日。",
+        "tier": "full"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Determination of Trade Surplus in Certain Sugar and Syrup Goods and Sugar-Containing Products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25497/determination-of-trade-surplus-in-certain-sugar-and-syrup-goods-and-sugar-containing-products-of",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-25497",
+      "title_cn": "认定智利等 11 国部分糖及糖浆制品与含糖产品贸易顺差（通告）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 美国贸易代表办公室（USTR）发布通告，依《美国协调关税表》认定智利、摩洛哥、哥斯达黎加、多米尼加、萨尔瓦多、危地马拉、洪都拉斯、尼加拉瓜、秘鲁、哥伦比亚、巴拿马部分糖及糖浆制品与含糖产品对美贸易顺差水平。\n• 该顺差水平关联美国依相关自贸协定（美国—智利、美国—摩洛哥、CAFTA-DR、美国—秘鲁、美国—哥伦比亚、美国—巴拿马等）给予优惠关税待遇的糖类商品数量。\n• 文种为通告，适用日期 2027 年 1 月 1 日；91 FR 82892，文档号 2026-25497。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-25447",
+      "title_cn": "实施对关键量子与半导体技术的部分管制（临时最终规则）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 商务部工业安全局（BIS）发布临时最终规则，对若干关键量子与半导体物项、软件及技术实施全球性许可要求。\n• 管制对象包括大型氦制冷系统、低温电子计算机辅助设计（Cryo-ECAD）软件、超稳谐振腔，以及背面供电（BSPD）软件与技术。\n• 在《商业管制清单》新增四个出口管制分类编号（ECCN）并修订四个现行 ECCN，同步修改《出口管理条例》。\n• 规则自 2026 年 12 月 15 日生效，评论截止 2027 年 2 月 16 日；91 FR 82664。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Magnuson-Stevens Fishery Conservation and Management Act Provisions; Fisheries of the Northeastern United States; Framework Adjustment 20 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25441/magnuson-stevens-fishery-conservation-and-management-act-provisions-fisheries-of-the-northeastern",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "商务部",
+      "official_no": "2026-25441",
+      "title_cn": "《马格努森-史蒂文斯渔业养护与管理法》条款；美国东北部渔业；夏比目鱼、灰鲷与黑海鲈渔业管理计划框架调整 20（拟议规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 国家海洋渔业局（NMFS）拟制定条例，落实《夏比目鱼、灰鲷与黑海鲈渔业管理计划》框架调整 20。\n• 该框架拟修改商业灰鲷渔业的季内与季后问责措施，目的是提高灵活性，让商业灰鲷业在保障种群可持续的前提下更充分利用可用商业配额。\n• 文种为拟议规则，评论截止 2026 年 12 月 30 日；91 FR 82727，文档号 2026-25441。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25439/amendments-to-the-final-rule-regarding-the-list-of-bulk-drug-substances-that-can-be-used-to-compound",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-25439",
+      "title_cn": "修订关于可依《联邦食品、药品和化妆品法》第 503A 条用于配制药品的散装原料药清单的最终规则（拟议规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 食品药品监督管理局（FDA）拟修订依《联邦食品、药品和化妆品法》第 503A 条可用于配制药品的散装原料药清单（503A 清单）。\n• 依据科学评估结果并征询药物配制咨询委员会（PCAC）与美国药典委员会意见，拟新增 2 种物质、移除 2 种物质、不纳入另外 17 种物质，并作一项技术修订。\n• 文种为拟议规则，评论截止 2027 年 2 月 16 日；91 FR 82916，文档号 2026-25439。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Housing Opportunity Through Modernization Act: Implementation of Sections 102 and 104; Further Extension of Compliance Date",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25479/housing-opportunity-through-modernization-act-implementation-of-sections-102-and-104-further",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "住房与城市发展部",
+      "official_no": "2026-25479",
+      "title_cn": "《住房机会通过现代化法》：第 102 和 104 条实施；合规日期再次延后（规则）",
+      "domain": "住房",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 住房与城市发展部（HUD）再次延后《2016 年住房机会通过现代化法》（HOTMA）最终规则第 102、104 条在部分社区规划与发展项目的合规日期。\n• 涉及「艾滋病患者住房机会」（HOPWA）、紧急解决方案拨款（ESG）与持续关怀（CoC）项目，合规日期延至 2028 年 1 月 1 日。\n• 延期用于让 HUD 完成实施指南并让受助方将新收入与资产要求纳入项目。\n• 文种为规则；91 FR 82678，文档号 2026-25479。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Establishment of Class D and Modification of Class E Airspace; Bend Municipal Airport, Bend, OR",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25509/establishment-of-class-d-and-modification-of-class-e-airspace-bend-municipal-airport-bend-or",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-25509",
+      "title_cn": "设立 D 类空域并变更 E 类空域；俄勒冈州本德市本德市立机场（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 联邦航空局（FAA）在俄勒冈州本德市立机场设立 D 类空域，修改 E 类地表空域、D 类或 E 类地表延伸空域及自地面 700 英尺起算的 E 类空域，并撤销自 1200 英尺起算的 E 类空域。\n• 目的是配合该机场建设机场交通管制塔台（ATCT），并同步更新空域法律描述。\n• 文种为规则，生效时间为 2027 年 2 月 18 日 0901 UTC；91 FR 82661，文档号 2026-25509。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25505/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-25505",
+      "title_cn": "适航指令：波音公司飞机（拟议规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 联邦航空局（FAA）拟对经特定补充型号合格证（STC）改装的波音 737-300 和 737-500 系列飞机发布新适航指令。\n• 起因是认定须以新增或更严格的适航限制应对潜在结构裂纹。\n• 拟要求修订现行维护或检查大纲，纳入新增或更严格的适航限制。\n• 文种为拟议规则，评论截止 2027 年 1 月 29 日；91 FR 82715，文档号 2026-25505。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Rescinding the Requirement for Electronic Logging Device Operator's Manual Located in Commercial Motor Vehicles; Technical Amendment",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25469/rescinding-the-requirement-for-electronic-logging-device-operators-manual-located-in-commercial",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-25469",
+      "title_cn": "撤销商用机动车内须备电子记录装置操作手册的要求；技术性修订（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 联邦汽车运输安全管理局（FMCSA）发布技术性修订，恢复被 2026 年 6 月 22 日最终规则改动的条款编号。\n• 该最终规则已修订《联邦机动车安全条例》，撤销在每辆商用机动车内备置电子记录装置（ELD）操作手册副本的要求。\n• 本次修订仅涉及段落编号，属管理性调整。\n• 文种为规则，自 2026 年 12 月 15 日生效；91 FR 82688，文档号 2026-25469。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Fees for Commercial Driver's License Information System",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25468/fees-for-commercial-drivers-license-information-system",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-25468",
+      "title_cn": "商业驾驶执照信息系统费用（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 联邦汽车运输安全管理局（FMCSA）修订商业驾驶执照州合规规定，落实国会依《加强商业驾驶执照信息系统法》授权的使用者付费。\n• 费用针对州驾照管理机构（SDLA）访问商业驾驶执照信息系统（CDLIS），由代表各州机构的美国机动车管理局协会（AAMVA）收取。\n• AAMVA 代表 FMCSA 运营并维护 CDLIS。\n• 文种为规则，自 2027 年 2 月 16 日生效；91 FR 82683，文档号 2026-25468。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Incorporation by Reference; North American Standard Out-of-Service Criteria; Hazardous Materials Safety Permits (2026)",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25467/incorporation-by-reference-north-american-standard-out-of-service-criteria-hazardous-materials",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-25467",
+      "title_cn": "以引用方式纳入；北美标准停运标准；危险品安全许可（2026）（拟议规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 联邦汽车运输安全管理局（FMCSA）发布补充拟议规则，补充 2025 年 11 月的拟议规则。\n• 原提案拟以引用方式纳入商业车辆安全联盟（CVSA）2025 年 4 月 1 日版《停运标准》，用于超铀废物及公路路线管制量放射性物质运输检查。\n• 本次改为拟纳入 2026 年 4 月 1 日版，以反映 2025 年版之后的变动。\n• 文种为拟议规则，评论截止 2027 年 1 月 14 日；91 FR 82721，文档号 2026-25467。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Implementation of the Executive Order Entitled “Zero-Based Regulatory Budgeting to Unleash American Energy”",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25535/implementation-of-the-executive-order-entitled-zero-based-regulatory-budgeting-to-unleash-american",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "能源部",
+      "official_no": "2026-25535",
+      "title_cn": "实施题为「零基监管预算以释放美国能源」的行政令（规则）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 联邦能源监管委员会（FERC）发布规则，修订其条例以加入附条件的日落条款。\n• 该行动系回应第 14270 号行政令「零基监管预算以释放美国能源」。\n• 委员会同时回应此前关于让委员会条例到期的规则制定所征集的公众意见中其认为重要的部分。\n• 文种为规则，除指令 3 自 2028 年 1 月 29 日生效外，自 2027 年 1 月 29 日生效；91 FR 82675，文档号 2026-25535。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Intent To Establish a Negotiated Rulemaking Committee",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25504/intent-to-establish-a-negotiated-rulemaking-committee",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "教育部",
+      "official_no": "2026-25504",
+      "title_cn": "拟设立协商制定规则委员会（拟议规则）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 教育部宣布拟设立协商制定规则委员会，为《1965 年高等教育法》第四编（title IV）授权项目拟订规则草案。\n• 委员会将代表利益可能受拟议规则显著影响的组织与群体。\n• 教育部公开征集代表各利益相关方类别的协商人提名，提名截止 2027 年 1 月 4 日，委员会会议日程见文件正文。\n• 文种为拟议规则；91 FR 82719，文档号 2026-25504。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Amending the Premium Processing Timeframe",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25482",
+      "title_cn": "修订加急审理时限（拟议规则）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 国土安全部拟修订加急审理规定，以提升美国公民及移民服务局（USCIS）加急审理项目的完整性。\n• 拟要求满足特定条件后才开始计算加急审理时限，扩大时限中止与重启的情形，调整时限完成或中止的认定，并扩大 USCIS 可保留加急费用的情形。\n• 对杰出人才及杰出教授、研究人员类申请，时限拟由 15 个工作日延长至 30 个工作日。\n• 文种为拟议规则，评论截止 2027 年 2 月 16 日；91 FR 82691，文档号 2026-25482。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Safety Zone; Pasquotank River Harbor, Elizabeth City, NC",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25477/safety-zone-pasquotank-river-harbor-elizabeth-city-nc",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25477",
+      "title_cn": "安全区：北卡罗来纳州伊丽莎白城帕斯阔坦克河港（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 海岸警卫队在北卡罗来纳州伊丽莎白城帕斯阔坦克河港设立临时安全区，防范水上无人机表演相关风险。\n• 未经北卡罗来纳片区指挥官或其指定人员授权，船舶与人员禁止进入该区域。\n• 文种为规则，2026 年 12 月 31 日 19 时至 20 时生效；91 FR 82681，文档号 2026-25477。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Safety Zone; Gulf Intracoastal Waterway, Gulf Shores, AL",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25451/safety-zone-gulf-intracoastal-waterway-gulf-shores-al",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25451",
+      "title_cn": "安全区：亚拉巴马州格尔夫肖尔斯墨西哥湾沿岸内陆水道（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 海岸警卫队在亚拉巴马州格尔夫肖尔斯墨西哥湾沿岸内陆水道设立临时安全区，配合人行桥施工。\n• 管制期内根据施工进度间歇性执行，未经莫比尔片区指挥官或其指定人员授权禁止进入。\n• 文种为规则，2026 年 12 月 14 日至 2027 年 2 月 14 日生效；91 FR 82680，文档号 2026-25451。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-15",
+      "title": "Safety Zone; Mississippi River, New Orleans, LA",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25449/safety-zone-mississippi-river-new-orleans-la",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25449",
+      "title_cn": "安全区：路易斯安那州新奥尔良密西西比河（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "• 海岸警卫队延长路易斯安那州新奥尔良附近密西西比河临时安全区的有效期，用于船舶碰撞沉没事故应急响应。\n• 原安全区有效期至 2026 年 12 月 11 日，本次将有效期延长为 2026 年 12 月 15 日至 2027 年 1 月 11 日；12 月 11 日至 15 日为实际通知阶段。\n• 未经新奥尔良片区指挥官或其指定人员授权禁止进入。\n• 文种为规则；91 FR 82679，文档号 2026-25449。",
+        "tier": "note"
+      }
+    },
     {
       "board": "whitehouse",
       "date": "2026-12-14",
@@ -317,7 +606,7 @@
       "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
       "source": "联邦公报",
       "kind": "规则",
-      "agency": "国土安全部",
+      "agency": "劳工部",
       "official_no": "2026-25257",
       "brief": {
         "at": "2026-12-12",
