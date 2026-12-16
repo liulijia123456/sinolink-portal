@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-15T08:29:56+08:00",
+ "updated_at": "2026-12-16T08:36:01+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 7,
-   "added": 3,
+   "fetched": 5,
+   "added": 4,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 2,
+   "added": 5,
    "error": ""
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 15,
-   "added": 0,
+   "added": 2,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 5,
+   "added": 2,
    "error": ""
   },
   {
@@ -177,6 +177,201 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "The Trump Route for International Peace and Prosperity Accords Declaration",
+   "title_cn": "美等六国签署特朗普国际和平与繁荣之路协定宣言",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 宣言由美国、亚美尼亚、阿塞拜疆、哈萨克斯坦、乌兹别克斯坦与土耳其六国签署。\n· 签署仪式在佛罗里达州多拉尔举行，文本标注签署日期为2026年12月15日。\n· 宣言称该路线重开亚欧通道，向尊重沿线国家主权与法律者开放。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Doral Declaration",
+   "title_cn": "二十国集团领导人发表迈阿密峰会多拉尔宣言",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 宣言由二十国集团领导人及欧盟等在美国独立250周年迈阿密峰会发布。\n· 内容涵盖监管现代化、能源充裕、创新与贸易，呼吁避免不必要出口限制。\n· 各国承诺支持关键矿产供应链多元化，并推动超级智能安全可信部署。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Presidential Message on Bill of Rights Day",
+   "title_cn": "总统发表权利法案日公告，重申保障宪法权利",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 公告纪念1791年12月15日宪法权利法案十项修正案获批生效。\n· 公告称权利源于上帝，限制政府权力，并列举言论、宗教与持枪等权利。\n· 总统提及签署结束联邦审查的行政令，并设立宗教自由委员会。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "First Lady Melania Trump’s Fostering the Future Together’s G20 Leaders’ Summit Features Private Sector Tech Companies: Google, Zoom, Intel",
+   "title_cn": "第一夫人「培育未来」倡议在G20峰会聚焦科技企业",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 第一夫人梅拉尼娅的“培育未来”60国倡议在迈阿密G20峰会举行第二次会议。\n· 谷歌、Zoom、英特尔、Alpha School与Parent ProTech等企业参会展示技术。\n· 会议围绕超级智能教育、教育科技工具、在线保护与数字素养四大支柱。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Targeting Networks That Protect and Power Scam Centers in Southeast Asia",
+   "title_cn": "美制裁东南亚诈骗中心关联企业及负责人",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/targeting-networks-that-protect-and-power-scam-centers-in-southeast-asia/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Targeting Networks That Protect and Power Scam Centers in Southeast Asia Press Statement December 15, 2026 Today, the United States is acting against the companies and people who keep cyber scam centers running in Southeast Asia. The Department of the Treasury sanctioned a group of Cambodian security companies and their leaders, some with tie",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 财政部制裁柬埔寨安保公司及其负责人，部分与柬军方和警方有关联。\n· 财政部还制裁老挝一家互联网服务商，指其为缅甸诈骗园区提供网络接入。\n· 行动依据第14390号行政令，由OFAC依第13694号行政令执行并与FBI等协调。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Secretary Rubio and Argentine FM Pablo Quirno at Joint Declaration on Enhanced Space Cooperation Signing Ceremony",
+   "title_cn": "鲁比奥与阿根廷外长签署加强航天合作联合宣言",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubio-and-argentine-fm-pablo-quirno-at-joint-declaration-on-enhanced-space-cooperation-signing-ceremony/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Doral, Florida The Trump National Doral Secretary Rubio and Argentine FM Pablo Quirno at Joint Declaration on Enhanced Space Cooperation Signing Ceremony Remarks December 15, 2026 SECRETARY RUBIO: Are you guys ready? Just to say a few words, this is an exciting – one of the benefits of bringing all these countries together and close neighbors like Argentina is the o",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 鲁比奥12月15日在多拉尔与阿根廷外长基尔诺签署加强航天合作联合宣言。\n· 签署仪式在特朗普国家多拉尔举行，属G20峰会期间双边活动。\n· 鲁比奥称阿根廷为美国亲密伙伴与盟友，将在航天领域开展合作。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Deputy Secretary Landau’s Travel to Honduras",
+   "title_cn": "常务副国务卿兰道访问洪都拉斯，讨论经济与安全合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/deputy-secretary-landaus-travel-to-honduras/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Deputy Secretary Landau’s Travel to Honduras Media Note December 15, 2026 Deputy Secretary of State Christopher Landau will travel to Tegucigalpa, Honduras, December 15-16. Deputy Secretary Landau will meet with President Nasry Asfura to underscore the growing strength of the U.S.-Honduras relationship and discuss economic and security cooperation. The Deputy Secretary will",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 常务副国务卿兰道于12月15日至16日访问洪都拉斯首都特古西加尔巴。\n· 兰道将会见总统阿斯富拉，讨论经济与安全合作，并强调洪都拉斯获选可制定千年挑战公司计划。\n· 兰道还将会见国民议会议长桑布拉诺，讨论洪都拉斯立法优先事项与投资环境。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Deputy Secretary Landau’s Meeting with Kenyan Prime Cabinet Secretary Mudavadi",
+   "title_cn": "常务副国务卿兰道会见肯尼亚内阁首席部长穆达瓦迪",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/deputy-secretary-landaus-meeting-with-kenyan-prime-cabinet-secretary-mudavadi/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Deputy Secretary Landau’s Meeting with Kenyan Prime Cabinet Secretary Mudavadi Readout December 14, 2026 Deputy Secretary of State Christopher Landau met today on the margins of the 2026 G20 Leaders’ Summit in Doral, Florida, with Kenyan Prime Cabinet Secretary and Cabinet Secretary for Foreign and Diaspora Affairs Musalia Mudavadi. The Deputy Secretary and Prime Cabinet Se",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 会见在佛罗里达州多拉尔举行的二十国集团领导人峰会间隙进行。\n· 双方讨论扩大经济合作，包括关键矿产，并签署2026年美肯双边战略对话框架。\n· 双方还就东非与非洲之角地区和平安全议题交换意见，兰道感谢肯尼亚发挥领导作用。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Deal Team of the Year Award Honors Outstanding Achievements in Commercial Diplomacy",
+   "title_cn": "国务院与商务部表彰年度交易团队奖得主",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/deal-team-of-the-year-award-honors-outstanding-achievements-in-commercial-diplomacy/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Deal Team of the Year Award Honors Outstanding Achievements in Commercial Diplomacy Media Note December 15, 2026 Today, the U.S. Department of State and U.S. Department of Commerce honored the 2026 winners of the Deal Team of the Year Award at a ceremony co-hosted by Assistant Secretary of Commerce for Global Markets and Director General of the U.S. and Foreign Commercial S",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 国务院与商务部在仪式上表彰2026年度“年度交易团队奖”得主，肯定驻外人员促成商业交易。\n· 马普托使馆促成莫桑比克巴拉马石墨矿恢复运营，避免近2.5亿美元美方融资损失。\n· 获奖者还包括美国在台协会及雅典、多哈、哈萨克斯坦与特古西加尔巴使领馆团队。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Energy Department Supports New PNNL Program to Build Next Generation Workforce",
+   "title_cn": "能源部150万美元支持西北太平洋实验室环境科学项目",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/em/articles/energy-department-supports-new-pnnl-program-build-next-generation-workforce",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 能源部环境管理办公室宣布投入150万美元支持西北太平洋国家实验室新设环境科学实地站项目。\n· 项目与华盛顿州立大学三城校区合作，为本科生提供带学分实习，聚焦环境清理职业路径。\n· 项目参照萨凡纳河实验室同类项目，预计2027年6月可接收学生，并与哥伦比亚盆地学院合作。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Energy Department Keeps Tennessee Coal Plant Online to Prevent Blackouts",
+   "title_cn": "能源部发布紧急令维持田纳西煤电厂运行以防停电",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 能源部长赖特发布紧急命令，要求田纳西瓦利管理局按需运行坎伯兰煤电厂1、2号机组。\n· 该命令回应TVA于11月30日申请，称若无限令今冬规划备用裕度将缺口约1000兆瓦。\n· 两机组铭牌容量合计2210兆瓦，命令有效期2026年12月15日至2027年3月14日。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "WORST OF THE WORST: ICE Arrests Kidnappers, Drive-by Shooters, and Violent Assailants",
+   "title_cn": "国土安全部：ICE逮捕五名暴力犯罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/15/worst-worst-ice-arrests-kidnappers-drive-shooters-and-violent-assailants",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 移民与海关执法局通报在弗吉尼亚、亚利桑那、内华达、田纳西与加州逮捕5名非法移民。\n· 5人分别来自萨尔瓦多、越南与墨西哥，有绑架、驾车枪击、家暴与加重攻击等定罪。\n· 国土安全部表示，11月为边境连续第19个月实现零释放。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Angel Family Advent: Remembering Gregory Homola",
+   "title_cn": "国土安全部“天使家庭”将临期纪念老兵霍莫拉",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/15/angel-family-advent-remembering-gregory-homola",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 国土安全部在将临期纪念“天使家庭”，缅怀2011年被墨西哥籍非法移民撞死的霍莫拉。\n· 霍莫拉是海军陆战队老兵与志愿消防员，2011年7月24日在伊利诺伊州沃康达骑摩托车时被撞身亡。\n· 肇事者血液酒精浓度0.28%、有三次酒驾定罪，2026年11月18日被遣返，此前假释未通知联邦。"
    }
   },
   {
