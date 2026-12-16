@@ -1,9 +1,94 @@
 {
   "schema": 1,
   "board": "agencies",
-  "updated_at": "2026-12-15 09:19",
-  "count": 229,
+  "updated_at": "2026-12-16 09:26",
+  "count": 234,
   "items": [
+    {
+      "board": "agencies",
+      "date": "2026-12-15",
+      "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25475/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-25475",
+      "title_cn": "银行控股公司组建、收购与合并申请通告（美联储）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "· 文种与主体：美联储依《1956 年银行控股公司法案》（12 U.S.C. 1841 及以下）与 Y 条例（12 CFR 第 225 部分）发布的银行控股公司组建、收购与合并申请通告。\n· 核心内容：圣路易斯辖区一宗——密苏里州沙利文（Sullivan）的 Mid-Missouri Holding Company, Inc. 拟与同州奥罗拉（Aurora）的 First Independent Bancshares, Inc. 合并，从而间接收购 First Independent Bank。\n· 程序与时点：利害关系人可就法案所列审查标准提交书面意见，截止 2027-01-14，送圣路易斯联邦储备银行或理事会。\n· 边界：属申请受理阶段通告，非审批决定。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-15",
+      "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25474/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-25474",
+      "title_cn": "银行控制权变更通告：收购银行或银行控股公司股份（美联储）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "· 文种与主体：美联储依《银行控制权变更法》（12 U.S.C. 1817(j)）及 Y 条例 §225.41 发布的银行控制权变更通告。\n· 核心内容：芝加哥辖区一宗——艾奥瓦州科里登（Corydon）的 Roger A. Winslow Trust 由 Meg W. Maffitt 与 Mairi L. Winslow 共同受托，拟保留 Cornerstone Financial Services Group Inc. 表决权股份，并间接保留 South Ottumwa Savings Bank 表决权股份，二者均位于艾奥瓦州奥塔姆瓦（Ottumwa）。\n· 程序与边界：书面意见截止 2026-12-30，送芝加哥联邦储备银行或理事会；最终决定以美联储后续命令为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-15",
+      "title": "Regulation Q; Regulatory Capital Rule: Risk-based Capital Surcharges for Global Systemically Important Bank Holding Companies",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25473/regulation-q-regulatory-capital-rule-risk-based-capital-surcharges-for-global-systemically-important",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-25473",
+      "title_cn": "美联储 Q 条例：全球系统重要性银行控股公司风险加权资本附加费——2026 年全球汇总指标金额通告",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "· 文种与主体：美联储理事会通告（案卷号 OP-1884），履行全球系统重要性银行控股公司（GSIB）风险加权资本附加费规则的年度指标披露义务。\n· 核心内容：公布 2026 年方法一得分计算所用的全球汇总指标金额，以巴塞尔银行监管委员会 2025 年末欧元金额按 2025-12-31 汇率 1.175 折算为美元，其中总敞口约 129.94 万亿美元、场外衍生品名义金额约 884.24 万亿美元。\n· 制度定位：方法一得分达 130 个基点即认定为 GSIB，附加费取方法一与方法二测算中的较高者。\n· 边界：年度参数通告，未修订规则文本，未设评论期。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-15",
+      "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25506/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-25506",
+      "title_cn": "3D NAND 闪存芯片及含其产品 337 调查申诉受理通告（DN 3960）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "· 文种与主体：USITC 申诉受理通告（DN 3960），申请人 MonolithIC 3D Inc. 于 2026-12-10 依委员会规则 §210.8(b) 提交申诉。\n· 涉案与请求：指控特定 3D NAND 闪存芯片及含其产品违反《1930 年关税法》第 337 条，请求签发有限排除令、禁止令，并就总统审查期进口征收保证金。\n· 被申请人：SanDisk 系（美国、爱尔兰、开曼、马来西亚及上海实体）、Kioxia 系（日本及中国台湾实体）、微软、Alphabet、谷歌、戴尔及联想系等。\n· 程序与边界：公众利益书面意见须于通告刊发后 8 个日历日内提交；尚未立案，申诉指控不等同侵权认定。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-15",
+      "title": "Certain Flash-Spun Nonwoven Materials and Products Containing Same; Notice of Final Determination Finding a Violation of Section 337; Issuance of Two General Exclusion Orders and a Cease and Desist Order; Termination of the Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25429/certain-flash-spun-nonwoven-materials-and-products-containing-same-notice-of-final-determination",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-25429",
+      "title_cn": "闪蒸法非织造材料及含其产品（中国）337 调查终裁：认定违反 337 条款并签发两项普遍排除令与禁止令",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "· 文种与主体：USITC 就 337-TA-1424 作出终裁（91 FR 82813），申请人杜邦系公司，2024-11-21 立案。\n· 核心结论：认定 Kingwills 盗用商业秘密 TS-15、TS-18 并转换文件 CX-2659C、CX-2655C，Jiangsu Tubo/TOBO Group、JGT Live、Quoko 侵害 TYVEK 文字商标，违反第 337 条。\n· 救济：签发两项普遍排除令（分别对应商业秘密与商标侵权）及针对 Impak Corporation（洛杉矶）的禁止令，总统审查期保证金 100%；未采纳医用无菌包装与个人防护装备豁免请求。\n· 时点：表决 2026-12-10，调查终止。",
+        "tier": "note"
+      }
+    },
     {
       "board": "agencies",
       "date": "2026-12-14",
