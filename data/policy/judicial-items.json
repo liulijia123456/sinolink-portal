@@ -1,9 +1,81 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-15 09:46",
-  "count": 213,
+  "updated_at": "2026-12-16 09:57",
+  "count": 217,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-15",
+      "title": "Olivarez Arreaga v. Blanche",
+      "url": "https://www.courtlistener.com/opinion/11435459/olivarez-arreaga-v-blanche/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第五巡回上诉法院",
+      "summary": "We should not “convert judicial review of agency action into a ping- pong game.” Id. These principles",
+      "official_no": "",
+      "title_cn": "Olivarez Arreaga 诉 Blanche（取消遣返与身份调整，部分驳回部分撤销发回）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "第五巡回上诉法院于2026年12月15日就两件合并复审申请作出判决，撤销移民上诉委员会（BIA）驳回重新考虑动议的裁定并发回，同时以缺乏管辖权驳回取消遣返请求部分。Stewart法官主笔，Higginson法官加入，Ho法官部分异议。\n请愿人系墨西哥公民，移民法官及BIA认定其未证明子女将遭受「特别且极不寻常的困难」，并裁量拒绝取消遣返；BIA另以劳工证未获批准、I-130申请待决为由驳回其重新考虑动议。\n法院认定BIA关于劳工证未获批准的事实认定缺乏实质性证据支持，且请愿人的I-130申请现已获批准，BIA应等待该申请审理而非驳回上诉；但明示此裁定不意味着请愿人依法即应获得身份调整，仅要求BIA基于准确事实记录重新裁量。Ho异议认为发回难以改变结果。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-15",
+      "title": "National Treasury Employees Union v. Donald J. Trump",
+      "url": "https://www.courtlistener.com/opinion/11435364/national-treasury-employees-union-v-donald-j-trump/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区巡回上诉法院",
+      "summary": "Judge GARCIA. RAO, Circuit Judge: By executive order, President Trump determined that a number of",
+      "official_no": "",
+      "title_cn": "全国财政雇员联合会诉特朗普（联邦劳动法排除行政令的管辖权，撤销初步禁令）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "哥伦比亚特区巡回上诉法院于2026年12月15日合并审理三起上诉，认定地区法院对联邦雇员工会挑战第14251号行政令「越权」的诉讼缺乏管辖权，撤销三案初步禁令并发回指令驳回该等请求。Rao法官主笔，Ginsburg资深法官加入，Garcia法官异议。\n该行政令于2025年3月27日签署，认定若干联邦机构及下属单位以情报、反情报、调查或国家安全工作为主要职能，将其雇员排除于《联邦服务劳动关系法》及《外交服务法》第X编覆盖之外。工会未走行政救济程序即直接起诉并获初步禁令。\n法院适用Thunder Basin框架，认定两法设立的行政审查体系排除地区法院管辖，并明示仅作管辖权裁定，未触及行政令实体效力。Garcia异议认为地区法院有管辖权且行政令越权主张可能成立。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-15",
+      "title": "Hicks. v. Financial Industry Regulatory Authority, Inc.",
+      "url": "https://www.courtlistener.com/opinion/11435424/hicks-v-financial-industry-regulatory-authority-inc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "deficiency notice “regarding DNAX was arbitrary and capricious,” see Compl., ECF No. 1 ¶ 64; and that",
+      "official_no": "",
+      "title_cn": "Hicks 诉美国金融业监管局（FINRA 第 6490 条缺陷通知，股东资格不足驳回起诉）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "哥伦比亚特区联邦地区法院于2026年12月15日公开Sullivan法官的备忘录意见，准予美国金融业监管局（FINRA）依《联邦民事诉讼规则》12(b)(1)提出的驳回起诉动议，以缺乏事项管辖权为由无偏驳回Hicks及Trillium Partners的五项请求，未进入12(b)(6)审查。\n原告系DNA Brands与Z.A. Group的票据持有人，主张FINRA依第6490条发出缺陷通知、拒绝处理两公司的反向拆股及更名公告，构成违反规则、实体正当程序、私人授权原则、与联邦法院命令冲突及违宪条件。\n法院认定第一、四项请求所称损害系公司所受损害的衍生，依股东资格规则不得由股东以个人名义主张；第二、三、五项仅属对FINRA机构权力的概括性不满，未指出具体、特定化的损害，故不具备起诉资格。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-15",
+      "title": "Smith v. Phelan",
+      "url": "https://www.courtlistener.com/opinion/11435614/smith-v-phelan/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "Plaintiff now seeks review, pursuant to the Administrative Procedure Act (“APA”), 5 U.S.C. §§ 701-706, and via",
+      "official_no": "",
+      "title_cn": "Smith 诉 Phelan（海军退役等级更正与 PTSD 自由考量标准，维持委员会决定）",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-16",
+        "body": "哥伦比亚特区联邦地区法院于2026年12月15日公开Howell法官的备忘录意见，驳回原告简易判决动议、准予海军部长交叉动议，维持海军记录更正委员会拒绝将其退役等级由「非荣誉退役」升为「荣誉退役」的决定。文书抬头被告为代理海军部长Hung Cao。\n原告1980年入伍，因四次非司法处分被行政退役；后经两名持照心理学家诊断患与服役相关的创伤后应激障碍（PTSD），退伍军人事务部2021年认定服役关联。原告依《行政程序法》主张委员会错误适用10 U.S.C. § 1552(h)「自由考量」标准、依赖1984年「不成熟人格特质」记录，且未适当对待其退役后23年预备役荣誉服役。\n法院认为委员会已认定部分不当行为可归因于PTSD并考量减轻因素，决定论证虽不够清晰但足以接受司法审查，未属任意专断。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-14",
@@ -14,13 +86,13 @@
       "agency": "第五巡回上诉法院",
       "summary": "owners to ‘file open access nondiscriminatory tariffs’ for wholesale transmission service.” Id. at 366",
       "official_no": "",
-      "title_cn": "路易斯安那州及密西西比州公共服务委员会诉联邦能源监管委员会（MISO 并网队列上限，因原告资格不足驳回）",
-      "domain": "能源/环境",
       "brief": {
         "at": "2026-12-15",
         "body": "第五巡回上诉法院于2026年12月14日就路易斯安那州及密西西比州公共服务委员会对联邦能源监管委员会（FERC）的复审申请作出判决，认定两委员会未证明原告资格，驳回申请，未进入实体审查。\n本案争点源于FERC于2025年1月接受MISO提出的并网队列上限，将每轮研究的新增发电并网申请容量限制为区域峰值需求的50%，且未设州指定必要项目的豁免。两委员会据此主张FERC越权、命令并非公正合理且任意专断。\n法院认为队列积压早于该上限存在，申请书未指明具体受影响项目，且州监管机构本身不提交并网申请，故损害、因果关系与可救济性均未成立；发回重审亦无法使FERC依《联邦电力法》第205条自行设定州豁免。判决明示此前被拒的2024年改革令不在审理范围，ERAS程序的效果未予认定。",
         "tier": "note"
-      }
+      },
+      "title_cn": "路易斯安那州及密西西比州公共服务委员会诉联邦能源监管委员会（MISO 并网队列上限，因原告资格不足驳回）",
+      "domain": "能源/环境"
     },
     {
       "board": "judicial",
@@ -32,13 +104,13 @@
       "agency": "第十巡回上诉法院",
       "summary": "district court had authority to issue a preliminary injunction preventing the government from transferring",
       "official_no": "",
-      "title_cn": "门多萨·古铁雷斯诉巴尔塔萨尔（移民拘留转押的集体禁令权限，撤销州外转押部分）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-15",
         "body": "第十巡回上诉法院于2026年12月14日公布判决，维持地区法院关于保释听证的初步禁令部分，撤销禁止将集体成员转押至科罗拉多州外的集体救济部分并发回。政府方已提起上诉。\n地区法院2025年10月裁定：申请人于移民法官依8 U.S.C. §1226(a)举行保释听证前获释，且诉讼期间不得将拟议集体成员转押至科罗拉多州外的移民拘留设施。\n上诉法院依Santillan Quiroz v. Mullin案维持保释听证部分；但认定8 U.S.C. §1252(f)(1)禁止地区法院就第1221–1232条运作发出集体性禁令，且§1231(g)(1)赋予总检察长转押裁量，援引Van Dinh v. Reno等先例；《全令状法》不能凌驾具体法条，遂撤销州外转押禁令部分并发回。",
         "tier": "note"
-      }
+      },
+      "title_cn": "门多萨·古铁雷斯诉巴尔塔萨尔（移民拘留转押的集体禁令权限，撤销州外转押部分）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -50,13 +122,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "Clause and asks this Court for an expedited preliminary injunction to halt their enforcement. The State raises",
       "official_no": "",
-      "title_cn": "麦卡斯基诉哥伦比亚特区（太阳能可再生能源信用额地域限制，初步禁令驳回）",
-      "domain": "能源/环境",
       "brief": {
         "at": "2026-12-15",
         "body": "哥伦比亚特区联邦地区法院于2026年12月14日作出备忘录命令，驳回西弗吉尼亚州（由总检察长麦卡斯基代表）针对特区可再生能源组合标准中太阳能信用额（SREC）地理限制提出的快速初步禁令动议，由McFadden法官署名。\n该州主张特区2011年及2024年修法将SREC资格限于特区及部分马里兰馈线设施、取消既有区外发电商资格，违反休眠商业条款。\n法院仅以不可弥补损害要件作出裁决：认定州方未能明确证明若无禁令将遭受急迫且不可弥补的损害，故未审理其余三项要件，亦未处理原告资格及最高法院专属管辖权问题；命令指出州方实体主张具有说服力，将在正常程序中审理。",
         "tier": "note"
-      }
+      },
+      "title_cn": "麦卡斯基诉哥伦比亚特区（太阳能可再生能源信用额地域限制，初步禁令驳回）",
+      "domain": "能源/环境"
     },
     {
       "board": "judicial",
