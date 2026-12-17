@@ -1,9 +1,81 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-16 09:57",
-  "count": 217,
+  "updated_at": "2026-12-17 10:03",
+  "count": 221,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-16",
+      "title": "Alex Reinig v. RBS Citizens NA",
+      "url": "https://www.courtlistener.com/opinion/11436683/alex-reinig-v-rbs-citizens-na/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第三巡回上诉法院",
+      "summary": "interpretation of its regulations when engaging in notice-and-comment rulemaking post-Chevalier. See 52 Pa. Bull",
+      "official_no": "",
+      "title_cn": "Reinig 诉 RBS Citizens 银行（按揭贷款专员佣金加班费计算，维持简易判决）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "第三巡回上诉法院于2026年12月16日就宾夕法尼亚州与马萨诸塞州前按揭贷款专员的集体诉讼作出判决，维持地区法院支持RBS Citizens银行的简易判决。合议庭由Bibas、Porter、Bove法官组成，Porter主笔。\n原告系两州前按揭贷款专员，主张银行按佣金计算加班费的方式违反《宾夕法尼亚州最低工资法》及麻省工资法；法院认定宾州仅要求每加班小时总报酬不低于佣金衍生正常费率的1.5倍，麻省要求时薪与加班费同已获佣金分开支付，银行的计算方式均符合要求。\n法院并指宾州最高法院Chevalier案仅处理固定工资的波动工时方法，明确未涉佣金计算；麻省Sutton案针对纯佣金预付制，地区法院已作区别。《公平劳动标准法》请求未列入上诉。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-16",
+      "title": "Project on Government Oversight, Inc. v. United States Department of Justice",
+      "url": "https://www.courtlistener.com/opinion/11437762/project-on-government-oversight-inc-v-united-states-department-of/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "veil of administrative secrecy and to open agency action to the light of public scrutiny.” ACLU v. DOJ",
+      "official_no": "",
+      "title_cn": "政府监督项目诉美国司法部（FBI 非职业雇员记录 FOIA 检索充分性争议）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "哥伦比亚特区联邦地区法院于2026年12月16日公开Chutkan法官的备忘录意见，驳回司法部与政府监督项目（POGO）双方的即决判决动议，并将另行出具命令。\nPOGO于2025年2月就司法部及联邦调查局（FBI）非职业雇员、Schedule C雇员及特别政府雇员的任职与操守记录提出《信息自由法》申请，FBI最终仅公开一页、仅含一名雇员姓名，原告遂诉称检索不充分。\n法院认定司法部宣誓书未说明所用筛查代码及其选择理由，且其「仅检索到一份记录」的陈述与两份联合进展报告相矛盾；但也认为检索充分性应看方法而非结果，双方存在实质事实争议，原告未举出明显遗漏材料的迹象。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-16",
+      "title": "Williams v. National Aeronautics and Space Administration",
+      "url": "https://www.courtlistener.com/opinion/11436329/williams-v-national-aeronautics-and-space-administration/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "shutter the Goddard Library violated the Administrative Procedure Act (“APA”) and that the library closure",
+      "official_no": "",
+      "title_cn": "威廉姆斯诉美国国家航空航天局（戈达德图书馆关闭与数据库停用，CSRA 排他审查致驳回起诉）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "哥伦比亚特区联邦地区法院于2026年12月16日公开Cooper法官的备忘录意见，准予国家航空航天局（NASA）驳回起诉动议，并驳回原告修改起诉状的申请。\n两名NASA关联科学家与代表戈达德太空飞行中心联邦雇员的工会起诉称，NASA 2026年1月关闭戈达德图书馆并暂停空间科学数据协调档案访问，违反《行政程序法》。\n法院认为图书馆与数据库属雇员日常履职的场所与资源，相关指控实质指向联邦雇佣的「工作条件」，应循《文官制度改革法》排他审查机制（特别检察官办公室—功绩制保护委员会—联邦巡回上诉法院），地区法院无管辖权；拟议修改仍围绕同一争点，且不足以合理主张局长知悉记录违法处置，修改无益。脚注另指即便有管辖权，涉数据库主张亦因缺乏终局机关行为而不成立。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-16",
+      "title": "Washington v. loandepot.com LLC",
+      "url": "https://www.courtlistener.com/opinion/11437186/washington-v-loandepotcom-llc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "summary judgment in his favor, Dkt. 45; impose sanctions, Dkt. 45; and issue a permanent injunction, Dkt",
+      "official_no": "",
+      "title_cn": "华盛顿诉 loanDepot 及房地美（房贷信托转让效力争议，缺乏原告资格被驳回）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "哥伦比亚特区联邦地区法院于2026年12月16日公开Cooper法官的意见，准予房地美（Freddie Mac）的驳回起诉动议，全案以有既判力方式驳回。\n自诉人华盛顿2021年以loanDepot贷款购房并签署信托契据，2025年2月该契据被转让给Shellpoint后提起确权之诉；法院此前已因缺乏原告资格驳回针对Shellpoint与loanDepot的起诉。\n本轮法院驳回复议申请，认定其并非转让行为当事方、亦非信托受益人，对转让效力缺乏原告资格，且即便有资格，转让未遵守信托协议亦不导致转让无效；并以未附拟议诉状、修改无法弥补资格瑕疵为由驳回修改申请，驳回其制裁请求，指出其引用的判例并不存在。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-15",
@@ -14,13 +86,13 @@
       "agency": "第五巡回上诉法院",
       "summary": "We should not “convert judicial review of agency action into a ping- pong game.” Id. These principles",
       "official_no": "",
-      "title_cn": "Olivarez Arreaga 诉 Blanche（取消遣返与身份调整，部分驳回部分撤销发回）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-16",
         "body": "第五巡回上诉法院于2026年12月15日就两件合并复审申请作出判决，撤销移民上诉委员会（BIA）驳回重新考虑动议的裁定并发回，同时以缺乏管辖权驳回取消遣返请求部分。Stewart法官主笔，Higginson法官加入，Ho法官部分异议。\n请愿人系墨西哥公民，移民法官及BIA认定其未证明子女将遭受「特别且极不寻常的困难」，并裁量拒绝取消遣返；BIA另以劳工证未获批准、I-130申请待决为由驳回其重新考虑动议。\n法院认定BIA关于劳工证未获批准的事实认定缺乏实质性证据支持，且请愿人的I-130申请现已获批准，BIA应等待该申请审理而非驳回上诉；但明示此裁定不意味着请愿人依法即应获得身份调整，仅要求BIA基于准确事实记录重新裁量。Ho异议认为发回难以改变结果。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Olivarez Arreaga 诉 Blanche（取消遣返与身份调整，部分驳回部分撤销发回）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -32,13 +104,13 @@
       "agency": "哥伦比亚特区巡回上诉法院",
       "summary": "Judge GARCIA. RAO, Circuit Judge: By executive order, President Trump determined that a number of",
       "official_no": "",
-      "title_cn": "全国财政雇员联合会诉特朗普（联邦劳动法排除行政令的管辖权，撤销初步禁令）",
-      "domain": "教育/劳动",
       "brief": {
         "at": "2026-12-16",
         "body": "哥伦比亚特区巡回上诉法院于2026年12月15日合并审理三起上诉，认定地区法院对联邦雇员工会挑战第14251号行政令「越权」的诉讼缺乏管辖权，撤销三案初步禁令并发回指令驳回该等请求。Rao法官主笔，Ginsburg资深法官加入，Garcia法官异议。\n该行政令于2025年3月27日签署，认定若干联邦机构及下属单位以情报、反情报、调查或国家安全工作为主要职能，将其雇员排除于《联邦服务劳动关系法》及《外交服务法》第X编覆盖之外。工会未走行政救济程序即直接起诉并获初步禁令。\n法院适用Thunder Basin框架，认定两法设立的行政审查体系排除地区法院管辖，并明示仅作管辖权裁定，未触及行政令实体效力。Garcia异议认为地区法院有管辖权且行政令越权主张可能成立。",
         "tier": "note"
-      }
+      },
+      "title_cn": "全国财政雇员联合会诉特朗普（联邦劳动法排除行政令的管辖权，撤销初步禁令）",
+      "domain": "教育/劳动"
     },
     {
       "board": "judicial",
@@ -50,13 +122,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "deficiency notice “regarding DNAX was arbitrary and capricious,” see Compl., ECF No. 1 ¶ 64; and that",
       "official_no": "",
-      "title_cn": "Hicks 诉美国金融业监管局（FINRA 第 6490 条缺陷通知，股东资格不足驳回起诉）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-16",
         "body": "哥伦比亚特区联邦地区法院于2026年12月15日公开Sullivan法官的备忘录意见，准予美国金融业监管局（FINRA）依《联邦民事诉讼规则》12(b)(1)提出的驳回起诉动议，以缺乏事项管辖权为由无偏驳回Hicks及Trillium Partners的五项请求，未进入12(b)(6)审查。\n原告系DNA Brands与Z.A. Group的票据持有人，主张FINRA依第6490条发出缺陷通知、拒绝处理两公司的反向拆股及更名公告，构成违反规则、实体正当程序、私人授权原则、与联邦法院命令冲突及违宪条件。\n法院认定第一、四项请求所称损害系公司所受损害的衍生，依股东资格规则不得由股东以个人名义主张；第二、三、五项仅属对FINRA机构权力的概括性不满，未指出具体、特定化的损害，故不具备起诉资格。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Hicks 诉美国金融业监管局（FINRA 第 6490 条缺陷通知，股东资格不足驳回起诉）",
+      "domain": "金融/保险"
     },
     {
       "board": "judicial",
