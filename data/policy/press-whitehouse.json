@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-16T08:36:01+08:00",
+ "updated_at": "2026-12-17T08:16:23+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 5,
-   "added": 4,
+   "fetched": 6,
+   "added": 3,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 5,
+   "added": 3,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 2,
+   "added": 4,
    "error": ""
   },
   {
@@ -87,10 +87,10 @@
    "name": "Justice",
    "type": "html",
    "url": "https://www.justice.gov/news",
-   "status": "error",
-   "fetched": 0,
-   "added": 0,
-   "error": "RuntimeError: 渲染返回空页面"
+   "status": "ok",
+   "fetched": 11,
+   "added": 11,
+   "error": ""
   },
   {
    "agency": "农业部",
@@ -177,6 +177,336 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
+   "title_cn": "白宫发布G20迈阿密峰会成果清单，达成近7000亿美元协议",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 特朗普结束G20迈阿密峰会，达成近7000亿美元商业协议。\n· 其中6200亿美元在峰会前达成，另新增约780亿美元机遇。\n· 能源与关键矿产协议逾283亿美元，超级智能协议238亿美元。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
+   "title_cn": "美国与哥伦比亚宣布实质性结束互惠贸易协定谈判",
+   "agency": "白宫",
+   "kind": "声明",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 美哥宣布实质性结束互惠贸易协定谈判，未来数周继续磋商。\n· 协定将建立在2012年生效的美哥贸易促进协定基础之上。\n· 哥方承诺取消对美农产品剩余关税配额并放宽数字贸易壁垒。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
+   "title_cn": "第一夫人推动《培育未来法》获参议院通过",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 参议院通过《培育未来法》，众议院此前已一致通过该法案。\n· 该法为1999年设立的约翰·H·查菲寄养青年计划首次全面现代化。\n· 系第一夫人继《TAKE IT DOWN法》后推动通过的第二部立法。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "United States Deepens Law Enforcement Cooperation with Vietnam",
+   "title_cn": "美国国务院助卿访越，深化执法与海上安全合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-deepens-law-enforcement-cooperation-with-vietnam/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman United States Deepens Law Enforcement Cooperation with Vietnam Media Note December 16, 2026 Assistant Secretary of State for International Narcotics and Law Enforcement Affairs (INL) F. Cartwright Weiland traveled to Vietnam December 6-10 to strengthen cooperation against online scam operations, precursor and narcotics traffickers, and transnational criminal organizations t",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 美国国务院国际禁毒与执法事务助卿12月6日至10日访问越南。\n· 美方宣布2000万美元新援助，含1000万美元美制执法装备。\n· 12月8日河内举行第三次美越执法安全对话，商定加强案件合作。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Dismantling the Largest Drug Trafficking Organization in The Bahamas",
+   "title_cn": "美国制裁巴哈马最大贩毒组织17人及6家实体",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/dismantling-the-largest-drug-trafficking-organization-in-the-bahamas/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Dismantling the Largest Drug Trafficking Organization in The Bahamas Press Statement December 16, 2026 Today, the United States is sanctioning 17 individuals and six entities that represent the largest drug trafficking organization in The Bahamas, which is responsible for flooding the United States with cocaine from South America. These sanct",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 美国财政部海外资产控制办公室制裁17名个人和6家实体。\n· 该网络为巴哈马最大贩毒组织，依赖腐败官员经机场港口走私可卡因。\n· 国务院依据《移民与国籍法》对20名巴哈马家属及商业关联人实施签证限制。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Bahrain National Day",
+   "title_cn": "美国祝贺巴林国庆日，强调两国安全与防务合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/bahrain-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Bahrain National Day Press Statement December 16, 2026 On behalf of the United States of America, I extend my warmest congratulations to His Majesty King Hamad bin Isa Al Khalifa and to the people of the Kingdom of Bahrain on the occasion of your National Day. The United States is pleased to celebrate decades of friendship with the Kingdom of Bahrain – a friendship ",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 美国就巴林国庆日向国王哈马德·本·伊萨及巴林人民致以祝贺。\n· 声明称美巴友谊植根于相互尊重与共同利益，已延续数十年。\n· 双方在综合安全与繁荣协议、和平委员会及安理会开展合作。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
+   "title_cn": "内华达州男子涉5600万美元医保伤口护理欺诈被诉",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 拉斯维加斯54岁男子纳瓦塔被控欺诈联邦医保逾5600万美元。\n· 检方称其就羊膜伤口移植物虚假计费，医保实际支付逾3900万。\n· 其涉用诈骗所得购买逾22万美元保时捷，并伪造证据妨碍调查。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Mississippi Man Sentenced to Prison for Tax Evasion",
+   "title_cn": "密西西比州男子逃税逾200万美元获刑24个月",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/mississippi-man-sentenced-prison-tax-evasion",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 密西西比州男子罗森伯格因逃避逾200万美元联邦所得税获刑。\n· 其2016年起通过反复购买银行本票方式隐匿资金，持续五年。\n· 除24个月监禁外，被判三年监督释放并赔偿逾240万美元。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "MacDill Air Force Base Bomber Arrested",
+   "title_cn": "麦克迪尔空军基地炸弹案嫌犯从中国被驱逐后被捕",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 佛州20岁男子郑某因在麦克迪尔空军基地放置爆炸装置被控。\n· 2026年3月10日装置未引爆，其随后逃往中国，3月25日被起诉。\n· 其被中国驱逐后于12月11日被FBI逮捕，最高可判40年监禁。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Licensed Psychotherapist Pleads Guilty to Making False Statements in Connection with Medicaid Fraud Scheme",
+   "title_cn": "新泽西州心理咨询师承认欺诈性医保申领约89.5万美元",
+   "agency": "司法部",
+   "kind": "声明",
+   "url": "https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 新泽西州39岁心理治疗师舒马德就向医疗补助虚假申领认罪。\n· 其在佛蒙特与康涅狄格州医保提交约89.5万美元未提供服务账单。\n· 定于2027年4月15日判刑，所认一项罪名最高可判五年监禁。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
+   "title_cn": "司法部起诉休斯敦市，指其庇护令妨碍移民执法协作",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-sues-city-houston-refusing-notify-federal-immigration-enforcement-about",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 司法部起诉休斯敦市，指其第1-74号行政令阻碍警方通报ICE。\n· 市长于2026年11月6日签署，即选举日后三天生效。\n· 诉状称行政令生效后休斯敦警方未再向ICE移交任何人员。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Justice Department Opens Investigations of Passaic and Paterson Police Departments Regarding Alleged Unconstitutional Permit Delays",
+   "title_cn": "司法部调查新泽西州两警局枪支许可审批延误问题",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-opens-investigations-passaic-and-paterson-police-departments-regarding",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 司法部民权司对帕塞伊克与帕特森两警局持枪许可审批展开调查。\n· 调查聚焦是否存在系统性拖延，剥夺公民第二修正案权利。\n· 民权司称最高法院2008年与2022年判例禁止许可程序滥用。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Indian National Charged with Smuggling 5 Aliens Across Northern Border into United States",
+   "title_cn": "印度籍永久居民被控经北部边境走私5名非法移民",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/indian-national-charged-smuggling-5-aliens-across-northern-border-united-states",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 印度籍永久居民帕特尔被控共谋及五项图利走私非法移民。\n· 检方称2023年1月至2024年3月其经加密通讯协调北部边境越境。\n· 其涉在纽约北区富兰克林县两次将五名非法移民带入美国。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Former Army Soldier Sentenced to 15 Years in Prison for Child Exploitation Crimes",
+   "title_cn": "前陆军士兵因儿童性剥削犯罪获刑15年",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/former-army-soldier-sentenced-15-years-prison-child-exploitation-crimes",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 前陆军士兵埃雷拉因在阿拉斯加与得州实施儿童性剥削获刑15年。\n· 其自2021年3月起经TOR和Telegram获取、传播儿童性虐待材料。\n· 其2024年8月23日在埃尔门多夫-理查森联合基地被捕，6月认罪。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Cuban National Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
+   "title_cn": "古巴籍永久居民因偷渡与洗钱获刑66个月",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/cuban-national-sentenced-international-alien-smuggling-and-money-laundering-conspiracy",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 古巴籍永久居民利马-桑托斯因国际偷渡与洗钱获刑66个月。\n· 其团伙为数千名古巴人办欺诈ESTA并提交逾1700份虚假庇护申请。\n· 2021至2025年该团伙经空壳公司洗钱逾2200万美元。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "3 Illegal Alien MS-13 Members Sentenced to Life in Prison for Murder Spree Across California and Nevada Following Homeland Security Task Force Investigation",
+   "title_cn": "三名MS-13成员因内华达与加州系列谋杀获终身监禁",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/3-illegal-alien-ms-13-members-sentenced-life-prison-murder-spree-across-california-and",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 三名MS-13成员因约一年内在内华达与加州实施九起谋杀获刑。\n· 被告为雷耶斯-卡斯蒂略、巴尔加斯-埃斯科瓦尔及佩雷斯-曼查梅。\n· 三人分属拉斯维加斯帕克维尤小团伙，分别于12月14至16日判刑。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "DOE’s Office of Critical Minerals and Energy Innovation Invites Early-Stage Innovators to Apply for IMPEL",
+   "title_cn": "能源部关键矿产与能源创新办公室开放IMPEL项目申请",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/cmei/buildings/articles/does-office-critical-minerals-and-energy-innovation-invites-early-stage",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 能源部关键矿产与能源创新办公室开放IMPEL项目申请。\n· 项目由劳伦斯伯克利国家实验室实施，提供路演辅导与专家指导。\n· 聚焦智能建造与材料回收等领域，申请截止2027年1月22日。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Energy Department Announces $4.3 Billion Loan to Fervo Energy for the World’s Largest Enhanced Geothermal Project",
+   "title_cn": "能源部向Fervo提供至多43亿美元有条件地热贷款",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 能源部宣布向Fervo提供至多43亿美元有条件地热贷款承诺。\n· 资金支持犹他州Cape扩建项目新增1吉瓦全天候基荷发电。\n· 建成后将成为全球最大增强型地热项目，承购方承担购电成本。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "WORST OF THE WORST: ICE Arrests Murderers, Statutory Rapists, and Violent Assailants",
+   "title_cn": "ICE系列通报：逮捕五名涉谋杀等重罪的非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/16/worst-worst-ice-arrests-murderers-statutory-rapists-and-violent-assailants",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 国土安全部通报12月15日ICE逮捕五名被判重罪的非法移民。\n· 其中两人来自萨尔瓦多，其余分别来自墨西哥、利比里亚与委内瑞拉。\n· 罪名包括谋杀、法定强奸、严重袭击及分销逾5公斤可卡因。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "ICE Lodges Detainer Against Illegal Alien from Mexico After He Burns Down a Nursing Home",
+   "title_cn": "墨西哥籍移民涉纵火烧养老院，ICE对其发拘留令",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/16/ice-lodges-detainer-against-illegal-alien-mexico-after-he-burns-down-nursing-home",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 佛州法耶特县墨西哥籍男子涉纵火烧养老院，院内老人均撤离。\n· 警方11月25日将其逮捕，其承认为纵火，曾于1998年经亚利桑那入境。\n· ICE于11月26日发拘留令，其被控两项一级纵火及八项加重袭击。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "DHS Terminates Temporary Protected Status for Sudan",
+   "title_cn": "国土安全部宣布终止苏丹临时保护身份",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/16/dhs-terminates-temporary-protected-status-sudan",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 国土安全部宣布终止苏丹临时保护身份（TPS）指定，称其已不符合条件。\n· 苏丹TPS自1997年11月4日设立，终止将于联邦公报刊发60天后生效。\n· 此前美方已终止黎巴嫩、索马里、叙利亚、委内瑞拉等国TPS。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "DHS and DOJ Announce Lawsuit Against Sanctuary Politicians in Houston, Texas Over Executive Order Forbidding Local Cooperation with ICE",
+   "title_cn": "国安部与司法部起诉休斯敦庇护政策行政令",
+   "agency": "国土安全部",
+   "kind": "行政行动",
+   "url": "https://www.dhs.gov/news/2026/12/16/dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-houston-texas-over",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 国土安全部与司法部宣布就休斯敦第1-74号行政令提起诉讼。\n· 该令由市长于2026年11月6日签署，禁止警方联系ICE核实通缉令。\n· 官员称2025年1月至2026年12月9日得州ICE逮捕194605人。"
    }
   },
   {
@@ -312,6 +642,21 @@
     "at": "2026-12-15",
     "tier": "news",
     "body": "· 国务院与商务部在仪式上表彰2026年度“年度交易团队奖”得主，肯定驻外人员促成商业交易。\n· 马普托使馆促成莫桑比克巴拉马石墨矿恢复运营，避免近2.5亿美元美方融资损失。\n· 获奖者还包括美国在台协会及雅典、多哈、哈萨克斯坦与特古西加尔巴使领馆团队。"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Maryland Union Leader Sentenced for Defrauding Union to Enrich Herself",
+   "title_cn": "马里兰州工会前负责人因诈骗工会资金获刑42个月",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/maryland-union-leader-sentenced-defrauding-union-enrich-herself",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-15",
+    "tier": "news",
+    "body": "· 马里兰州54岁女子古德温因诈骗工会资金获刑42个月。\n· 其任AFGE第2419分会主席期间将约100万美元转入空壳咨询公司。\n· 该分会代表约500名NIH雇员，2022年已耗尽资金进入接管程序。"
    }
   },
   {
