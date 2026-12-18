@@ -1,9 +1,349 @@
 {
   "schema": 1,
   "board": "whitehouse",
-  "updated_at": "2026-12-17 08:06",
-  "count": 648,
+  "updated_at": "2026-12-18 18:05",
+  "count": 668,
   "items": [
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Trump Accounts",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "财政部",
+      "official_no": "2026-25927",
+      "title_cn": "特朗普账户：重新开放评论期（拟议规则）",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "财政部与国税局重新开放特朗普账户拟议规则（CC-00226466-26）的公众评论期，原截止日 2026 年 11 月 30 日，现延至 2027 年 1 月 19 日，可同时请求公开听证。\n拟议规则于 2026 年 9 月 30 日刊载（91 FR 61812），内容为特朗普账户一般要求、初始账户设立（含财政部长自动参保）及合格一般缴款（含合格股票缴款）。\n其条文除适用条款外与临时规则 TD 10056 相同，本期联邦公报同时发布对该临时规则的技术更正。\n意见经 Regulations.gov（标注 IRS 与 CC-00226466-26）或书面提交。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Trump Accounts; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25926/trump-accounts-correction",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "财政部",
+      "official_no": "2026-25926",
+      "title_cn": "特朗普账户：更正（规则）",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "财政部与国税局发布对第 10056 号财政部决定（TD 10056）的更正性修订，自 2026 年 12 月 18 日起生效。\nTD 10056 于 2026 年 9 月 30 日刊载，载有特朗普账户一般要求、初始账户设立（含财政部长自动参保）及合格一般缴款（含合格股票缴款）的临时规则。\n本次仅为技术性更正，不改变临时规则的实体内容。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Management of Federal Agency Disbursements",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25864/management-of-federal-agency-disbursements",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "财政部",
+      "official_no": "2026-25864",
+      "title_cn": "联邦机构资金支付管理（规则）",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "财政部财政服务局发布最终规则，修订 31 CFR 第 208 部分关于联邦机构纸质支票支付例外情形的规定，自 2027 年 1 月 19 日起生效。\n依据 2025 年 3 月 25 日第 14247 号行政令「现代化美国银行账户收支」，在法律允许范围内停止以纸质支票进行联邦支付，并检视、修订电子支付不可行时的有限例外程序。\n联邦公报称 97% 以上的联邦支付已电子化，但 2025 财年仍印制 4090 万张支票，单张成本平均升至 3.07 美元。\n属最终规则，无评论期安排。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "National Institute of Food and Agriculture Student Trainee Grants",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25780/national-institute-of-food-and-agriculture-student-trainee-grants",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "农业部",
+      "official_no": "2026-25780",
+      "title_cn": "国家食品与农业研究所学生实习资助资格（规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "农业部国家食品与农业研究所（NIFA）发布最终规则，规定联邦资助的学生实习与培训支持资格，2027 年 1 月 19 日生效。\nNIFA 竞争性资助项目与合作协议下的学生津贴及相关培训费用，仅可授予美国公民、美国国民及合法永久居民。\n不限制外国学生入学或参与研究，且仅适用于生效后授予的资助，不影响既有项目。\n农业部援引 5 U.S.C. 553(a)(2) 豁免事先通知评论，但仍邀请公众于 2027 年 1 月 19 日前提交意见。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Amendment of Class D and E Airspace, and Removal and Establishment of Class E Airspace Over Wrightstown, NJ",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25836/amendment-of-class-d-and-e-airspace-and-removal-and-establishment-of-class-e-airspace-over",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-25836",
+      "title_cn": "修订新泽西州赖茨敦D类与E类空域并撤销、设立E类空域（拟议规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "联邦航空局发布拟议规则，修订新泽西州赖茨敦上空的 D 类与 E 类空域，评论截止 2027 年 2 月 1 日。\n拟扩大赖茨敦 D 类空域横向范围，以容纳麦圭尔机场（麦圭尔—迪克斯—莱克赫斯特联合基地）的仪表飞行规则运行。\n同时撤销赖茨敦 E4 类空域（并入修订后的 D 类空域），并更新 D 类空域法定描述以适应塔台部分时段运行。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Airworthiness Directives; Bombardier, Inc., Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25811/airworthiness-directives-bombardier-inc-airplanes",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-25811",
+      "title_cn": "适航指令：庞巴迪公司飞机（拟议规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "联邦航空局就庞巴迪公司飞机提出新适航指令，评论截止 2027 年 2 月 1 日。\n适用范围：CL-600-1A11（600）、CL-600-2A12（601）、CL-600-2B16（601-3A 与 601-3R 型）全部飞机，以及部分 CL-600-2B16（604 型）飞机。\n起因是确定需新增一项适航限制，拟要求修订现行维护或检查大纲以纳入该限制。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Airworthiness Directives; DG Aviation GmbH (Type Certificate Previously Held by DG Flugzeugbau GmbH) Gliders",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25807/airworthiness-directives-dg-aviation-gmbh-type-certificate-previously-held-by-dg-flugzeugbau-gmbh",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-25807",
+      "title_cn": "适航指令：DG航空有限公司（原DG飞机制造有限公司持证）DG-800A、DG-800B、DG-808C型滑翔机（拟议规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "联邦航空局就 DG 航空有限公司 DG-800A、DG-800B、DG-808C 型滑翔机提出新适航指令，评论截止 2027 年 2 月 1 日。\n起因是一起事件：驾驶杆悬挂装置两个枢轴轴承之一的滚珠移出轴承座。\n拟要求一次性检查驾驶杆枢轴轴承是否过度自由间隙或异响，必要时更换，并安装新衬套、固定板、垫圈与自锁螺母。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Airworthiness Directives; DG Aviation GmbH (Type Certificate Previously Held by DG Flugzeugbau GmbH) Gliders",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25805/airworthiness-directives-dg-aviation-gmbh-type-certificate-previously-held-by-dg-flugzeugbau-gmbh",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-25805",
+      "title_cn": "适航指令：DG航空有限公司（原DG飞机制造有限公司持证）DG-100、DG-400型滑翔机（拟议规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "联邦航空局就 DG 航空有限公司（原 DG 飞机制造有限公司持证）DG-100、DG-400 型滑翔机提出新适航指令，评论截止 2027 年 2 月 1 日。\n起因是一起事件：驾驶杆悬挂装置两个枢轴轴承之一的滚珠移出轴承座，存在操纵失灵风险。\n拟要求一次性检查驾驶杆枢轴轴承是否自由间隙或异响，必要时更换，并安装新衬套、固定板、垫圈与自锁螺母。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Establishment of United States Area Navigation Routes T-583 and T-585 in Texas",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25794/establishment-of-united-states-area-navigation-routes-t-583-and-t-585-in-texas",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-25794",
+      "title_cn": "在得克萨斯州设立美国区域导航航线T-583与T-585（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "联邦航空局最终规则：在得克萨斯州设立美国区域导航（RNAV）航线 T-583 与 T-585，案卷号 FAA-2026-4008、空域案卷 26-ASW-2。\n设立目的为配合奥斯汀—伯格斯特龙国际机场（AUS）计划实施的新空中交通程序，完善终端区航路结构。\n本规则生效时间为 2027 年 2 月 18 日协调世界时 09:01，属最终规则。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Airworthiness Directives; Airbus Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25783/airworthiness-directives-airbus-helicopters",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-25783",
+      "title_cn": "适航指令：空客直升机H160-B（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "联邦航空局发布最终适航指令，适用于空客直升机 H160-B 型全部直升机，2026 年 12 月 23 日生效并接受评论。\n起因是驾驶舱窗户可抛放系统直接目视指示器（DVI）显示红色警告旗的报告。\n要求检查驾驶舱窗户并视结果采取纠正措施；并禁止在未满足特定要求时安装某些驾驶舱窗户。\n指令编号 AD 2026-25-08，案卷号 FAA-2026-15302。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Safety Zone; Fireworks Display, Ohio River Mile Marker 73 to 74, Wellsburg, WV",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25816/safety-zone-fireworks-display-ohio-river-mile-marker-73-to-74-wellsburg-wv",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25816",
+      "title_cn": "安全区：西弗吉尼亚州韦尔斯堡俄亥俄河73至74英里标烟花表演（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "海岸警卫队发布临时最终规则，在西弗吉尼亚州韦尔斯堡俄亥俄河 73 至 74 英里标设立临时安全区。\n事由为韦尔斯堡跨年夜庆典烟花表演，2026 年 12 月 31 日 23:00 至 2027 年 1 月 1 日 01:00 生效。\n期间禁止船舶与人员进入，经匹兹堡港务长或其指定代表特别授权者除外。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-18",
+      "title": "Safety Zone; Lake Michigan, Chicago, IL",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25787/safety-zone-lake-michigan-chicago-il",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25787",
+      "title_cn": "安全区：伊利诺伊州芝加哥密歇根湖烟花与无人机表演（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "海岸警卫队发布临时最终规则，在伊利诺伊州芝加哥密歇根湖部分水域设立临时安全区。\n事由为水面烟花与无人机表演，保护人员、船舶与海洋环境安全。\n生效时段为 2026 年 12 月 31 日 23:50 至 2027 年 1 月 1 日 00:10。\n期间禁止进入，经密歇根湖区港务长或其指定代表特别授权者除外。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-17",
+      "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+      "source": "联邦公报",
+      "kind": "行政令",
+      "agency": "美国总统行政办公室",
+      "official_no": "2026-25792",
+      "title_cn": "行政令 14444：规定联邦政府行政部门与机构2026年12月24日关闭",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "【政策背景】\n2026 年 12 月 24 日为圣诞节前一日。美国总统依据宪法与法律授权，于 2026 年 12 月 11 日签署第 14444 号行政令，规定联邦政府各行政部门与机构在该日关闭、雇员免于上班，12 月 17 日刊载于联邦公报（91 FR 83711）。\n\n【核心内容】\n行政令共五条。第一条要求所有联邦行政部门与机构于 2026 年 12 月 24 日（星期四）关闭，雇员当日免除勤务。第二条规定各部门与机构首长可基于国家安全、国防或其他公共需要，决定部分办公室、设施或部分人员继续开放并到岗。第三条将 12 月 24 日纳入第 11582 号行政令（1971 年 2 月 11 日）及《美国法典》第 5 编第 5546 条、第 6103(b) 条等涉及联邦雇员薪酬与休假的法律适用范围。第四条授权人事管理办公室主任采取必要实施措施。第五条为标准条款：不损害法律赋予各部门的权力及管理与预算办公室在预算、行政与立法提案方面的职能；须依法并在拨款可用前提下实施；不创设可执行的权利或利益；出版费用由人事管理办公室承担。\n\n【要点提炼】\n1. 属年度惯例性的联邦假日安排，适用于全部行政部门与机构；\n2. 保留国家安全、国防与公共需要例外，由各机构首长自行划定必须值守的岗位；\n3. 法律效果为将 12 月 24 日视同既有法定假日对待，涉及薪酬与休假计算；\n4. 人事管理办公室负责实施，行政令本身不创设私人权利。",
+        "tier": "full"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-17",
+      "title": "Designation of Three Areas as High Intensity Drug Trafficking Areas",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25723/designation-of-three-areas-as-high-intensity-drug-trafficking-areas",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国家药物管制政策办公室 ONDCP",
+      "official_no": "2026-25723",
+      "title_cn": "指定三个地区为高强度毒品贩运区（通告）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "国家药物管制政策办公室主任指定三个新增地区为高强度毒品贩运区（HIDTA），2026 年 12 月 15 日作出，12 月 17 日刊载。\n三个地区为：亚利桑那州科科尼诺县（并入亚利桑那 HIDTA）、爱达荷州邦纳维尔县（并入俄勒冈/爱达荷 HIDTA）、得克萨斯州泰勒县（并入特克索马 HIDTA）。\n法律依据为 21 U.S.C. 1706(b)(1)。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-17",
+      "title": "Enrollment Fee Payment Methods Under TRICARE Prime and Select for Retirees and Their Dependents; Finalization of Interim Final Rule",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25698/enrollment-fee-payment-methods-under-tricare-prime-and-select-for-retirees-and-their-dependents",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国防部",
+      "official_no": "2026-25698",
+      "title_cn": "TRICARE Prime与Select计划退休人员及其家属参保费缴纳方式：临时最终规则正式化（规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "国防部将 2022 年 8 月 1 日发布的临时最终规则正式化为最终规则，2027 年 1 月 19 日生效。\n履行 2020 财年《国防授权法》第 702 条对《美国法典》第 10 编的修订：在法律可行范围内，通过退休金、保留金或同等待遇薪酬扣缴（allotment）缴纳 TRICARE Prime 与 Select 参保费或保费，替代信用卡或电子转账。\n该法定缴费要求自 2021 年 1 月 1 日起适用于医保覆盖。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-17",
+      "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-25662",
+      "title_cn": "医疗器械：含地塞米松（或其酯类）传感器的集成持续葡萄糖监测系统分类（规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "食品药品监督管理局（FDA）发布最终分类令，将「含地塞米松（或其酯类）传感器的集成持续葡萄糖监测系统」列为 II 类器械（特殊控制）。\n适用于该器械类型的特殊控制载于本令，并将编入分类法规文本；FDA 认定归入 II 类可为安全有效提供合理保证。\n本令 2026 年 12 月 17 日生效，分类自 2024 年 4 月 29 日起适用，案卷号 FDA-2026-N-14470。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-17",
+      "title": "Medical Devices; Dental Devices; Classification of the Dental Image Analyzer",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-25628",
+      "title_cn": "医疗器械：牙科图像分析仪分类（规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "食品药品监督管理局（FDA）发布最终分类令，将牙科图像分析仪列为 II 类器械（特殊控制）。\n适用于该器械类型的特殊控制载于本令，并将编入分类法规文本。\n本令 2026 年 12 月 17 日生效，分类自 2024 年 5 月 17 日起适用。\nFDA 称分类为 II 类可在保证安全有效的同时减少监管负担。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-17",
+      "title": "Proposed Rescission of 2022 Charter Schools Program Priorities, Requirements, Definitions, Assurances, and Selection Criteria",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25645/proposed-rescission-of-2022-charter-schools-program-priorities-requirements-definitions-assurances",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "教育部",
+      "official_no": "2026-25645",
+      "title_cn": "拟撤销2022年特许学校计划优先事项、要求、定义、保证与遴选标准（拟议规则）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "教育部发布拟议规则，拟撤销 2022 年 7 月 6 日公告（87 FR 40406）为特许学校计划（CSP）州实体、特许管理组织（CMO）与开发商资助项目设定的最终优先事项、要求、定义、保证与遴选标准。\n涉及资助序号 84.282A、84.282B、84.282E、84.282M。\n若定稿，撤销仅向未来适用；既有资助仍受 2022 年规定约束（已获豁免除外），也不改动 CSP 授权法、其他法规及 2018、2019 年项目公告。\n评论截止 2027 年 1 月 19 日。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-17",
+      "title": "Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25760/safety-zone-bodega-bay-bar-closure-bodega-bay-ca",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25760",
+      "title_cn": "安全区：加利福尼亚州博德加湾沙坝封闭（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "海岸警卫队发布临时最终规则，在加利福尼亚州博德加湾托马利斯角与博德加角之间的沙坝水域设立临时安全区。\n事由为极端天气与潮汐条件超出搜救水面力量运行能力，保护人员、船舶与海洋环境。\n规则自 2026 年 12 月 17 日起生效至 12 月 29 日；执行自 12 月 1 日起按实际通告适用。\n沙坝开闭由航海通告广播发布；关闭时禁止船舶通行，经旧金山港务长特别授权者除外。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-17",
+      "title": "Safety Zone; Fireworks Display, Illinois River, Grafton, IL",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25699/safety-zone-fireworks-display-illinois-river-grafton-il",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-25699",
+      "title_cn": "安全区：伊利诺伊州格拉夫顿伊利诺伊河烟花表演（规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-17",
+        "body": "海岸警卫队发布临时最终规则，在伊利诺伊州格拉夫顿伊利诺伊河 0.25 至 0.75 英里标设立临时安全区。\n事由为烟花表演，保护人员、船舶与海洋环境。\n生效时段为 2026 年 12 月 31 日 21:30 至 23:00。\n期间禁止船舶与人员进入，经上密西西比河区港务长或其指定代表特别授权者除外。",
+        "tier": "note"
+      }
+    },
     {
       "board": "whitehouse",
       "date": "2026-12-16",
@@ -13,13 +353,13 @@
       "kind": "行政令",
       "agency": "美国总统行政办公室",
       "official_no": "2026-25680",
-      "title_cn": "行政令 14443：设立「打击暴力犯罪国家公约」",
-      "domain": "司法/执法",
       "brief": {
         "at": "2026-12-17",
         "body": "【政策背景】\n2026 年 12 月 10 日，总统签署第 14443 号行政令「设立打击暴力犯罪国家公约」，12 月 16 日刊载于《联邦公报》（91 FR 83169，文档号 2026-25680）。行政令称本届政府任内暴力犯罪降幅创纪录，下一步须依靠联邦与州合作巩固成果，据此创设「打击暴力犯罪国家公约」，由各州自愿参加。\n\n【核心内容】\n第二条规定由司法部长会同总统副助理兼政府间事务办公室主任设立公约，并与各州州长和州议会推动配套立法；明确该公约不构成宪法第一条第十款第三项意义上的州际协定，仅为联邦政府与各参加州之间的安排。第三条规定司法部长须在签署后 45 日内提出示范州立法，内容包括：对实施驾车枪击、持械抢劫、持械劫车、暴力或持械入室、谋杀未遂、加重人身或性侵的成年人设 30 年强制最低刑期；对在独立事件中第三次被判严重重罪的成年人处终身不得假释；对曾多次重罪定罪且被控严重罪行的嫌疑人实行审前羁押，须符合司法认定与程序保障；赋予根除帮派所需的刑事处罚及侦查起诉权限；对故意宽纵累犯或故意窝藏非法移民的州及地方民选官员与法官设定民事处罚；未成年人严重暴力犯罪按成年人程序处理，并在校园内暴力犯罪后依纪律程序予以停学。第四条要求司法部长会同国土安全部长协助各参加州制定根除帮派计划。第五条要求对落实公约的州优先给予联邦自由裁量补助金，并部署联邦执法人员、设立联合工作组、提供培训与技术协助。第六条为常规条款：不影响现行法定权限与管理和预算办公室主任的职能，须在法律范围内并以拨款到位为条件实施，不创设可诉权利，刊登费用由司法部承担。\n\n【要点提炼】\n1. 性质为联邦与各州之间的自愿合作协议，非州际协定，不直接改变州刑法；\n2. 关键时间节点为签署后 45 日内提出示范立法，约在 2027 年 1 月 24 日前；\n3. 执行主体为司法部，国土安全部配合；激励工具为联邦补助金优先与执法力量部署；\n4. 刑罚、审前羁押与未成年人处理等规则须经各州立法转化，联邦层面不直接产生约束。",
         "tier": "full"
-      }
+      },
+      "title_cn": "行政令 14443：设立「打击暴力犯罪国家公约」",
+      "domain": "司法/执法"
     },
     {
       "board": "whitehouse",
@@ -30,13 +370,13 @@
       "kind": "总统备忘录",
       "agency": "美国总统行政办公室",
       "official_no": "2026-25681",
-      "title_cn": "总统许可：授权总务管理局建设、维护并运营道格拉斯商业陆路口岸",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-17",
         "body": "【政策背景】\n2026 年 12 月 11 日，总统签发总统许可，授权总务管理局建设、维护并运营位于亚利桑那州道格拉斯与墨西哥阿瓜普列塔之间的道格拉斯商业陆路口岸，12 月 16 日刊载于《联邦公报》（91 FR 83173，文档号 2026-25681）。许可依据 33 U.S.C. 535d 及配套程序作出，对应总务管理局 2025 年 8 月 5 日向国务院提交的《道格拉斯商业口岸总统许可申请》。\n\n【核心内容】\n许可所称「边境设施」包括新建商业口岸的全部设施，口岸址在现有劳尔·埃克托·卡斯特罗陆路口岸以西 4.5 英里处，涵盖商业交通处理设施、南北向车辆查验车道、引道及附属土地、构筑物、装置与设备。许可附 13 条条件：设施施工、维护与运营须按申请描述进行并服从后续总统修订；接受联邦、州、地方机构检查；须取得并遵守各项许可，包括《国家环境政策法》相关文件与《清洁水法》第 402 条许可，并采取避免、减少或补偿不利影响的措施；将设施管护权移交其他联邦机构或非联邦主体须事先获总统批准；施工前须取得美墨国际边界与水委员会美方分会的同意；须待国务院完成与墨西哥政府的外交照会往来后方可开工，并在开工、完工、中断时书面通知总统；总统可自行决定随时终止、撤销或修订许可；设施永久关闭后许可终止，被许可方可依法管理、使用或处置设施。\n\n【要点提炼】\n1. 属跨境口岸基础设施的总统许可，法律基础为 33 U.S.C. 535d；\n2. 开工设双前置条件：国际边界与水委员会同意、国务院与墨方完成外交照会往来；\n3. 总统保留随时终止、撤销或修订许可的裁量权，永久关闭即终止；\n4. 许可自签发日起 5 年内未开工即失效，即约至 2031 年 12 月 11 日；\n5. 许可不创设可执行权利，履行以拨款到位为条件。",
         "tier": "full"
-      }
+      },
+      "title_cn": "总统许可：授权总务管理局建设、维护并运营道格拉斯商业陆路口岸",
+      "domain": "政府运作"
     },
     {
       "board": "whitehouse",
@@ -47,13 +387,13 @@
       "kind": "通告",
       "agency": "美国贸易代表办公室 USTR",
       "official_no": "2026-25558",
-      "title_cn": "第 301 条调查认定通告：墨西哥制造业结构性产能过剩相关行为、政策与做法（通告）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-17",
         "body": "• 美国贸易代表办公室认定墨西哥在制造业结构性产能过剩方面的行为、政策与做法不合理，加重或限制美国商业，依《1974 年贸易法》第 301 条构成可采取行动。\n• 认定日 2026 年 12 月 11 日；所列理由包括压低工资的历史政策、劳动权利保护不足、非正规就业率高、产业计划、出口导向的关税递延与减免（IMMEX、PROSEC、第八规则）、税惠，以及未有效应对非市场经济体的投资与进口。\n• 涉及汽车及零部件、信息通信技术、电气、金属与健康等制造行业。\n• 通告明确将采取何种行动留待后续程序决定，本件未宣布加征关税或其他具体措施；91 FR 83074，文档号 2026-25558。",
         "tier": "note"
-      }
+      },
+      "title_cn": "第 301 条调查认定通告：墨西哥制造业结构性产能过剩相关行为、政策与做法（通告）",
+      "domain": "贸易/关税"
     },
     {
       "board": "whitehouse",
@@ -64,13 +404,13 @@
       "kind": "拟议规则",
       "agency": "财政部",
       "official_no": "2026-25563",
-      "title_cn": "拟设立「口袋峰」美国葡萄种植区（拟议规则）",
-      "domain": "农业/食品",
       "brief": {
         "at": "2026-12-17",
         "body": "• 酒类与烟草税贸局（TTB）拟在加利福尼亚州索诺马县设立约 30,755 英亩的「口袋峰」美国葡萄种植区，全部位于现有亚历山大谷、北索诺马与北海岸葡萄种植区之内。\n• 该拟议规则旨在划定葡萄种植区边界，供酒庄标注产地、消费者识别酒类来源。\n• 属拟议规则，评论截止 2027 年 2 月 16 日；案卷 TTB-2026-0009，通告第 247 号，RIN 1513-AD06。\n• 91 FR 82978，文档号 2026-25563。",
         "tier": "note"
-      }
+      },
+      "title_cn": "拟设立「口袋峰」美国葡萄种植区（拟议规则）",
+      "domain": "农业/食品"
     },
     {
       "board": "whitehouse",
@@ -81,13 +421,13 @@
       "kind": "拟议规则",
       "agency": "财政部",
       "official_no": "2026-25562",
-      "title_cn": "就纳税申报与经营报告要求相关记录保存公开征求意见（RFI，拟议规则）",
-      "domain": "财政/税收",
       "brief": {
         "at": "2026-12-17",
         "body": "• 酒类与烟草税贸局发布信息征集（RFI），征求减轻酒类行业经营与联邦消费税相关记录保存负担的意见。\n• 重点听取重复、过时或负担过重的记录要求，以及可采用负担更轻的信息来源之处；意见将用于拟定放松管制提案。\n• 涉 27 CFR 第 19、24、25 部分；意见须于 2027 年 3 月 16 日前提交；案卷 TTB-2026-0007，通告第 245 号，RIN 1513-AC68。\n• 91 FR 82984，文档号 2026-25562。本件为信息征集，现行记录保存义务不变。",
         "tier": "note"
-      }
+      },
+      "title_cn": "就纳税申报与经营报告要求相关记录保存公开征求意见（RFI，拟议规则）",
+      "domain": "财政/税收"
     },
     {
       "board": "whitehouse",
@@ -98,13 +438,13 @@
       "kind": "通告",
       "agency": "国防部",
       "official_no": "2026-25607",
-      "title_cn": "拟与犹他大学订立独家专利许可联合所有权协议意向通告（通告）",
-      "domain": "科技/AI",
       "brief": {
         "at": "2026-12-17",
         "body": "• 空军依《贝赫—多尔法》及实施条例发布意向通告，拟授予犹他大学独家专利许可并与之订立联合所有权协议。\n• 涉超声导波测量极端环境（如锅炉或高温环境）下温度、弹性、密度等特性的专利申请，申请号 19/177,936 与 19/177,954。\n• 书面异议须在通告刊发后 15 个日历日内提交至空军研究实验室，案卷号 AFD-2325。\n• 91 FR 83007，文档号 2026-25607。",
         "tier": "note"
-      }
+      },
+      "title_cn": "拟与犹他大学订立独家专利许可联合所有权协议意向通告（通告）",
+      "domain": "科技/AI"
     },
     {
       "board": "whitehouse",
@@ -115,13 +455,13 @@
       "kind": "通告",
       "agency": "国防部",
       "official_no": "2026-25551",
-      "title_cn": "联邦咨询委员会会议通告：科学、技术与创新委员会（STIB，闭门）",
-      "domain": "科技/AI",
       "brief": {
         "at": "2026-12-17",
         "body": "• 国防部（通告称「战争部」）发布联邦咨询委员会会议通告，科学、技术与创新委员会（STIB）将于 2027 年 1 月 13 日举行闭门会议。\n• 会议依《联邦咨询委员会法》及 5 U.S.C. 552b(c) 举行，将听取涉密简报，并表决「困难目标击败」研究第一卷与「定位导航」研究第一卷。\n• 地点为五角大楼，联系人为指定联邦官员 Elizabeth J. Kowalski；91 FR 83014，文档号 2026-25551。",
         "tier": "note"
-      }
+      },
+      "title_cn": "联邦咨询委员会会议通告：科学、技术与创新委员会（STIB，闭门）",
+      "domain": "科技/AI"
     },
     {
       "board": "whitehouse",
@@ -132,13 +472,13 @@
       "kind": "通告",
       "agency": "国防部",
       "official_no": "2026-25537",
-      "title_cn": "第 1260H 条中国军事企业清单移除通告：诺禾致源（Novogene）",
-      "domain": "国防/安全",
       "brief": {
         "at": "2026-12-17",
         "body": "• 国防部副部长决定将诺禾致源（Novogene Co., Ltd.）从 2021 财年《国防授权法案》第 1260H 条「中国军事企业」清单移除，并保留以其他或补充理由重新列入的可能。\n• 该决定于 2026 年 8 月 18 日哥伦比亚特区联邦巡回上诉法院就 Hesai Technology 诉国防部案作出判决后作出；清单最近版本于 2026 年 6 月 10 日刊载。\n• 中文本见案卷 DOD-2026-OS-2642；91 FR 83008，文档号 2026-25537。",
         "tier": "note"
-      }
+      },
+      "title_cn": "第 1260H 条中国军事企业清单移除通告：诺禾致源（Novogene）",
+      "domain": "国防/安全"
     },
     {
       "board": "whitehouse",
@@ -200,13 +540,13 @@
       "kind": "规则",
       "agency": "国土安全部",
       "official_no": "2026-25631",
-      "title_cn": "技术修订：依行政令将安大略湖更名为「美利坚湖」（规则）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-17",
         "body": "• 国土安全部海岸警卫队发布最终规则，将《联邦法规汇编》中的「安大略湖」统一改为「美利坚湖」，涉 33 CFR 第 151、154、155、160、165 部分与 46 CFR 第 401 部分。\n• 依据 2026 年 8 月 27 日第 14422 号行政令及内政部第 3453 号部长令；认定为程序性共形修订，未发布拟议规则。\n• 自 2026 年 12 月 16 日生效，不改动实体监管要求；91 FR 82962，文档号 2026-25631。",
         "tier": "note"
-      }
+      },
+      "title_cn": "技术修订：依行政令将安大略湖更名为「美利坚湖」（规则）",
+      "domain": "政府运作"
     },
     {
       "board": "whitehouse",
@@ -217,13 +557,13 @@
       "kind": "规则",
       "agency": "国土安全部",
       "official_no": "2026-25587",
-      "title_cn": "安全区：南加州洛杉矶—长滩港区年度烟花活动（规则）",
-      "domain": "交通",
       "brief": {
         "at": "2026-12-17",
         "body": "• 海岸警卫队修订洛杉矶—长滩港区年度烟花活动安全区规则，新增 8 项活动、更新 13 项、删除 2 项。\n• 活动期间禁止人员与船舶进入、穿越或逗留安全区，除非获洛杉矶—长滩港务监督授权，以防烟花意外、坠落物等危害。\n• 属最终规则，自 2026 年 12 月 30 日生效；案卷 USCG-2026-0941；91 FR 82965，文档号 2026-25587。",
         "tier": "note"
-      }
+      },
+      "title_cn": "安全区：南加州洛杉矶—长滩港区年度烟花活动（规则）",
+      "domain": "交通"
     },
     {
       "board": "whitehouse",
