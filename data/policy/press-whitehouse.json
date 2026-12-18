@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-17T08:16:23+08:00",
+ "updated_at": "2026-12-18T18:12:44+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -9,7 +9,7 @@
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
    "fetched": 6,
-   "added": 3,
+   "added": 2,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 3,
+   "added": 4,
    "error": ""
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 15,
-   "added": 2,
+   "added": 3,
    "error": ""
   },
   {
@@ -58,8 +58,8 @@
    "type": "html",
    "url": "https://www.va.gov/opa/pressrel/",
    "status": "ok",
-   "fetched": 11,
-   "added": 0,
+   "fetched": 12,
+   "added": 1,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 4,
+   "added": 6,
    "error": ""
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://www.justice.gov/news",
    "status": "ok",
    "fetched": 11,
-   "added": 11,
+   "added": 10,
    "error": ""
   },
   {
@@ -180,6 +180,366 @@
    }
   },
   {
+   "date": "2026-12-18",
+   "title": "Qatar National Day",
+   "title_cn": "美国祝贺卡塔尔国庆，强调55年经贸与防务合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/qatar-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Qatar National Day Press Statement December 18, 2026 On behalf of the United States of America, I extend my warmest congratulations to His Highness Sheikh Tamim bin Hamad Al Thani, Amir of the State of Qatar, and to the Qatari people as they celebrate their National Day. Our cooperation – rooted in 55 years of strong commercial ties, joint diplomatic efforts, and a ",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥代表美国祝贺卡塔尔国庆，并致意埃米尔塔米姆。\n· 声明称美卡合作植根于55年经贸往来、外交协作与防务伙伴关系。\n· 美方期待在能源、技术、投资及中东安全稳定等领域深化合作。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Niger National Day",
+   "title_cn": "美国祝贺尼日尔共和国日66周年，强调经贸与反恐合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/niger-national-day/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Niger National Day Press Statement December 18, 2026 On behalf of the United States of America, I congratulate the people of Niger on the 66th celebration of Republic Day. The United States values the opportunity to deepen our economic partnership with Niger. Expanding trade and investment; creating jobs; and unlocking Niger’s potential in energy, security, and crit",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥就尼日尔共和国日66周年向尼日尔人民致贺。\n· 美方称愿扩大贸易投资、创造就业并拓展能源与关键矿产合作。\n· 声明称美方支持尼日尔领导反恐行动，共同追求更安全未来。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
+   "title_cn": "特朗普敦促国会通过《爱泼斯坦受害者权利法案》",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 特朗普呼吁国会通过替代EFTA 2.0的《爱泼斯坦受害者权利法案》。\n· 法案拟每年拨款400万美元，用于2027至2030财年档案公开。\n· 白宫称该方案加强人口贩运与性犯罪刑罚，并指EFTA 2.0违宪。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Congratulating Dominica’s Prime Minister Skerrit of Dominica",
+   "title_cn": "美国祝贺多米尼克总理斯凯里特赢得连任",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/congratulating-dominicas-prime-minister-skerrit-of-dominica/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Congratulating Dominica’s Prime Minister Skerrit of Dominica Press Statement December 17, 2026 The United States congratulates Prime Minister Roosevelt Skerrit on his electoral victory. We look forward to continuing to deepen our partnership with Dominica by advancing energy, infrastructure, trade, and investment opportunities that promote shared prosperity. We will",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥祝贺多米尼克总理罗斯福·斯凯里特赢得选举。\n· 美方称将继续在能源、基础设施、贸易与投资领域推进合作。\n· 声明称将加强公民安全与福祉协作，延续两国传统友谊。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Bhutan National Day",
+   "title_cn": "美国祝贺不丹国庆，期待深化经济合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/bhutan-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Bhutan National Day Press Statement December 16, 2026 On behalf of the United States of America, I extend warm wishes to the people of the Kingdom of Bhutan as you commemorate your national day on December 17. We value the close friendship between our two countries and look forward to strengthening economic prosperity for both our nations in the year ahead.",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥发表声明，就不丹12月17日国庆日致以良好祝愿。\n· 声明称美方珍视美不两国长久以来形成的紧密友好关系。\n· 美方表示期待在新一年增进美不两国经济繁荣与共同发展。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Russian National Sentenced to Over 8 Years in Federal Prison for Cyberattacks on Oil and Gas Infrastructure, Fraud and ID Theft",
+   "title_cn": "俄籍男子管网攻击及身份盗窃罪成，获刑逾8年",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 莫斯科男子列文斯基因共谋攻击油气设施等罪被判100个月。\n· 其于2025年5月认罪，承认共谋电汇欺诈等三项罪名。\n· 2025年2月至10月伙同Sector16攻击美乌等多国油气管控系统。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation",
+   "title_cn": "北卡男子因传播猴类虐待视频被判4年监禁",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/north-carolina-man-sentenced-4-years-prison-distributing-videos-depicting-monkey-torture-and",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 北卡州男子纳勒因共谋制作散布动物虐待视频被判4年监禁。\n· 其2023年从已被判刑108个月的德莱登处购买多段虐猴视频。\n· 纳勒还经营多个网络虐猴群组，向他人收取观看视频费用。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges",
+   "title_cn": "马拉松管道公司因原油泄漏同意支付逾700万美元罚金",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 马拉松管道公司同意支付逾700万美元民事罚款了结诉讼。\n· 2018年3月至2022年9月其管道四次破裂，泄漏约5800桶油。\n· 协议要求其参加伊利诺伊、印第安纳两州及环保署应急演练。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires",
+   "title_cn": "司法部与联邦贸易委员会就反向人才收购申报发声明",
+   "agency": "司法部",
+   "kind": "声明",
+   "url": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 司法部与联邦贸易委员会就反向人才收购的HSR申报发联合声明。\n· 声明称此类以非独家技术许可加雇佣员工的交易属资产收购。\n· 依《克莱顿法》第7条，达到门槛的交易须事前申报并守等待期。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean",
+   "title_cn": "希腊航运公司瞒报油污排放被判罚200万美元",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 希腊船舶管理公司Interunity因隐瞒含油污水排放被罚200万美元。\n· 涉其油轮“西米”号2026年5月至7月初行为，另处四年缓刑。\n· 船员绕开油水分离器，并向美海岸警卫队提交虚假油类记录簿。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
+   "title_cn": "前美国海军陆战队飞行员因向中国军队提供防务服务被引渡",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 前美海军陆战队飞行员、澳大利亚籍杜根被引渡至美国受审。\n· 其2017年9月被起诉，被控无许可向中国军方飞行员提供防务服务。\n· 起诉书指其2010至2012年培训航母起降，最高可判65年。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
+   "title_cn": "明州汇款公司前经营者承认替墨西哥贩毒集团洗钱",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 明尼苏达汇款公司前经营者布拉沃·马林认罪洗钱逾75万美元。\n· 其2023年2月至2026年2月替哈利斯科新一代集团转移毒资。\n· 手法为将每笔金额控制在1000美元以下并伪造发件人签名。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
+   "title_cn": "支付平台Block因反洗钱失职认罚9.64亿美元",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 司法部指控Block故意维持无效反洗钱程序违反《银行保密法》。\n· 公司签三年暂缓起诉协议，承认责任并缴罚没共计9.64亿美元。\n· 2019年11月至2023年3月其Cash App被用于诈骗洗钱等非法活动。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Agreement Reached Addressing Unlawful Detention in Louisiana",
+   "title_cn": "司法部与路易斯安那就非法超期羁押达成和解",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 司法部与路易斯安那州公共安全与惩教厅就超期羁押达成和解。\n· 协议了结2024年12月依《在押人员民权法》提起的诉讼。\n· 该州已更新羁押期限追踪与计算系统，美方撤诉但保留再诉权。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "3 Illegal Aliens from Mexico Sentenced for International Conspiracy to Smuggle Aliens from Canada into the United States",
+   "title_cn": "三名墨籍非法移民因从加拿大偷运人口获刑",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/3-illegal-aliens-mexico-sentenced-international-conspiracy-smuggle-aliens-canada-united",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 三名墨西哥籍非法移民因北方边境国际偷运人口案被判刑。\n· 迪亚斯-佩雷斯兄弟各获刑五年，迪亚斯-迪亚斯获刑两年三个月。\n· 该团伙经加拿大将数百名来自多国的非法移民带入美国。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Register Today: 2027 Alternative Fuels and Feedstocks Office Peer Review Meeting",
+   "title_cn": "能源部替代燃料与原料办公室2027年同行评审会开放注册",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/cmei/fuels/articles/register-today-2027-alternative-fuels-and-feedstocks-office-peer-review-meeting",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 能源部替代燃料与原料办公室将于2027年4月19至22日举行同行评审会。\n· 会议地点为弗吉尼亚州阿灵顿晶体城凯悦酒店，为期四天。\n· 早鸟注册2027年2月15日截止，会上以口头报告与海报评审项目。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Energy Department Moves to Strengthen Radiation Safety Standards",
+   "title_cn": "能源部拟逐步取消ALARA原则，修订辐射防护规则",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 能源部发布拟议规则，逐步取消“尽可能低”（ALARA）辐射防护原则。\n· 新框架改为以风险为导向的剂量限值与基于绩效的安全要求。\n· 公众可在《联邦公报》刊发后30天内提交对规则的意见。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Energy Department Awards $70 Million to Rebuild America’s Critical Minerals Workforce",
+   "title_cn": "能源部拨款7000万美元资助16所高校矿业人才培养",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 能源部向16所美国高校拨款7000万美元培养矿业与关键矿产人才。\n· 其中12所各获500万美元、4所各获250万美元，属PROSPECT计划。\n· 全美未来十年预计需新增约6000名采矿工程师，总投入至多1亿美元。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "WORST OF THE WORST: ICE Arrests Murderers, Violent Assailants, and Alien Smugglers",
+   "title_cn": "ICE通报逮捕五名重罪非法移民，涉谋杀与偷渡",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/17/worst-worst-ice-arrests-murderers-violent-assailants-and-alien-smugglers",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· ICE通报逮捕五名重罪非法移民，涉谋杀、加重伤害与偷运人口。\n· 五人分别来自古巴、萨尔瓦多、越南、墨西哥与柬埔寨。\n· 所涉罪行包括印第安纳州谋杀、新泽西州加重伤害与加州劫车。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "ICE Lodges Detainers for Two Indian Illegal Aliens Arrested in $200 Million NVIDIA Chip Cargo Theft in Southern California",
+   "title_cn": "ICE对两名涉2亿美元英伟达芯片窃案的印度籍移民发拘留令",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/17/ice-lodges-detainers-two-indian-illegal-aliens-arrested-200-million-nvidia-chip",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· ICE就两名印度籍非法移民涉2亿美元英伟达芯片窃案发拘留令。\n· 加州安大略市警方12月9日拦检失窃拖车，逮捕司机辛格并追回货物。\n· 另一嫌犯拉纳在帕姆代尔被捕，12月10日向拘留中心发留置令。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "ICE Arrests Haitian Illegal Alien Who Abandoned His Disabled Stepdaughter in a Moving Vehicle to Flee Law Enforcement",
+   "title_cn": "海地籍移民将残障继女弃于行驶车辆后逃跑被捕",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/17/ice-arrests-haitian-illegal-alien-who-abandoned-his-disabled-stepdaughter-moving",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· ICE圣迭戈执法时遭海地籍男子埃斯蒂文驾车撞击，其后将其逮捕。\n· 该男子将7岁自闭症非言语继女留在行驶车内后徒步逃离。\n· 其2023年2月获拜登政府合法入境后失去身份，现羁押待遣返。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "ARRESTED: ICE Arrests Child Rapist Released by Sanctuary Politicians in Fairfax County, Virginia",
+   "title_cn": "ICE逮捕费尔法克斯县庇护政策释放的儿童强奸嫌犯",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/17/arrested-ice-arrests-child-rapist-released-sanctuary-politicians-fairfax-county",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· ICE逮捕危地马拉籍非法移民塞哈-克韦多，其12月3日刚被定罪。\n· 其因持刀抢劫并绑架出租车司机，被认定绑架与持枪抢劫罪。\n· 费尔法克斯巡回法院拒绝撤销保释，ICE此前两次留置令被拒。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Angel Family Advent: Remembering Sarah Root",
+   "title_cn": "国安部追忆被非法移民酒驾撞亡的莎拉·鲁特",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/17/angel-family-advent-remembering-sarah-root",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 国安部将临期追忆被洪都拉斯籍非法移民酒驾撞亡的莎拉·鲁特。\n· 鲁特2016年1月31日遇害，时年21岁，前一日刚从大学毕业。\n· 肇事者梅希亚2026年2月在内布拉斯加州被判车辆杀人罪20年。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "VA completes leadership and management changes under Veterans Health Administration reorganization",
+   "title_cn": "退伍军人事务部完成医疗系统重组领导层调整",
+   "agency": "退伍军人事务部",
+   "kind": "新闻稿",
+   "url": "https://news.va.gov/press-room/va-leadership-change-under-vha-reorganization/",
+   "source": "Veterans Affairs",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 退伍军人事务部宣布完成医疗体系RISE重组后领导层架构。\n· 将18个退伍军人综合服务网络整合为5个，下辖18个健康服务区。\n· 覆盖近1300家医院与诊所，并合并数十套重复薪资与采购系统。"
+   }
+  },
+  {
    "date": "2026-12-16",
    "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
    "title_cn": "白宫发布G20迈阿密峰会成果清单，达成近7000亿美元协议",
@@ -222,6 +582,21 @@
     "at": "2026-12-16",
     "tier": "news",
     "body": "· 参议院通过《培育未来法》，众议院此前已一致通过该法案。\n· 该法为1999年设立的约翰·H·查菲寄养青年计划首次全面现代化。\n· 系第一夫人继《TAKE IT DOWN法》后推动通过的第二部立法。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Congressional Bill H.R. 185 Vetoed",
+   "title_cn": "特朗普否决H.R.185《爱泼斯坦档案透明法II》",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 特朗普将H.R.185《爱泼斯坦档案透明法II》退回众议院不予批准。\n· 其称已公开逾350万页爱泼斯坦文件，该法案将披露受害者隐私。\n· 否决理由包括违宪、削弱证人保护及允许州官员起诉联邦官员。"
    }
   },
   {
@@ -507,6 +882,21 @@
     "at": "2026-12-16",
     "tier": "news",
     "body": "· 国土安全部与司法部宣布就休斯敦第1-74号行政令提起诉讼。\n· 该令由市长于2026年11月6日签署，禁止警方联系ICE核实通缉令。\n· 官员称2025年1月至2026年12月9日得州ICE逮捕194605人。"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Angel Family Advent: Remembering Sheridan Gorman",
+   "title_cn": "国安部追忆被委内瑞拉籍移民枪杀的谢里丹·戈尔曼",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/16/angel-family-advent-remembering-sheridan-gorman",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-16",
+    "tier": "news",
+    "body": "· 国安部将临期追忆被委内瑞拉籍非法移民枪杀的谢里丹·戈尔曼。\n· 18岁的戈尔曼系洛约拉大学学生，2026年3月19日在密歇根湖码头遇害。\n· 嫌犯梅迪纳-梅迪纳2023年经得州入境后获释，曾因入店行窃被捕。"
    }
   },
   {
