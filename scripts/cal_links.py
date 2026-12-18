@@ -175,6 +175,9 @@ def explicit_domain(text):
 # 人工回填的精确链接：按 (日期, 标题) 命中后直接采用，规则不再覆盖。
 # 用于「已找到原文、且原文不是机构首页」的条目——回填时把 URL 与出处日期写进标签。
 OVERRIDES = {
+    ('2026-12-24', '联邦行政机构 12 月 24 日关闭（圣诞前夜）'): [
+        ('联邦公报 2026-25792（91 FR 83711，行政令 14444）', 'https://www.federalregister.gov/d/2026-25792'),
+    ],
     ('2027-01-01', '美国对尼加拉瓜 301 关税税率上调生效'): [
         ('联邦公报 2025-23892（90 FR 60850）', 'https://www.federalregister.gov/d/2025-23892'),
         ('USTR 2025-12-10 声明', 'https://ustr.gov/about/policy-offices/press-office/press-releases/2025/december/ustr-section-301-action-nicaraguas-acts-policies-and-practices-relating-labor-rights-human-rights'),
