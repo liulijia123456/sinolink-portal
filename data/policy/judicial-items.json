@@ -1,9 +1,27 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-17 10:03",
-  "count": 221,
+  "updated_at": "2026-12-18 19:18",
+  "count": 222,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-17",
+      "title": "Emily Tvrdy v. Michael Hilgers",
+      "url": "https://www.courtlistener.com/opinion/11448516/emily-tvrdy-v-michael-hilgers/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第八巡回上诉法院",
+      "summary": "court 1 denied Plaintiffs’ motion for a preliminary injunction. This Court affirms.",
+      "official_no": "",
+      "title_cn": "Tvrdy 诉 Hilgers（内布拉斯加居家分娩助产士禁令·宗教自由初步禁令）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-18",
+        "body": "2026年12月17日，第八巡回上诉法院（Smith 主笔）就 Tvrdy 诉 Hilgers 案作出判决，维持驳回初步禁令动议的裁定。原告 Tvrdy 与 Musilek 依基督教信仰主张在家分娩由持证助产护士协助，诉请禁止执行内布拉斯加州法「持证助产护士不得参与居家分娩」规定，依据州《第一自由法》、第一修正案宗教自由条款与第十四修正案正当程序条款。地区法院9月25日认定前两项主张无胜诉可能，驳回动议。\n\n上诉法院认为，针对州官员官方身份的《第一自由法》主张受第十一修正案阻却，该法未明确表示州接受联邦管辖；宗教自由条款主张亦无胜诉可能，该禁令属中立且普遍适用的法律，经合理性审查已足。正当程序主张未申请初步禁令，不在审理范围。\n\n本判决仅审查初步禁令要件，未对州法实体合宪性作终局判断。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-16",
@@ -14,13 +32,13 @@
       "agency": "第三巡回上诉法院",
       "summary": "interpretation of its regulations when engaging in notice-and-comment rulemaking post-Chevalier. See 52 Pa. Bull",
       "official_no": "",
-      "title_cn": "Reinig 诉 RBS Citizens 银行（按揭贷款专员佣金加班费计算，维持简易判决）",
-      "domain": "教育/劳动",
       "brief": {
         "at": "2026-12-17",
         "body": "第三巡回上诉法院于2026年12月16日就宾夕法尼亚州与马萨诸塞州前按揭贷款专员的集体诉讼作出判决，维持地区法院支持RBS Citizens银行的简易判决。合议庭由Bibas、Porter、Bove法官组成，Porter主笔。\n原告系两州前按揭贷款专员，主张银行按佣金计算加班费的方式违反《宾夕法尼亚州最低工资法》及麻省工资法；法院认定宾州仅要求每加班小时总报酬不低于佣金衍生正常费率的1.5倍，麻省要求时薪与加班费同已获佣金分开支付，银行的计算方式均符合要求。\n法院并指宾州最高法院Chevalier案仅处理固定工资的波动工时方法，明确未涉佣金计算；麻省Sutton案针对纯佣金预付制，地区法院已作区别。《公平劳动标准法》请求未列入上诉。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Reinig 诉 RBS Citizens 银行（按揭贷款专员佣金加班费计算，维持简易判决）",
+      "domain": "教育/劳动"
     },
     {
       "board": "judicial",
@@ -32,13 +50,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "veil of administrative secrecy and to open agency action to the light of public scrutiny.” ACLU v. DOJ",
       "official_no": "",
-      "title_cn": "政府监督项目诉美国司法部（FBI 非职业雇员记录 FOIA 检索充分性争议）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-17",
         "body": "哥伦比亚特区联邦地区法院于2026年12月16日公开Chutkan法官的备忘录意见，驳回司法部与政府监督项目（POGO）双方的即决判决动议，并将另行出具命令。\nPOGO于2025年2月就司法部及联邦调查局（FBI）非职业雇员、Schedule C雇员及特别政府雇员的任职与操守记录提出《信息自由法》申请，FBI最终仅公开一页、仅含一名雇员姓名，原告遂诉称检索不充分。\n法院认定司法部宣誓书未说明所用筛查代码及其选择理由，且其「仅检索到一份记录」的陈述与两份联合进展报告相矛盾；但也认为检索充分性应看方法而非结果，双方存在实质事实争议，原告未举出明显遗漏材料的迹象。",
         "tier": "note"
-      }
+      },
+      "title_cn": "政府监督项目诉美国司法部（FBI 非职业雇员记录 FOIA 检索充分性争议）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -50,13 +68,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "shutter the Goddard Library violated the Administrative Procedure Act (“APA”) and that the library closure",
       "official_no": "",
-      "title_cn": "威廉姆斯诉美国国家航空航天局（戈达德图书馆关闭与数据库停用，CSRA 排他审查致驳回起诉）",
-      "domain": "教育/劳动",
       "brief": {
         "at": "2026-12-17",
         "body": "哥伦比亚特区联邦地区法院于2026年12月16日公开Cooper法官的备忘录意见，准予国家航空航天局（NASA）驳回起诉动议，并驳回原告修改起诉状的申请。\n两名NASA关联科学家与代表戈达德太空飞行中心联邦雇员的工会起诉称，NASA 2026年1月关闭戈达德图书馆并暂停空间科学数据协调档案访问，违反《行政程序法》。\n法院认为图书馆与数据库属雇员日常履职的场所与资源，相关指控实质指向联邦雇佣的「工作条件」，应循《文官制度改革法》排他审查机制（特别检察官办公室—功绩制保护委员会—联邦巡回上诉法院），地区法院无管辖权；拟议修改仍围绕同一争点，且不足以合理主张局长知悉记录违法处置，修改无益。脚注另指即便有管辖权，涉数据库主张亦因缺乏终局机关行为而不成立。",
         "tier": "note"
-      }
+      },
+      "title_cn": "威廉姆斯诉美国国家航空航天局（戈达德图书馆关闭与数据库停用，CSRA 排他审查致驳回起诉）",
+      "domain": "教育/劳动"
     },
     {
       "board": "judicial",
@@ -68,13 +86,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "summary judgment in his favor, Dkt. 45; impose sanctions, Dkt. 45; and issue a permanent injunction, Dkt",
       "official_no": "",
-      "title_cn": "华盛顿诉 loanDepot 及房地美（房贷信托转让效力争议，缺乏原告资格被驳回）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-17",
         "body": "哥伦比亚特区联邦地区法院于2026年12月16日公开Cooper法官的意见，准予房地美（Freddie Mac）的驳回起诉动议，全案以有既判力方式驳回。\n自诉人华盛顿2021年以loanDepot贷款购房并签署信托契据，2025年2月该契据被转让给Shellpoint后提起确权之诉；法院此前已因缺乏原告资格驳回针对Shellpoint与loanDepot的起诉。\n本轮法院驳回复议申请，认定其并非转让行为当事方、亦非信托受益人，对转让效力缺乏原告资格，且即便有资格，转让未遵守信托协议亦不导致转让无效；并以未附拟议诉状、修改无法弥补资格瑕疵为由驳回修改申请，驳回其制裁请求，指出其引用的判例并不存在。",
         "tier": "note"
-      }
+      },
+      "title_cn": "华盛顿诉 loanDepot 及房地美（房贷信托转让效力争议，缺乏原告资格被驳回）",
+      "domain": "金融/保险"
     },
     {
       "board": "judicial",
