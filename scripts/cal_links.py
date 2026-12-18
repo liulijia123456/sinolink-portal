@@ -357,6 +357,43 @@ OVERRIDES = {
         ('USTR 格里尔声明（2026-12-14）', 'https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement'),
         ('美印临时双边贸易协定联合声明（USTR PDF，2026-12-14）', 'https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf'),
     ],
+    # 2026-12-19 批次：美哥贸易协定框架联合声明（钉死白宫原文）。
+    ('2026-12-16', '美哥发表互惠贸易协定框架联合声明'): [
+        ('白宫美哥互惠贸易协定框架联合声明（2026-12-16）', 'https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/'),
+    ],
+    # 2026-12-19 批次：待定面板——已结项移除两条，精化四条（链接钉死，防规则重算降级），新增三条。
+    ('2027-01-01', 'APEC 2027 领导人会议周（越南富国岛）'): [
+        ('APEC 2027 官网会议日历（领导人会议周列 11 月待确认）', 'https://apec2027.vn/en/meeting-calendar'),
+        ('APEC 官网', 'https://www.apec.org/'),
+        ('新华网（11-19 主办权移交）', 'http://www.news.cn/'),
+    ],
+    ('2026-12-16', '美加汽车与钢铁 50% 关税上调'): [
+        ('CTV 新闻 2026-12-09（美驻加大使称实施可能性高）', 'https://www.ctvnews.ca/world/trumps-tariffs/article/high-probability-us-ambassador-says-increased-auto-tariffs-are-coming-in-january'),
+        ('商务部转引路透社 2026-12-15（卡尼称不签不平等协议）', 'https://co.mofcom.gov.cn/jmxw/art/2026/art_dcfc94f6bb0e46a28b311f7c8e4db484.html'),
+    ],
+    ('2026-11-01', '中美对等降税清单落地'): [
+        ('商务部 11-26 例行新闻发布会（301 拟议措施已豁免清单产品）', 'https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html'),
+        ('USTR 11-25 新闻稿（拟议措施与豁免安排）', 'https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural'),
+    ],
+    ('2026-11-15', '中美 AI 政府间对话（第二轮）'): [
+        ('APEC 官网', 'https://www.apec.org/'),
+        ('白宫简报室', 'https://www.whitehouse.gov/briefing-room/'),
+        ('财政部', 'https://home.treasury.gov/'),
+    ],
+    ('2026-11-05', 'EXIM 重新授权立法进程'): [
+        ('Congress.gov', 'https://www.congress.gov/'),
+    ],
+    ('2026-12-18', '《2026 年农业、食品与国家安全法》签署成法'): [
+        ('美国参议院期刊新闻画廊 12-18 院会日志（H.R. 11270 88—9 通过）', 'https://www.periodicalpress.senate.gov/'),
+        ('H.R. 11270 立法进程（congress.gov）', 'https://www.congress.gov/bill/119th-congress/house-bill/11270'),
+        ('路透社 2026-12-18（参院 88—9 通过并送总统，雅虎财经转载）', 'https://www.yahoo.com/news/politics/articles/us-senate-passes-farm-bill-155743843.html'),
+    ],
+    ('2026-12-18', 'CBP 开放小额进口商 IEEPA 关税退税系统'): [
+        ('路透社 2026-12-18（政府同意 60 日内向小进口商开放退税系统，雅虎财经转载）', 'https://finance.yahoo.com/economy/policy/articles/us-agrees-extend-trump-tariff-201338578.html'),
+    ],
+    ('2026-12-16', '美哥互惠贸易协定签署生效'): [
+        ('白宫美哥互惠贸易协定框架联合声明（2026-12-16）', 'https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/'),
+    ],
 }
 
 
