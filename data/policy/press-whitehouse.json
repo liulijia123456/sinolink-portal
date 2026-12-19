@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-18T18:12:44+08:00",
+ "updated_at": "2026-12-19T08:19:07+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -9,7 +9,7 @@
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
    "fetched": 6,
-   "added": 2,
+   "added": 1,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 4,
+   "added": 7,
    "error": ""
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 15,
-   "added": 3,
+   "added": 1,
    "error": ""
   },
   {
@@ -59,7 +59,7 @@
    "url": "https://www.va.gov/opa/pressrel/",
    "status": "ok",
    "fetched": 12,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 6,
+   "added": 4,
    "error": ""
   },
   {
@@ -88,8 +88,8 @@
    "type": "html",
    "url": "https://www.justice.gov/news",
    "status": "ok",
-   "fetched": 11,
-   "added": 10,
+   "fetched": 12,
+   "added": 7,
    "error": ""
   },
   {
@@ -181,6 +181,66 @@
   },
   {
    "date": "2026-12-18",
+   "title": "United States Announces $5.9 Billion in Commercial Deals and Commitments at the U.S.-Africa Business Summit",
+   "title_cn": "美国在美非商业峰会宣布59亿美元商业协议与承诺",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-announces-5-9-billion-in-commercial-deals-and-commitments-at-the-u-s-africa-business-summit/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman United States Announces $5.9 Billion in Commercial Deals and Commitments at the U.S.-Africa Business Summit Fact Sheet December 18, 2026 From December 6 to 9, more than 2,600 U.S. and African public- and private-sector leaders gathered in Port Louis, Mauritius, for the 18 th U.S.-Africa Business Summit, co-hosted by the Corporate Council on Africa and the Government of Maur",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 峰会12月6日至9日在毛里求斯路易港举行，逾2600名美非政商代表与会。\n· 美方由政治事务副国务卿胡克率48人代表团，含九个联邦机构高级官员。\n· 峰会促成59亿美元新交易与融资承诺，较上届增加19亿美元。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Terrorist Designation of Maniac Murder Cult",
+   "title_cn": "美国将“疯子谋杀教派”列为外国恐怖组织及全球恐怖分子",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/terrorist-designation-of-maniac-murder-cult/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Terrorist Designation of Maniac Murder Cult Press Statement December 18, 2026 Today, the Department of State is announcing the designation of the Maniac Murder Cult (MMC) as a Foreign Terrorist Organization (FTO) and a Specially Designated Global Terrorist (SDGT). MMC is a transnational nihilistic violent extremist (NVE) group that operates predominately online whil",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国务院12月18日宣布将“疯子谋杀教派”（MMC）列为外国恐怖组织与特别指定全球恐怖分子。\n· MMC系跨国虚无主义暴力极端组织，主要在线上活动并在多地实施暴力行为。\n· 该组织头目因策划纽约跨年夜毒糖袭击今年5月获刑15年，2025年曾煽动田纳西校园枪击。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Strengthening U.S. Open Skies Civil Aviation Partnerships in Africa",
+   "title_cn": "美国在非洲新增斯威士兰、津巴布韦两个开放天空伙伴",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/strengthening-u-s-open-skies-civil-aviation-partnerships-in-africa/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Strengthening U.S. Open Skies Civil Aviation Partnerships in Africa Media Note December 18, 2026 The U.S. delegation to the eighteenth International Civil Aviation Organization (ICAO) Air Services Negotiation Event (ICAN2026) expanded the network of U.S. Open Skies partners in Africa by initialing new Open Skies agreements with the Kingdom of Eswatini and the Republic of Zi",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 美国在ICAN2026与斯威士兰、津巴布韦草签开放天空协定，同刚果（金）、尼日利亚签讨论纪要。\n· ICAN2026于12月7日至11日在赤道几内亚马拉博举行，65国代表团与会，含36个非洲国家。\n· 两国将成为美国第140、141个、非洲第32、33个开放天空伙伴，并系美与两国首份现代航空协定。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Sanctioning Iran’s Trade in Petroleum Products and Petrochemical Products",
+   "title_cn": "美国制裁伊朗石油及石化产品贸易相关目标",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Sanctioning Iran’s Trade in Petroleum Products and Petrochemical Products Press Statement December 18, 2026 Today, the United States imposed sanctions on several targets involved in Iran’s petroleum products and petrochemical products trade. The Iranian regime uses illicit funds generated from such trade to attack its neighbors, support terro",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国务院12月18日宣布制裁涉伊朗石油产品与石化产品贸易的多个目标。\n· 制裁对象包括一名报关代理、一家船务代理、两家船舶管理公司、三名个人及一艘船舶。\n· 国务院另制裁八家实体和一名个人，均依第13846号行政令，属“经济弃儿行动”。"
+   }
+  },
+  {
+   "date": "2026-12-18",
    "title": "Qatar National Day",
    "title_cn": "美国祝贺卡塔尔国庆，强调55年经贸与防务合作",
    "agency": "国务院",
@@ -210,6 +270,231 @@
    }
   },
   {
+   "date": "2026-12-18",
+   "title": "Modernizing U.S. Space-Related Export Controls: Updates to Categories IV and XV of the U.S. Munitions List (USML)",
+   "title_cn": "美国修订军品清单第四与第十五类航天出口管制",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Modernizing U.S. Space-Related Export Controls: Updates to Categories IV and XV of the U.S. Munitions List (USML) Fact Sheet December 18, 2026 The Department of State partnered with the Departments of War and Commerce to modernize U.S. export controls on space technologies. The Department of State issued an interim final rule that revises the International Traffic in Arms R",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国务院12月18日发布临时最终规则，修订《国际武器贸易条例》对火箭、发射系统及航天器的管制。\n· 规则从美国军品清单移除多类不再具关键军事优势的项目，新增多项许可豁免并作有限增列。\n· 该规则属国务院“90天ITAR冲刺”，支持第14268号行政令，移出项目或改由商务部管制清单管理。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Further Sanctions on the Cuban Regime’s Financial Facilitators and Economic Enablers",
+   "title_cn": "国务卿宣布依第14404号令扩大制裁古巴个人与实体",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Further Sanctions on the Cuban Regime’s Financial Facilitators and Economic Enablers Press Statement December 18, 2026 Today, pursuant to President Trump’s Executive Order (E.O.) 14404, “Imposing Sanctions on Those Responsible for Repression in Cuba and for Threats to United States National Security and Foreign Policy,” I am sanctioning five individuals and 11 entit",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥12月18日宣布依第14404号行政令制裁古巴5名个人与11家实体。\n· 制裁针对维持古巴金融服务业、工业制造与能源部门控制的个人与实体。\n· 鲁比奥称美方不容许距本土不足百英里的政权窝藏敌对外国军事与情报设施。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Further Sanctions on the Cuban Regime’s Financial Facilitators and Economic Enablers – Fact Sheet",
+   "title_cn": "事实清单：美国制裁古巴11家实体与5名个人",
+   "agency": "国务院",
+   "kind": "事实清单",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers-fact-sheet/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Further Sanctions on the Cuban Regime’s Financial Facilitators and Economic Enablers – Fact Sheet Fact Sheet December 18, 2026 Today, the Department of State is designating 11 entities and five individuals to further the Trump Administration’s comprehensive push to end the Cuban regime’s malign activities, both in Cuba and across our hemisphere. This action includes targets",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国务院12月18日依据第14404号行政令，指定11家实体与5名个人，涉古巴金融、制造与能源领域。\n· 金融领域11个目标含总部位于英国、古巴央行控股的HAVIN银行及其董事长等高管。\n· 名单还包括两家古巴国有制造企业，以及进口分销中国太阳能板的两家实体和CUPET子公司。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
+   "title_cn": "华盛顿州男子因传播、持有儿童性虐待材料被判17年",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 司法部宣布，华盛顿州东区联邦法院判处59岁的杰伊·芬奇17年监禁及终身监管释放。\n· 芬奇被认定在公开网站积极发布并传播儿童性虐待材料，执法人员在其硬盘查获数十个系列。\n· 联邦调查局在其住所及俄勒冈州另一服务器托管公司执行搜查，芬奇承认电脑存有数百份材料。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
+   "title_cn": "弗吉尼亚州男子认罪承认洗钱共谋侵吞科威特使馆医疗资金",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 66岁弗吉尼亚州福尔斯彻奇前居民侯赛因·奥斯曼认罪，承认参与洗钱共谋侵吞科威特使馆医疗资金。\n· 奥斯曼等人以空壳公司冒名提交虚假医疗索赔，使馆卫生办因此支付逾150万美元。\n· 奥斯曼系五名共犯中最后落网者，自埃及被押解回美，量刑定于2027年5月6日，最高20年。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Two Charged in $21M Tax Refund Fraud Scheme",
+   "title_cn": "两人因涉2100万美元虚假退税欺诈被联邦起诉",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 纽约东区联邦大陪审团起诉北卡州埃尔-贝伊与新泽西州格拉斯哥，指控共谋骗取退税。\n· 2016至2019年二人以虚构信托名义申报多份虚假税表，每份申请25万美元退税。\n· 在收到逾100万美元退税款后又申报每份250万美元税表，合计申报逾2100万美元。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
+   "title_cn": "塞内加尔裔商人认罪承认行贿以获取塞内加尔土地",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 47岁塞内加尔籍男子阿马杜·迪亚洛认罪，承认违反《反海外腐败法》行贿塞官员以获土地。\n· 2018年11月他出资安排塞内加尔官员赴美机票、橙县豪华酒店及湖人队比赛直升机。\n· 2015至2019年他以投资为名骗取11名投资者约188万美元，量刑定于2027年2月3日。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Minnesota Man Pleads Guilty to Receipt and Possession of Child Sexual Abuse Material",
+   "title_cn": "明尼苏达州男子认罪承认通过网络接收并持有儿童色情材料",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-receipt-and-possession-child-sexual-abuse-material",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 明尼苏达州明尼阿波利斯56岁男子里克·麦卡利斯特认罪，承认接收并持有儿童色情材料。\n· 法院文件称其十余年来利用暗网技术在网上侵害儿童，执法人员查获多台存储设备。\n· 设备内含数千份色情图像与视频文件，涉及青春期前未成年人，最高可判40年监禁。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
+   "title_cn": "洛杉矶女子认罪承认伪造签名实施900万美元化验欺诈",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 洛杉矶63岁女子布伦达·洛佩斯认罪，承认伪造医师签名向联邦医保申报化验费用。\n· 她盗用四名前执业医师姓名与签名，并冒用受益人信息及本人和员工样本虚开化验单。\n· 实验室据此向联邦医保开票约908.7万美元、实收约211.8万美元，量刑定于2027年5月7日。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Justice Department and Education Department Secure Agreement Reforming Special School District of St. Louis’s Seclusion and Restraint Practices",
+   "title_cn": "司法部与教育部促使圣路易斯特殊学区改革约束与隔离做法",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-and-education-department-secure-agreement-reforming-special-school",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 司法部民权司与教育部民权办公室12月18日宣布与密苏里州圣路易斯特殊学区达成协议。\n· 协议要求学区禁止使用隔离做法并改革约束措施，包括禁止危险且不必要的仰卧约束。\n· 司法部调查发现该学区将约束与隔离常态化使用，学区此前已禁止隔离与仰卧约束。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "DOE’s MARVEL Microreactor Achieves Criticality at Idaho National Laboratory",
+   "title_cn": "能源部MARVEL微堆在爱达荷国家实验室实现首次临界",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 能源部12月17日宣布，MARVEL微型反应堆在爱达荷国家实验室达到零功率临界。\n· 该堆位于实验室瞬态反应堆测试设施，以无冷却剂循环的干态实现首次自持链式反应。\n· 项目依托微型反应堆计划，2025年已选出五个首批实验项目，涵盖自主控制与核能海水淡化。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Violent Assailants",
+   "title_cn": "最恶劣者通报：ICE逮捕五名涉谋杀等重罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/18/worst-worst-ice-arrests-murderers-pedophiles-and-violent-assailants",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国土安全部12月18日通报，ICE于12月17日逮捕五名有重罪前科的非法移民。\n· 多米尼加籍努涅斯涉加重过失杀人，墨西哥籍丰塞卡-埃尔南德斯与克鲁斯-罗莫分涉杀人未遂、猥亵儿童。\n· 墨西哥籍鲁伊斯-菲格罗亚涉二级袭击与入室盗窃，哥伦比亚籍巴伦西亚-普拉萨涉可卡因分销。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "ICE Arrests Violent Agitator Who Kicked ICE Officer in the Head During Legal Arrest",
+   "title_cn": "加州男子因踢伤ICE执法人员面部被逮捕并遭联邦起诉",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/18/ice-arrests-violent-agitator-who-kicked-ice-officer-head-during-legal-arrest",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国土安全部通报，ICE洛杉矶东南部12月5日逮捕一名秘鲁籍非法移民时遭驾车者抵抗。\n· 旁观者、美国公民伊格纳西奥·卢纳-纳瓦捡起掉落执法记录仪并踢中警员面部致其眩晕。\n· HSI于12月17日将其逮捕，联邦大陪审团以袭击联邦执法人员致伤罪起诉，最高可判20年。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "DHS Condemns Mural Projected onto ICE Building in California Depicting Hanging ICE Officer",
+   "title_cn": "国土安全部谴责加州ICE大楼外墙被投射绞死执法人员图像",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/18/dhs-condemns-mural-projected-ice-building-california-depicting-hanging-ice-officer",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国土安全部12月18日谴责活动人士12月14日向洛杉矶一处ICE设施外墙投射仇恨暴力图像。\n· 投射画面高十层楼，先为侮辱性文字，后为执法人员被绞索吊起摆动的动画。\n· 部长马林表示将追查并起诉责任人，并称ICE执法人员遭袭击事件增幅超过1600%。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Angel Family Advent: Christmas for Dalilah Coleman After Being Permanently Injured by an Illegal Alien Truck Driver",
+   "title_cn": "国土安全部天使家庭降临节系列致敬重伤女童达莉拉",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/18/angel-family-advent-christmas-dalilah-coleman-after-being-permanently-injured",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 国土安全部12月18日发布天使家庭降临节系列，致敬2024年车祸中永久受伤的达莉拉·科尔曼。\n· 2024年6月20日，时年5岁的达莉拉因一名印度籍非法移民驾驶半挂车追尾引发六车连环相撞受重伤。\n· 她昏迷三周、住院治疗六个月，需终身康复治疗，将于12月29日迎来八岁生日。"
+   }
+  },
+  {
    "date": "2026-12-17",
    "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
    "title_cn": "特朗普敦促国会通过《爱泼斯坦受害者权利法案》",
@@ -222,6 +507,21 @@
     "at": "2026-12-17",
     "tier": "news",
     "body": "· 特朗普呼吁国会通过替代EFTA 2.0的《爱泼斯坦受害者权利法案》。\n· 法案拟每年拨款400万美元，用于2027至2030财年档案公开。\n· 白宫称该方案加强人口贩运与性犯罪刑罚，并指EFTA 2.0违宪。"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Presidential Message on Wright Brothers Day",
+   "title_cn": "总统就莱特兄弟日发表文告，纪念人类首次动力飞行",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-17",
+    "tier": "news",
+    "body": "· 特朗普总统12月17日发表文告，纪念1903年莱特兄弟在北卡罗来纳州基蒂霍克实现首次动力飞行。\n· 文告称首次飞行仅持续12秒、飞行120英尺，当日最远达到852英尺。\n· 文告提及政府通过《工薪家庭减税法案》投入125亿美元建设空管系统，并解除陆上超音速飞行禁令。"
    }
   },
   {
