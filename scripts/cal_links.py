@@ -394,6 +394,15 @@ OVERRIDES = {
     ('2026-12-16', '美哥互惠贸易协定签署生效'): [
         ('白宫美哥互惠贸易协定框架联合声明（2026-12-16）', 'https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/'),
     ],
+    # 2026-12-20 批次：众院芯片法案表决（院会周表 + Politico 现场报道）、特埃海湖庄园会晤（Axios 转载 + 耶邮转引）。
+    ('2026-12-21', '众议院表决五项芯片出口管制法案'): [
+        ('众议院多数党领袖办公室周表（2026-12-18 发布，12-21 当周）', 'https://www.majorityleader.gov/schedule/weekly-schedule.htm'),
+        ('Politico 2026-12-18（House sets Monday votes on chip export controls）', 'https://www.politico.com/live-updates/2026/12/18/congress'),
+    ],
+    ('2026-12-22', '特朗普在海湖庄园会见以色列总理艾森科特'): [
+        ('Axios 2026-12-19（特朗普首次会晤艾森科特议程，雅虎新闻转载）', 'https://www.yahoo.com/news/politics/articles/axios-trump-gauge-eisenkot-iran-154133806.html'),
+        ('《耶路撒冷邮报》2026-12-19（转引 Axios：会晤定于 12-22）', 'http://app.jpost.com/israel-news/politics-and-diplomacy/article-918690'),
+    ],
 }
 
 
