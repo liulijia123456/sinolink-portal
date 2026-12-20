@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-19T08:19:07+08:00",
+ "updated_at": "2026-12-20T08:16:39+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 7,
+   "added": 2,
    "error": ""
   },
   {
@@ -48,8 +48,8 @@
    "type": "html",
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
-   "fetched": 15,
-   "added": 1,
+   "fetched": 14,
+   "added": 3,
    "error": ""
   },
   {
@@ -57,10 +57,10 @@
    "name": "Veterans Affairs",
    "type": "html",
    "url": "https://www.va.gov/opa/pressrel/",
-   "status": "ok",
-   "fetched": 12,
+   "status": "error",
+   "fetched": 0,
    "added": 0,
-   "error": ""
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
   },
   {
    "agency": "国土安全部",
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 4,
+   "added": 0,
    "error": ""
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://www.justice.gov/news",
    "status": "ok",
    "fetched": 12,
-   "added": 7,
+   "added": 1,
    "error": ""
   },
   {
@@ -177,6 +177,111 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "title": "United States Welcomes Japan’s Adoption of Revised Three Strategic Documents",
+   "title_cn": "美国欢迎日本通过修订后的三份战略文件",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman United States Welcomes Japan’s Adoption of Revised Three Strategic Documents Press Statement December 19, 2026 The United States welcomes Japan’s adoption of its revised Three Strategic Documents – the National Security Strategy, National Defense Strategy, and Defense Buildup Program. Japan’s commitment to strengthening its defense capabiliti",
+   "brief": {
+    "at": "2026-12-19",
+    "tier": "news",
+    "body": "· 美国欢迎日本通过修订后的《国家安全战略》《国家防卫战略》《防卫力整备计划》三份文件。\n· 声明称赞日本首相高市早苗强化防卫、承担更多地区安全责任的领导作用。\n· 声明称对日防卫承诺坚如磐石，将继续推进自由开放印太的和平、稳定与繁荣。"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States",
+   "title_cn": "助理国务卿迪伦·约翰逊就索马里难民遣返行动发表声明",
+   "agency": "国务院",
+   "kind": "声明",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States Media Note December 18, 2026 Tonight, Secretary Marco Rubio using authorities granted in the Immigration and Nationality Act, determined that Somali nationals who were admitted to the United States as refugees but fa",
+   "brief": {
+    "at": "2026-12-19",
+    "tier": "news",
+    "body": "· 国务院称鲁比奥依《移民与国籍法》认定，未获永久居留权的索马里难民带来严重不利外交后果。\n· 该认定使国土安全部可对数千名未融入美国社会的索马里籍人士启动遣返程序。\n· 声明援引特朗普去年第10949号公告，称索马里境内恐怖主义威胁持续存在。"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
+   "title_cn": "尼日利亚籍男子被控三项入籍欺诈罪名",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-19",
+    "tier": "news",
+    "body": "· 佐治亚州北区联邦大陪审团以三项罪名起诉尼日利亚籍男子奥洛莫，涉非法取得国籍。\n· 起诉书指其2023年2月在拜登政府时期入籍，申请中隐瞒同时与多名女性结婚等情况。\n· 起诉书还指其为一名不符合资格者非法取得国籍；定罪后可撤销其入籍并没收所得。"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Trump Administration Keeps Indiana Coal Electric Generating Units Operating to Support Grid Reliability",
+   "title_cn": "特朗普政府延长印第安纳两座燃煤电厂运行紧急令",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-19",
+    "tier": "news",
+    "body": "· 能源部长赖特发布紧急令，要求NIPSCO与MISO等保障印第安纳两座燃煤电厂机组运行。\n· 涉事沙弗与卡利两座电厂部分机组原定2025年底关停，合计铭牌容量逾950兆瓦。\n· 紧急令自2026年12月19日生效至2027年3月18日，原令于2025年12月23日发布。"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Trump Administration Keeps Colorado Coal-Fired Electric Generating Unit Available to Mitigate Blackout Risks",
+   "title_cn": "特朗普政府保留科罗拉多燃煤机组可用以降低停电风险",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/trump-administration-keeps-colorado-coal-fired-electric-generating-unit-available-mitigate",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-19",
+    "tier": "news",
+    "body": "· 能源部长赖特发布紧急令，确保科罗拉多州克雷格电站1号机组可继续运行以防停电。\n· 该机组原定2025年底关停，铭牌容量逾446兆瓦，2026年1月至9月发电77,260兆瓦时。\n· 紧急令要求西南电力池必要时对1号机组采取经济调度，有效期至2027年3月24日。"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Energy Department Keeps Minnesota Coal Plant Online to Prevent Blackouts",
+   "title_cn": "能源部令明尼苏达燃煤电厂继续并网运行以防停电",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-19",
+    "tier": "news",
+    "body": "· 能源部长赖特发布紧急令，要求北方州电力与MISO确保明尼苏达州舍本县电站1号机组可用。\n· 该电站两台燃煤机组合计铭牌容量1,703兆瓦，1号机组原定2026年关停。\n· 紧急令自2026年12月31日生效至2027年3月31日，MISO须采取经济调度。"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+   "title_cn": "事实清单：特朗普政府终止索马里籍人士难民身份",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-18",
+    "tier": "news",
+    "body": "· 白宫事实清单称，国务院宣布的行动为国土安全部遣返逾4,440名索马里籍难民铺路。\n· 事实清单称索马里政府失去对大片领土控制，无法可靠核实身份与签发合法护照。\n· 文件提及特朗普2025年公告限制索马里人旅行，并称已终止索马里人临时保护身份。"
    }
   },
   {
