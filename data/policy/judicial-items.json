@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-19 09:58",
+  "updated_at": "2026-12-20 10:00",
   "count": 226,
   "items": [
     {
@@ -14,13 +14,13 @@
       "agency": "第一巡回上诉法院",
       "summary": "discussion of the updates to § 404.935 in its final rule notice, the agency acknowledged",
       "official_no": "",
-      "title_cn": "Warren 诉 Bisignano（社会保障审后职业专家证据期限）",
-      "domain": "社会保障",
       "brief": {
         "at": "2026-12-19",
         "body": "第一巡回上诉法院维持社会保障局对残疾保险津贴与补充保障收入申请的否决。申请人方在听证后将职业专家宣誓书迟交一日，行政法法官依听证时设定并延至2021年8月3日的期限未予采纳；申请人援引SSR 96-9p脚注主张在裁决作出前可随时补充职业专家证据。法院认定HALLEX I-2-7-20与20 C.F.R. § 404.935授权行政法法官设定审后证据期限，该脚注须结合整体政策理解，不构成随时提交的例外；在未申请延期且无正当理由时，拒绝采纳逾期证据属权限之内。法院并指出期限适用虽显严苛，仍须依现行法律与文本裁判，故维持原判。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Warren 诉 Bisignano（社会保障审后职业专家证据期限）",
+      "domain": "社会保障"
     },
     {
       "board": "judicial",
@@ -32,13 +32,13 @@
       "agency": "哥伦比亚特区巡回上诉法院",
       "summary": "finding and reparations calculation were not arbitrary and capricious. We deny the petitions for review",
       "official_no": "",
-      "title_cn": "汉堡南美航运公司诉联邦海事委员会（海运承运人赔偿裁决与行政裁决合宪性）",
-      "domain": "交通",
       "brief": {
         "at": "2026-12-19",
         "body": "哥伦比亚特区巡回上诉法院驳回汉堡南美航运与OJ Commerce针对联邦海事委员会裁决的两份复审申请。海运承运人汉堡南美在2020至2021年运输200个集装箱的服务合同下违约并退出续约谈判，委员会认定其构成《航运法》下的报复与不合理拒绝交易，核定损失8,781,903.07美元并因明知故犯加倍，合计裁定赔偿17,563,806.14美元。法院认为国会对对外海运贸易享有全权，由委员会先行裁决不违反第三条与第七修正案；责任认定与赔偿计算亦非任意专断。汉堡南美关于应由陪审团审理及赔偿过高的主张、OJ Commerce关于赔偿不足的主张均未获支持。",
         "tier": "note"
-      }
+      },
+      "title_cn": "汉堡南美航运公司诉联邦海事委员会（海运承运人赔偿裁决与行政裁决合宪性）",
+      "domain": "交通"
     },
     {
       "board": "judicial",
@@ -50,13 +50,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "States’ immigration system under the Administrative Procedure Act (APA) and the Fifth Amendment. This",
       "official_no": "",
-      "title_cn": "Luna Gutierrez 诉 Noem（关塔那摩移民拘留政策）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-19",
         "body": "哥伦比亚特区联邦地区法院就关塔那摩移民拘留政策作出部分简易判决。经认证的集体为在美国境内被捕、被令遣返而现于或将被押于关塔那摩的非公民；原告不争遣返令与羁押本身，仅挑战政府把关塔那摩用作常规移民拘留设施的政策。法院认定《移民与国籍法》只授权在美国及其列明属地内执行遣返拘留，未授权在境外羁押待遣返者；决定记录亦未解释为何选择关塔那摩而非境内设施、未考虑明显替代方案，属任意专断。法院撤销该政策并宣告其缺乏法律授权，准许原告部分简易判决、驳回被告交叉动议。原案名中的Noem系前任部长，文书注明依规则25(d)由现任部长替代。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Luna Gutierrez 诉 Noem（关塔那摩移民拘留政策）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -68,13 +68,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "Immigration Services pro se under the Administrative Procedure Act. He challenges the denial of his 2020",
       "official_no": "",
-      "title_cn": "Gicharu 诉 Garland（宗教工作者特殊移民资格申请）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-19",
         "body": "哥伦比亚特区联邦地区法院就一名已遣返肯尼亚的原告自行提起的《行政程序法》之诉作出判决。原告挑战美国公民与移民服务局驳回其2020年宗教工作者特殊移民（I-360）申请，该资格是申请优先移民签证的前提；政府主张《移民与国籍法》排除地区法院管辖，法院认定其享有管辖权，但支持政府关于简易判决的备位请求。法院认为行政上诉办公室认定申请人未证明拟雇用宗教组织有意图且有财力支付薪酬，证据显示该教会以申请人住所为址、未通过实地核查且成员说法矛盾；规章不允许以申请人个人储蓄替代雇主薪酬证明。政府获简易判决，原告请求被驳回。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Gicharu 诉 Garland（宗教工作者特殊移民资格申请）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
