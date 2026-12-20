@@ -262,9 +262,9 @@ OVERRIDES = {
         ('《宪法》第二十修正案（Constitution Annotated）', 'https://constitution.congress.gov/browse/amendment-20/'),
     ],
     ('2027-03-17', 'FISA 第 702 条既有监控授权届满'): [
-        ('众议院书记官表决记录第 142 号（2026-04-29）', 'https://clerk.house.gov/Votes/2026142'),
-        ('S. 1318 立法进程（congress.gov）', 'https://www.congress.gov/bill/119th-congress/senate-bill/1318'),
-        ('布伦南司法中心 11-16（3 月 17 日前完成续期即不断档）', 'https://www.brennancenter.org/our-work/research-reports/section-702-surveillance-will-not-lapse-if-reauthorized-march-17-2027'),
+        ('美国参议院书记官 Record Vote 339（2026-12-20，S. 1353 六个月延期 73—25）', 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.htm'),
+        ('S. 1353 立法进程（congress.gov，12-20 参院通过众院修正案）', 'https://www.congress.gov/bill/119th-congress/senate-bill/1353'),
+        ('美联社 2026-12-20（两院通过六个月延期送总统）', 'https://apnews.com/article/congreso-espionaje-vigilancia-ley-fisa-21cc87e73bf8da13702927a30f9beadb'),
     ],
     ('2027-01-10', '中美关税休战延期期满'): [
         ('联邦公报 91 FR 72608（造船 301 暂停延至 2027-01-09）', 'https://www.federalregister.gov/citation/91-FR-72608'),
@@ -381,7 +381,8 @@ OVERRIDES = {
         ('财政部', 'https://home.treasury.gov/'),
     ],
     ('2026-11-05', 'EXIM 重新授权立法进程'): [
-        ('Congress.gov', 'https://www.congress.gov/'),
+        ('S. 5985 立法进程（12-16 两院通过、12-18 呈递总统）', 'https://www.congress.gov/bill/119th-congress/senate-bill/5985'),
+        ('白宫总统行动（签署记录）', 'https://www.whitehouse.gov/presidential-actions/'),
     ],
     ('2026-12-18', '《2026 年农业、食品与国家安全法》签署成法'): [
         ('美国参议院期刊新闻画廊 12-18 院会日志（H.R. 11270 88—9 通过）', 'https://www.periodicalpress.senate.gov/'),
@@ -396,12 +397,30 @@ OVERRIDES = {
     ],
     # 2026-12-20 批次：众院芯片法案表决（院会周表 + Politico 现场报道）、特埃海湖庄园会晤（Axios 转载 + 耶邮转引）。
     ('2026-12-21', '众议院表决五项芯片出口管制法案'): [
+        ('S. 6088 立法进程（参院 12-20 一致同意通过，congress.gov）', 'https://www.congress.gov/bill/119th-congress/senate-bill/6088'),
         ('众议院多数党领袖办公室周表（2026-12-18 发布，12-21 当周）', 'https://www.majorityleader.gov/schedule/weekly-schedule.htm'),
         ('Politico 2026-12-18（House sets Monday votes on chip export controls）', 'https://www.politico.com/live-updates/2026/12/18/congress'),
     ],
     ('2026-12-22', '特朗普在海湖庄园会见以色列总理艾森科特'): [
         ('Axios 2026-12-19（特朗普首次会晤艾森科特议程，雅虎新闻转载）', 'https://www.yahoo.com/news/politics/articles/axios-trump-gauge-eisenkot-iran-154133806.html'),
         ('《耶路撒冷邮报》2026-12-19（转引 Axios：会晤定于 12-22）', 'http://app.jpost.com/israel-news/politics-and-diplomacy/article-918690'),
+    ],
+    # 2026-12-21 批次：NDAA 未成法致军人奖金与特殊津贴授权届满（参院书记官表决页 + 星条旗报）；
+    # 待定面板新增 FISA 702 六个月延期签署、改名后的 NDAA 立法进程（均钉死一手链接）。
+    ('2026-12-31', '逾 30 项军人奖金与特殊津贴授权届满'): [
+        ('参议院书记官 Roll Call 340（2026-12-20，S. 4784 推进动议 56—42 未过）', 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm'),
+        ('S. 4784 立法进程（congress.gov）', 'https://www.congress.gov/bill/119th-congress/senate-bill/4784'),
+        ('《星条旗报》2026-12-18（逾 30 项军人奖金与特殊津贴 12-31 届满）', 'https://www.stripes.com/theaters/us/2026-12-18/ndaa-military-bonus-pay-23795530.html'),
+    ],
+    ('2026-12-20', 'FISA 第 702 条六个月延期法案（S. 1353）签署'): [
+        ('美国参议院书记官 Record Vote 339（2026-12-20，73—25）', 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.htm'),
+        ('S. 1353 立法进程（congress.gov）', 'https://www.congress.gov/bill/119th-congress/senate-bill/1353'),
+        ('Politico 2026-12-20（参院通过六个月延期送总统）', 'https://www.politico.com/news/2026/12/20/senate-approves-6-month-spy-power-renewal-01222167'),
+    ],
+    ('2026-11-09', '2027 财年国防授权法（NDAA）立法进程'): [
+        ('H.R. 8800 立法进程（FY27 国防授权法，众院 07-22 通过）', 'https://www.congress.gov/bill/119th-congress/house-bill/8800'),
+        ('S. 4784 立法进程（参院 12-20 推进动议 56—42 未过）', 'https://www.congress.gov/bill/119th-congress/senate-bill/4784'),
+        ('参议院书记官 Roll Call 340（2026-12-20）', 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm'),
     ],
 }
 
