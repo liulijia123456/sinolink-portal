@@ -397,9 +397,9 @@ OVERRIDES = {
     ],
     # 2026-12-20 批次：众院芯片法案表决（院会周表 + Politico 现场报道）、特埃海湖庄园会晤（Axios 转载 + 耶邮转引）。
     ('2026-12-21', '众议院表决五项芯片出口管制法案'): [
-        ('S. 6088 立法进程（参院 12-20 一致同意通过，congress.gov）', 'https://www.congress.gov/bill/119th-congress/senate-bill/6088'),
-        ('众议院多数党领袖办公室周表（2026-12-18 发布，12-21 当周）', 'https://www.majorityleader.gov/schedule/weekly-schedule.htm'),
-        ('Politico 2026-12-18（House sets Monday votes on chip export controls）', 'https://www.politico.com/live-updates/2026/12/18/congress'),
+        ('S. 6088 立法进程（参院 12-20 一致同意通过、众院 12-21 以 331—0 通过，congress.gov）', 'https://www.congress.gov/bill/119th-congress/senate-bill/6088'),
+        ('美国众议院书记官办公室 Roll 382（2026-12-21，331—0）', 'https://clerk.house.gov/evs/2026/roll382.xml'),
+        ('国会山报 2026-12-21（众院通过芯片出口管制法案送总统）', 'https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china'),
     ],
     ('2026-12-22', '特朗普在海湖庄园会见以色列总理艾森科特'): [
         ('Axios 2026-12-19（特朗普首次会晤艾森科特议程，雅虎新闻转载）', 'https://www.yahoo.com/news/politics/articles/axios-trump-gauge-eisenkot-iran-154133806.html'),
@@ -421,6 +421,15 @@ OVERRIDES = {
         ('H.R. 8800 立法进程（FY27 国防授权法，众院 07-22 通过）', 'https://www.congress.gov/bill/119th-congress/house-bill/8800'),
         ('S. 4784 立法进程（参院 12-20 推进动议 56—42 未过）', 'https://www.congress.gov/bill/119th-congress/senate-bill/4784'),
         ('参议院书记官 Roll Call 340（2026-12-20）', 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm'),
+    ],
+    # 2026-12-22 批次：白宫无烟煤 232 公告（生效日）；待定面板新增 S. 6088 签署。
+    ('2027-01-11', '232 条款无烟煤 100% 关税生效'): [
+        ('白宫 2026-12-21 公告《Adjusting Imports of Anthracite Coal into the United States》', 'https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/'),
+    ],
+    ('2026-12-21', '《出口管制现代化法案》（S. 6088）签署'): [
+        ('S. 6088 立法进程（参院 12-20 一致同意通过、众院 12-21 通过，congress.gov）', 'https://www.congress.gov/bill/119th-congress/senate-bill/6088'),
+        ('美国众议院书记官办公室 Roll 382（2026-12-21，331—0）', 'https://clerk.house.gov/evs/2026/roll382.xml'),
+        ('国会山报 2026-12-21（众院通过芯片出口管制法案送总统）', 'https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china'),
     ],
 }
 
