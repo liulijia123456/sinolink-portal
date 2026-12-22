@@ -1,9 +1,81 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-21 10:07",
-  "count": 226,
+  "updated_at": "2026-12-22 09:58",
+  "count": 231,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-21",
+      "title": "Uyte v. Mammoth Hockey",
+      "url": "https://www.courtlistener.com/opinion/11452406/uyte-v-mammoth-hockey/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第十巡回上诉法院",
+      "summary": "Hockey asked the district court to issue a preliminary injunction requiring the hockey team to destroy or",
+      "official_no": "",
+      "title_cn": "Uyte 诉 Mammoth Hockey（UTAH MAMMOTH 商标初步禁令）",
+      "domain": "产业/企业",
+      "brief": {
+        "at": "2026-12-22",
+        "body": "第十巡回上诉法院维持犹他州联邦地区法院驳回初步禁令的裁定。Mammoth Hockey 自 2014 年起在俄勒冈州销售高端冰球包，使用未注册的「Mammoth Hockey」文字及猛犸象头图形标识；犹他州国家冰球联盟球队定名 UTAH MAMMOTH 后亦销售带猛犸象头标识的冰球包，球队业主 Uyte 与 SEG Hockey 提起确认不侵权之诉，Mammoth Hockey 反诉并申请初步禁令，要求该队销毁或去除全部相关广告物料。地区法院认定其未证明消费者混淆之可能，亦未证明不可弥补损害，未再衡量双方利益与公共利益。上诉法院认为六因素混淆分析纵有个别瑕疵亦未构成明显错误，且该禁令属强制性救济、申请方须承担更重举证责任，遂维持原判并发回继续审理；实体是否构成侵权尚未裁判。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-21",
+      "title": "Cemco, LLC v. Kpsi Innovations Inc.",
+      "url": "https://www.courtlistener.com/opinion/11452319/cemco-llc-v-kpsi-innovations-inc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "联邦巡回上诉法院",
+      "summary": "13, 2024, the district court imposed a crucial sanction that is not challenged on appeal. It entered",
+      "official_no": "",
+      "title_cn": "Cemco 诉 KPSI Innovations（专利转让人禁反言）",
+      "domain": "科技/AI",
+      "brief": {
+        "at": "2026-12-22",
+        "body": "联邦巡回上诉法院维持华盛顿州西区联邦地区法院判决。涉案四项专利涉及防火墙顶部以遇热膨胀胶带封堵缝隙，发明人 James Klein 于 2015 年和解中将其转让给前雇主 CEMCO；此后 James 与妻儿相继以多家公司名义销售同类产品，CEMCO 诉其诱导侵权。地区法院因证据开示违规作出缺席判决，并依专利转让人禁反言禁止被告提出专利无效抗辩；陪审团认定故意诱导侵权与欺诈性财产转移，法院判赔并发布禁令。三名 Klein 上诉，主张 CEMCO 已将全部实质权利让与 ClarkDietrich 而欠缺起诉资格，禁反言亦不适用。上诉法院认定 CEMCO 具备起诉资格、禁反言适用适当、Kevin Klein 与 KPSI 及其父存在利害一致关系，维持原判。Dyk 法官就禁反言部分提出异议。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-21",
+      "title": "National Tps Alliance v. Mullin",
+      "url": "https://www.courtlistener.com/opinion/11452400/national-tps-alliance-v-mullin/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第九巡回上诉法院",
+      "summary": "office in January 2025, President Trump issued Executive Order (“EO”) No. 14159, entitled “Protecting the",
+      "official_no": "",
+      "title_cn": "National TPS Alliance 诉 Mullin（撤回意见并分案命令）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-22",
+        "body": "第九巡回上诉法院合议庭（Wardlaw、Mendoza、Johnstone）就 National TPS Alliance 等诉国土安全部长 Mullin 及国土安全部两起上诉作出命令：此前准予合并审理的 No. 25-5724 与 No. 26-187 予以分案，两案于 2026 年 12 月 8 日作出的意见一并撤回，新意见将在 No. 25-5724 中另行发布，No. 26-187 则单独处置。命令仅记载合议庭对合并审理的调整，检索片段亦仅提及 2025 年 1 月第 14159 号行政令，未见临时保护身份（TPS）相关实体争点、撤回理由或后续意见的表述，具体内容以新发意见为准。该命令属程序性处置，未对任何一方的请求权作出实体判断。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-21",
+      "title": "McKenzie Jones v. Unum Life Insurance Company of America",
+      "url": "https://www.courtlistener.com/opinion/11452440/mckenzie-jones-v-unum-life-insurance-company-of-america/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第七巡回上诉法院",
+      "summary": "(cleaned up)). Whatever guidance our arbitrary-and-capricious cases provides matters little here, however",
+      "official_no": "",
+      "title_cn": "McKenzie Jones 诉 Unum 人寿保险（ERISA 长期伤残福利）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-22",
+        "body": "第七巡回上诉法院维持伊利诺伊北区联邦地区法院判决，驳回原告依《雇员退休收入保障法》第 502(a)(1)(B) 条申领长期伤残福利的请求。原告因车祸背痛从 Whole Foods 辞职，计划由 Unum 承保并管理；2023 年 Unum 以医疗记录不足以支持无法履行原职业为由终止福利，写明依据计划定义，复议阶段仍围绕该理由。诉讼中 Unum 另主张原告未满足「正规医疗照护」要件，地区法院因计划未授予管理人裁量权而重新审理，认定原告未达该要件。第七巡回认为，重新审理下应由原告证明符合计划全部要件，管理人在诉讼中补充理由不改变举证责任；即使程序性通知存有瑕疵，第 502(a)(1)(B) 条也不授权法院改写计划条款，遂维持原判，并指出第九巡回立场不同。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-18",
@@ -75,6 +147,24 @@
       },
       "title_cn": "Gicharu 诉 Garland（宗教工作者特殊移民资格申请）",
       "domain": "政府运作"
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-18",
+      "title": "Luna Gutierrez v. Noem",
+      "url": "https://www.courtlistener.com/opinion/11452447/luna-gutierrez-v-noem/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "States’ immigration system under the Administrative Procedure Act (APA) and the Fifth Amendment. This",
+      "official_no": "",
+      "title_cn": "Luna Gutierrez 诉 Noem（关塔那摩移民拘留政策）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-22",
+        "body": "本条与本站 2026 年 12 月 19 日发布的同名条目（opinion/11450791）对应同一份判决，系数据源重复建目，正文不再重复，内容以该条为准。该判决由哥伦比亚特区联邦地区法院 Sooknanan 法官于 2026 年 12 月 18 日作出（Civil Action 25-1766），审理关塔那摩移民拘留政策：经认证的集体为在美国境内被捕、被令遣返而现于或将被押于关塔那摩的非公民，原告依《行政程序法》与第五修正案挑战政府将该设施用作常规移民拘留场所的政策。法院准许原告部分简易判决、驳回被告交叉动议，认定相关法律只授权在美国及其属地内执行遣返拘留，决定记录亦未解释选址理由，撤销该政策并宣告其缺乏授权。原案名中 Noem 系前任部长，文书注明依规则 25(d) 以现任部长替代。",
+        "tier": "note"
+      }
     },
     {
       "board": "judicial",
