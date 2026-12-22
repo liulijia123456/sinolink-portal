@@ -1,6 +1,6 @@
 {
  "board": "agencies",
- "updated_at": "2026-12-18T19:15:32+08:00",
+ "updated_at": "2026-12-22T09:40:32+08:00",
  "sources": [
   {
    "agency": "美联储（Federal Reserve）",
@@ -9,7 +9,7 @@
    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
    "status": "ok",
    "fetched": 20,
-   "added": 3,
+   "added": 1,
    "error": ""
   },
   {
@@ -54,6 +54,21 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-21",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "title_cn": "美联储宣布将最大型银行附加资本要求维持至2027年底",
+   "agency": "美联储（Federal Reserve）",
+   "kind": "新闻稿",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "source": "Federal Reserve",
+   "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 美联储12月21日宣布，规模最大、最复杂银行的附加资本要求将维持2026年水平至2027年底。\n· 该附加资本要求的修订已于本月早些时候敲定，但须等到2028年1月1日才正式生效。\n· 美联储表示，在最终规则生效前维持现行要求，可避免资本要求出现不必要的波动。"
+   }
+  },
   {
    "date": "2026-12-17",
    "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
