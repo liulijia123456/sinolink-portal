@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-20T08:16:39+08:00",
+ "updated_at": "2026-12-22T08:30:52+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 6,
-   "added": 1,
+   "fetched": 4,
+   "added": 3,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 2,
+   "added": 4,
    "error": ""
   },
   {
@@ -48,8 +48,8 @@
    "type": "html",
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
-   "fetched": 14,
-   "added": 3,
+   "fetched": 15,
+   "added": 1,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://www.justice.gov/news",
    "status": "ok",
    "fetched": 12,
-   "added": 1,
+   "added": 6,
    "error": ""
   },
   {
@@ -177,6 +177,231 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+   "title_cn": "白宫宣布对进口无烟煤加征100%关税",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 特朗普12月21日依《1962年贸易扩展法》第232条签署公告，调整无烟煤进口\n· 自2027年1月11日起对进口无烟煤征收100%从价关税，称进口激增威胁国家安全\n· 日本、韩国、台湾、瑞士、列支敦士登及欧盟成员国适用15%，英国适用10%"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
+   "title_cn": "第一夫人梅拉尼娅盘点年度重点倡议成果",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 白宫发布第一夫人年度成果盘点，称其在寄养青年、儿童教育与人工智能等领域推动多项倡议\n· 《培育未来法》于12月16日获通过，为寄养青年设立储蓄投资账户\n· 七次活动促成43名俄罗斯与乌克兰儿童与家人团聚，全球联盟扩至60国"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Announcement of 3(C) Visa Restrictions on Four UK Members of Palestine Action",
+   "title_cn": "美国对“巴勒斯坦行动”四名英国成员实施签证限制",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/announcement-of-3c-visa-restrictions-on-four-uk-members-of-palestine-action/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Announcement of 3(C) Visa Restrictions on Four UK Members of Palestine Action Press Statement December 21, 2026 Pursuant to Immigration and Nationality Act (INA) 212(a)(3)(C), the Department of State instituted a visa restriction policy “Targeting Far-Left Terrorist and Other Aligned Groups.” In accordance with that policy, today, the Departm",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 国务院依《移民与国籍法》212(a)(3)(C)对四名英国“巴勒斯坦行动”成员实施签证限制\n· 指其2024年对英国Elbit Systems工厂造成重大破坏\n· 财政部已于2026年8月26日将该组织列为特别认定全球恐怖分子"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Additional Visa Restrictions to Protect U.S. Interests from CCP Coercion and Corruption in Our Hemisphere",
+   "title_cn": "美国撤销伯利兹等四国多名人员签证",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Additional Visa Restrictions to Protect U.S. Interests from CCP Coercion and Corruption in Our Hemisphere Press Statement December 21, 2026 The Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chinese Communist Party (CCP) to undermine America’s national security interests in our hemisphere. Our actions on natio",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 国务院依《移民与国籍法》相关条款撤销伯利兹、牙买加、巴拿马与特立尼达和多巴哥人员签证\n· 涉及一名伯利兹人士、一名牙买加企业高管、巴拿马前官员与私营部门人士共五人\n· 以及特立尼达和多巴哥前国家安全部长与一名代理首席裁判官"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
+   "title_cn": "美司法部起诉黑客组织ShinyHunters两名成员",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 西雅图联邦法院解封起诉书，指控法国籍El Mainy（23岁）与Lenoir（27岁）\n· 二人涉嫌2020至2021年入侵逾60家企业，并运营BreachForums论坛\n· El Mainy另被控2023至2025年勒索至少30家受害方，索要逾3000万美元"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Philips Respironics Charged with Violating Federal Food, Drug, and Cosmetic Act and Will Pay $335M for Selling Recalled Devices",
+   "title_cn": "飞利浦召回呼吸设备子公司认罚逾3.35亿美元",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/philips-respironics-charged-violating-federal-food-drug-and-cosmetic-act-and-will-pay-335m",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 飞利浦Respironics就召回呼吸机与CPAP设备案签署暂缓起诉协议\n· 将缴刑事罚金约7505万美元，并支付民事和解金2.6亿美元\n· 公司2019年11月起知悉PE-PUR泡沫降解风险仍继续销售，2021年6月召回"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations",
+   "title_cn": "洛杉矶伤口护理集团就5.25亿美元欺诈指控和解",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 司法部宣布总部位于洛杉矶的移动伤口护理机构GWC同意5.25亿美元和解\n· 涉伪造联邦医保注册表、向独立临床医生支付每例25至100美元回扣\n· 另被指将非医师诊疗虚假申报为医师附加服务，并同意50年行业禁入"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Department of Justice Sues Rhode Island Drug Injection Site Operator",
+   "title_cn": "司法部起诉罗德岛毒品注射站运营方",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/department-justice-sues-rhode-island-drug-injection-site-operator",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 司法部对普罗维登斯注射站运营方Project Weber/RENEW提起民事诉讼\n· 指其允许他人在场所内使用非法毒品，违反《管制物质法》\n· 诉请法院判定其行为违法，行动依据第14321号行政令"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers",
+   "title_cn": "得州联邦起诉七人跨国偷运非法移民团伙",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 得州西区联邦大陪审团起诉七名被告，涉共谋运送并藏匿非法移民\n· 2026年5月至12月16日涉嫌从拉雷多向圣安东尼奥偷运逾20次，含未成年人\n· 涉案车辆将移民藏于跑车后备箱，再装上汽车运输拖车伪装成正常货运"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "12 Tren de Aragua Members Charged with Racketeering, Sex Trafficking, and Committing Over 25 Robberies Across the United States Following Homeland Security Task Force Investigation",
+   "title_cn": "纽约起诉十二名“阿拉瓜火车”成员涉敲诈与性贩运",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/12-tren-de-aragua-members-charged-racketeering-sex-trafficking-and-committing-over-25",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 纽约南区解封43项罪名起诉书，指控12名“阿拉瓜火车”成员涉敲诈共谋\n· 罪名含抢劫、跨州运输赃物、性贩运共谋及为不道德目的偷运移民等\n· 涉2023年11月至2026年8月约28起抢劫；12人中10人已羁押、2人在逃"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "DOE’s Office of Critical Minerals and Energy Innovation Welcomes Applications for the IBUILD Graduate Research Fellowship",
+   "title_cn": "能源部开放IBUILD研究生科研奖学金申请",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/cmei/buildings/articles/does-office-critical-minerals-and-energy-innovation-welcomes-applications",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 能源部关键矿产与能源创新办公室面向博士生开放IBUILD研究奖学金申请\n· 资助建筑降本与既有建筑改造等方向，由橡树岭国家实验室提供导师\n· 奖学金分两个12个月任期，申请截止2027年1月29日23时59分（美东）"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "ICYMI: Angel Mom Cheryl Minter’s Daily Wire Op-Ed on Illegal Alien Crime in Fairfax County, Virginia",
+   "title_cn": "国安部推介“天使妈妈”明特关于非法移民犯罪的评论",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/21/icymi-angel-mom-cheryl-minters-daily-wire-op-ed-illegal-alien-crime-fairfax-county",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 国土安全部发布公告，推介Daily Wire 12月7日刊发的Cheryl Minter署名评论\n· 其女儿Stephanie今年2月23日在弗吉尼亚州费尔法克斯县公交站遇害\n· 嫌犯为塞拉利昂籍非法移民Abdul Jalloh，此前已有逾30次被捕记录"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Presidential Message on the Seventh Birthday of the United States Space Force",
+   "title_cn": "特朗普就美国太空军成立七周年发表致辞",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-20",
+    "tier": "news",
+    "body": "· 特朗普12月20日就美国太空军成立七周年发表总统致辞\n· 太空军于2019年12月20日设立，为美军第六个军种\n· 致辞提及8月设立太空学院筹建委员会及2030年年均千次发射目标"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "title": "United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan",
+   "title_cn": "美国与哈萨克斯坦、乌兹别克斯坦扩大民用核能合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-expands-civil-nuclear-cooperation-with-kazakhstan-and-uzbekistan/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman United States Expands Civil Nuclear Cooperation with Kazakhstan and Uzbekistan Media Note December 20, 2026 The United States is expanding civil nuclear cooperation with Kazakhstan and Uzbekistan to promote U.S. nuclear exports, strengthen commercial partnerships, and champion American leadership in advanced nuclear technologies. On December 14, on the margins of the G20 Le",
+   "brief": {
+    "at": "2026-12-20",
+    "tier": "news",
+    "body": "· 美国与哈萨克斯坦、乌兹别克斯坦在迈阿密G20峰会期间签署民用核能合作文件\n· 副国务卿兰道与哈方签署小型模块化反应堆部署谅解备忘录\n· 与乌兹别克斯坦签署联合声明，欢迎就123协定谈判取得进展"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Secretary of State Marco Rubio On Fox News Channel’s My View with Lara Trump",
+   "title_cn": "鲁比奥接受福克斯新闻专访，谈G20与俄乌局势",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-on-fox-news-channels-my-view-with-lara-trump-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Doral, Florida Trump National Doral Miami Secretary of State Marco Rubio On Fox News Channel’s My View with Lara Trump Interview December 15, 2026 QUESTION: Listen, this has been quite a week at this G20. SECRETARY RUBIO: Yeah. QUESTION: What have been your big takeaways here, obviously? SECRETARY RUBIO: Well, it is probably – and I think the President said it’s not",
+   "brief": {
+    "at": "2026-12-20",
+    "tier": "news",
+    "body": "· 鲁比奥称迈阿密G20峰会汇集107个国家和地区代表，覆盖全球85%的GDP\n· 他表示俄乌交换约3000名被俘人员、两段72小时停火是积极进展\n· 他称霍尔木兹海峡约80%的能源运输已恢复，仅伊朗石油无法运出"
    }
   },
   {
