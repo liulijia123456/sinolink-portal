@@ -445,6 +445,41 @@ OVERRIDES = {
         ('联邦公报 2026-26016（91 FR 84472）', 'https://www.federalregister.gov/d/2026-26016'),
         ('联邦公报 2026-26018（91 FR 84471）', 'https://www.federalregister.gov/d/2026-26018'),
     ],
+    # 2026-12-24 批次：农业法案签署、12-23 联邦公报规则（财政部稳定币、FinCEN 吹哨人、IRS 退税抵免、
+    # BOEM 财务保证、SEC Reg NMS、EPA TCE）、SNAP 行政令期限、中美关税休战延期。
+    ('2026-12-23', '《2026 年农业、食品与国家安全法》签署成法'): [
+        ('白宫 2026-12-23 签署声明（H.R. 11270）', 'https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/'),
+        ('白宫 2026-12-23 事实清单（农业法案）', 'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/'),
+    ],
+    ('2027-01-18', '财政部 GENIUS 法州监管实质相似规则过渡安全港生效'): [
+        ('财政部 2026-12-23 新闻稿（sb0721）', 'https://home.treasury.gov/news/press-releases/sb0721/'),
+        ('规则文本（TREAS-DO-2026-0232）', 'https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf'),
+    ],
+    ('2027-01-22', 'FinCEN 吹哨人激励与保护规则生效'): [
+        ('联邦公报 2026-26205（91 FR 85902）', 'https://www.federalregister.gov/d/2026-26205'),
+        ('财政部 2026-12-21 新闻稿（sb0719）', 'https://home.treasury.gov/news/press-releases/sb0719/'),
+    ],
+    ('2027-02-22', 'IRS 限制非合格外国人申领退税型税收抵免规则生效'): [
+        ('联邦公报 2026-26208（91 FR 85190）', 'https://www.federalregister.gov/d/2026-26208'),
+        ('财政部 2026-12-21 新闻稿（sb0720）', 'https://home.treasury.gov/news/press-releases/sb0720/'),
+    ],
+    ('2027-02-22', 'BOEM 海上油气租赁财务保证规则生效'): [
+        ('联邦公报 2026-26136（91 FR 85552）', 'https://www.federalregister.gov/d/2026-26136'),
+    ],
+    ('2027-03-23', 'SNAP 诚信行政令首轮拟议规则期限'): [
+        ('白宫 2026-12-23 行政令《Protecting the Integrity of the Supplemental Nutrition Assistance Program》', 'https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/'),
+        ('白宫 2026-12-23 事实清单', 'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/'),
+    ],
+    ('2027-06-21', 'SEC 废止 Reg NMS 交易通盘规则生效'): [
+        ('联邦公报 2026-26206（91 FR 85630）', 'https://www.federalregister.gov/d/2026-26206'),
+    ],
+    ('2027-07-10', '中美关税休战延期期满（延期后）'): [
+        ('美联社 2026-12-23（美中同意将休战延至 2027-07-10）', 'https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061'),
+        ('南华早报 2026-12-23（贝森特与格里尔联合声明）', 'https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting'),
+    ],
+    ('2027-12-31', 'EPA TCE 部分合规期限延至'): [
+        ('联邦公报 2026-26112（91 FR 85221）', 'https://www.federalregister.gov/d/2026-26112'),
+    ],
 }
 
 
