@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "board": "congress",
-  "updated_at": "2026-12-22 08:42",
+  "updated_at": "2026-12-24 01:29",
   "count": 3297,
   "items": [
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-26",
       "stage_date": "2026-10-20",
       "title": "Lower Elwha Klallam Tribe Project Lands Restoration Act",
@@ -108,28 +108,32 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-24",
-      "stage_date": "2026-12-20",
+      "stage_date": "2026-12-22",
       "title": "World War II Women's Memorial Location Act",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
       "source": "国会官网",
       "kind": "众议院法案",
-      "agency": "众议院 · Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+      "agency": "众议院 · Presented to President.",
       "official_no": "H.R. 2290",
       "brief": {
-        "at": "2026-12-21",
-        "body": "文种与主体：众议院法案 H.R. 2290《二战女性纪念设施选址法案》，提案人 Debbie Dingell（D-MI-6），2025-03-24 提出；政策领域：政府运作。\n核心动作：法案要求二战本土后方女性纪念设施选址于国家广场保护区内；在国会批准最终选址与设计前，内政部与总务管理局不得发放建设许可或开工。\n程序阶段：2025-03-24 提出交付众议院自然资源委员会；2025-12-09 众议院口头表决通过修正案版本并送参议院；12-10 参议院一致同意通过修正案；12-20 参议院口头表决同意众议院对参议院第1、3号修正案的再修正，两院文本一致，待呈送总统。\n生效时点：法案经总统签署后生效。\n信息边界：据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "at": "2026-12-24",
+        "body": "文种与主体：众议院法案 H.R. 2290《二战女性纪念设施选址法案》，提案人 Debbie Dingell（D-MI-6），2025-03-24 提出，交付众议院自然资源委员会。\n核心动作：要求在华盛顿国家广场保护区内建设二战本土后方女性纪念设施；国会批准最终选址与设计前，内政部与总务管理局不得发放建设许可或开工。\n程序阶段：2025-12-09 众议院口头表决通过修正案文本；2025-12-10 参议院一致同意通过修正案；2026-12-14 众议院依 H. Res. 1697 再作修正；12-20 参议院同意众议院对参议院第 1、3 号修正案的再修正，两院文本一致；12-22 呈送总统。\n生效时点：经总统签署后生效。\n信息边界：据国会研究服务局摘要，具体条文以 congress.gov 文本为准；属第 119 届国会。",
         "tier": "note",
-        "stage": "introduced"
+        "stage": "president"
       },
       "title_cn": "《二战女性纪念设施选址法案》",
       "domain": "政府运作",
+      "sponsor": "Debbie Dingell",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MI-6",
+      "committee": "Energy and Natural Resources",
       "actions": [
         {
-          "date": "2026-12-20",
-          "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
-          "tag": "两院协商"
+          "date": "2026-12-22",
+          "text": "Presented to President.",
+          "tag": "院会"
         },
         {
           "date": "2026-12-17",
@@ -153,7 +157,7 @@
         },
         {
           "date": "2025-12-09",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5082)",
+          "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5082)",
           "tag": "院会"
         },
         {
@@ -182,15 +186,11 @@
           "tag": "提出/转交"
         }
       ],
-      "sponsor": "Debbie Dingell",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MI-6",
-      "committee": "Energy and Natural Resources",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-30",
       "stage_date": "2025-11-20",
       "title": "STEWARD Act of 2025",
@@ -257,7 +257,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-27",
       "stage_date": "2026-12-09",
       "title": "Pit River Land Transfer Act of 2026",
@@ -374,7 +374,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-13",
       "stage_date": "2026-12-18",
       "title": "PORCUPINE Act",
@@ -451,7 +451,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-14",
       "stage_date": "2025-06-11",
       "title": "Protecting Our Nation’s Capital Emergency Act",
@@ -508,7 +508,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-13",
       "stage_date": "2026-04-21",
       "title": "Federal Broadband Deployment Tracking Act",
@@ -575,7 +575,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-01",
       "stage_date": "2026-05-13",
       "title": "Made in America Manufacturing Finance Act",
@@ -642,7 +642,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-21",
       "stage_date": "2025-04-10",
       "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
@@ -724,7 +724,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-13",
       "stage_date": "2025-04-01",
       "title": "Assisting Small Businesses Not Fraudsters Act",
@@ -776,7 +776,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-08",
       "stage_date": "2025-07-29",
       "title": "Rural Small Business Resilience Act",
@@ -828,7 +828,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-21",
       "stage_date": "2025-11-04",
       "title": "United States Grain Standards Reauthorization Act of 2025",
@@ -910,7 +910,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-29",
       "stage_date": "2025-03-04",
       "title": "Returning SBA to Main Street Act",
@@ -962,7 +962,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-09",
       "stage_date": "2025-02-10",
       "title": "Complete COVID Collections Act",
@@ -1014,27 +1014,36 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-03",
-      "stage_date": "2026-12-17",
+      "stage_date": "2026-12-22",
       "title": "Lake Winnibigoshish Land Exchange Act of 2025",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/197",
       "source": "国会官网",
       "kind": "众议院法案",
-      "agency": "众议院 · Message on Senate action sent to the House.",
+      "agency": "众议院 · Presented to President.",
       "official_no": "H.R. 197",
       "brief": {
-        "at": "2026-12-20",
-        "body": "文种与主体：众议院法案 H.R. 197《2025年温尼比戈希什湖土地交换法案》，提案人 Pete Stauber（R-MN-8），2025-01-03 提出；政策领域：能源/环境。\n核心动作：法案指示林务局将明尼苏达州奇佩瓦国家森林温尼比戈希什湖岸线特定土地与 Big Winnie 公司名下土地交换，并规定交换条件与通行地役权保留等要求。\n程序阶段：2025-01-03 提出并交付众议院自然资源委员会；01-21 众议院口头表决通过并送参议院交付农业、营养和林业委员会，10-21 同意无修正报送，10-27 列参议院日程第218号；2026-12-17 参议院一致同意无修正通过，待呈送总统。\n生效时点：法案须经两院通过并经总统签署后生效。\n信息边界：据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "at": "2026-12-24",
+        "body": "文种与主体：众议院法案 H.R. 197《2025年温尼比戈希什湖土地交换法案》，提案人 Pete Stauber（R-MN-8），2025-01-03 提出。\n核心动作：指示林务局将明尼苏达州奇佩瓦国家森林温尼比戈希什湖岸线特定土地，与 Big Winnie 公司名下土地交换（以该公司提出为前提），并规定交换条件与道路通行地役权保留。\n程序阶段：2025-01-21 众议院口头表决通过并送参议院；2025-10-27 参议院农业、营养和林业委员会无修正报送并列日程第 218 号；2026-12-17 参议院一致同意无修正通过；12-22 呈送总统。\n生效时点：经总统签署后生效。\n信息边界：据国会研究服务局摘要，具体条文以 congress.gov 文本为准；属第 119 届国会。",
         "tier": "note",
-        "stage": "first"
+        "stage": "president"
       },
       "title_cn": "《2025年温尼比戈希什湖土地交换法案》",
       "domain": "能源/环境",
+      "sponsor": "Pete Stauber",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MN-8",
+      "committee": "",
       "actions": [
         {
+          "date": "2026-12-22",
+          "text": "Presented to President.",
+          "tag": "院会"
+        },
+        {
           "date": "2026-12-17",
-          "text": "Message on Senate action sent to the House.",
+          "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
           "tag": "院会"
         },
         {
@@ -1064,7 +1073,7 @@
         },
         {
           "date": "2025-01-21",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H242-243)",
+          "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H242-243)",
           "tag": "院会"
         },
         {
@@ -1078,15 +1087,11 @@
           "tag": "提出/转交"
         }
       ],
-      "sponsor": "Pete Stauber",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MN-8",
-      "committee": "",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-31",
       "stage_date": "2025-06-11",
       "title": "To prohibit individuals who are not citizens of the United States from voting in elections in the District of Columbia and to repeal the Local Resident Voting Rights Amendment Act of 2022.",
@@ -1143,7 +1148,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-08",
       "stage_date": "2025-10-03",
       "title": "Healthy Start Reauthorization Act of 2025",
@@ -1200,7 +1205,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-06-10",
       "stage_date": "2026-11-10",
       "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
@@ -1282,7 +1287,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-24",
       "stage_date": "2025-12-10",
       "title": "Cormorant Relief Act of 2025",
@@ -1344,7 +1349,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-15",
       "stage_date": "2025-11-12",
       "title": "National Defense Authorization Act for Fiscal Year 2026",
@@ -1401,7 +1406,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-09-15",
       "stage_date": "2026-12-09",
       "title": "TAS Act",
@@ -1468,7 +1473,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-23",
       "stage_date": "2026-09-30",
       "title": "Kay Hagan Tick Reauthorization Act",
@@ -1550,7 +1555,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-26",
       "stage_date": "2025-06-04",
       "title": "ThinkDIFFERENTLY About Disability Employment Act",
@@ -1612,7 +1617,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-28",
       "stage_date": "2025-02-10",
       "title": "Small Business Child Care Investment Act",
@@ -1664,7 +1669,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-25",
       "stage_date": "2025-03-21",
       "title": "Stop Fentanyl Money Laundering Act of 2025",
@@ -1711,7 +1716,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-04",
       "stage_date": "2025-04-28",
       "title": "No Hezbollah In Our Hemisphere Act",
@@ -1763,7 +1768,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-28",
       "stage_date": "2025-06-04",
       "title": "Transparency and Predictability in Small Business Opportunities Act",
@@ -1825,7 +1830,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-03",
       "stage_date": "2025-06-04",
       "title": "7(a) Loan Agent Oversight Act",
@@ -1887,7 +1892,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-28",
       "stage_date": "2025-09-03",
       "title": "Stop Chinese Fentanyl Act of 2025",
@@ -1944,7 +1949,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-03",
       "stage_date": "2025-03-21",
       "title": "Promptly Ending Political Prosecutions and Executive Retaliation Act of 2025",
@@ -1991,7 +1996,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-24",
       "stage_date": "2025-04-10",
       "title": "NORRA of 2025",
@@ -2048,7 +2053,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-24",
       "stage_date": "2025-07-24",
       "title": "China Financial Threat Mitigation Act of 2025",
@@ -2105,7 +2110,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-30",
       "stage_date": "2025-07-16",
       "title": "HALT Fentanyl Act",
@@ -2192,7 +2197,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-03",
       "stage_date": "2025-06-04",
       "title": "WOSB Accountability Act",
@@ -2254,7 +2259,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-28",
       "stage_date": "2025-06-04",
       "title": "Plain Language in Contracting Act",
@@ -2311,7 +2316,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-30",
       "stage_date": "2025-02-05",
       "title": "Brownfields Reauthorization Act of 2025",
@@ -2363,7 +2368,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-26",
       "stage_date": "2025-06-04",
       "title": "Connecting Small Businesses with Career and Technical Education Graduates Act of 2025",
@@ -2425,7 +2430,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-29",
       "stage_date": "2025-03-04",
       "title": "DLARA",
@@ -2477,7 +2482,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-03",
       "stage_date": "2025-07-22",
       "title": "Aligning SEC Regulations for the World Bank’s International Development Association Act",
@@ -2534,7 +2539,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-26",
       "stage_date": "2025-06-04",
       "title": "Entrepreneurs with Disabilities Reporting Act of 2025",
@@ -2596,7 +2601,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-26",
       "stage_date": "2025-03-21",
       "title": "Financial Privacy Act of 2025",
@@ -2643,59 +2648,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
-      "introduced": "2025-05-22",
-      "stage_date": "2025-06-18",
-      "title": "DISRUPT Act",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1883",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 99.",
-      "official_no": "S. 1883",
-      "brief": {
-        "at": "2026-12-20",
-        "body": "【政策背景】\n美国对外政策与国家安全立法通常由国会设定政策立场、制裁与报告要求，由国务院、国防部、财政部等行政部门执行；此类法案多经参议院外交关系委员会或众议院相关委员会审议后列入院会议程。该案由参议员 Chris Coons（D-DE）于 2025-05-22 提出，属对外政策方向性立法。\n\n【核心内容】\n据国会官网官方标题，法案要求行政部门制定全政府战略，以打乱中华人民共和国、俄罗斯联邦、伊朗及朝鲜之间日益增长的非法合作；官方摘要库未发布条款级摘要，具体战略要素与报告要求未获核实。\n\n【要点提炼】\n1. 程序阶段：提出（2025-05-22）；2025-05-22 交付外交关系委员会；2025-06-05 委员会决定报送（修正案）；2025-06-18 委员会报送；2025-06-18 列入参议院立法日程（一般议程）第99号。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n2. 标题指向多国协同合作的战略应对，属全政府层面政策框架，公开材料未列明具体制裁或授权细节。\n3. 后续观察参议院院会审议；涉华内容按提案文本客观陈述，不代表美国现行政策已变更。\n4. 生效与信息边界：法案须经两院通过并经总统签署后生效。官方摘要未取得，具体条文以 congress.gov 文本为准。",
-        "tier": "full",
-        "stage": "committee"
-      },
-      "title_cn": "《通过限制不可接受伙伴关系与策略捍卫国际安全（DISRUPT）法案》",
-      "domain": "国防/安全",
-      "actions": [
-        {
-          "date": "2025-06-18",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 99.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2025-06-18",
-          "text": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-06-05",
-          "text": "Committee on Foreign Relations. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-05-22",
-          "text": "Read twice and referred to the Committee on Foreign Relations.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-05-22",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Christopher A. Coons",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-DE",
-      "committee": "Foreign Relations",
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-04-10",
       "stage_date": "2025-06-18",
       "title": "Countering Wrongful Detention Act of 2025",
@@ -2747,7 +2700,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-21",
       "stage_date": "2025-07-22",
       "title": "OFAC Licensure for Investigators Act",
@@ -2809,7 +2762,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-22",
       "stage_date": "2025-05-20",
       "title": "Protecting First Responders from Secondary Exposure Act of 2025",
@@ -2861,7 +2814,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-03",
       "stage_date": "2025-12-02",
       "title": "No Immigration Benefits for Hamas Terrorists Act of 2025",
@@ -2918,7 +2871,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-21",
       "stage_date": "2025-07-22",
       "title": "Senior Security Act of 2025",
@@ -2975,7 +2928,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-14",
       "stage_date": "2025-07-22",
       "title": "Small Entity Update Act",
@@ -3032,7 +2985,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-27",
       "stage_date": "2025-06-24",
       "title": "Deploying American Blockchains Act of 2025",
@@ -3094,7 +3047,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-06",
       "stage_date": "2026-12-18",
       "title": "Anti-CBDC Surveillance State Act",
@@ -3156,7 +3109,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-22",
       "stage_date": "2025-04-28",
       "title": "TAKE IT DOWN Act",
@@ -3208,7 +3161,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-24",
       "stage_date": "2025-05-12",
       "title": "Tule River Tribe Reserved Water Rights Settlement Act of 2025",
@@ -3260,59 +3213,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
-      "introduced": "2025-02-12",
-      "stage_date": "2025-05-20",
-      "title": "PROTECT Our Children Reauthorization Act of 2025",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/539",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 80.",
-      "official_no": "S. 539",
-      "brief": {
-        "at": "2026-12-20",
-        "body": "文种与主体：参议院法案 S. 539《2025年保护儿童（PROTECT）再授权法案》，提案人 John Cornyn（R-TX），2025-02-12 提出；政策领域：司法/执法。\n核心动作：将《全国防范与打击儿童剥削战略》及全国打击侵害儿童网络犯罪工作组计划授权延至2028财年，并更新相关要求。\n程序阶段：截至 2025-05-20，列入参议院立法日程（一般议程）第80号。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并经总统签署后生效。\n信息边界：据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《2025年保护儿童（PROTECT）再授权法案》",
-      "domain": "司法/执法",
-      "actions": [
-        {
-          "date": "2025-05-20",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 80.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2025-05-20",
-          "text": "Committee on the Judiciary. Reported by Senator Grassley with an amendment in the nature of a substitute. Without written report.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-05-15",
-          "text": "Committee on the Judiciary. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-02-12",
-          "text": "Read twice and referred to the Committee on the Judiciary.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-02-12",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "John Cornyn",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-TX",
-      "committee": "Judiciary",
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-26",
       "stage_date": "2025-07-22",
       "title": "Financial Technology Protection Act of 2025",
@@ -3369,7 +3270,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-24",
       "stage_date": "2025-04-01",
       "title": "Coordinated Support for Rural Small Businesses Act",
@@ -3421,24 +3322,38 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-04-07",
-      "stage_date": "2026-12-19",
+      "stage_date": "2026-12-21",
       "title": "Strong Communities Act of 2025",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
       "source": "国会官网",
       "kind": "参议院法案",
-      "agency": "参议院 · Passed Senate with an amendment by Voice Vote.",
+      "agency": "参议院 · Held at the desk.",
       "official_no": "S. 1316",
       "brief": {
-        "at": "2026-12-21",
-        "body": "文种与主体：参议院法案 S. 1316《2025年强大社区法案》，提案人 Gary C. Peters（D-MI），2025-04-07 提出；政策领域：司法/执法。\n核心动作：允许社区导向警务服务（COPS）拨款用于向地方执法机构提供竞争性补助，培训同意在本社区执法机构服务的警员及新警员。\n程序阶段：2025-04-07 提出交付参议院司法委员会，2025-05-15 决定按修正案报送，05-20 列入参议院立法日程第82号；2026-12-19 参议院口头表决通过修正案版本，尚未见众议院受理记录，下一观察节点为众议院交付委员会审议。\n生效时点：法案须经两院通过并经总统签署后生效。\n信息边界：据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "at": "2026-12-24",
+        "body": "文种与主体：参议院法案 S. 1316《2025年强大社区法案》，提案人 Gary C. Peters（D-MI），2025-04-07 提出，交付参议院司法委员会。\n核心动作：允许社区导向警务服务（COPS）拨款用于向地方执法机构提供竞争性补助，培训同意在本社区执法机构服务的警员及新警员。\n程序阶段：2025-05-20 委员会按修正案报送并列日程第 82 号；2026-12-19 参议院口头表决通过修正案版本；12-21 参议院通知众议院，众议院收到来文并置桌（Held at the desk），尚未见众议院委员会审议；下一观察节点为众议院委员会审议与院会表决。\n生效时点：须经两院通过并经总统签署后生效。\n信息边界：据国会研究服务局摘要，具体条文以 congress.gov 文本为准；众议院置桌不构成通过。",
         "tier": "note",
-        "stage": "first"
+        "stage": "both"
       },
       "title_cn": "《2025年强大社区法案》",
       "domain": "司法/执法",
+      "sponsor": "Gary C. Peters",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-MI",
+      "committee": "Judiciary",
       "actions": [
+        {
+          "date": "2026-12-21",
+          "text": "Held at the desk.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Received in the House.",
+          "tag": "院会"
+        },
         {
           "date": "2026-12-19",
           "text": "Passed Senate with an amendment by Voice Vote.",
@@ -3475,15 +3390,11 @@
           "tag": "提出/转交"
         }
       ],
-      "sponsor": "Gary C. Peters",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-MI",
-      "committee": "Judiciary",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-14",
       "stage_date": "2025-07-22",
       "title": "Middle Market IPO Cost Act",
@@ -3540,7 +3451,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-01",
       "stage_date": "2025-05-20",
       "title": "Retired Law Enforcement Officers Continuing Service Act",
@@ -3592,7 +3503,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-15",
       "stage_date": "2025-06-18",
       "title": "Mexico Security Assistance Accountability Act",
@@ -3644,7 +3555,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-13",
       "stage_date": "2025-07-22",
       "title": "Equal Opportunity for All Investors Act of 2025",
@@ -3701,7 +3612,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-13",
       "stage_date": "2026-09-11",
       "title": "To remove restrictions from a parcel of land in Paducah, Kentucky.",
@@ -3793,7 +3704,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-04",
       "stage_date": "2025-05-06",
       "title": "1071 Repeal to Protect Small Business Lending Act",
@@ -3840,7 +3751,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-04-17",
       "stage_date": "2025-12-04",
       "title": "Small Business Regulatory Reduction Act of 2025",
@@ -3897,24 +3808,38 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-11",
-      "stage_date": "2026-12-18",
+      "stage_date": "2026-12-21",
       "title": "Prescription Pricing for the People Act of 2025",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
       "source": "国会官网",
       "kind": "参议院法案",
-      "agency": "参议院 · Passed Senate without amendment by Unanimous Consent.",
+      "agency": "参议院 · Held at the desk.",
       "official_no": "S. 527",
       "brief": {
-        "at": "2026-12-20",
-        "body": "【政策背景】\n美国联邦卫生政策以卫生与公众服务部（HHS）及其下属机构执行为主，国会通过授权与拨款立法设定项目期限和条件，相关法案通常先交付卫生、教育、劳工和养老金委员会或能源和商业委员会审议。药品福利管理者（PBM）在药品供应链中的报销与处方集安排长期受国会关注。\n\n【核心内容】\n法案要求联邦贸易委员会（FTC）就药品供应链中的反竞争做法与趋势提交报告，说明 PBM 是否对自有药房报销高于其他药房、是否通过处方集设计提高高成本药品份额或压低低成本药品份额；并提出提高供应链透明度、防止反竞争行为、确保消费者分享并购效率收益的建议，另报告关于单一来源药品制造商反竞争投诉的数量与性质。\n\n【要点提炼】\n1. 程序阶段：提出（2025-02-11）；2025-02-11 交付司法委员会；2025-04-03 委员会决定报送（无修正）；2025-04-10 委员会报送；2025-04-10 列入参议院立法日程（一般议程）第42号；2026-12-18 参议院通过无修正（一致同意）。\n2. 以调查报告和监督建议为主，未直接设定价格管制或行业禁令，属竞争政策与供应链透明度议题。\n3. 参议院已于2026-12-18以一致同意方式无修正通过，属一院通过，后续观察众议院审议。\n4. 生效与信息边界：法案须经两院通过并经总统签署后生效。据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "at": "2026-12-24",
+        "body": "【政策背景】\n美国联邦药品政策以卫生与公众服务部及独立监管机构执行为主，国会通过立法授权与报告要求设定监督框架。药品福利管理者（PBM）在药品供应链中的报销与处方集安排长期受国会关注，参议院司法委员会曾就相关反竞争做法进行审议。\n\n【核心内容】\n法案要求联邦贸易委员会（FTC）就药品供应链中的反竞争做法与趋势提交报告，说明 PBM 是否对自有药房报销高于其他药房、是否通过处方集设计提高高成本药品份额或压低低成本药品份额；并提出提高供应链透明度、防止反竞争行为、确保消费者分享并购效率收益的建议，另报告关于单一来源药品制造商反竞争投诉的数量与性质。\n\n【要点提炼】\n1. 程序阶段：2025-02-11 提出并交付参议院司法委员会；2025-04-10 委员会无修正报送并列参议院立法日程第 42 号；2026-12-18 参议院一致同意无修正通过；2026-12-21 参议院通知众议院，众议院收到来文并置桌（Held at the desk），尚未见众议院委员会审议记录。\n2. 以调查报告和监督建议为主，未直接设定价格管制或行业禁令，属竞争政策与供应链透明度议题。\n3. 现处一院通过阶段，下一观察节点为众议院委员会审议及院会表决；置桌不构成众议院通过。\n4. 生效与信息边界：须经两院通过并经总统签署后生效。据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准；属第 119 届国会。",
         "tier": "full",
-        "stage": "first"
+        "stage": "both"
       },
       "title_cn": "《2025年民众处方药价格法案》",
       "domain": "医疗/医药",
+      "sponsor": "Chuck Grassley",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-IA",
+      "committee": "Judiciary",
       "actions": [
+        {
+          "date": "2026-12-21",
+          "text": "Held at the desk.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Received in the House.",
+          "tag": "院会"
+        },
         {
           "date": "2026-12-18",
           "text": "Passed Senate without amendment by Unanimous Consent.",
@@ -3951,15 +3876,11 @@
           "tag": "提出/转交"
         }
       ],
-      "sponsor": "Chuck Grassley",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-IA",
-      "committee": "Judiciary",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-02",
       "stage_date": "2025-12-10",
       "title": "STARS Act",
@@ -4021,7 +3942,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-04-29",
       "stage_date": "2025-09-19",
       "title": "Promoting Cross-border Energy Infrastructure Act",
@@ -4098,7 +4019,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-04-24",
       "stage_date": "2026-12-09",
       "title": "National Coal Council Reestablishment Act",
@@ -4175,7 +4096,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-23",
       "stage_date": "2026-01-14",
       "title": "Whole Milk for Healthy Kids Act of 2025",
@@ -4262,7 +4183,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-07",
       "stage_date": "2025-12-02",
       "title": "HUD Transparency Act of 2025",
@@ -4319,7 +4240,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-10",
       "stage_date": "2026-05-04",
       "title": "Prove It Act",
@@ -4371,7 +4292,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-01",
       "stage_date": "2026-05-13",
       "title": "Made in America Manufacturing Finance Act of 2025",
@@ -4428,7 +4349,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-06-04",
       "stage_date": "2025-12-02",
       "title": "Systemic Risk Authority Transparency Act",
@@ -4485,7 +4406,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-06",
       "stage_date": "2025-12-08",
       "title": "Unlocking our Domestic LNG Potential Act of 2025",
@@ -4562,7 +4483,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-13",
       "stage_date": "2025-03-21",
       "title": "Disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
@@ -4614,7 +4535,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-05",
       "stage_date": "2026-12-16",
       "title": "Royalty Transparency Act",
@@ -4681,7 +4602,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-13",
       "stage_date": "2025-06-04",
       "title": "Helping Startups Continue To Grow Act",
@@ -4728,7 +4649,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-29",
       "stage_date": "2025-12-17",
       "title": "Power Plant Reliability Act of 2025",
@@ -4795,7 +4716,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-26",
       "stage_date": "2025-07-31",
       "title": "Truth and Healing Commission on Indian Boarding School Policies Act of 2025",
@@ -4847,7 +4768,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-06-03",
       "stage_date": "2025-09-08",
       "title": "Small Business Investor Capital Access Act",
@@ -4894,7 +4815,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-05",
       "stage_date": "2026-02-11",
       "title": "BRAVE Burma Act",
@@ -4946,7 +4867,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-29",
       "stage_date": "2025-12-15",
       "title": "State Planning for Reliability and Affordability Act",
@@ -5013,7 +4934,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-17",
       "stage_date": "2025-10-29",
       "title": "A bill to designate the Federal building located at 300 West Congress Street in Tucson, Arizona, as the \"Raul M. Grijalva Federal Building\".",
@@ -5065,7 +4986,7 @@
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-07",
       "stage_date": "2025-06-20",
       "title": "Financial Institution Regulatory Tailoring Enhancement Act",
@@ -5104,15 +5025,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Financial Services",
       "sponsor": "Andy Barr",
       "sponsor_party": "R",
       "sponsor_tag": "R-KY-6",
-      "committee": "Financial Services",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-16",
       "stage_date": "2025-05-06",
       "title": "Promoting New Bank Formation Act",
@@ -5151,15 +5072,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Financial Services",
       "sponsor": "Andy Barr",
       "sponsor_party": "R",
       "sponsor_tag": "R-KY-6",
-      "committee": "Financial Services",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-27",
       "stage_date": "2025-06-04",
       "title": "Improving Disclosure for Investors Act of 2025",
@@ -5198,15 +5119,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Financial Services",
       "sponsor": "Bill Huizenga",
       "sponsor_party": "R",
       "sponsor_tag": "R-MI-4",
-      "committee": "Financial Services",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-06-10",
       "stage_date": "2025-10-30",
       "title": "A bill to modify certain limitations and exclusions regarding defense articles and requirements regarding security assistance and sales with respect to the Republic of Cyprus.",
@@ -5250,15 +5171,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "Cory A. Booker",
       "sponsor_party": "D",
       "sponsor_tag": "D-NJ",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-06-02",
       "stage_date": "2025-07-15",
       "title": "Securities Research Modernization Act",
@@ -5297,15 +5218,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Financial Services",
       "sponsor": "Roger Williams",
       "sponsor_party": "R",
       "sponsor_tag": "R-TX-25",
-      "committee": "Financial Services",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-24",
       "stage_date": "2025-07-28",
       "title": "Opioid Overdose Data Collection Enhancement Act",
@@ -5349,72 +5270,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Judiciary",
       "sponsor": "Maria Cantwell",
       "sponsor_party": "D",
       "sponsor_tag": "D-WA",
-      "committee": "Judiciary",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
-      "introduced": "2025-05-14",
-      "stage_date": "2025-12-15",
-      "title": "Incentivizing New Ventures and Economic Strength Through Capital Formation Act of 2025",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3383",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "official_no": "H.R. 3383",
-      "brief": {
-        "at": "2026-12-20",
-        "body": "文种与主体：众议院法案 H.R. 3383《2025年通过资本形成激励新企业与经济实力（INVEST）法案》，提案人 Ann Wagner（R-MO-2），2025-05-14 提出；政策领域：金融/保险。\n核心动作：允许封闭式基金增加对私募基金的投资，禁止证交会限制投资私募基金的封闭式基金证券销售或上市。\n程序阶段：截至 2025-12-15，众议院通过后送交参议院，参议院二读并交付银行、住房和城市事务委员会。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并经总统签署后生效。\n信息边界：据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "first"
-      },
-      "title_cn": "《2025年通过资本形成激励新企业与经济实力（INVEST）法案》",
-      "domain": "金融/保险",
-      "actions": [
-        {
-          "date": "2025-12-15",
-          "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-12-11",
-          "text": "Passed/agreed to in House: On passage Passed by recorded vote: 302 - 123 (Roll no. 328).",
-          "tag": "院会"
-        },
-        {
-          "date": "2025-06-25",
-          "text": "Placed on the Union Calendar, Calendar No. 135.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2025-05-20",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 41 - 10.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-05-14",
-          "text": "Referred to the House Committee on Financial Services.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-05-14",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Ann Wagner",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-MO-2",
-      "committee": "Banking, Housing, and Urban Affairs",
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-14",
       "stage_date": "2025-06-25",
       "title": "HUMPS Act of 2025",
@@ -5453,15 +5317,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Financial Services",
       "sponsor": "Scott Fitzgerald",
       "sponsor_party": "R",
       "sponsor_tag": "R-WI-5",
-      "committee": "Financial Services",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-15",
       "stage_date": "2025-12-02",
       "title": "No New Burma Funds Act",
@@ -5510,15 +5374,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "Nikema Williams",
       "sponsor_party": "D",
       "sponsor_tag": "D-GA-5",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-13",
       "stage_date": "2025-06-04",
       "title": "Accredited Investor Definition Review Act",
@@ -5557,15 +5421,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Financial Services",
       "sponsor": "Bill Huizenga",
       "sponsor_party": "R",
       "sponsor_tag": "R-MI-4",
-      "committee": "Financial Services",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-10",
       "stage_date": "2025-10-29",
       "title": "Diesel Emissions Reduction Act of 2025",
@@ -5609,15 +5473,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Environment and Public Works",
       "sponsor": "Sheldon Whitehouse",
       "sponsor_party": "D",
       "sponsor_tag": "D-RI",
-      "committee": "Environment and Public Works",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-14",
       "stage_date": "2025-06-04",
       "title": "TAILOR Act of 2025",
@@ -5656,15 +5520,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Financial Services",
       "sponsor": "Barry Loudermilk",
       "sponsor_party": "R",
       "sponsor_tag": "R-GA-11",
-      "committee": "Financial Services",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-09-08",
       "stage_date": "2026-01-12",
       "title": "Affordable HOMES Act",
@@ -5723,15 +5587,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Energy and Natural Resources",
       "sponsor": "Erin Houchin",
       "sponsor_party": "R",
       "sponsor_tag": "R-IN-9",
-      "committee": "Energy and Natural Resources",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-06",
       "stage_date": "2025-03-18",
       "title": "FIRM Act",
@@ -5775,15 +5639,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Banking, Housing, and Urban Affairs",
       "sponsor": "Tim Scott",
       "sponsor_party": "R",
       "sponsor_tag": "R-SC",
-      "committee": "Banking, Housing, and Urban Affairs",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-22",
       "stage_date": "2026-01-15",
       "title": "SHOWER Act",
@@ -5842,15 +5706,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Energy and Natural Resources",
       "sponsor": "Russell Fry",
       "sponsor_party": "R",
       "sponsor_tag": "R-SC-7",
-      "committee": "Energy and Natural Resources",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-16",
       "stage_date": "2025-09-08",
       "title": "Improving Care in Rural America Reauthorization Act of 2025",
@@ -5894,15 +5758,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Health, Education, Labor, and Pensions",
       "sponsor": "Tim Scott",
       "sponsor_party": "R",
       "sponsor_tag": "R-SC",
-      "committee": "Health, Education, Labor, and Pensions",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-06-25",
       "stage_date": "2026-01-28",
       "title": "Rural Hospital Cybersecurity Enhancement Act",
@@ -5946,15 +5810,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Health, Education, Labor, and Pensions",
       "sponsor": "Josh Hawley",
       "sponsor_party": "R",
       "sponsor_tag": "R-MO",
-      "committee": "Health, Education, Labor, and Pensions",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-16",
       "stage_date": "2026-03-19",
       "title": "Protecting Access for Hunters and Anglers Act",
@@ -6008,15 +5872,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Environment and Public Works",
       "sponsor": "Robert J. Wittman",
       "sponsor_party": "R",
       "sponsor_tag": "R-VA-1",
-      "committee": "Environment and Public Works",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-23",
       "stage_date": "2026-02-25",
       "title": "Home Appliance Protection and Affordability Act",
@@ -6070,15 +5934,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Energy and Natural Resources",
       "sponsor": "Rick W. Allen",
       "sponsor_party": "R",
       "sponsor_tag": "R-GA-12",
-      "committee": "Energy and Natural Resources",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-12-05",
       "stage_date": "2026-04-28",
       "title": "Taxpayer Notification and Privacy Act",
@@ -6127,15 +5991,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Finance",
       "sponsor": "W. Gregory Steube",
       "sponsor_party": "R",
       "sponsor_tag": "R-FL-17",
-      "committee": "Finance",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-18",
       "stage_date": "2026-02-24",
       "title": "To modernize Federal firearms laws to account for advancements in technology and less-than-lethal weapons, and for other purposes.",
@@ -6184,15 +6048,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Judiciary",
       "sponsor": "Scott Fitzgerald",
       "sponsor_party": "R",
       "sponsor_tag": "R-WI-5",
-      "committee": "Judiciary",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-06",
       "stage_date": "2026-03-19",
       "title": "Deporting Fraudsters Act of 2026",
@@ -6241,62 +6105,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "the Judiciary",
       "sponsor": "David Taylor",
       "sponsor_party": "R",
       "sponsor_tag": "R-OH-2",
-      "committee": "the Judiciary",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
-      "introduced": "2025-04-08",
-      "stage_date": "2025-06-20",
-      "title": "FIRM Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2702",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 131.",
-      "official_no": "H.R. 2702",
-      "brief": {
-        "at": "2026-12-20",
-        "body": "【政策背景】\n美国联邦金融监管由证券交易委员会（SEC）、联邦储备系统、联邦存款保险公司、货币监理署及消费者金融保护局等机构分工承担，监管规则以联邦证券法与银行业法律为依据，国会通过立法与监督报告影响规则制定。联邦银行监管机构在检查中考虑“声誉风险”的做法长期受部分议员批评。\n\n【核心内容】\n法案禁止联邦银行监管机构在监管、检查或监督存款机构或信用社时考虑声誉风险（定义为负面报道或公众关注导致机构信心下降、诉讼、收入减少等不利影响），并要求机构报告实施情况。\n\n【要点提炼】\n1. 程序阶段：提出（2025-04-08）；2025-04-08 交付金融服务委员会；2025-05-21 委员会决定报送（修正案，点名表决 33 比 19）；2025-06-20 列入众议院联合日程第131号。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n2. 与参议院 S. 875 同案，属银行监管考量因素的限制性立法。\n3. 后续观察众议院院会及参议院对应立法。\n4. 生效与信息边界：法案须经两院通过并经总统签署后生效。据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "full",
-        "stage": "committee"
-      },
-      "title_cn": "《金融诚信与监管管理（FIRM）法案》",
-      "domain": "金融/保险",
-      "actions": [
-        {
-          "date": "2025-06-20",
-          "text": "Placed on the Union Calendar, Calendar No. 131.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2025-05-21",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 33 - 19.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-04-08",
-          "text": "Referred to the House Committee on Financial Services.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-04-08",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Andy Barr",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-KY-6",
-      "committee": "Financial Services",
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-04-09",
       "stage_date": "2025-10-27",
       "title": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2025",
@@ -6340,15 +6157,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Agriculture, Nutrition, and Forestry",
       "sponsor": "Thomas Tillis",
       "sponsor_party": "R",
       "sponsor_tag": "R-NC",
-      "committee": "Agriculture, Nutrition, and Forestry",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-06-27",
       "stage_date": "2026-02-02",
       "title": "Innovate Less Lethal to De-Escalate Tax Modernization Act",
@@ -6387,15 +6204,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Ways and Means",
       "sponsor": "David Schweikert",
       "sponsor_party": "R",
       "sponsor_tag": "R-AZ-1",
-      "committee": "Ways and Means",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-09",
       "stage_date": "2026-02-12",
       "title": "Undersea Cable Protection Act of 2025",
@@ -6454,15 +6271,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Commerce, Science, and Transportation",
       "sponsor": "Earl L. \"Buddy\" Carter",
       "sponsor_party": "R",
       "sponsor_tag": "R-GA-1",
-      "committee": "Commerce, Science, and Transportation",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-12-09",
       "stage_date": "2026-05-20",
       "title": "Taxpayer Due Process Enhancement Act",
@@ -6511,15 +6328,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Finance",
       "sponsor": "Nathaniel Moran",
       "sponsor_party": "R",
       "sponsor_tag": "R-TX-1",
-      "committee": "Finance",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-19",
       "stage_date": "2025-11-04",
       "title": "Business Owners Protection Act of 2025",
@@ -6558,15 +6375,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Financial Services",
       "sponsor": "Andy Barr",
       "sponsor_party": "R",
       "sponsor_tag": "R-KY-6",
-      "committee": "Financial Services",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-04-10",
       "stage_date": "2025-06-18",
       "title": "Finding ORE Act",
@@ -6610,15 +6427,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "Christopher A. Coons",
       "sponsor_party": "D",
       "sponsor_tag": "D-DE",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-06-02",
       "stage_date": "2025-12-15",
       "title": "Improving Interagency Coordination for Pipeline Reviews Act",
@@ -6682,15 +6499,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Commerce, Science, and Transportation",
       "sponsor": "Richard Hudson",
       "sponsor_party": "R",
       "sponsor_tag": "R-NC-9",
-      "committee": "Commerce, Science, and Transportation",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-09-30",
       "stage_date": "2025-12-09",
       "title": "Scam Compound Accountability and Mobilization Act",
@@ -6754,15 +6571,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "John Cornyn",
       "sponsor_party": "R",
       "sponsor_tag": "R-TX",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-07-31",
       "stage_date": "2025-10-30",
       "title": "Strengthening United States Leadership at the IDB Act",
@@ -6806,15 +6623,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "David McCormick",
       "sponsor_party": "R",
       "sponsor_tag": "R-PA",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-22",
       "stage_date": "2026-12-16",
       "title": "Stratton Ridge Air Force Memorial Act",
@@ -6881,12 +6698,12 @@
       "sponsor": "Thomas Tillis",
       "sponsor_party": "R",
       "sponsor_tag": "R-NC",
-      "committee": "",
-      "subcommittee": ""
+      "subcommittee": "",
+      "committee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-27",
       "stage_date": "2026-12-18",
       "title": "Expediting Federal Broadband Deployment Reviews Act",
@@ -6970,52 +6787,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Commerce, Science, and Transportation",
       "sponsor": "Gabe Evans",
       "sponsor_party": "R",
       "sponsor_tag": "R-CO-8",
-      "committee": "Commerce, Science, and Transportation",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
-      "introduced": "2025-11-03",
-      "stage_date": "2025-11-03",
-      "title": "An original bill to require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3095",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 259.",
-      "official_no": "S. 3095",
-      "brief": {
-        "at": "2026-11-18",
-        "body": "1. 文种与主体：参议院法案 S. 3095，案名《向阿肯色州佩里县移交林务局地块法案》，由共和党参议员John Boozman于 2025年11月3日 提出。\n2. 核心动作：要求林务局应阿肯色州佩里县请求无偿移交约 1 英亩土地，限于教育、青少年发展等公共用途，用途终止时由林务局裁量收回；移交以现有权利为限、以免责契据方式完成，面积以林务局认可的测量为准。\n3. 程序阶段：最新行动 2025-11-03，参议院列入立法日程（一般议程第259号）；同题的众议院版本 H.R. 3187 另列日程第295号。本条系元数据更新重新进入抓取窗口。\n4. 信息边界：据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准；属第 119 届国会。",
-        "tier": "note",
-        "stage": "committee"
-      },
-      "title_cn": "《向阿肯色州佩里县移交林务局地块法案》",
-      "domain": "能源/环境",
-      "actions": [
-        {
-          "date": "2025-11-03",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 259.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2025-11-03",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "John Boozman",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-AR",
-      "committee": "",
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-05",
       "stage_date": "2026-06-15",
       "title": "Stop Secret Spending Act of 2025",
@@ -7082,12 +6862,12 @@
       "sponsor": "Joni Ernst",
       "sponsor_party": "R",
       "sponsor_tag": "R-IA",
-      "committee": "",
-      "subcommittee": ""
+      "subcommittee": "",
+      "committee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-05",
       "stage_date": "2025-08-01",
       "title": "Improving Police CARE Act",
@@ -7151,15 +6931,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Judiciary",
       "sponsor": "John Cornyn",
       "sponsor_party": "R",
       "sponsor_tag": "R-TX",
-      "committee": "Judiciary",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-13",
       "stage_date": "2025-07-22",
       "title": "Improving Access to Small Business Information Act",
@@ -7208,15 +6988,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Banking, Housing, and Urban Affairs",
       "sponsor": "Young Kim",
       "sponsor_party": "R",
       "sponsor_tag": "R-CA-40",
-      "committee": "Banking, Housing, and Urban Affairs",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-05",
       "stage_date": "2025-04-28",
       "title": "MEGOBARI Act",
@@ -7260,15 +7040,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "Jeanne Shaheen",
       "sponsor_party": "D",
       "sponsor_tag": "D-NH",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-11",
       "stage_date": "2025-05-21",
       "title": "Returning SBA to Main Street Act of 2025",
@@ -7307,15 +7087,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Small Business",
       "sponsor": "Mark Alford",
       "sponsor_party": "R",
       "sponsor_tag": "R-MO-4",
-      "committee": "Small Business",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-13",
       "stage_date": "2025-07-24",
       "title": "Enhancing Multi-Class Share Disclosures Act",
@@ -7364,15 +7144,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Banking, Housing, and Urban Affairs",
       "sponsor": "Gregory W. Meeks",
       "sponsor_party": "D",
       "sponsor_tag": "D-NY-5",
-      "committee": "Banking, Housing, and Urban Affairs",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-05",
       "stage_date": "2025-12-10",
       "title": "ADS for Mental Health Services Act",
@@ -7436,15 +7216,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Commerce, Science, and Transportation",
       "sponsor": "Dan Sullivan",
       "sponsor_party": "R",
       "sponsor_tag": "R-AK",
-      "committee": "Commerce, Science, and Transportation",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-02-19",
       "stage_date": "2025-05-12",
       "title": "IHS Workforce Parity Act of 2025",
@@ -7488,15 +7268,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Indian Affairs",
       "sponsor": "Catherine Cortez Masto",
       "sponsor_party": "D",
       "sponsor_tag": "D-NV",
-      "committee": "Indian Affairs",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-29",
       "stage_date": "2025-07-15",
       "title": "ACCESS Act of 2025",
@@ -7535,15 +7315,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Financial Services",
       "sponsor": "Daniel Meuser",
       "sponsor_party": "R",
       "sponsor_tag": "R-PA-9",
-      "committee": "Financial Services",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-10-01",
       "stage_date": "2025-10-30",
       "title": "Deter PRC Aggression Against Taiwan Act",
@@ -7587,15 +7367,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "James E. Risch",
       "sponsor_party": "R",
       "sponsor_tag": "R-ID",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-10-07",
       "stage_date": "2025-10-30",
       "title": "Designating the Russian Federation as a State Sponsor of Terrorism Act",
@@ -7639,15 +7419,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "Lindsey Graham",
       "sponsor_party": "R",
       "sponsor_tag": "R-SC",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-09-19",
       "stage_date": "2025-10-30",
       "title": "REPO Implementation Act of 2025",
@@ -7691,15 +7471,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "Sheldon Whitehouse",
       "sponsor_party": "D",
       "sponsor_tag": "D-RI",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-09-18",
       "stage_date": "2025-12-26",
       "title": "Great Lakes Fishery Research Reauthorization Act",
@@ -7778,15 +7558,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Environment and Public Works",
       "sponsor": "Gary C. Peters",
       "sponsor_party": "D",
       "sponsor_tag": "D-MI",
-      "committee": "Environment and Public Works",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-28",
       "stage_date": "2025-10-29",
       "title": "Marcella LeBeau Recognition Act",
@@ -7830,15 +7610,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Environment and Public Works",
       "sponsor": "Mike Rounds",
       "sponsor_party": "R",
       "sponsor_tag": "R-SD",
-      "committee": "Environment and Public Works",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-15",
       "stage_date": "2026-02-04",
       "title": "Federal Mechanical Insulation Act",
@@ -7887,15 +7667,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Energy and Commerce",
       "sponsor": "Randy K. Sr. Weber",
       "sponsor_party": "R",
       "sponsor_tag": "R-TX-14",
-      "committee": "Energy and Commerce",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-21",
       "stage_date": "2025-06-26",
       "title": "STOP CSAM Act of 2025",
@@ -7939,35 +7719,35 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Judiciary",
       "sponsor": "Josh Hawley",
       "sponsor_party": "R",
       "sponsor_tag": "R-MO",
-      "committee": "Judiciary",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-05-05",
-      "stage_date": "2026-12-17",
+      "stage_date": "2026-12-22",
       "title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/3187",
       "source": "国会官网",
       "kind": "众议院法案",
-      "agency": "众议院 · Message on Senate action sent to the House.",
+      "agency": "众议院 · Presented to President.",
       "official_no": "H.R. 3187",
       "brief": {
-        "at": "2026-12-22",
-        "body": "1. 文种与主体：众议院法案 H.R. 3187《向阿肯色州佩里县移交林务局地块法案》，由共和党众议员 J. French Hill（R-AR-2）于 2025 年 5 月 5 日提出。\n2. 核心动作：要求林务局向阿肯色州佩里县移交约 1 英亩土地用于公共用途，用途终止时收回，面积以林务局认可的测量为准。\n3. 程序阶段：2025 年 12 月 15 日众议院以暂停议事规则方式 388 票赞成、0 票反对通过修正案文本；12 月 16 日送参议院并列入一般议程第 295 号；2026 年 12 月 17 日参议院一致同意通过（无修正案）并通知众议院，法案已获两院通过，待呈送总统。\n4. 信息边界：据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准；属第 119 届国会。",
+        "at": "2026-12-24",
+        "body": "文种与主体：众议院法案 H.R. 3187《向阿肯色州佩里县移交林务局地块法案》，提案人 J. French Hill（R-AR-2），2025-05-05 提出。\n核心动作：要求林务局按佩里县请求，以无偿契据移交约 1 英亩土地用于公共用途（含教育与青少年发展），用途终止时收回。\n程序阶段：2025-12-15 众议院以暂停议事规则方式 388 票对 0 票通过修正案文本；2025-12-16 送参议院并列日程第 295 号；2026-12-17 参议院一致同意无修正通过；12-22 呈送总统。\n生效时点：经总统签署后生效。\n信息边界：据国会研究服务局摘要，具体条文以 congress.gov 文本为准；属第 119 届国会。",
         "tier": "note",
-        "stage": "both"
+        "stage": "president"
       },
       "title_cn": "《向阿肯色州佩里县移交林务局地块法案》",
       "domain": "能源/环境",
       "actions": [
         {
-          "date": "2026-12-17",
-          "text": "Message on Senate action sent to the House.",
+          "date": "2026-12-22",
+          "text": "Presented to President.",
           "tag": "院会"
         },
         {
@@ -7987,7 +7767,7 @@
         },
         {
           "date": "2025-12-15",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 388 - 0 (Roll no. 336). (text: CR H5883)",
+          "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 388 - 0 (Roll no. 336). (text: CR H5883)",
           "tag": "院会"
         },
         {
@@ -8019,12 +7799,12 @@
       "sponsor": "J. French Hill",
       "sponsor_party": "R",
       "sponsor_tag": "R-AR-2",
-      "committee": "",
-      "subcommittee": ""
+      "subcommittee": "",
+      "committee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-01-31",
       "stage_date": "2026-01-08",
       "title": "No FED in West Texas Act",
@@ -8071,12 +7851,12 @@
       "sponsor": "Jodey C. Arrington",
       "sponsor_party": "R",
       "sponsor_tag": "R-TX-19",
-      "committee": "",
-      "subcommittee": ""
+      "subcommittee": "",
+      "committee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-04-09",
       "stage_date": "2026-02-10",
       "title": "Protecting Global Fisheries Act of 2026",
@@ -8085,6 +7865,14 @@
       "kind": "参议院法案",
       "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 322.",
       "official_no": "S. 1369",
+      "brief": {
+        "at": "2026-12-22",
+        "body": "【政策背景】\n非法、未报告和无管制（IUU）捕捞及濒危物种贸易长期是跨国海洋治理议题。本法案名为「Protecting Global Fisheries Act of 2026」，政策领域为公共土地与自然资源，报送参议院版本案名由 2025 年改为 2026 年。法案将渔业执法合作与制裁工具结合，属制裁与海洋治理交叉立法。\n\n【核心内容】\n法案由民主党参议员 Tim Kaine（D-VA）于 2025 年 4 月 9 日提出，二读后交付参议院外交关系委员会。2026 年 1 月 29 日委员会决定以替代性修正案形式报送；2 月 10 日由参议员 Risch 代表委员会以替代性修正案报送（无书面报告），同日列入参议院一般议程第 322 号。据政府出版局公布的报送文本，法案要求国务院运用美国在国际组织和盟友、伙伴国中的影响力，推动打击 IUU 捕捞的执法合作，并授权总统对从事 IUU 捕捞或濒危物种买卖、供应、运输的外国人及外国船只实施财产冻结、签证限制、禁止进入美国港口等制裁，另设人道主义豁免、年度报告与终止条款；文本在政策声明中点名中国。国会研究服务局尚未发布摘要。\n\n【要点提炼】\n1. 属海洋渔业治理与制裁工具结合的法案，已完成委员会报送并列入参议院日程；\n2. 授权总统对涉 IUU 捕捞及濒危物种贸易的外国主体采取冻结财产、拒签、禁入港等措施；\n3. 国务院被要求在双边与多边层面推进执法合作，文本含涉华表述；\n4. 尚未经参议院全院表决，无众议院对应版本进展。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《2026年保护全球渔业法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-02-10",
@@ -8112,75 +7900,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "Tim Kaine",
       "sponsor_party": "D",
       "sponsor_tag": "D-VA",
-      "committee": "Foreign Relations",
-      "title_cn": "《2026年保护全球渔业法案》",
-      "domain": "能源/环境",
-      "subcommittee": "",
-      "brief": {
-        "at": "2026-12-22",
-        "body": "【政策背景】\n非法、未报告和无管制（IUU）捕捞及濒危物种贸易长期是跨国海洋治理议题。本法案名为「Protecting Global Fisheries Act of 2026」，政策领域为公共土地与自然资源，报送参议院版本案名由 2025 年改为 2026 年。法案将渔业执法合作与制裁工具结合，属制裁与海洋治理交叉立法。\n\n【核心内容】\n法案由民主党参议员 Tim Kaine（D-VA）于 2025 年 4 月 9 日提出，二读后交付参议院外交关系委员会。2026 年 1 月 29 日委员会决定以替代性修正案形式报送；2 月 10 日由参议员 Risch 代表委员会以替代性修正案报送（无书面报告），同日列入参议院一般议程第 322 号。据政府出版局公布的报送文本，法案要求国务院运用美国在国际组织和盟友、伙伴国中的影响力，推动打击 IUU 捕捞的执法合作，并授权总统对从事 IUU 捕捞或濒危物种买卖、供应、运输的外国人及外国船只实施财产冻结、签证限制、禁止进入美国港口等制裁，另设人道主义豁免、年度报告与终止条款；文本在政策声明中点名中国。国会研究服务局尚未发布摘要。\n\n【要点提炼】\n1. 属海洋渔业治理与制裁工具结合的法案，已完成委员会报送并列入参议院日程；\n2. 授权总统对涉 IUU 捕捞及濒危物种贸易的外国主体采取冻结财产、拒签、禁入港等措施；\n3. 国务院被要求在双边与多边层面推进执法合作，文本含涉华表述；\n4. 尚未经参议院全院表决，无众议院对应版本进展。",
-        "tier": "full",
-        "stage": "committee"
-      }
+      "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
-      "introduced": "2025-09-04",
-      "stage_date": "2026-02-10",
-      "title": "Taiwan Energy Security and Anti-Embargo Act of 2026",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2722",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 325.",
-      "official_no": "S. 2722",
-      "actions": [
-        {
-          "date": "2026-02-10",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 325.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-02-10",
-          "text": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2026-01-29",
-          "text": "Committee on Foreign Relations. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-09-04",
-          "text": "Read twice and referred to the Committee on Foreign Relations.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-09-04",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "sponsor": "Pete Ricketts",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NE",
-      "committee": "Foreign Relations",
-      "title_cn": "《2026年台湾地区能源安全与反禁运法案》",
-      "domain": "能源/环境",
-      "subcommittee": "",
-      "brief": {
-        "at": "2026-12-22",
-        "body": "【政策背景】\n能源供应韧性与海上运输通道安全是美台互动中的议题之一。本法案名为「Taiwan Energy Security and Anti-Embargo Act of 2026」，政策领域为国际事务，提出时案名为 2025 年版，报送版本改为 2026 年版。法案以修订《台湾强化韧性法》的方式，增设液化天然气出口与能源基础设施韧性专章。\n\n【核心内容】\n法案由共和党参议员 Pete Ricketts（R-NE）于 2025 年 9 月 4 日提出，二读后交付参议院外交关系委员会；2026 年 1 月 29 日委员会决定以替代性修正案报送，2 月 10 日由参议员 Risch 代表委员会报送替代性修正案，同日列入参议院一般议程第 325 号，无书面报告。据政府出版局报送文本，法案要求国务卿协调商务部长、能源部长，优先支持并便利美国液化天然气对中国台湾地区的出口，评估并协助提升台湾地区液化天然气接收、储存能力与电网等能源基础设施韧性，涵盖网络安全、物理防护、联合培训与情景演练；允许设立美台能源安全中心，并要求提交年度报告；文本另就台湾地区核电使用表达国会意见。国会研究服务局尚未发布摘要。\n\n【要点提炼】\n1. 以参议院外交关系委员会替代性修正案形式报送并列入日程，尚待全院审议；\n2. 核心机制为扩大美国液化天然气对台出口与能源基础设施韧性能力建设；\n3. 涉及中国台湾地区，相关表述属提案方主张，台湾是中国领土不可分割的一部分，涉台事务纯属中国内政；\n4. 无众议院对应版本进展。",
-        "tier": "full",
-        "stage": "committee"
-      }
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-11-04",
       "stage_date": "2026-03-04",
       "title": "To authorize leases of up to 99 years for land held in trust for federally recognized Indian Tribes.",
@@ -8189,6 +7917,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Received in the Senate and Read twice and referred to the Committee on Indian Affairs.",
       "official_no": "H.R. 5910",
+      "brief": {
+        "at": "2026-12-22",
+        "body": "1. 文种与主体：众议院法案 H.R. 5910，案名为授权联邦承认的印第安部落出租其信托土地的事项，由共和党众议员 Harriet M. Hageman（R-WY）于 2025 年 11 月 4 日提出。\n2. 核心动作：据国会研究服务局摘要，法案授权任何联邦承认的印第安部落将其信托土地出租，租期最长 99 年。\n3. 程序阶段：2025 年 12 月 17 日众议院自然资源委员会一致同意报送，2026 年 1 月 14 日报送（众议院报告 119-453）并列入联合日程第 388 号；3 月 3 日众议院以暂停议事规则口头表决通过，3 月 4 日送参议院二读并交付印第安事务委员会。\n4. 信息边界：具体条文以 congress.gov 文本为准；属第 119 届国会。",
+        "tier": "note",
+        "stage": "first"
+      },
+      "title_cn": "《授权联邦承认的印第安部落信托土地租期最长99年法案》",
+      "domain": "政府运作",
       "actions": [
         {
           "date": "2026-03-04",
@@ -8226,23 +7962,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Indian Affairs",
       "sponsor": "Harriet M. Hageman",
       "sponsor_party": "R",
       "sponsor_tag": "R-WY",
-      "committee": "Indian Affairs",
-      "title_cn": "《授权联邦承认的印第安部落信托土地租期最长99年法案》",
-      "domain": "政府运作",
-      "subcommittee": "",
-      "brief": {
-        "at": "2026-12-22",
-        "body": "1. 文种与主体：众议院法案 H.R. 5910，案名为授权联邦承认的印第安部落出租其信托土地的事项，由共和党众议员 Harriet M. Hageman（R-WY）于 2025 年 11 月 4 日提出。\n2. 核心动作：据国会研究服务局摘要，法案授权任何联邦承认的印第安部落将其信托土地出租，租期最长 99 年。\n3. 程序阶段：2025 年 12 月 17 日众议院自然资源委员会一致同意报送，2026 年 1 月 14 日报送（众议院报告 119-453）并列入联合日程第 388 号；3 月 3 日众议院以暂停议事规则口头表决通过，3 月 4 日送参议院二读并交付印第安事务委员会。\n4. 信息边界：具体条文以 congress.gov 文本为准；属第 119 届国会。",
-        "tier": "note",
-        "stage": "first"
-      }
+      "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2025-03-11",
       "stage_date": "2026-02-02",
       "title": "To require the Federal Energy Regulatory Commission to extend the time period during which licensees are required to commence construction of certain hydropower projects.",
@@ -8251,6 +7979,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Placed on the Union Calendar, Calendar No. 408.",
       "official_no": "H.R. 2072",
+      "brief": {
+        "at": "2026-12-22",
+        "body": "【政策背景】\n美国联邦能源监管委员会（FERC）依据《联邦电力法》对非联邦水电项目发放许可证，许可证通常要求持证人在规定期限内开工，逾期可致许可失效。本法案要求 FERC 延长部分水电项目开工期限，政策领域为能源，旨在为特定早期获证项目提供额外建设准备时间。\n\n【核心内容】\n法案由共和党众议员 Dan Newhouse（R-WA-4）于 2025 年 3 月 11 日提出，交付众议院能源与商务委员会。2026 年 1 月 21 日委员会以 44 票赞成、0 票反对决定报送；2 月 2 日委员会报送修正案文本（众议院报告 119-477），同日列入众议院联合日程第 408 号。据国会研究服务局摘要，法案授权 FERC 对 2020 年 3 月 13 日之前获发许可证的水电项目延长开工期限：在现行法律允许的八年延期之外，应持证人请求可再延长六年，且延期须由不超过三个连续的两年期组成；对依本法案获延期的项目，FERC 可恢复已失效的许可证，效力追溯至原失效之日。\n\n【要点提炼】\n1. 已完成委员会报送并列入众议院联合日程，尚未提交全院表决；\n2. 适用对象限定为 2020 年 3 月 13 日前获证的水电项目；\n3. 在现行八年延期基础上最多再延六年，分段不超过三个两年期；\n4. 允许恢复符合条件的已失效许可证，效力追溯至失效日。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《要求联邦能源监管委员会延长部分水电项目开工期限法案》",
+      "domain": "能源/环境",
       "actions": [
         {
           "date": "2026-02-02",
@@ -8278,23 +8014,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Energy and Commerce",
       "sponsor": "Dan Newhouse",
       "sponsor_party": "R",
       "sponsor_tag": "R-WA-4",
-      "committee": "Energy and Commerce",
-      "title_cn": "《要求联邦能源监管委员会延长部分水电项目开工期限法案》",
-      "domain": "能源/环境",
-      "subcommittee": "",
-      "brief": {
-        "at": "2026-12-22",
-        "body": "【政策背景】\n美国联邦能源监管委员会（FERC）依据《联邦电力法》对非联邦水电项目发放许可证，许可证通常要求持证人在规定期限内开工，逾期可致许可失效。本法案要求 FERC 延长部分水电项目开工期限，政策领域为能源，旨在为特定早期获证项目提供额外建设准备时间。\n\n【核心内容】\n法案由共和党众议员 Dan Newhouse（R-WA-4）于 2025 年 3 月 11 日提出，交付众议院能源与商务委员会。2026 年 1 月 21 日委员会以 44 票赞成、0 票反对决定报送；2 月 2 日委员会报送修正案文本（众议院报告 119-477），同日列入众议院联合日程第 408 号。据国会研究服务局摘要，法案授权 FERC 对 2020 年 3 月 13 日之前获发许可证的水电项目延长开工期限：在现行法律允许的八年延期之外，应持证人请求可再延长六年，且延期须由不超过三个连续的两年期组成；对依本法案获延期的项目，FERC 可恢复已失效的许可证，效力追溯至原失效之日。\n\n【要点提炼】\n1. 已完成委员会报送并列入众议院联合日程，尚未提交全院表决；\n2. 适用对象限定为 2020 年 3 月 13 日前获证的水电项目；\n3. 在现行八年延期基础上最多再延六年，分段不超过三个两年期；\n4. 允许恢复符合条件的已失效许可证，效力追溯至失效日。",
-        "tier": "full",
-        "stage": "committee"
-      }
+      "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "introduced": "2026-01-08",
       "stage_date": "2026-01-27",
       "title": "Preserving Integrity in Immigration Benefits Act",
@@ -8303,6 +8031,14 @@
       "kind": "众议院法案",
       "agency": "众议院 · Placed on the Union Calendar, Calendar No. 398.",
       "official_no": "H.R. 6978",
+      "brief": {
+        "at": "2026-12-22",
+        "body": "1. 文种与主体：众议院法案 H.R. 6978《维护移民福利申请完整性法案》，由共和党众议员 Brad Finstad（R-MN-1）于 2026 年 1 月 8 日提出，政策领域为移民。\n2. 核心动作：据国会研究服务局摘要，法案要求美国公民及移民服务局（USCIS）对 2021 年 1 月 20 日至法案生效日期间批准的特定移民福利申请复核，对象包括名单所列数十个国家的国民及持巴勒斯坦权力机构签发或背书文件旅行的人员，并要求在 2026 年 9 月 15 日前提交复核结果报告。\n3. 程序阶段：2026 年 1 月 13 日众议院司法委员会以 18 票赞成、11 票反对决定报送修正案，1 月 27 日报送修正案文本（众议院报告 119-465）并列入联合日程第 398 号，尚未经全院表决。\n4. 信息边界：具体条文以 congress.gov 文本为准；属第 119 届国会。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《维护移民福利申请完整性法案》",
+      "domain": "司法/执法",
       "actions": [
         {
           "date": "2026-01-27",
@@ -8325,23 +8061,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Judiciary",
       "sponsor": "Brad Finstad",
       "sponsor_party": "R",
       "sponsor_tag": "R-MN-1",
-      "committee": "Judiciary",
-      "title_cn": "《维护移民福利申请完整性法案》",
-      "domain": "司法/执法",
-      "subcommittee": "",
-      "brief": {
-        "at": "2026-12-22",
-        "body": "1. 文种与主体：众议院法案 H.R. 6978《维护移民福利申请完整性法案》，由共和党众议员 Brad Finstad（R-MN-1）于 2026 年 1 月 8 日提出，政策领域为移民。\n2. 核心动作：据国会研究服务局摘要，法案要求美国公民及移民服务局（USCIS）对 2021 年 1 月 20 日至法案生效日期间批准的特定移民福利申请复核，对象包括名单所列数十个国家的国民及持巴勒斯坦权力机构签发或背书文件旅行的人员，并要求在 2026 年 9 月 15 日前提交复核结果报告。\n3. 程序阶段：2026 年 1 月 13 日众议院司法委员会以 18 票赞成、11 票反对决定报送修正案，1 月 27 日报送修正案文本（众议院报告 119-465）并列入联合日程第 398 号，尚未经全院表决。\n4. 信息边界：具体条文以 congress.gov 文本为准；属第 119 届国会。",
-        "tier": "note",
-        "stage": "committee"
-      }
+      "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-02-05",
       "stage_date": "2025-05-20",
       "title": "Reauthorizing Support and Treatment for Officers in Crisis Act of 2025",
@@ -8388,12 +8116,12 @@
       "sponsor": "Josh Hawley",
       "sponsor_party": "R",
       "sponsor_tag": "R-MO",
-      "committee": "",
-      "subcommittee": ""
+      "subcommittee": "",
+      "committee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-09-15",
       "stage_date": "2025-12-02",
       "title": "Fair and Accountable IRS Reviews Act",
@@ -8442,15 +8170,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Finance",
       "sponsor": "Glenn Grothman",
       "sponsor_party": "R",
       "sponsor_tag": "R-WI-6",
-      "committee": "Finance",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-05-13",
       "stage_date": "2025-06-18",
       "title": "COUNTER Act of 2025",
@@ -8494,15 +8222,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "Christopher A. Coons",
       "sponsor_party": "D",
       "sponsor_tag": "D-DE",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-02-04",
       "stage_date": "2025-12-15",
       "title": "BADGES for Native Communities Act",
@@ -8566,15 +8294,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Indian Affairs",
       "sponsor": "Catherine Cortez Masto",
       "sponsor_party": "D",
       "sponsor_tag": "D-NV",
-      "committee": "Indian Affairs",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-01-23",
       "stage_date": "2025-05-20",
       "title": "Honoring Our Fallen Heroes Act of 2025",
@@ -8618,15 +8346,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Judiciary",
       "sponsor": "Amy Klobuchar",
       "sponsor_party": "D",
       "sponsor_tag": "D-MN",
-      "committee": "Judiciary",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-02-25",
       "stage_date": "2025-12-15",
       "title": "Tribal Forest Protection Act Amendments Act of 2025",
@@ -8690,15 +8418,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Indian Affairs",
       "sponsor": "Lisa Murkowski",
       "sponsor_party": "R",
       "sponsor_tag": "R-AK",
-      "committee": "Indian Affairs",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-07-17",
       "stage_date": "2026-05-21",
       "title": "American Access to Banking Act",
@@ -8747,15 +8475,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Banking, Housing, and Urban Affairs",
       "sponsor": "Maxine Waters",
       "sponsor_party": "D",
       "sponsor_tag": "D-CA-43",
-      "committee": "Banking, Housing, and Urban Affairs",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-07-23",
       "stage_date": "2026-03-19",
       "title": "Federal Working Animal Protection Act",
@@ -8809,15 +8537,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "the Judiciary",
       "sponsor": "Ken Calvert",
       "sponsor_party": "R",
       "sponsor_tag": "R-CA-41",
-      "committee": "the Judiciary",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-07-30",
       "stage_date": "2025-10-30",
       "title": "Critical Minerals Partnership Act of 2025",
@@ -8861,15 +8589,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Foreign Relations",
       "sponsor": "Jeanne Shaheen",
       "sponsor_party": "D",
       "sponsor_tag": "D-NH",
-      "committee": "Foreign Relations",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-03-31",
       "stage_date": "2026-12-18",
       "title": "Improving Care in Rural America Reauthorization Act of 2025",
@@ -8943,15 +8671,15 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Energy and Commerce",
       "sponsor": "Earl L. \"Buddy\" Carter",
       "sponsor_party": "R",
       "sponsor_tag": "R-GA-1",
-      "committee": "Energy and Commerce",
       "subcommittee": ""
     },
     {
       "board": "congress",
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "introduced": "2025-10-17",
       "stage_date": "2026-01-26",
       "title": "504 Program Risk Oversight Act",
@@ -9005,11 +8733,437 @@
           "tag": "提出/转交"
         }
       ],
+      "committee": "Small Business and Entrepreneurship",
       "sponsor": "Derek Tran",
       "sponsor_party": "D",
       "sponsor_tag": "D-CA-45",
-      "committee": "Small Business and Entrepreneurship",
       "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-23",
+      "introduced": "2025-08-01",
+      "stage_date": "2025-10-30",
+      "title": "STOP China and Russia Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2657",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 241.",
+      "official_no": "S. 2657",
+      "brief": {
+        "at": "2026-12-21",
+        "body": "【政策背景】\n2022 年 2 月以来，美国及其盟友对俄罗斯实施多轮制裁，并持续关注第三国实体向俄罗斯提供技术、零部件或其他支持的情形。国会部分议员主张对支持俄罗斯军事行动的外国实体与个人设定次级制裁，以切断相关技术转移渠道。该案为参议院本届会期内提出的相关立法之一，案名全称为《2025年切断中俄技术转移运营与伙伴关系法案》。\n\n【核心内容】\n据官方登记标题，法案要求对与中国支持俄罗斯联邦入侵乌克兰有关的事项设定制裁，并作其他规定。该案由民主党参议员 Jeanne Shaheen（D-NH）于 2025 年 8 月 1 日提出，二读后交付参议院外交关系委员会；委员会 2025 年 10 月 22 日决定以替代性修正案报送，10 月 30 日由 Risch 参议员报送并列入参议院立法日程（一般议程）第 241 号，尚未提交院会表决。\n该案将中国对俄罗斯军事行动的支持作为制裁触发依据，相关定性属提案方主张，尚非经证实的事实。本环节未取得国会研究服务局摘要与法案文本，制裁对象范围、措施类型及生效条件等条款无法逐条核实，不作推定。\n\n【要点提炼】\n1. 程序阶段：参议院委员会已报送并列入立法日程第 241 号，尚未进入院会表决；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n2. 若获通过，须经众议院通过同一文本并由总统签署方成法。\n3. 锋芒指向中俄之间的技术转移与相关支持行为，属制裁类立法，具体名单与措施由条文确定。\n4. 本环节仅有官方标题和程序记录，条款细节以参议院修正案文本及 congress.gov 为准。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《2025年切断中俄技术转移运营与伙伴关系（STOP China and Russia）法案》",
+      "domain": "国防/安全",
+      "actions": [
+        {
+          "date": "2025-10-30",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 241.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2025-10-30",
+          "text": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-10-22",
+          "text": "Committee on Foreign Relations. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-08-01",
+          "text": "Read twice and referred to the Committee on Foreign Relations.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-08-01",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "committee": "Foreign Relations",
+      "sponsor": "Jeanne Shaheen",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-NH",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-23",
+      "introduced": "2025-12-03",
+      "stage_date": "2026-12-18",
+      "title": "Home School Graduation Recognition Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6392",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Presented to President.",
+      "official_no": "H.R. 6392",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "文种与主体：众议院法案 H.R. 6392《家庭教育毕业生认定法案》，提案人 Mark Harris（R-NC-8），2025-12-03 提出，交付众议院教育与劳动力委员会。\n核心动作：明确在经州法认定的家庭教育中完成中等教育的学生，为联邦学生资助资格目的视为高中毕业生；属资格口径澄清，未新设项目。\n程序阶段：2025-12-11 委员会以 33 票对 0 票决定按修正案报送；2026-02-10 报送（H. Rept. 119-492）并列联合日程第 419 号；2026-03-03 众议院口头表决通过修正案文本；12-03 参议院一致同意无修正通过；12-18 呈送总统。\n生效时点：经总统签署后生效。\n信息边界：据国会研究服务局摘要，具体条文以 congress.gov 文本为准；属第 119 届国会。",
+        "tier": "note",
+        "stage": "president"
+      },
+      "title_cn": "《家庭教育毕业生认定法案》",
+      "domain": "教育/劳动",
+      "actions": [
+        {
+          "date": "2026-12-18",
+          "text": "Presented to President.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5944)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-03-17",
+          "text": "Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 358.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-03-09",
+          "text": "Received in the Senate.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2026-03-03",
+          "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2364-2365)",
+          "tag": "院会"
+        },
+        {
+          "date": "2026-02-10",
+          "text": "Placed on the Union Calendar, Calendar No. 419.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2025-12-11",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 33 - 0.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-12-03",
+          "text": "Referred to the House Committee on Education and Workforce.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-12-03",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Mark Harris",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NC-8",
+      "subcommittee": "",
+      "committee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-21",
+      "introduced": "2025-05-22",
+      "stage_date": "2025-06-18",
+      "title": "DISRUPT Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1883",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 99.",
+      "official_no": "S. 1883",
+      "brief": {
+        "at": "2026-12-20",
+        "body": "【政策背景】\n美国对外政策与国家安全立法通常由国会设定政策立场、制裁与报告要求，由国务院、国防部、财政部等行政部门执行；此类法案多经参议院外交关系委员会或众议院相关委员会审议后列入院会议程。该案由参议员 Chris Coons（D-DE）于 2025-05-22 提出，属对外政策方向性立法。\n\n【核心内容】\n据国会官网官方标题，法案要求行政部门制定全政府战略，以打乱中华人民共和国、俄罗斯联邦、伊朗及朝鲜之间日益增长的非法合作；官方摘要库未发布条款级摘要，具体战略要素与报告要求未获核实。\n\n【要点提炼】\n1. 程序阶段：提出（2025-05-22）；2025-05-22 交付外交关系委员会；2025-06-05 委员会决定报送（修正案）；2025-06-18 委员会报送；2025-06-18 列入参议院立法日程（一般议程）第99号。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n2. 标题指向多国协同合作的战略应对，属全政府层面政策框架，公开材料未列明具体制裁或授权细节。\n3. 后续观察参议院院会审议；涉华内容按提案文本客观陈述，不代表美国现行政策已变更。\n4. 生效与信息边界：法案须经两院通过并经总统签署后生效。官方摘要未取得，具体条文以 congress.gov 文本为准。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《通过限制不可接受伙伴关系与策略捍卫国际安全（DISRUPT）法案》",
+      "domain": "国防/安全",
+      "actions": [
+        {
+          "date": "2025-06-18",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 99.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2025-06-18",
+          "text": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-06-05",
+          "text": "Committee on Foreign Relations. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-05-22",
+          "text": "Read twice and referred to the Committee on Foreign Relations.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-05-22",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Christopher A. Coons",
+      "sponsor_party": "D",
+      "sponsor_tag": "D-DE",
+      "committee": "Foreign Relations",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-21",
+      "introduced": "2025-02-12",
+      "stage_date": "2025-05-20",
+      "title": "PROTECT Our Children Reauthorization Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/539",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 80.",
+      "official_no": "S. 539",
+      "brief": {
+        "at": "2026-12-20",
+        "body": "文种与主体：参议院法案 S. 539《2025年保护儿童（PROTECT）再授权法案》，提案人 John Cornyn（R-TX），2025-02-12 提出；政策领域：司法/执法。\n核心动作：将《全国防范与打击儿童剥削战略》及全国打击侵害儿童网络犯罪工作组计划授权延至2028财年，并更新相关要求。\n程序阶段：截至 2025-05-20，列入参议院立法日程（一般议程）第80号。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并经总统签署后生效。\n信息边界：据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《2025年保护儿童（PROTECT）再授权法案》",
+      "domain": "司法/执法",
+      "actions": [
+        {
+          "date": "2025-05-20",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 80.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2025-05-20",
+          "text": "Committee on the Judiciary. Reported by Senator Grassley with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-05-15",
+          "text": "Committee on the Judiciary. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-02-12",
+          "text": "Read twice and referred to the Committee on the Judiciary.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-02-12",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "John Cornyn",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-TX",
+      "committee": "Judiciary",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-21",
+      "introduced": "2025-05-14",
+      "stage_date": "2025-12-15",
+      "title": "Incentivizing New Ventures and Economic Strength Through Capital Formation Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3383",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "official_no": "H.R. 3383",
+      "brief": {
+        "at": "2026-12-20",
+        "body": "文种与主体：众议院法案 H.R. 3383《2025年通过资本形成激励新企业与经济实力（INVEST）法案》，提案人 Ann Wagner（R-MO-2），2025-05-14 提出；政策领域：金融/保险。\n核心动作：允许封闭式基金增加对私募基金的投资，禁止证交会限制投资私募基金的封闭式基金证券销售或上市。\n程序阶段：截至 2025-12-15，众议院通过后送交参议院，参议院二读并交付银行、住房和城市事务委员会。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并经总统签署后生效。\n信息边界：据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "note",
+        "stage": "first"
+      },
+      "title_cn": "《2025年通过资本形成激励新企业与经济实力（INVEST）法案》",
+      "domain": "金融/保险",
+      "actions": [
+        {
+          "date": "2025-12-15",
+          "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-12-11",
+          "text": "Passed/agreed to in House: On passage Passed by recorded vote: 302 - 123 (Roll no. 328).",
+          "tag": "院会"
+        },
+        {
+          "date": "2025-06-25",
+          "text": "Placed on the Union Calendar, Calendar No. 135.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2025-05-20",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 41 - 10.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-05-14",
+          "text": "Referred to the House Committee on Financial Services.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-05-14",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Ann Wagner",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-MO-2",
+      "committee": "Banking, Housing, and Urban Affairs",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-21",
+      "introduced": "2025-04-08",
+      "stage_date": "2025-06-20",
+      "title": "FIRM Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2702",
+      "source": "国会官网",
+      "kind": "众议院法案",
+      "agency": "众议院 · Placed on the Union Calendar, Calendar No. 131.",
+      "official_no": "H.R. 2702",
+      "brief": {
+        "at": "2026-12-20",
+        "body": "【政策背景】\n美国联邦金融监管由证券交易委员会（SEC）、联邦储备系统、联邦存款保险公司、货币监理署及消费者金融保护局等机构分工承担，监管规则以联邦证券法与银行业法律为依据，国会通过立法与监督报告影响规则制定。联邦银行监管机构在检查中考虑“声誉风险”的做法长期受部分议员批评。\n\n【核心内容】\n法案禁止联邦银行监管机构在监管、检查或监督存款机构或信用社时考虑声誉风险（定义为负面报道或公众关注导致机构信心下降、诉讼、收入减少等不利影响），并要求机构报告实施情况。\n\n【要点提炼】\n1. 程序阶段：提出（2025-04-08）；2025-04-08 交付金融服务委员会；2025-05-21 委员会决定报送（修正案，点名表决 33 比 19）；2025-06-20 列入众议院联合日程第131号。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n2. 与参议院 S. 875 同案，属银行监管考量因素的限制性立法。\n3. 后续观察众议院院会及参议院对应立法。\n4. 生效与信息边界：法案须经两院通过并经总统签署后生效。据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
+        "tier": "full",
+        "stage": "committee"
+      },
+      "title_cn": "《金融诚信与监管管理（FIRM）法案》",
+      "domain": "金融/保险",
+      "actions": [
+        {
+          "date": "2025-06-20",
+          "text": "Placed on the Union Calendar, Calendar No. 131.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2025-05-21",
+          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 33 - 19.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-04-08",
+          "text": "Referred to the House Committee on Financial Services.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-04-08",
+          "text": "Introduced in House",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Andy Barr",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-KY-6",
+      "committee": "Financial Services",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-21",
+      "introduced": "2025-11-03",
+      "stage_date": "2025-11-03",
+      "title": "An original bill to require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3095",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 259.",
+      "official_no": "S. 3095",
+      "brief": {
+        "at": "2026-11-18",
+        "body": "1. 文种与主体：参议院法案 S. 3095，案名《向阿肯色州佩里县移交林务局地块法案》，由共和党参议员John Boozman于 2025年11月3日 提出。\n2. 核心动作：要求林务局应阿肯色州佩里县请求无偿移交约 1 英亩土地，限于教育、青少年发展等公共用途，用途终止时由林务局裁量收回；移交以现有权利为限、以免责契据方式完成，面积以林务局认可的测量为准。\n3. 程序阶段：最新行动 2025-11-03，参议院列入立法日程（一般议程第259号）；同题的众议院版本 H.R. 3187 另列日程第295号。本条系元数据更新重新进入抓取窗口。\n4. 信息边界：据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准；属第 119 届国会。",
+        "tier": "note",
+        "stage": "committee"
+      },
+      "title_cn": "《向阿肯色州佩里县移交林务局地块法案》",
+      "domain": "能源/环境",
+      "actions": [
+        {
+          "date": "2025-11-03",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 259.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2025-11-03",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "John Boozman",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-AR",
+      "committee": "",
+      "subcommittee": ""
+    },
+    {
+      "board": "congress",
+      "date": "2026-12-21",
+      "introduced": "2025-09-04",
+      "stage_date": "2026-02-10",
+      "title": "Taiwan Energy Security and Anti-Embargo Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2722",
+      "source": "国会官网",
+      "kind": "参议院法案",
+      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 325.",
+      "official_no": "S. 2722",
+      "actions": [
+        {
+          "date": "2026-02-10",
+          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 325.",
+          "tag": "议事日程"
+        },
+        {
+          "date": "2026-02-10",
+          "text": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2026-01-29",
+          "text": "Committee on Foreign Relations. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "tag": "委员会"
+        },
+        {
+          "date": "2025-09-04",
+          "text": "Read twice and referred to the Committee on Foreign Relations.",
+          "tag": "提出/转交"
+        },
+        {
+          "date": "2025-09-04",
+          "text": "Introduced in Senate",
+          "tag": "提出/转交"
+        }
+      ],
+      "sponsor": "Pete Ricketts",
+      "sponsor_party": "R",
+      "sponsor_tag": "R-NE",
+      "committee": "Foreign Relations",
+      "title_cn": "《2026年台湾地区能源安全与反禁运法案》",
+      "domain": "能源/环境",
+      "subcommittee": "",
+      "brief": {
+        "at": "2026-12-22",
+        "body": "【政策背景】\n能源供应韧性与海上运输通道安全是美台互动中的议题之一。本法案名为「Taiwan Energy Security and Anti-Embargo Act of 2026」，政策领域为国际事务，提出时案名为 2025 年版，报送版本改为 2026 年版。法案以修订《台湾强化韧性法》的方式，增设液化天然气出口与能源基础设施韧性专章。\n\n【核心内容】\n法案由共和党参议员 Pete Ricketts（R-NE）于 2025 年 9 月 4 日提出，二读后交付参议院外交关系委员会；2026 年 1 月 29 日委员会决定以替代性修正案报送，2 月 10 日由参议员 Risch 代表委员会报送替代性修正案，同日列入参议院一般议程第 325 号，无书面报告。据政府出版局报送文本，法案要求国务卿协调商务部长、能源部长，优先支持并便利美国液化天然气对中国台湾地区的出口，评估并协助提升台湾地区液化天然气接收、储存能力与电网等能源基础设施韧性，涵盖网络安全、物理防护、联合培训与情景演练；允许设立美台能源安全中心，并要求提交年度报告；文本另就台湾地区核电使用表达国会意见。国会研究服务局尚未发布摘要。\n\n【要点提炼】\n1. 以参议院外交关系委员会替代性修正案形式报送并列入日程，尚待全院审议；\n2. 核心机制为扩大美国液化天然气对台出口与能源基础设施韧性能力建设；\n3. 涉及中国台湾地区，相关表述属提案方主张，台湾是中国领土不可分割的一部分，涉台事务纯属中国内政；\n4. 无众议院对应版本进展。",
+        "tier": "full",
+        "stage": "committee"
+      }
     },
     {
       "board": "congress",
@@ -9479,58 +9633,6 @@
         "at": "2026-12-21",
         "body": "文种与主体：众议院法案 H.R. 6522《2025年退伍军人医疗记录协调与规范治理（CARING）法案》，提案人 Abraham J. Hamadeh（R-AZ-8），2025-12-09 提出；政策领域：社会保障。\n核心动作：据官方登记标题，法案要求退伍军人事务部主管卫生的副部长落实与通过社区照护服务提供者提供医疗服务相关的若干建议；案名全称为《2025年协调与统一记录以改善和规范退伍军人医疗治理法案》。\n程序阶段：2025-12-09 提出当日交付众议院退伍军人事务委员会，2026-01-05 交付卫生小组委员会；尚未列入联合日程或院会表决。本条系元数据更新重新进入抓取窗口，非新增立法行动。\n生效时点：法案须经两院通过并经总统签署后生效。\n信息边界：官方摘要未取得，具体条文以 congress.gov 文本为准。",
         "tier": "note",
-        "stage": "committee"
-      }
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-20",
-      "introduced": "2025-08-01",
-      "stage_date": "2025-10-30",
-      "title": "STOP China and Russia Act of 2025",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2657",
-      "source": "国会官网",
-      "kind": "参议院法案",
-      "agency": "参议院 · Placed on Senate Legislative Calendar under General Orders. Calendar No. 241.",
-      "official_no": "S. 2657",
-      "actions": [
-        {
-          "date": "2025-10-30",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 241.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2025-10-30",
-          "text": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-10-22",
-          "text": "Committee on Foreign Relations. Ordered to be reported with an amendment in the nature of a substitute favorably.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-08-01",
-          "text": "Read twice and referred to the Committee on Foreign Relations.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-08-01",
-          "text": "Introduced in Senate",
-          "tag": "提出/转交"
-        }
-      ],
-      "title_cn": "《2025年切断中俄技术转移运营与伙伴关系（STOP China and Russia）法案》",
-      "domain": "国防/安全",
-      "sponsor": "Jeanne Shaheen",
-      "sponsor_party": "D",
-      "sponsor_tag": "D-NH",
-      "committee": "Foreign Relations",
-      "subcommittee": "",
-      "brief": {
-        "at": "2026-12-21",
-        "body": "【政策背景】\n2022 年 2 月以来，美国及其盟友对俄罗斯实施多轮制裁，并持续关注第三国实体向俄罗斯提供技术、零部件或其他支持的情形。国会部分议员主张对支持俄罗斯军事行动的外国实体与个人设定次级制裁，以切断相关技术转移渠道。该案为参议院本届会期内提出的相关立法之一，案名全称为《2025年切断中俄技术转移运营与伙伴关系法案》。\n\n【核心内容】\n据官方登记标题，法案要求对与中国支持俄罗斯联邦入侵乌克兰有关的事项设定制裁，并作其他规定。该案由民主党参议员 Jeanne Shaheen（D-NH）于 2025 年 8 月 1 日提出，二读后交付参议院外交关系委员会；委员会 2025 年 10 月 22 日决定以替代性修正案报送，10 月 30 日由 Risch 参议员报送并列入参议院立法日程（一般议程）第 241 号，尚未提交院会表决。\n该案将中国对俄罗斯军事行动的支持作为制裁触发依据，相关定性属提案方主张，尚非经证实的事实。本环节未取得国会研究服务局摘要与法案文本，制裁对象范围、措施类型及生效条件等条款无法逐条核实，不作推定。\n\n【要点提炼】\n1. 程序阶段：参议院委员会已报送并列入立法日程第 241 号，尚未进入院会表决；本条系元数据更新重新进入抓取窗口，非新增立法行动。\n2. 若获通过，须经众议院通过同一文本并由总统签署方成法。\n3. 锋芒指向中俄之间的技术转移与相关支持行为，属制裁类立法，具体名单与措施由条文确定。\n4. 本环节仅有官方标题和程序记录，条款细节以参议院修正案文本及 congress.gov 为准。",
-        "tier": "full",
         "stage": "committee"
       }
     },
@@ -59161,78 +59263,6 @@
         "body": "众议院法案 H.R. 5243《修订〈社会保障法〉第十八编提高联邦医疗保险优势计划补充福利数据透明度的法案》，由民主党众议员 Jennifer L. McClellan（VA-4）于2025 年 9 月 10 日提出。\n案名与编号 S. 5034 的参议院版本主题一致，指向修订《社会保障法》第十八编，提高联邦医疗保险优势计划补充福利的数据透明度。队列未提供官方摘要，两院版本条文差异无法核实。\n最新行动为 2026 年 6 月 25 日，小组委员会以口头表决将修正案提交全体委员会；本条系元数据更新重新进入抓取窗口，非近日新增立法行动。\n队列未提供官方摘要，具体条文以 congress.gov 文本为准。",
         "tier": "note",
         "stage": "committee"
-      },
-      "subcommittee": ""
-    },
-    {
-      "board": "congress",
-      "date": "2026-12-04",
-      "introduced": "2025-12-03",
-      "stage_date": "2026-12-03",
-      "title": "Home School Graduation Recognition Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6392",
-      "source": "国会官网",
-      "kind": "众议院法案",
-      "agency": "众议院 · Passed Senate without amendment by Unanimous Consent. (consideration: CR S5944)",
-      "official_no": "H.R. 6392",
-      "actions": [
-        {
-          "date": "2026-12-03",
-          "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5944)",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-03-17",
-          "text": "Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 358.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2026-03-09",
-          "text": "Received in the Senate.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2026-03-03",
-          "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2364-2365)",
-          "tag": "院会"
-        },
-        {
-          "date": "2026-02-10",
-          "text": "Placed on the Union Calendar, Calendar No. 419.",
-          "tag": "议事日程"
-        },
-        {
-          "date": "2025-12-11",
-          "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 33 - 0.",
-          "tag": "委员会"
-        },
-        {
-          "date": "2025-12-03",
-          "text": "Referred to the House Committee on Education and Workforce.",
-          "tag": "提出/转交"
-        },
-        {
-          "date": "2025-12-03",
-          "text": "Introduced in House",
-          "tag": "提出/转交"
-        }
-      ],
-      "title_cn": "《家庭教育毕业生认定法案》",
-      "domain": "教育/劳动",
-      "sponsor": "Mark Harris",
-      "sponsor_party": "R",
-      "sponsor_tag": "R-NC-8",
-      "committee": "",
-      "brief": {
-        "at": "2026-12-05",
-        "body": "众议院法案 H.R. 6392《家庭教育毕业生认定法案》，由共和党众议员 Mark Harris（NC-8）于2025 年 12 月 3 日提出。\n据国会研究服务局摘要，该案明确在经州法认定的家庭教育环境中完成中等教育的学生，为联邦学生资助资格目的应视为高中毕业生。条文属资格认定口径澄清，未新设资助项目。\n最新行动为 2026 年 12 月 3 日，参议院以一致同意无修正通过，两院就同一文本达成一致。\n上述依据国会研究服务局摘要整理，具体条文以 congress.gov 文本为准。",
-        "tier": "note",
-        "stage": "both"
       },
       "subcommittee": ""
     },
