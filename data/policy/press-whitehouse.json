@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-22T08:30:52+08:00",
+ "updated_at": "2026-12-23T18:03:15+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 4,
-   "added": 3,
+   "fetched": 5,
+   "added": 1,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 4,
+   "added": 1,
    "error": ""
   },
   {
@@ -48,7 +48,7 @@
    "type": "html",
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
-   "fetched": 15,
+   "fetched": 14,
    "added": 1,
    "error": ""
   },
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 1,
+   "added": 2,
    "error": ""
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://www.justice.gov/news",
    "status": "ok",
    "fetched": 12,
-   "added": 6,
+   "added": 5,
    "error": ""
   },
   {
@@ -180,6 +180,111 @@
    }
   },
   {
+   "date": "2026-12-22",
+   "title": "Secretary Rubio’s Call with Brazilian Foreign Minister Vieira",
+   "title_cn": "鲁比奥与巴西外长维埃拉通话，美巴互释签证僵局",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Call with Brazilian Foreign Minister Vieira Readout December 22, 2026 Today, Secretary of State Marco Rubio and Brazilian Foreign Minister Mauro Vieira spoke. They agreed that Brazil will grant agrément and issue a visa for the U.S. ambassador-designate, and that the United States will restore the visa of Brazil’s ambassador to Washington. They also agreed",
+   "brief": {
+    "at": "2026-12-22",
+    "tier": "news",
+    "body": "· 美国国务卿鲁比奥与巴西外长维埃拉通电话，讨论双边关系。\n· 巴西将向美国候任大使颁发同意书并发放签证，美方恢复巴西驻美大使签证。\n· 双方同意深化商业联系，合作打击跨国犯罪，并处理其他外交签证问题。"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
+   "title_cn": "明尼苏达男子承认诈骗医疗补助住房项目340万美元",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-22",
+    "tier": "news",
+    "body": "· 明尼苏达州26岁男子阿卜迪承认共谋诈骗州医疗补助住房服务项目。\n· 他与奥马尔共同经营家庭护理公司，虚假申报约340万美元、实收约320万。\n· 阿卜迪分得约38万美元，两人各面临最高10年监禁，为2026年第19起定罪。"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Justice Department Secures $1.2M Settlement in Sexual Harassment Lawsuit Against Illinois Landlord",
+   "title_cn": "司法部与伊利诺伊州房东达成120万美元性骚扰和解",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/justice-department-secures-12m-settlement-sexual-harassment-lawsuit-against-illinois",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-22",
+    "tier": "news",
+    "body": "· 伊利诺伊州皮奥里亚房东德威特拥有逾百处出租房产，被诉性骚扰女租客。\n· 司法部2024年7月起诉，法院2025年8月25日就其责任作出缺席判决。\n· 和解要求其支付租户115万美元及民事罚金5万美元，并被永久禁止亲自管理出租房产。"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
+   "title_cn": "司法部就种子专利不豁免反垄断审查提交利益声明",
+   "agency": "司法部",
+   "kind": "声明",
+   "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-22",
+    "tier": "news",
+    "body": "· 司法部在密苏里东区联邦法院拉瑟姆质量公司诉拜耳案中提交利益声明。\n· 声明主张种子专利不使企业行为免于反垄断审查，应维护种子市场竞争。\n· 这是反垄断司今年在种子行业私人诉讼中第二次提交利益声明。"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Dual Israeli and Russian National Pleads Guilty to Laundering Proceeds of Nearly $3M Virtual Currency Heist",
+   "title_cn": "以色列与俄罗斯双国籍男子承认290万美元虚拟货币洗钱罪",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-22",
+    "tier": "news",
+    "body": "· 以色列与俄罗斯双国籍男子古列维奇在加州北区承认三项洗钱罪。\n· 他于2022年8月利用Nomad桥智能合约漏洞，转走103枚WBTC和300枚WETH。\n· 涉案虚拟货币当时价值约289万美元，量刑定于2027年3月22日。"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Department of Justice Challenges Connecticut Laws Restricting Federal Immigration Enforcement",
+   "title_cn": "司法部起诉康涅狄格州，挑战限制联邦移民执法州法",
+   "agency": "司法部",
+   "kind": "新闻稿",
+   "url": "https://www.justice.gov/opa/pr/department-justice-challenges-connecticut-laws-restricting-federal-immigration-enforcement",
+   "source": "Justice",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-22",
+    "tier": "news",
+    "body": "· 司法部就康涅狄格州参议院第397号法案起诉州长拉蒙特及总检察长等人。\n· 该法限制联邦官员民事移民逮捕地点、车牌识别数据访问并追究其责任。\n· 联邦法院曾于2026年11月20日初步禁止执行口罩禁令等条款，司法部指州法违反最高条款。"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "title": "WORST OF THE WORST: ICE Arrests Pedophiles, Violent and Domestic Assailants, and Other Public Safety Threats",
+   "title_cn": "国安部通报ICE逮捕五名涉性侵及暴力犯罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/22/worst-worst-ice-arrests-pedophiles-violent-and-domestic-assailants-and-other-public",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-22",
+    "tier": "news",
+    "body": "· 国土安全部通报，ICE前一日逮捕5名涉儿童性侵及暴力犯罪的非法移民。\n· 被捕者中3人来自危地马拉，另有尼加拉瓜与墨西哥籍各1人。\n· 部长马林称ICE执法人员遭袭增加逾1600%，表示将继续履行执法职责。"
+   }
+  },
+  {
    "date": "2026-12-21",
    "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
    "title_cn": "白宫宣布对进口无烟煤加征100%关税",
@@ -192,6 +297,21 @@
     "at": "2026-12-21",
     "tier": "news",
     "body": "· 特朗普12月21日依《1962年贸易扩展法》第232条签署公告，调整无烟煤进口\n· 自2027年1月11日起对进口无烟煤征收100%从价关税，称进口激增威胁国家安全\n· 日本、韩国、台湾、瑞士、列支敦士登及欧盟成员国适用15%，英国适用10%"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Fact Sheet: President Donald J. Trump Adjusts Imports of Anthracite Coal into the United States",
+   "title_cn": "特朗普依据232条款调整无烟煤进口并征收100%关税",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 特朗普12月21日签署公告，依据1962年贸易扩展法第232条调整无烟煤进口。\n· 公告对进口无烟煤征收100%从价关税，对欧盟、日本、韩国等6个伙伴征收15%。\n· 英国适用10%从价关税；无烟煤是钢铁、弹药、舰船及国防供应链原料。"
    }
   },
   {
@@ -342,6 +462,36 @@
     "at": "2026-12-21",
     "tier": "news",
     "body": "· 能源部关键矿产与能源创新办公室面向博士生开放IBUILD研究奖学金申请\n· 资助建筑降本与既有建筑改造等方向，由橡树岭国家实验室提供导师\n· 奖学金分两个12个月任期，申请截止2027年1月29日23时59分（美东）"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Energy Department to Use Defense Production Act Funding to Expand Capacity at Seven Refineries Across Five States",
+   "title_cn": "能源部动用国防生产法资金扩建五州七座炼油厂",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 能源部宣布逾2600万美元国防生产法第三章资金，用于七座炼油厂扩建改造。\n· 项目分布于阿肯色、加州、路易斯安那、新泽西和得克萨斯五州。\n· 项目另配套1.04亿美元私营资金，总投入逾1.3亿，预计日增炼油产能4万桶。"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "WORST OF THE WORST: Over the Weekend, ICE Arrests Murderers, Pedophiles, Sexual Assailants, and Other Public Safety Threats",
+   "title_cn": "国安部通报ICE周末逮捕15名涉谋杀及性侵非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/21/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-sexual-assailants-and",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-21",
+    "tier": "news",
+    "body": "· 国土安全部通报，ICE周末逮捕15名犯谋杀、性侵未成年人等罪行的非法移民。\n· 被捕者中墨西哥籍8人，其余来自洪都拉斯、印度、哥伦比亚、俄罗斯、苏丹和危地马拉。\n· 部长马林称执法人员在全国执法，强调庇护政策导致美国人受害。"
    }
   },
   {
