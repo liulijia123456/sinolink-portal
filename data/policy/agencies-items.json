@@ -1,9 +1,196 @@
 {
   "schema": 1,
   "board": "agencies",
-  "updated_at": "2026-12-22 09:19",
-  "count": 268,
+  "updated_at": "2026-12-24 01:29",
+  "count": 279,
   "items": [
+    {
+      "board": "agencies",
+      "date": "2026-12-23",
+      "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26174/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-26174",
+      "title_cn": "银行控制权变更通告；银行或银行控股公司股份收购（Doran Christoffels，明尼苏达州 Chandler）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：美联储依《银行控制权变更法》（12 U.S.C. 1817(j)）及 Y 条例 §225.41 发布银行控制权变更通告（FR Doc 2026-26174）。\n· 本期一宗：明尼苏达州 Chandler 的 Doran Christoffels 以个人身份及 State Bank of Chandler 员工利润分享计划共同受托人身份，申请保留 Chandler Bancshares, Inc. 表决权股份，并间接保留 State Bank of Chandler 表决权。\n· 明尼阿波利斯联邦储备银行受理；公众可按该法第 7 款所列标准书面表达意见。\n· 意见须于 2027-01-07 前送达明尼阿波利斯联邦储备银行或理事会秘书处。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-23",
+      "title": "Certain Storage Containers and Toolboxes, Organizers, Component Boxes, and Coolers; Notice of a Commission Determination Not To Review an Initial Determination Granting an Unopposed Motion To Terminate the Investigation as to the Only Remaining Patent Based Upon Withdrawal of the Complaint as to That Patent; Termination of the Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26120/certain-storage-containers-and-toolboxes-organizers-component-boxes-and-coolers-notice-of-a",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26120",
+      "title_cn": "特定储物容器、工具箱、收纳盒及冷藏箱：委员会不复审终止唯一剩余专利调查的初裁，调查终止（337-TA-1409）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：USITC 就 337-TA-1409「特定储物容器、工具箱、收纳盒及冷藏箱」发布委员会决定（FR Doc 2026-26120）。\n· 委员会不复审首席行政法官第 26 号初裁：申诉方 2026-11-16 撤回对唯一剩余专利 '167 的侵权主张并申请无异议终止，初裁于 2026-11-20 准予。\n· 调查 2024-07-19 立案（申诉方 Milwaukee Electric Tool、Keter；被申请方 Klein Tools）；2026-09-29 已就 '952、'026 专利认定违规并签发救济令（91 FR 62746）。\n· 2026-12-18 表决不复审，调查全部终止；此前违规认定与救济令不受影响。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-23",
+      "title": "Impact on U.S. Industry of China's State Support and Pricing Practices in the Biotechnology Sector",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26118/impact-on-us-industry-of-chinas-state-support-and-pricing-practices-in-the-biotechnology-sector",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26118",
+      "title_cn": "中国生物技术领域国家支持与定价做法对美国产业的影响（332-610 调查报告发布日变更）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：USITC 发布 332-610「中国生物技术领域国家支持与定价做法对美国产业的影响」调查报告发布日期变更通告（FR Doc 2026-26118）。\n· 报告现拟于 2027-02-19 发布，理由为委员会组成发生变化；其余日期与要求按原调查通知不变。\n· 该调查由委员会 2026-02-26 依 1930 年关税法第 332(b) 条自行启动（2026-03-02 刊发通知，91 FR 10153），依据 2026 财年拨款法（P.L. 119-74）参议院拨款委员会报告指示。\n· 报告须涵盖中国生物技术企业补贴与产能过剩程度及其对基因组测序、合成生物学、原料药制造的影响，并评估国家支持与定价做法对美国市场份额与竞争力的影响。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-23",
+      "title": "Fluid End Blocks from China, Germany, India, and Italy; Determinations",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26105/fluid-end-blocks-from-china-germany-india-and-italy-determinations",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26105",
+      "title_cn": "中国、德国、印度、意大利流体端块：五年复审裁决（肯定性）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：USITC 就 701-TA-632-635、731-TA-1466 与 1468（复审）「中国、德国、印度、意大利流体端块」五年复审作出肯定性裁决（FR Doc 2026-26105）。\n· 认定撤销对中国、印度的反补贴税令，以及对德国、意大利的反补贴与反倾销税令，可能导致美国国内产业实质损害在合理可预见期间内继续或再度发生。\n· 程序：2025-12-01 立案（90 FR 55162），2026-03-06 决定适用全面复审（91 FR 14588），2026-10-20 举行听证，2026-12-18 完成并提交裁决，见第 5826 号出版物。\n· 后果：现行双反令继续有效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-23",
+      "title": "Certain Athletic Footwear; Notice of Institution of Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26104/certain-athletic-footwear-notice-of-institution-of-investigation",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26104",
+      "title_cn": "特定运动鞋（中国）：337 调查立案（337-TA-1534，New Balance 诉温州两家贸易公司）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：USITC 于 2026-12-18 立案 337-TA-1534，调查特定运动鞋（FR Doc 2026-26104）。\n· 申诉方 New Balance Athletics, Inc.（马萨诸塞州波士顿）2026-11-18 提交申诉，主张 '133、'106、'589、'028 四项美国商标遭侵权，请求签发有限排除令与禁止令。\n· 被申请方为温州 Zibo Trading 与温州 Bobo International Trade 两家中国实体；涉案产品描述为「带有 N 形设计的运动鞋」。\n· 不公平进口调查办公室不参加本案；被申请方须于送达后 20 日内书面答辩。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-22",
+      "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26042/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-26042",
+      "title_cn": "银行控股公司的设立、收购与合并（Logan Valley Investments 增持 Battle Creek State）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：美联储依《银行控股公司法》（12 U.S.C. 1841 等）及 Y 条例发布银行控股公司组建、收购与合并申请通告（FR Doc 2026-26042）。\n· 本期一宗：堪萨斯城辖区 Logan Valley Investments, LLC（内布拉斯加州奥克兰）申请增持 Battle Creek State Company 表决权股份，并间接增持 Battle Creek State Bank（均在内布拉斯加州 Battle Creek）。\n· 申请材料可于堪萨斯城联邦储备银行及理事会办公室即时查阅；公众意见按 12 U.S.C. 1842(c) 标准提出。\n· 意见须于 2027-01-21 前送达堪萨斯城联邦储备银行或理事会秘书处。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-22",
+      "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26041/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-26041",
+      "title_cn": "银行控制权变更通告；银行或银行控股公司股份收购（Zachary B. Lee；Welle 家族）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：美联储依《银行控制权变更法》（12 U.S.C. 1817(j)）及 Y 条例 §225.41 发布控制权变更通告（FR Doc 2026-26041）。\n· 芝加哥辖区：Zachary B. Lee（艾奥瓦州 Lake View）申请收购 Sac City Limited 表决权股份，并间接收购 Iowa State Bank（艾奥瓦州 Sac City）。\n· 明尼阿波利斯辖区：Hugh Welle 等申请保留 First Bemidji Holding Company 及 First National Bank of Bemidji 表决权，并组建 Welle 家族信托一致行动集团。\n· 意见截止 2027-01-06。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-22",
+      "title": "Updates to Regulatory Thresholds",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-25986",
+      "title_cn": "监管门槛更新（拟议规则，R-1912）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：美联储发布拟议规则（Docket R-1912，RIN 7100-AH40，FR Doc 2026-25986），拟更新存款机构及控股公司的非立法性固定美元监管门槛，并建立定期调整机制（拟新增 12 CFR 262.10、262.11）。\n· 拟按名义 GDP（部分按 CPI-U）回溯调整，如州成员银行简化报告资产门槛由 1.5 亿美元升至 5.05 亿美元、Y 条例部分快速审批门槛由 3 亿美元升至 10 亿美元。\n· 另六项门槛拟提至 30 亿美元，与小型银行控股公司政策声明的法定门槛对齐且后续不再指数化；涉及 H、W、Y、LL、MM、OO、XX、TT 与 YY 条例，初始调整拟于最终规则通过后下一日历季度首日生效。\n· 意见截止 2027-02-22。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-22",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25970/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25970",
+      "title_cn": "联邦通信委员会依授权审查的信息采集：海底电缆中断报告（OMB 3060-1283）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：联邦通信委员会就 OMB 控制号 3060-1283「改进海底电缆中断报告及增强型海底电缆中断数据」信息采集延期征询意见（FR Doc 2026-25970）。\n· 该采集属委员会网络中断报告系统（NORS）组成部分，依据《1934 年通信法》第 151 条、《1921 年海底电缆登陆许可法》及第 10530 号行政命令，由海底电缆登陆牌照持有人报告中断事件。\n· 估计 92 名受访方、160 份回复，每次 2 小时，年度负担 320 小时，无年度成本。\n· 书面意见截止 2027-02-22。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-22",
+      "title": "Radio Broadcasting Services; AM or FM Proposals to Change the Community of License",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25969/radio-broadcasting-services-am-or-fm-proposals-to-change-the-community-of-license",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-25969",
+      "title_cn": "广播服务：AM 电台社区牌照变更申请（WTOC(AM)，新泽西州）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：联邦通信委员会媒体局发布广播服务通告（FR ID 383487，FR Doc 2026-25969），公告一项变更 AM 电台社区牌照的申请。\n· 申请人 Cantico Nuevo Ministry Inc. 申请将 WTOC(AM)（设施编号 25414）的社区牌照由新泽西州 Newton 变更为新泽西州 Parsippany-Troy Hills，案卷号 0000301652。\n· 申请全文可通过委员会许可与管理系统（LMS）电子查询平台查阅。\n· 公众意见须于 2027-02-22 前提交。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-22",
+      "title": "Air Compressors From China, Malaysia, and Vietnam; Scheduling of the Final Phase of Countervailing Duty and Antidumping Duty Investigations",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26060/air-compressors-from-china-malaysia-and-vietnam-scheduling-of-the-final-phase-of-countervailing-duty",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26060",
+      "title_cn": "中国、马来西亚、越南空压机：反补贴与反倾销调查终裁阶段日程",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "· 文种与主体：USITC 就 701-TA-794-796、731-TA-1790-1792（终裁）「中国、马来西亚、越南空压机」反补贴与反倾销调查终裁阶段发布日程通告（FR Doc 2026-26060）。\n· 申诉由 MAT Industries, LLC 于 2026-04-30 提交；商务部已作出补贴及低于公平价值销售的肯定性初裁；涉案产品归入 HTS 8414.80.16。\n· 关键节点：预听证工作人员报告 2027-02-04；预听证简报 02-11；出席申请 02-12；预听证会议 02-18；书面证词 02-19；听证 02-22；听证后简报 03-01；最终评论 03-17。\n· 本通告仅属终裁阶段程序安排，委员会尚未作出终裁认定。",
+        "tier": "note"
+      }
+    },
     {
       "board": "agencies",
       "date": "2026-12-21",
