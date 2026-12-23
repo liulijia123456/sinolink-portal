@@ -404,6 +404,7 @@ OVERRIDES = {
     ('2026-12-22', '特朗普在海湖庄园会见以色列总理艾森科特'): [
         ('Axios 2026-12-19（特朗普首次会晤艾森科特议程，雅虎新闻转载）', 'https://www.yahoo.com/news/politics/articles/axios-trump-gauge-eisenkot-iran-154133806.html'),
         ('《耶路撒冷邮报》2026-12-19（转引 Axios：会晤定于 12-22）', 'http://app.jpost.com/israel-news/politics-and-diplomacy/article-918690'),
+        ('央视新闻 2026-12-22（特朗普称以色列今后不再需要美国资金援助）', 'https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=1425359703398681711&channelId=1119'),
     ],
     # 2026-12-21 批次：NDAA 未成法致军人奖金与特殊津贴授权届满（参院书记官表决页 + 星条旗报）；
     # 待定面板新增 FISA 702 六个月延期签署、改名后的 NDAA 立法进程（均钉死一手链接）。
@@ -430,6 +431,19 @@ OVERRIDES = {
         ('S. 6088 立法进程（参院 12-20 一致同意通过、众院 12-21 通过，congress.gov）', 'https://www.congress.gov/bill/119th-congress/senate-bill/6088'),
         ('美国众议院书记官办公室 Roll 382（2026-12-21，331—0）', 'https://clerk.house.gov/evs/2026/roll382.xml'),
         ('国会山报 2026-12-21（众院通过芯片出口管制法案送总统）', 'https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china'),
+    ],
+    # 2026-12-23 批次：12-22 联邦公报新刊规则三条（BIS 关键矿产黑粉更正、国务院 ITAR 再出口豁免、DOE 反歧视规定延期），
+    # 均钉死联邦公报原文，不走机构首页兜底。
+    ('2027-01-05', 'BIS 黑粉定义扩大与许可申请要求生效'): [
+        ('联邦公报 2026-26073（91 FR 84479）', 'https://www.federalregister.gov/d/2026-26073'),
+    ],
+    ('2027-02-22', '国务院 ITAR 再出口与再转让豁免规则生效'): [
+        ('联邦公报 2026-26072（91 FR 84504）', 'https://www.federalregister.gov/d/2026-26072'),
+    ],
+    ('2027-06-21', 'DOE 联邦资助项目反歧视规定废止生效（延期后）'): [
+        ('联邦公报 2026-26015（91 FR 84471）', 'https://www.federalregister.gov/d/2026-26015'),
+        ('联邦公报 2026-26016（91 FR 84472）', 'https://www.federalregister.gov/d/2026-26016'),
+        ('联邦公报 2026-26018（91 FR 84471）', 'https://www.federalregister.gov/d/2026-26018'),
     ],
 }
 
