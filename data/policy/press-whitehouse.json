@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-23T18:03:15+08:00",
+ "updated_at": "2026-12-24T10:45:54+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 5,
-   "added": 1,
+   "fetched": 8,
+   "added": 5,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 1,
+   "added": 4,
    "error": ""
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 14,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -60,7 +60,7 @@
    "status": "error",
    "fetched": 0,
    "added": 0,
-   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+   "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
   },
   {
    "agency": "国土安全部",
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 2,
+   "added": 5,
    "error": ""
   },
   {
@@ -87,9 +87,9 @@
    "name": "Justice",
    "type": "html",
    "url": "https://www.justice.gov/news",
-   "status": "ok",
-   "fetched": 12,
-   "added": 5,
+   "status": "empty",
+   "fetched": 0,
+   "added": 0,
    "error": ""
   },
   {
@@ -177,6 +177,216 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+   "title_cn": "特朗普签行政令整顿SNAP，追究州政府疏忽与欺诈责任",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 2026年12月23日特朗普签署行政令，针对年支出超1000亿美元的SNAP项目。\n· 要求农业部依7 U.S.C. 2020(h)向州追回因疏忽和欺诈不当发放的福利。\n· 责令90天内提出规则，要求州雇员年度笔试、禁止资格自述并核查身份。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
+   "title_cn": "特朗普发布备忘录，要求加快四种农药审查并推广再生农业",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 12月23日特朗普向内政部、农业部、商务部、HHS、EPA及OMB发出备忘录。\n· 要求继续推进再生农业、扩大精准农业贷款，并消除生物技术监管壁垒。\n· 责成EPA加快草甘膦、阿特拉津、百草枯、毒死蜱四种农药登记审查。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Fact Sheet: President Donald J. Trump Signs the Farm Bill into Law",
+   "title_cn": "事实清单：特朗普签署2026年农业法案，五年期立法落地",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 12月23日特朗普签署《2026年农场、食品与国家安全法》，为五年期农业法案。\n· 强化作物保险、新增150万基础英亩，并将全年E15乙醇条款写入法律。\n· 授权州检肉类跨州直邮销售、设海产品办公室，支持农村医院技术服务。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Fact Sheet: President Donald J. Trump Protects the Integrity of the Supplemental Nutrition Assistance Program",
+   "title_cn": "事实清单：特朗普签署行政令维护SNAP项目完整性",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 事实清单称SNAP每年支出近1000亿美元，历史上每10美元约1美元损耗。\n· 称自2025年1月以来已销毁2400余台非法刷卡终端、停用2300余个账号。\n· 称关闭宽泛类别资格漏洞五年可减少联邦不当支出近450亿美元。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Congressional Bill H.R. 11270 Signed into Law",
+   "title_cn": "白宫宣布H.R.11270签署成法，即2026年农业法案",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 12月23日（周三）特朗普签署H.R. 11270《2026年农场、食品与国家安全法》。\n· 法案修订农业部项目，并将税收削减法未涵盖的小型农业项目延至2031财年。\n· 涉及SNAP、农业补贴、作物保险、保护、信贷、贸易援助与国际粮食援助。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "U.S. Support for Beth Bechdol as the Next FAO Director-General",
+   "title_cn": "美国宣布拟提名贝丝·贝奇多尔出任粮农组织总干事",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-support-for-beth-bechdol-as-the-next-fao-director-general/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State U.S. Support for Beth Bechdol as the Next FAO Director-General Press Statement December 23, 2026 The United States is pleased to announce its intention to nominate Beth Bechdol of Indiana for the office of Director-General of the Food and Agriculture Organization of the United Nations (FAO). Despite being conceived in Hot Springs, Virginia, in 1943 and originally he",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 12月23日国务院宣布拟提名印第安纳州人贝丝·贝奇多尔出任粮农组织总干事。\n· 声明称粮农组织70年来未由美国人领导，美国为其最大双边捐助方。\n· 贝奇多尔现任粮农组织副总干事，成长于印第安纳州第七代家庭谷物农场。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London",
+   "title_cn": "美国国务院在日内瓦推进生物安全，在伦敦深化美英合作",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-state-department-advances-biological-security-in-geneva-deepens-u-s-uk-industrial-defense-cooperation-in-london/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman U.S. State Department Advances Biological Security in Geneva, Deepens U.S.-UK Industrial Defense Cooperation in London Media Note December 23, 2026 From December 12-19, 2026, U.S. Department of State Under Secretary for Arms Control and International Security Thomas G. DiNanno traveled to Geneva and London to advance Executive Order 14292 on Improving the Safety and Securit",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 12月12日至19日，负责军控与国际安全事务的副国务卿迪南诺访问日内瓦和伦敦。\n· 在日内瓦率团出席《禁止生物武器公约》缔约国会议，NIH院长巴塔查里亚同行。\n· 提出三政策两原则：禁高风险功能增强研究、筛核酸订单、更新实验室标准。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Statement from Deputy Secretary Landau on Combatting Narcoterrorism in Guatemala",
+   "title_cn": "美国宣布撤销或拒发危地马拉20名相关人员的签证",
+   "agency": "国务院",
+   "kind": "声明",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-deputy-secretary-landau-on-combatting-narcoterrorism-in-guatemala/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Statement from Deputy Secretary Landau on Combatting Narcoterrorism in Guatemala Media Note December 23, 2026 The United States supports Guatemala as it strengthens its democratic institutions, promotes economic prosperity, and fights transnational crime, drug traffickers, and terrorist organizations. We continue to fight against corruption from adversarial nations, narcote",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 12月23日国务院发布媒体说明，称美国支持危地马拉打击跨国犯罪与毒品恐怖主义。\n· 宣布撤销和/或拒发20名危地马拉人的签证，名单含桑德拉·托雷斯。\n· 声明称将继续使用包括签证限制在内的工具，防止毒品资金影响选举。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "On the Death of Mahmood Habibi",
+   "title_cn": "美国就哈比比被塔利班拘押期间死亡发表声明",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/on-the-death-of-mahmood-habibi/",
+   "source": "State Department",
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman On the Death of Mahmood Habibi Press Statement December 23, 2026 We are deeply saddened to learn about Mahmood Habibi’s death. The Taliban detained Mahmood over four years ago and earlier this week we confirmed he is deceased. Our hearts go out to his family as the United States works to bring Mahmood’s remains home. The Trump Administration ",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 国务院12月23日声明称获悉美国人哈比比死亡，此前被塔利班拘押逾四年。\n· 声明称本周早前确认其已去世，向家属致哀，并正努力将其遗体运回美国。\n· 重申特朗普政府致力于让所有在海外被扣为人质或错误拘留的美国人回国。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Drug Dealers",
+   "title_cn": "ICE逮捕五名重罪非法移民，涉谋杀、性侵儿童与贩毒",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/23/worst-worst-ice-arrests-murderers-pedophiles-and-drug-dealers",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 12月23日DHS通报ICE逮捕5名有罪非法移民，来自萨尔瓦多、墨西哥、危地马拉和哥伦比亚。\n· 五人罪名包括谋杀、雇凶杀人共谋、儿童性侵和共谋分销5公斤可卡因。\n· 国土安全部长马林称边境已连续逾19个月零释放非法移民。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "As Uyghur Forced Labor Prevention Act Turns Five, DHS Fighting Harder Than Ever Against Forced Labor in New Era of Implementation",
+   "title_cn": "DHS纪念《维吾尔强迫劳动预防法》五周年并通报执法进展",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/23/uyghur-forced-labor-prevention-act-turns-five-dhs-fighting-harder-ever-against",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 12月23日为《维吾尔强迫劳动预防法》成为法律五周年，DHS通报执法进展。\n· 实体清单已扩至190家，其中2026年7月31日新增43家。\n· 称五年内CBP审查数千批货物，拒绝逾2.76万批、价值逾10亿美元货物入境。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "ICE Lodges Detainer for Illegal Immigrant Admitted Under Biden Arrested for Nearly Decapitating a 17-Year-Old Girl in Michigan",
+   "title_cn": "ICE就密歇根17岁女生遇害案向墨籍嫌犯发出留置令",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/23/ice-lodges-detainer-illegal-immigrant-admitted-under-biden-arrested-nearly",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· DHS称ICE于12月16日向密歇根州马科姆县少年司法中心发出留置令。\n· 15岁墨西哥籍嫌犯努涅斯·桑塔纳涉嫌杀死17岁女生，被控一级预谋谋杀。\n· 嫌犯2022年12月经得州入境获释，案发12月14日，17日被以成年人身份起诉。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "DHS Watchdog Finds Inconsistent Vetting and Limited Follow-Up in Failed Biden-Era Afghan Parole Program, Allowing Criminals and Terrorists to Enter the Country",
+   "title_cn": "DHS监察长报告指阿富汗假释项目审查不一、跟踪有限",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/23/dhs-watchdog-finds-inconsistent-vetting-and-limited-follow-failed-biden-era-afghan",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· DHS监察长报告称拜登政府通过“盟友避难行动”假释78503名阿富汗撤离者。\n· 报告称无法核实所有人的筛查程序均已完成，持续审查指导与监督不足。\n· 报告提及2025年11月一名国民警卫队女兵遭枪击身亡，涉经该项目入境者。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "BEST OF THE BEST: ICE Officers Save Driver Suffering Medical Emergency Behind the Wheel in Mississippi",
+   "title_cn": "ICE警员在密西西比州救出车内突发急症的司机",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/23/best-best-ice-officers-save-driver-suffering-medical-emergency-behind-wheel",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 12月15日ICE执法与遣返行动局警员在密西西比州圣路易斯湾附近90号公路执勤。\n· 警员卡特与斯佩茨发现一辆白色SUV冲入中央隔离带，司机因医疗急症无法开门。\n· 警员击破后车窗施救，并称近期还有多起ICE警员救助民众的案例。"
    }
   },
   {
