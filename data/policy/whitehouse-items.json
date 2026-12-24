@@ -1,9 +1,400 @@
 {
   "schema": 1,
   "board": "whitehouse",
-  "updated_at": "2026-12-23 17:56",
-  "count": 712,
+  "updated_at": "2026-12-24 10:56",
+  "count": 735,
   "items": [
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "财政部",
+      "official_no": "2026-26208",
+      "title_cn": "1996年《个人责任与工作机会协调法》对部分可退还联邦税收抵免退款部分的适用（最终规则）",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "财政部与国税局发布最终规则，将个人可享有的部分可退还联邦所得税抵免的「退款部分」界定为 1996 年《个人责任与工作机会协调法》（PRWORA）下的「联邦公共福利」。\n• 据此，不属于 PRWORA 项下「合格外国人」的外国人无资格领取此类可退还抵免的退款部分。\n• 规则列举涉及的抵免包括收养税收抵免等，具体适用范围以最终规则文本为准。\n• 属对该法的实施性解释，生效日期以规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Whistleblower Incentives and Protections",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "财政部",
+      "official_no": "2026-26205",
+      "title_cn": "举报人激励与保护（最终规则）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "金融犯罪执法局（FinCEN）发布最终规则，设立举报人激励与保护计划。\n• 面向掌握《银行保密法》《国际紧急经济权力法》《1917 年与敌国贸易法》及《外国毒品走私头目认定法》潜在违规信息的人员，鼓励其自愿报告。\n• 政策目标为防范金融体系被非法利用、维护国家安全，打击洗钱、恐怖融资、扩散融资及相关犯罪。\n• 激励条件、保护范围与生效时间以规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Premium Tax Credit; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "财政部",
+      "official_no": "2026-26176",
+      "title_cn": "保费税收抵免（更正）",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "财政部发布更正公告，更正 2026 年 10 月 15 日《联邦公报》所载的一项拟议规则（REG-101576-26）。\n• 原拟议规则旨在修订保费税收抵免（PTC）相关规定，以反映法定变更。\n• 本件为技术性更正，不改变拟议规则的政策内容；评论安排以原文为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 215 Negotiation",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26173/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-215",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国防部",
+      "official_no": "2026-26173",
+      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）第215部分「谈判」（通告）",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "国防采购条例系统（DARS）依据《文书工作削减法》，就 DFARS 第 215 部分「谈判」相关信息收集要求向 OMB 提交清除申请。\n• 文件属程序性通告，用于履行信息收集审批与公众评论程序。\n• 具体信息收集项目与负担估计以联邦公报原文为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS), Occupational Safety and Drug-Free Work Force",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26172/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国防部",
+      "official_no": "2026-26172",
+      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）：职业安全与无毒品劳动力（通告）",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "国防采购条例系统（DARS）依据《文书工作削减法》，就 DFARS「职业安全与无毒品劳动力」相关信息收集要求向 OMB 提交清除申请。\n• 文件属程序性通告，用于履行信息收集审批与公众评论程序。\n• 具体信息收集项目与负担估计以联邦公报原文为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Inspection and Receiving Report",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26171/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国防部",
+      "official_no": "2026-26171",
+      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）：检验与接收报告（通告）",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "国防采购条例系统（DARS）依据《文书工作削减法》，就 DFARS「检验与接收报告」相关信息收集要求向 OMB 提交清除申请。\n• 文件属程序性通告，用于履行信息收集审批与公众评论程序。\n• 具体信息收集项目与负担估计以联邦公报原文为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 245, Government Property, Related Clauses and Forms",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26170/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-245",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国防部",
+      "official_no": "2026-26170",
+      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）第245部分：政府财产及相关条款与表格（通告）",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "国防采购条例系统（DARS）依据《文书工作削减法》，就 DFARS 第 245 部分「政府财产」相关条款与表格的信息收集要求向 OMB 提交清除申请。\n• 文件属程序性通告，用于履行信息收集审批与公众评论程序。\n• 具体信息收集项目与负担估计以联邦公报原文为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Risk Management and Financial Assurance for OCS Lease and Grant Obligations",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26136/risk-management-and-financial-assurance-for-ocs-lease-and-grant-obligations",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "内政部",
+      "official_no": "2026-26136",
+      "title_cn": "外大陆架租约与授权义务的风险管理与财务保证（最终规则）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "内政部通过海洋能源管理局（BOEM）修订外大陆架风险管理与财务保证法规。\n• 内政部已将 BOEM 与安全与环境执法局合并为海洋矿产管理局。\n• 主要修订包括调整油气硫租赁人、通行权与地役权（RUE）受让人、管道通行权（ROW）受让人履行财务保证所适用的信用评级门槛等。\n• 生效日期与合规过渡安排以最终规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Dairy Products Mandatory Cost of Manufacturing Survey",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26181/dairy-products-mandatory-cost-of-manufacturing-survey",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "农业部",
+      "official_no": "2026-26181",
+      "title_cn": "乳制品生产成本强制调查（拟议规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "农业部依据《2014 年农业法》第 1614(c)(5) 条授权，发布拟议规则建立「强制生产成本与产品产出调查」（COMPYS）实施程序。\n• 拟要求开展乳制品生产成本与产出信息调查，并每两年发布《生产成本与产品产出报告》。\n• 农产品营销局（AMS）同时就拟议程序征求公众意见，意见截止日期以原文为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Reef Fish Fishery of the Gulf of America; Amendment 58B",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26220/reef-fish-fishery-of-the-gulf-of-america-amendment-58b",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-26220",
+      "title_cn": "美洲湾礁鱼渔业；第58B号修正案（最终规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "国家海洋渔业局（NMFS）发布最终规则，实施《美洲湾礁鱼资源渔业管理计划》第 58B 号修正案。\n• 针对深水石斑鱼复合体，修订捕捞限额、设定休闲渔业年度捕捞限额，并修订休闲渔业问责措施。\n• 同时修订该复合体的状态判定标准与部门配额分配。\n• 生效与适用时点以规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Ocean Perch in the Bering Sea Subarea of the Bering Sea and Aleutian Islands Management Area",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26217/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-ocean-perch-in-the-bering-sea-subarea-of",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-26217",
+      "title_cn": "阿拉斯加专属经济区渔业；白令海—阿留申群岛管理区白令海分区太平洋鲈（最终规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "国家海洋渔业局（NMFS）发布最终规则，在白令海与阿留申群岛管理区白令海分区禁止对太平洋鲈（Pacific ocean perch）进行定向捕捞。\n• 措施目的在于防止超过 2026 年该分区太平洋鲈总可捕量（TAC）。\n• 禁捕起止时间与适用区域以规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Proposed Exemption for Relationship Banking and Brokerage",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26192/proposed-exemption-for-relationship-banking-and-brokerage",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "劳工部",
+      "official_no": "2026-26192",
+      "title_cn": "关系银行与经纪业务拟议豁免（拟议规则）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "劳工部发布拟议禁止交易类别豁免公告。\n• 豁免拟允许个人及特定家庭成员通过银行或经纪—交易商提供的、以个人 IRA 或类似账户确定权益金额或类型的计划获取权益。\n• 无豁免时此类交易将违反 ERISA 及《国内税收法典》的禁止交易条款。\n• 目前三家金融机构依据个案豁免开展相关业务，本拟议类别豁免拟扩大适用范围；意见征询安排以原文为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26226/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-26226",
+      "title_cn": "医疗器械；普通与整形外科器械：肛瘘闭合装置分类（最终规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "食品药品管理局（FDA）发布最终规则，将肛瘘闭合装置归入 II 类（特殊控制）医疗器械。\n• 适用的特殊控制要求将纳入该器械分类的成文法条，作为该器械类型的合规依据。\n• 本件为该器械类型的分类规则，归入 II 类后适用相应特殊控制与通用上市前要求。\n• FDA 认定归入 II 类可在合理保证安全有效的同时减少监管负担、促进患者获得创新器械；生效日期以规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Further Reducing Bureaucracy and Burden From the Administration for Native Americans",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26199/further-reducing-bureaucracy-and-burden-from-the-administration-for-native-americans",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-26199",
+      "title_cn": "进一步减少美洲原住民管理局的行政负担（最终规则）",
+      "domain": "社会保障",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "卫生与公众服务部儿童与家庭管理局（ACF）发布最终规则，进一步修订《美洲原住民项目法》实施条例。\n• 规则旨在精简该部分法规条文，减少受资助方与受监管方的行政管理与合规负担。\n• 属该部精简法规负担系列规则之一，针对《美洲原住民项目法》授权项目的实施程序。\n• 摘要未列明具体删改条款与生效日期，具体内容以最终规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26196/reducing-bureaucracy-and-burden-for-the-repatriation-of-mentally-ill-nationals",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-26196",
+      "title_cn": "减少精神疾病国民遣返的行政负担（最终规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "卫生与公众服务部发布最终规则，删除《精神疾病国民的照护与治疗（自外国遣返）》相关法规条文。\n• 规则将原有内容精简，并把相关条文重新编号至法规其他部分，以统一体例、减少行政负担。\n• 属精简法规负担的删除型规则，原部分涉及自外国遣返的精神疾病国民之照护与治疗。\n• 摘要未列明生效日期与过渡安排，具体内容以规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26168/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "卫生与公众服务部",
+      "official_no": "2026-26168",
+      "title_cn": "2027 日历年家庭健康预期支付系统（HH PPS）费率更新及相关政策（更正）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "卫生与公众服务部发布更正公告，纠正 2026 年 11 月 9 日《联邦公报》所载 2027 日历年家庭健康预期支付系统费率更新最终规则中的一处印刷错误。\n• 该最终规则同时涉及家庭健康质量报告计划、扩大版家庭健康价值导向采购模式、联邦医疗保险提供者登记、耐用医疗设备（DME）及 DMEPOS 政策。\n• 本件为技术性更正，不改变原最终规则的政策内容。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26231/airworthiness-directives-atr-gie-avions-de-transport-rgional-airplanes",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-26231",
+      "title_cn": "适航指令；ATR-GIE 支线运输机（最终规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "联邦航空管理局（FAA）对全部 ATR-GIE Avions de Transport Régional ATR42 与 ATR72 型飞机采用一项新适航指令（AD）。\n• 指令缘于前起落架非指令性收起的报告。\n• 要求对特定起落架选择活门进行泄漏测试并视情况更换，同时限制特定条件下受影响部件的安装。\n• 属强制性适航要求，合规期限以文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Airworthiness Directives; Bombardier, Inc. Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26230/airworthiness-directives-bombardier-inc-airplanes",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-26230",
+      "title_cn": "适航指令；庞巴迪公司飞机（最终规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "联邦航空管理局（FAA）对特定庞巴迪 BD-700-2A12 型飞机采用一项新适航指令。\n• 指令缘于生产压力测试中第 6 肋附近燃油泄漏报告，调查发现某外侧剪力连接件孔位过大。\n• 要求对第 6 肋紧固件及紧固件孔进行检查，并视情况采取后续措施。\n• 属强制性适航要求，合规期限以文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26178/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines-correction",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-26178",
+      "title_cn": "管道安全：危险液体与天然气输送管道修复标准（拟议规则更正）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "交通部管道与危险品安全管理局发布更正公告，纠正有关「管道安全：危险液体与天然气输送管道修复标准」拟议规则的此前通知。\n• 更正涉及公众咨询委员会会议后将公众评论期延长至 2027 年 1 月 4 日的通知。\n• 评论截止与提交安排以更正后文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Passenger Equipment Safety Standards; Standards for High-Speed Trainsets",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26135/passenger-equipment-safety-standards-standards-for-high-speed-trainsets",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-26135",
+      "title_cn": "客运设备安全标准；高速列车组标准（最终规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "联邦铁路管理局发布最终规则，完成 Tier III（高速）客运设备安全标准制定，并现代化、更新适用于所有客运设备的安全要求。\n• 规则落实《基础设施投资与就业法》（IIJA）授权的安全要求。\n• 包含实施美国高速铁路服务所必需的法规。\n• 生效日期与合规安排以规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Safety Zone, Brandon Road Lock and Dam to Lake Michigan Including Des Plaines River, Chicago Sanitary and Ship Canal, Chicago River, and Calumet-Saganashkee Channel, Chicago, IL",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26193/safety-zone-brandon-road-lock-and-dam-to-lake-michigan-including-des-plaines-river-chicago-sanitary",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-26193",
+      "title_cn": "安全区；布兰登路船闸与大坝至密歇根湖（含德斯普兰斯河、芝加哥卫生与航运运河、芝加哥河及卡卢梅特—萨加纳什基运河），伊利诺伊州芝加哥（最终规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "海岸警卫队将于 2026 年 12 月 31 日至 2027 年 1 月 1 日在芝加哥河（主支）全部水域执行安全区一区段，用于新年烟花表演。\n• 执行期间，未经密歇根湖港务长或指定代表许可，禁止进入、通行或于安全区内锚泊。\n• 具体执行时段以规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Safety Zone; Gulf of America and South Bay, Starbase, TX",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26191/safety-zone-gulf-of-america-and-south-bay-starbase-tx",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-26191",
+      "title_cn": "安全区；美洲湾与南湾，得克萨斯州星舰基地（最终规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "海岸警卫队发布最终规则，在美洲湾与南湾部分可航水域设立临时安全区。\n• 该安全区用于商业航天活动期间保护人员、船舶与海洋环境免受潜在危害。\n• 除经科珀斯克里斯蒂扇区港务长或其指定代表许可外，禁止船舶或人员进入该区域。\n• 安全区仅限商业航天活动相关时段与水域，具体坐标、生效与解除时间以规则文本为准。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-23",
+      "title": "Southern California Annual Firework Events for the Los Angeles Long Beach Captain of the Port Zone",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26190/southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the-port-zone",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "国土安全部",
+      "official_no": "2026-26190",
+      "title_cn": "南加州年度烟花活动；洛杉矶—长滩港务长管区（最终规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "海岸警卫队将在洛杉矶—长滩港务长管区执行年度烟花活动安全区，执行时间为 2026 年 12 月 31 日至 2027 年 1 月 1 日。\n• 措施旨在保障可航水域活动期间的生命与财产安全。\n• 执行期间，管制区域内船舶须服从巡逻指挥官或公务巡逻艇的指令。\n• 该安全区覆盖年度系列烟花活动的各场次，属周期性重复设立；具体水域与时段以规则文本为准。",
+        "tier": "note"
+      }
+    },
     {
       "board": "whitehouse",
       "date": "2026-12-22",
@@ -13,13 +404,13 @@
       "kind": "规则",
       "agency": "国务院",
       "official_no": "2026-26072",
-      "title_cn": "国际武器贸易条例：再出口与再转移豁免及通用许可框架（临时最终规则）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：国务院国防贸易管制局（DDTC）临时最终规则，修订《国际武器贸易条例》（ITAR）22 CFR 第120、123、126部分，落实第14268号与第14383号行政令。\n· 将原第123.9(e)条再出口与再转移豁免移列至新第126.8条，适用对象由“美国原产部件”扩至“零件或部件”，删除一项重复限制，并细化通知要求。\n· 仍排除《美国军需品清单》重大军事装备、导弹技术管制制度物项及第126部分附件2所列物项，保留国会通报限制。\n· 新增第126.10条通用许可（GL）框架，将2022年开放通用许可试点概念写入法规；本规则本身不签发任何通用许可。\n· 2027年2月22日生效，评论截止2027年2月5日。",
         "tier": "note"
-      }
+      },
+      "title_cn": "国际武器贸易条例：再出口与再转移豁免及通用许可框架（临时最终规则）",
+      "domain": "贸易/关税"
     },
     {
       "board": "whitehouse",
@@ -30,13 +421,13 @@
       "kind": "拟议规则",
       "agency": "内政部",
       "official_no": "2026-26076",
-      "title_cn": "安全与环境管理体系（SEMS）法规修订（拟议规则）",
-      "domain": "能源/环境",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：内政部海洋矿产管理局（MMA）拟议规则，修订安全与环境管理体系（SEMS）法规。\n· 更新4份原以引用方式并入（IBR）的文件，新增2份IBR文件。\n· 修改法规文本，强化风险意识与风险控制要求。\n· 回应政府问责局GAO-23-105789报告关于海上油气基础设施网络安全风险的建议，要求作业者缓解运营技术（OT）风险。\n· 评论截止2027年2月22日，案卷MMA-2026-0174（RIN 1014-AA60）；信息收集负担意见同期提交OMB。",
         "tier": "note"
-      }
+      },
+      "title_cn": "安全与环境管理体系（SEMS）法规修订（拟议规则）",
+      "domain": "能源/环境"
     },
     {
       "board": "whitehouse",
@@ -47,13 +438,13 @@
       "kind": "拟议规则",
       "agency": "农业部",
       "official_no": "2026-26010",
-      "title_cn": "加强补充营养援助计划（SNAP）诚信与减少零售商欺诈（拟议规则）",
-      "domain": "社会保障",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：农业部食品与营养局（FNA）拟议规则，修订补充营养援助计划（SNAP）零售商的资格、参与与合规规定。\n· 为非食品类零售商设立新资格标准，并在申请环节加强零售商资格核验。\n· 延长违规零售商的取消资格期限，提高民事罚款金额。\n· 新增对协助未经授权兑换福利的零售商、以及未经授权兑换福利主体的处罚。\n· 修改电子福利转账（EBT）发放规定，要求交易处理环节加强零售商校验；评论截止2027年2月22日，案卷FNA-2026-0727。",
         "tier": "note"
-      }
+      },
+      "title_cn": "加强补充营养援助计划（SNAP）诚信与减少零售商欺诈（拟议规则）",
+      "domain": "社会保障"
     },
     {
       "board": "whitehouse",
@@ -64,13 +455,13 @@
       "kind": "规则",
       "agency": "商务部",
       "official_no": "2026-26073",
-      "title_cn": "国防优先事项分配制度（DPAS）分配令与可回收关键矿产材料附加要求：更正（规则）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：商务部工业与安全局（BIS）更正2026年8月6日发布的国防优先事项分配制度（DPAS）临时最终规则（91 FR 50701）。\n· 修订“黑粉（black mass）”定义，纳入整只退役锂离子电池及经加工的锂离子电池废料；此前定义仅涵盖碎料形态。\n· 新增“锂离子电池废料”与“退役锂离子电池”两项定义。\n· 修订申请DPAS许可时应提交的信息清单，增列附表B编码、材料描述、数量与价值等。\n· 生效期为2027年1月5日至8月27日，更正评论截止2027年1月21日。",
         "tier": "note"
-      }
+      },
+      "title_cn": "国防优先事项分配制度（DPAS）分配令与可回收关键矿产材料附加要求：更正（规则）",
+      "domain": "贸易/关税"
     },
     {
       "board": "whitehouse",
@@ -81,13 +472,13 @@
       "kind": "规则",
       "agency": "商务部",
       "official_no": "2026-26058",
-      "title_cn": "阿拉斯加专属经济区渔业：白令海与阿留申群岛2027年狭鳕、阿特卡鲭鱼及太平洋鳕总可捕量季内调整（规则）",
-      "domain": "农业/食品",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：国家海洋渔业局（NMFS）最终规则，调整2027年白令海狭鳕、白令海与阿留申群岛阿特卡鲭鱼及白令海太平洋鳕总可捕量（TAC）。\n· 调整理由：现行TAC未依据最新资源评估设定，需予调整以防止超额捕捞。\n· 依据《白令海与阿留申群岛底层鱼渔业管理计划》目标，以最佳科学信息为基础。\n· 2027年1月1日生效，评论截止2027年1月6日。",
         "tier": "note"
-      }
+      },
+      "title_cn": "阿拉斯加专属经济区渔业：白令海与阿留申群岛2027年狭鳕、阿特卡鲭鱼及太平洋鳕总可捕量季内调整（规则）",
+      "domain": "农业/食品"
     },
     {
       "board": "whitehouse",
@@ -98,13 +489,13 @@
       "kind": "规则",
       "agency": "商务部",
       "official_no": "2026-26057",
-      "title_cn": "马格努森-史蒂文斯法条款；西海岸各州渔业；太平洋沿岸底栖鱼渔业管理计划第38号修正案；2027—2028双年度规格与管理措施：更正（规则）",
-      "domain": "农业/食品",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：国家海洋渔业局（NMFS）更正2026年11月30日发布的2027—2028年度西海岸底层鱼捕捞规格与管理措施最终规则。\n· 取消限定性渔具非拖网部门与开放捕捞部门对加利福尼亚桂冠鲉（quillback rockfish）、牛鳕（cowcod）与黄眼平鲉（yelloweye rockfish）的留持禁令。\n· 更正旨在使法规与最终规则原意一致。\n· 2027年1月1日生效。",
         "tier": "note"
-      }
+      },
+      "title_cn": "马格努森-史蒂文斯法条款；西海岸各州渔业；太平洋沿岸底栖鱼渔业管理计划第38号修正案；2027—2028双年度规格与管理措施：更正（规则）",
+      "domain": "农业/食品"
     },
     {
       "board": "whitehouse",
@@ -115,13 +506,13 @@
       "kind": "规则",
       "agency": "商务部",
       "official_no": "2026-26056",
-      "title_cn": "特定活动附带捕获海洋哺乳动物：阿拉斯加波弗特海沿岸海冰道路与步道建设、使用及维护活动（规则）",
-      "domain": "能源/环境",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：国家海洋渔业局（NMFS）应Hilcorp Alaska申请发布最终规则，依《海洋哺乳动物保护法》规范波弗特海沿岸海冰道路与步道建设、使用及维护活动附带捕获海洋哺乳动物。\n· 有效期5年（2026—2031年），并配套授权书（LOA）。\n· 规则与授权书规定允许的捕获方式、减轻对物种及栖息地影响的措施，以及监测与报告要求。\n· 2026年12月22日生效，案卷261217-0009。",
         "tier": "note"
-      }
+      },
+      "title_cn": "特定活动附带捕获海洋哺乳动物：阿拉斯加波弗特海沿岸海冰道路与步道建设、使用及维护活动（规则）",
+      "domain": "能源/环境"
     },
     {
       "board": "whitehouse",
@@ -166,13 +557,13 @@
       "kind": "拟议规则",
       "agency": "劳工部",
       "official_no": "2026-26032",
-      "title_cn": "《雇员退休收入保障法》（ERISA）下的协会健康计划（拟议规则）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：劳工部雇员福利保障局（EBSA）拟议规则，明确《雇员退休收入保障法》（ERISA）第3(5)条下“雇主团体或协会”作为单一雇主发起协会健康计划（AHP）的认定标准。\n· 不再以共同行业、业务或职业等分类替代指标，改以独立组织目的、最短运营年限、持续实质活动及雇主对团体与计划的控制作为判定要素。\n· 拟对团体或协会提供的健康保险设置非歧视要求。\n· 规则拟补充而非取代现行解释性指引；评论截止2027年2月22日，RIN 1210-AC43。",
         "tier": "note"
-      }
+      },
+      "title_cn": "《雇员退休收入保障法》（ERISA）下的协会健康计划（拟议规则）",
+      "domain": "金融/保险"
     },
     {
       "board": "whitehouse",
@@ -183,13 +574,13 @@
       "kind": "拟议规则",
       "agency": "卫生与公众服务部",
       "official_no": "2026-26079",
-      "title_cn": "征求新设及修订安全港与特别欺诈警示提案（拟议规则）",
-      "domain": "医疗/医药",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：卫生与公众服务部监察长办公室依1996年《健康保险携带与责任法》第205条发布的年度通告（列为拟议规则）。\n· 征求对《社会保障法》第1128B(b)条联邦反回扣法安全港条款新设或修改的建议与推荐。\n· 同时征求编制新的OIG特别欺诈警示（Special Fraud Alerts）的建议。\n· 评论截止2027年2月22日；通告本身不修改现有安全港。",
         "tier": "note"
-      }
+      },
+      "title_cn": "征求新设及修订安全港与特别欺诈警示提案（拟议规则）",
+      "domain": "医疗/医药"
     },
     {
       "board": "whitehouse",
@@ -200,13 +591,13 @@
       "kind": "拟议规则",
       "agency": "卫生与公众服务部",
       "official_no": "2026-26074",
-      "title_cn": "减少儿童护理与发展基金（CCDF）的行政负担与繁琐程序（拟议规则）",
-      "domain": "社会保障",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：卫生与公众服务部拟议规则，拟废止并替换《儿童护理与发展基金》（CCDF）法规，该法规上次修订为2026年5月。\n· 称定稿后将减少对州、领地与部落的联邦行政负担，并减少与其他联邦法律及法规的重复。\n· 继续保护儿童护理环境的健康与安全，增加家长托育选项。\n· 拟加强项目诚信，确保CCDF资金流向符合条件的儿童与提供者。\n· 评论截止2027年2月22日，RIN 0970-AD29。",
         "tier": "note"
-      }
+      },
+      "title_cn": "减少儿童护理与发展基金（CCDF）的行政负担与繁琐程序（拟议规则）",
+      "domain": "社会保障"
     },
     {
       "board": "whitehouse",
@@ -234,13 +625,13 @@
       "kind": "拟议规则",
       "agency": "交通部",
       "official_no": "2026-26084",
-      "title_cn": "安全管理系统（SMS）安全数据：将自愿提交给联邦航空局的特定SMS报告、数据与信息指定为免于公开披露（拟议规则）",
-      "domain": "交通",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：联邦航空局（FAA）就14 CFR 第193部分发布通知并征求意见，拟将航空组织自愿提交的特定安全管理系统（SMS）报告、数据与信息指定为免于公开披露。\n· 依据49 U.S.C. 44735（禁止公开SMS数据）与49 U.S.C. 40123，通过第193部分指定保护范围。\n· 同时说明依FAA规章取得证书的机场提交SMS信息的保护要求，并规定向FAA提交受保护信息的流程。\n· 评论截止2027年1月29日，案卷FAA-2026-2732。",
         "tier": "note"
-      }
+      },
+      "title_cn": "安全管理系统（SMS）安全数据：将自愿提交给联邦航空局的特定SMS报告、数据与信息指定为免于公开披露（拟议规则）",
+      "domain": "交通"
     },
     {
       "board": "whitehouse",
@@ -251,13 +642,13 @@
       "kind": "拟议规则",
       "agency": "交通部",
       "official_no": "2026-26037",
-      "title_cn": "更新案卷书记官地址及其他杂项修订（拟议规则）",
-      "domain": "交通",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：联邦铁路局（FRA）拟议规则，修订其法规中多处条款。\n· 更新交通部案卷书记官（DOT Docket Clerk）地址。\n· 作非实质性一致化编辑，更正“Class I”与“Class IA”制动试验的引用。\n· 其他杂项修订，以确保法规体例统一。\n· 评论截止2027年1月21日，案卷FRA-2026-3335。",
         "tier": "note"
-      }
+      },
+      "title_cn": "更新案卷书记官地址及其他杂项修订（拟议规则）",
+      "domain": "交通"
     },
     {
       "board": "whitehouse",
@@ -336,13 +727,13 @@
       "kind": "规则",
       "agency": "能源部",
       "official_no": "2026-26018",
-      "title_cn": "撤销联邦援助项目或活动中新建工程反歧视要求：生效日期进一步推迟（规则）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：能源部民权与平等就业机会办公室直接最终规则，进一步推迟生效日期。\n· 原规则2025年5月16日发布（90 FR 20783），撤销联邦援助项目或活动反歧视法规中的新建工程要求。\n· 生效日期经多次推迟，现定为2026年12月28日，本次再延至2027年6月21日。\n· 能源部称推迟系等待司法部依第14281号、第12250号行政令就该主题采取行动；文件称属程序性规则，免于通知评论。",
         "tier": "note"
-      }
+      },
+      "title_cn": "撤销联邦援助项目或活动中新建工程反歧视要求：生效日期进一步推迟（规则）",
+      "domain": "政府运作"
     },
     {
       "board": "whitehouse",
@@ -353,13 +744,13 @@
       "kind": "规则",
       "agency": "能源部",
       "official_no": "2026-26017",
-      "title_cn": "撤销面向寻求能源部合同与援助的少数族裔企业贷款法规：生效日期进一步推迟（规则）",
-      "domain": "产业/企业",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：能源部直接最终规则，进一步推迟生效日期。\n· 原规则2025年5月16日发布，撤销面向寻求能源部合同与援助的少数族裔企业贷款的相关法规。\n· 生效日期此前已多次推迟至2026年12月28日，本次再延至2027年6月21日。\n· 案卷DOE-HQ-2025-0014，RIN 1903-AA23；文件称属程序性规则，免于通知评论。",
         "tier": "note"
-      }
+      },
+      "title_cn": "撤销面向寻求能源部合同与援助的少数族裔企业贷款法规：生效日期进一步推迟（规则）",
+      "domain": "产业/企业"
     },
     {
       "board": "whitehouse",
@@ -370,13 +761,13 @@
       "kind": "规则",
       "agency": "能源部",
       "official_no": "2026-26016",
-      "title_cn": "撤销接受联邦财政援助的教育项目或活动中基于性别的非歧视法规：生效日期进一步推迟（规则）",
-      "domain": "教育/劳动",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：能源部直接最终规则，进一步推迟生效日期。\n· 原规则2025年5月16日发布，撤销接受联邦财政援助的教育项目或活动中基于性别的非歧视法规（10 CFR 第1040部分）。\n· 生效日期此前已多次推迟至2026年12月28日，本次再延至2027年6月21日。\n· 案卷DOE-HQ-2025-0025，RIN 1903-AA22；文件称属程序性规则，免于通知评论。",
         "tier": "note"
-      }
+      },
+      "title_cn": "撤销接受联邦财政援助的教育项目或活动中基于性别的非歧视法规：生效日期进一步推迟（规则）",
+      "domain": "教育/劳动"
     },
     {
       "board": "whitehouse",
@@ -387,13 +778,13 @@
       "kind": "规则",
       "agency": "能源部",
       "official_no": "2026-26015",
-      "title_cn": "撤销联邦援助项目或活动中反歧视法规（一般条款）：生效日期进一步推迟（规则）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：能源部直接最终规则，进一步推迟生效日期。\n· 原规则2025年5月16日发布，撤销联邦援助项目或活动中反歧视法规的一般条款。\n· 生效日期此前已多次推迟至2026年12月28日，本次再延至2027年6月21日。\n· 案卷DOE-HQ-2025-0024，RIN 1903-AA20；文件称属程序性规则，免于通知评论。",
         "tier": "note"
-      }
+      },
+      "title_cn": "撤销联邦援助项目或活动中反歧视法规（一般条款）：生效日期进一步推迟（规则）",
+      "domain": "政府运作"
     },
     {
       "board": "whitehouse",
@@ -404,13 +795,13 @@
       "kind": "规则",
       "agency": "国土安全部",
       "official_no": "2026-26100",
-      "title_cn": "删除爱尔兰和平进程文化交流与培训项目相关法规（规则）",
-      "domain": "司法/执法",
       "brief": {
         "at": "2026-12-23",
         "body": "· 文种与主体：国土安全部公民与移民服务局最终规则，删除爱尔兰和平进程文化交流与培训项目（又称沃尔什签证项目）相关法规（8 CFR 第214部分）。\n· 该项目于1998年10月30日设立，2008年9月30日到期。\n· 删除该已失效项目对应的Q非移民类别相关规定，属清理性修订。\n· 2026年12月22日生效，案卷USCIS-2026-0595。",
         "tier": "note"
-      }
+      },
+      "title_cn": "删除爱尔兰和平进程文化交流与培训项目相关法规（规则）",
+      "domain": "司法/执法"
     },
     {
       "board": "whitehouse",
