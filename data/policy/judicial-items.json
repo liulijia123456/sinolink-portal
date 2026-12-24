@@ -1,9 +1,135 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-24 01:40",
-  "count": 235,
+  "updated_at": "2026-12-24 10:36",
+  "count": 242,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-23",
+      "title": "US, ex rel. Pacira BioSciences, Inc. v. QuVa Pharma, Inc.",
+      "url": "https://www.courtlistener.com/opinion/11454770/us-ex-rel-pacira-biosciences-inc-v-quva-pharma-inc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第一巡回上诉法院",
+      "summary": "substances to the Clinical Need List through a notice-and-comment process. See 21 U.S.C. § 353b(a)(2)(A)(i)",
+      "official_no": "",
+      "title_cn": "Pacira BioSciences 诉 QuVa Pharma 等（FCA 公益代位诉讼，公开披露阻却）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "第一巡回上诉法院维持马萨诸塞州联邦地区法院驳回起诉的裁定。本案系 Pacira BioSciences 依《虚假陈述法》（FCA）提起的公益代位诉讼，指控制造、销售非阿片类复方镇痛药的 QuVa Pharma、Ventis Pharma、Nephron Sterile Compounding 等被告在广告中虚假宣称其产品符合《联邦食品、药品与化妆品法》（FDCA）要求，致联邦医保项目为不合规药品付费。\n\n上诉法院认定，FCA 的公开披露阻却条款适用：相关指控此前已通过法定渠道公开披露，Pacira 未能证明其系「原始信息来源」，其关于被告私下诱导处方的指控相对公开信息不具有实质增量。法院据此维持驳回。\n\n本裁定仅处理公开披露阻却与起诉资格，未对被告行为是否构成 FCA 责任作出实体判断。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-23",
+      "title": "Wailes v. Jefferson County Public Schools",
+      "url": "https://www.courtlistener.com/opinion/11454578/wailes-v-jefferson-county-public-schools/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第十巡回上诉法院",
+      "summary": "complaint and denied plaintiffs’ motion for a preliminary injunction. We affirm in part and reverse in part",
+      "official_no": "",
+      "title_cn": "Wailes 诉杰斐逊县公立学校（跨性别学生过夜住宿政策，宗教自由主张获支持）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "第十巡回上诉法院就杰斐逊县公立学校（科罗拉多州）跨性别学生过夜住宿政策一案作出部分维持、部分撤销并发回。该政策规定，跨性别学生参加校外过夜活动时通常按其性别认同安排室友；多名家长及学生起诉，主张政策侵犯其子女的宗教自由与隐私权，地区法院以原告缺乏诉讼资格、未陈述诉请为由驳回并拒绝发布初步禁令。\n\n上诉法院维持有关诉讼资格（Perlman 夫妇不适格）与实体正当程序（未证明受宪法保护的基本隐私权）的驳回，但认定原告依 Mahmoud 案已合理主张政策实质负担其宗教自由，撤销该部分驳回并发回审查严格审查标准及 Mahmoud 是否适用于学生，同时撤销以「未陈述诉请」为唯一依据的初步禁令驳回裁定。\n\n上诉法院未对政策合宪性作出终局判断。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-23",
+      "title": "National Federation of Federal Employees, Iam, Afl-Cio v. United States Department of Agricu",
+      "url": "https://www.courtlistener.com/opinion/11454641/national-federation-of-federal-employees-iam-afl-cio-v-united-states/",
+      "source": "CourtListener",
+      "kind": "裁定",
+      "agency": "第九巡回上诉法院",
+      "summary": "Agriculture’s (USDA) emergency motion for a stay pending appeal. The motion is denied because the Secretary",
+      "official_no": "",
+      "title_cn": "全国联邦雇员联合会诉美国农业部（部长群发宗教内容邮件，驳回上诉期间暂缓申请）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "第九巡回上诉法院驳回农业部长提出的上诉期间暂缓执行紧急动议。地区法院此前发布初步禁令，限制部长向约十万名农业部雇员群发含基督教神学内容的邮件；部长请求在上诉期间暂缓执行。\n\n多数意见（Forrest 法官主笔，Friedland 法官加入）认为本案不符合「紧急情况」要件：禁令仅限制部长以宗教内容方式向雇员发送邮件，而部长在地区法院自陈此类假日邮件非工作相关、雇员无需阅读即可删除，且未限制其履行农业部法定职能。法院明确对上诉实体问题不发表意见。\n\nVanDyke 法官持异议，认为多数意见自创额外门槛，并依 Kennedy v. Bremerton 案主张政府实体上极可能胜诉，应准予暂缓。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-23",
+      "title": "Keith E. Sonderling v. John Fernandez",
+      "url": "https://www.courtlistener.com/opinion/11454773/keith-e-sonderling-v-john-fernandez/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第七巡回上诉法院",
+      "summary": "relevant here, the Secretary obtained a preliminary injunction ordering the removal of Fernandez and Meyers",
+      "official_no": "",
+      "title_cn": "桑德林诉费尔南德斯（ERISA 福利计划受托人撤职初步禁令）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "第七巡回上诉法院维持地区法院依《雇员退休收入保障法》（ERISA）作出的初步禁令，解除 John Fernandez 与 Gary Meyers 担任 United Employee Benefit Fund 受托人的职务并指定独立受托人。该基金为参与雇主雇员提供身故保险，2015 年起资金被不当输送给受托人等内部人员，劳工部长于 2022 年提起 ERISA 执法诉讼。\n\n上诉法院认定，基金本身因参与雇主彼此异质、系虚假集体谈判安排而不构成 ERISA 计划，但各参与雇主分别与基金签约、自定资格与给付标准并承担全部费用，构成单一雇主福利计划，足以支撑 ERISA 执法与禁令。法院并驳回受托人关于披露要求与共同利益特权的抗辩。\n\n本裁定为初步禁令审查，内部人员责任尚待实体审理。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-23",
+      "title": "Association for Education Finance and Policy, Inc. v. McMahon",
+      "url": "https://www.courtlistener.com/opinion/11454526/association-for-education-finance-and-policy-inc-v-mcmahon/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "practitioners sued to stop these actions as arbitrary and capricious or contrary to law. After the Court denied",
+      "official_no": "",
+      "title_cn": "教育财政与政策协会诉麦克马洪（教育部取消教育研究项目）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "哥伦比亚特区联邦地区法院（McFadden 法官）就两起合并案件作出简易判决，支持原告并于撤销教育部相关行为后发回重审。2025 年初教育部取消或缩减多项教育研究项目，涉及同行评审与受限数据申请项目，以及国家教育进展评估（NAEP）、国际数学与科学研究趋势（TIMSS）、高等教育数据系统（IPEDS）等合同；教育财政与政策协会及国家教育研究院分别起诉，指其违反《行政程序法》。\n\n法院认定教育部对多数取消决定几乎未作说明，部分项目系国会法定强制实施，相关行为属任意专断或违法；遂撤销相关行为并发回教育部，同时保留管辖权，要求双方两个月内提交联合进展报告。\n\n判决未涉及赔偿，具体项目恢复仍取决于发回后的行政程序。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-23",
+      "title": "Brighton Park Neighborhood Council v. McMahon",
+      "url": "https://www.courtlistener.com/opinion/11455090/brighton-park-neighborhood-council-v-mcmahon/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "administration. The Plaintiffs sued under the Administrative Procedure Act (APA) and the First Amendment, seeking",
+      "official_no": "",
+      "title_cn": "布莱顿公园社区委员会诉麦克马洪（终止全面服务社区学校拨款）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "哥伦比亚特区联邦地区法院（Sooknanan 法官）部分准予原告简易判决，撤销教育部终止 13 笔「全面服务社区学校」（FSCS）多年期拨款的决定及新设优先事项。该等拨款于 2022、2023 年授出、按年度续拨；2025 年 12 月教育部未事先通知即停止续拨，通知仅套用「项目反映上届政府政策优先」的格式化表述。多个学区与非营利组织依《行政程序法》及第一修正案起诉。\n\n法院认定，教育部变更续拨资金的优先事项属于须经通告评论程序的调整，违反《普通教育条款法》；13 项个别终止决定亦缺乏合理解释，属任意专断，故予撤销。\n\n第一修正案请求暂缓处理，未另发独立禁令；双方须于 2027 年 1 月 6 日前提交联合进展报告。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-23",
+      "title": "Atalay v. Noem",
+      "url": "https://www.courtlistener.com/opinion/11454355/atalay-v-noem/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "visa application in violation of the Administrative Procedure Act. The defendants move to dismiss the",
+      "official_no": "",
+      "title_cn": "阿塔莱诉诺姆（EB-2 国家利益豁免被拒，缺乏司法审查管辖权）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-24",
+        "body": "哥伦比亚特区联邦地区法院（Amir H. Ali 法官）以缺乏事项管辖权为由驳回起诉，且不损害再诉权利。原告为土耳其公民，为其计划设立的在线小企业风险评估服务申请 EB-2 国家利益豁免，美国公民及移民服务局认定其构想具实质价值但未达国家重要性等标准，拒绝豁免，行政上诉亦被驳回。原告起诉主张机构错误适用 Matter of Dhanasar 框架。\n\n法院认为，《移民与国籍法》第 1252(a)(2)(B)(ii) 条排除对属行政裁量事项的司法审查，国家利益豁免之拒批属该范畴，特区巡回已有先例；原告关于证据审查不足的主张亦不能与最终裁量决定分离，同样不可审查。\n\n法院未进入实体审查。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-22",
@@ -14,13 +140,13 @@
       "agency": "哥伦比亚特区联邦地区法院",
       "summary": "Prisons’ implementation of the President’s Executive Order 14168 directing the Attorney General to ensure",
       "official_no": "",
-      "title_cn": "多伊诉麦克亨利（涉跨性别囚犯隔离单元的初步禁制令，因未穷尽行政救济被拒）",
-      "domain": "司法/执法",
       "brief": {
         "at": "2026-12-24",
         "body": "哥伦比亚特区联邦地区法院（Lamberth 法官）就跨性别女性囚犯押置争议作出新备忘录意见，本轮申请针对卡斯韦尔联邦医疗中心隔离单元，有别于此前基于第八修正案发布的禁制令。七名原告请求初步禁制令恢复普通监区押置；被告反对并申请对准补充起诉状作简易判决。法院初步认定，联邦监狱局多级行政救济对原告可用且未被穷尽（七人均未就隔离押置上诉至总法律顾问），依《监狱诉讼改革法》驳回初步禁制令申请；对简易判决动议，交由双方在 30 日内就病历与行政案卷作有限证据开示后再议，暂缓裁决。法院指出第 14168 号行政令与 Fleming 案禁制令均未强制设立该隔离单元。",
         "tier": "note"
-      }
+      },
+      "title_cn": "多伊诉麦克亨利（涉跨性别囚犯隔离单元的初步禁制令，因未穷尽行政救济被拒）",
+      "domain": "司法/执法"
     },
     {
       "board": "judicial",
@@ -50,13 +176,13 @@
       "agency": "哥伦比亚特区巡回上诉法院",
       "summary": "review of unlawful agency action. They may not sue under the Administrative Procedure Act, which generally",
       "official_no": "",
-      "title_cn": "马克·爱德华兹诉邮政监管委员会（涉该委员会对邮政署违反自身规章投诉的裁决权限）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-24",
         "body": "哥伦比亚特区巡回上诉法院（Walker 法官）就爱德华兹诉邮政监管委员会案作出判决（No. 24-1370）。原告自行诉讼，主张邮政署因其住处距集中邮箱逾半英里而改令其到邮局领取超大件，违反《邮政作业手册》关于停办服务前须征询用户同意的规定；委员会以 39 U.S.C. § 3662(a) 不授权其审理邮政署违反自身规章的投诉为由驳回。法院认为该限缩解释缺乏文本依据，委员会有权审理据第 401(2) 条一般规则制定权所颁规章的违反主张，遂撤销该驳回并发回；对歧视与报复主张，法院认定无对应法条支撑、委员会事实认定有实质证据支持，予以驳回。",
         "tier": "note"
-      }
+      },
+      "title_cn": "马克·爱德华兹诉邮政监管委员会（涉该委员会对邮政署违反自身规章投诉的裁决权限）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -68,13 +194,13 @@
       "agency": "哥伦比亚特区巡回上诉法院",
       "summary": "We review DOT’s Final Order under the Administrative Procedure Act’s arbitrary, capricious, or otherwise",
       "official_no": "",
-      "title_cn": "边疆航空公司诉交通部（涉里根国家机场起降时刻豁免的有限既有承运人资格）",
-      "domain": "交通",
       "brief": {
         "at": "2026-12-24",
         "body": "哥伦比亚特区巡回上诉法院（Srinivasan 首席法官）就边疆航空诉交通部案作出判决（No. 25-1002）。2024 年联邦航空管理局重新授权法授权交通部在里根华盛顿国家机场增发 10 项起降时刻豁免，其中 2 项留给「有限既有承运人」（在机场持有时刻不足 40 个）。交通部认定边疆航空不符合、阿拉斯加航空符合，将两项均授予阿拉斯加。法院认为：2012 年立法已明确「时刻」不含时刻豁免，边疆虽仅运营 6 项豁免亦属有限既有承运人；阿拉斯加与美航有代码共享且合计时刻远超 20 个，依 49 U.S.C. § 41714(k) 不得以该资格获新豁免。法院准予申请、撤销最终命令并发回重新分配，未决定归属，亦未涉其余八项豁免。",
         "tier": "note"
-      }
+      },
+      "title_cn": "边疆航空公司诉交通部（涉里根国家机场起降时刻豁免的有限既有承运人资格）",
+      "domain": "交通"
     },
     {
       "board": "judicial",
