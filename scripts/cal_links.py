@@ -175,6 +175,17 @@ def explicit_domain(text):
 # 人工回填的精确链接：按 (日期, 标题) 命中后直接采用，规则不再覆盖。
 # 用于「已找到原文、且原文不是机构首页」的条目——回填时把 URL 与出处日期写进标签。
 OVERRIDES = {
+    ('2027-01-27', 'PBGC 福利超付追偿规则修订生效'): [
+        ('联邦公报 2026-26344（91 FR 86020）', 'https://www.federalregister.gov/d/2026-26344'),
+    ],
+    ('2027-02-26', 'FCC 限制非互惠经济体测试实验室与认证机构规则生效'): [
+        ('联邦公报 2026-26331（91 FR 86069）', 'https://www.federalregister.gov/d/2026-26331'),
+        ('FCC 报告与命令（FCC 26-73，ET 24-136）', 'https://www.fcc.gov/document/third-ea-integrity-ro'),
+    ],
+    ('2027-03-24', '白领岗位外迁总统备忘录联邦采购评估期限'): [
+        ('白宫 2026-12-24 总统备忘录（Protecting American Workers from the Corporate Offshoring of White-Collar Jobs）',
+         'https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/'),
+    ],
     ('2026-12-24', '联邦行政机构 12 月 24 日关闭（圣诞前夜）'): [
         ('联邦公报 2026-25792（91 FR 83711，行政令 14444）', 'https://www.federalregister.gov/d/2026-25792'),
     ],
@@ -319,6 +330,7 @@ OVERRIDES = {
         ('世界银行集团执行董事办公室（2027 春季会议 4-12 至 4-18）', 'https://www.worldbank.org/en/about/leadership/directors/eds01/events-travel'),
     ],
     ('2026-11-01', '中美对等降税清单落地'): [
+        ('商务部 12-24 新闻发言人谈话（确认联合安排延期，未提清单实施）', 'https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ea05399281f4491ca83e45098ee11663.html'),
         ('商务部 11-26 例行新闻发布会（301 拟议措施已豁免清单产品）', 'https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html'),
         ('USTR 11-25 新闻稿（拟议措施与豁免安排）', 'https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural'),
     ],
@@ -372,6 +384,7 @@ OVERRIDES = {
         ('商务部转引路透社 2026-12-15（卡尼称不签不平等协议）', 'https://co.mofcom.gov.cn/jmxw/art/2026/art_dcfc94f6bb0e46a28b311f7c8e4db484.html'),
     ],
     ('2026-11-01', '中美对等降税清单落地'): [
+        ('商务部 12-24 新闻发言人谈话（确认联合安排延期，未提清单实施）', 'https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ea05399281f4491ca83e45098ee11663.html'),
         ('商务部 11-26 例行新闻发布会（301 拟议措施已豁免清单产品）', 'https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html'),
         ('USTR 11-25 新闻稿（拟议措施与豁免安排）', 'https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural'),
     ],
@@ -474,6 +487,8 @@ OVERRIDES = {
         ('联邦公报 2026-26206（91 FR 85630）', 'https://www.federalregister.gov/d/2026-26206'),
     ],
     ('2027-07-10', '中美关税休战延期期满（延期后）'): [
+        ('中国商务部 2026-12-24 新闻发言人谈话',
+         'https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ea05399281f4491ca83e45098ee11663.html'),
         ('美联社 2026-12-23（美中同意将休战延至 2027-07-10）', 'https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061'),
         ('南华早报 2026-12-23（贝森特与格里尔联合声明）', 'https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting'),
     ],
