@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-24T10:45:54+08:00",
+ "updated_at": "2026-12-25T09:48:42+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -9,7 +9,7 @@
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
    "fetched": 8,
-   "added": 5,
+   "added": 3,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 4,
+   "added": 1,
    "error": ""
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 14,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
@@ -60,7 +60,7 @@
    "status": "error",
    "fetched": 0,
    "added": 0,
-   "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
   },
   {
    "agency": "国土安全部",
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 5,
+   "added": 0,
    "error": ""
   },
   {
@@ -177,6 +177,66 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+   "title_cn": "特朗普签署备忘录保护美国白领岗位免遭外包",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-24",
+    "tier": "news",
+    "body": "· 特朗普12月24日签署总统备忘录，防范白领岗位外包海外。\n· 指示经济顾问委员会主席45天内提交白领就业外包评估报告。\n· 并要求90天内评估联邦采购受外包影响并提出行动建议。"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
+   "title_cn": "事实清单：特朗普保护美国白领岗位免遭企业外包",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-24",
+    "tier": "news",
+    "body": "· 白宫发布事实清单，说明特朗普当天签署的白领岗位外包备忘录。\n· 美国企业运营近1800个全球能力中心，四年增27%，雇约200万人。\n· 零售商克罗格宣布裁减3000个公司岗位，占其公司员工37%。"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Presidential Message on Christmas",
+   "title_cn": "特朗普发表圣诞致辞，纪念美国独立250周年",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-24",
+    "tier": "news",
+    "body": "· 特朗普在2026年圣诞致辞中称美国迎来独立250周年。\n· 致辞称两千年前基督降生于伯利恒马槽，圣诞是神圣节日。\n· 致辞感谢驻外美军官兵，称其牺牲与奉献保障美国安全。"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Secretary Rubio’s Call with ROK Foreign Minister Lim",
+   "title_cn": "国务卿鲁比奥与韩国新任外长通话，重申同盟与无核化立场",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Call with ROK Foreign Minister Lim Readout December 24, 2026 Secretary of State Marco Rubio spoke yesterday with Republic of Korea (ROK) Foreign Minister Lim Woong-soon. The Secretary congratulated Foreign Minister Lim on his recent appointment and reaffirmed the United States’ ironclad commitment to the Alliance grounded in our Mutual Defense Treaty, deep",
+   "brief": {
+    "at": "2026-12-24",
+    "tier": "news",
+    "body": "· 鲁比奥与韩国新任外长通话，祝贺其履新并重申对同盟的坚定承诺。\n· 双方承诺基于《共同防御条约》、经济纽带与民主价值观深化同盟。\n· 双方讨论推进美韩日三边合作及朝鲜无核化等地区安全议题。"
    }
   },
   {
@@ -312,6 +372,21 @@
     "at": "2026-12-23",
     "tier": "news",
     "body": "· 国务院12月23日声明称获悉美国人哈比比死亡，此前被塔利班拘押逾四年。\n· 声明称本周早前确认其已去世，向家属致哀，并正努力将其遗体运回美国。\n· 重申特朗普政府致力于让所有在海外被扣为人质或错误拘留的美国人回国。"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Energy Department Implements President Trump’s Executive Order to Protect America's Electric Grid from Foreign Threats",
+   "title_cn": "能源部发布拟议规则落实行政令，防范外国电网威胁",
+   "agency": "能源部",
+   "kind": "行政行动",
+   "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-23",
+    "tier": "news",
+    "body": "· 能源部12月23日发布拟议规则，保护大容量电力系统免遭外国威胁。\n· 规则建立基于风险的审查框架，审查涉及外国实体电力设备的交易。\n· 规则适用于2026年8月26日后发起的交易，联邦公报发布后60天征意见。"
    }
   },
   {
