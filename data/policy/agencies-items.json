@@ -1,9 +1,196 @@
 {
   "schema": 1,
   "board": "agencies",
-  "updated_at": "2026-12-24 01:29",
-  "count": 279,
+  "updated_at": "2026-12-25 09:23",
+  "count": 290,
   "items": [
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26380",
+      "title_cn": "以技术手段治理惩教设施内违禁无线设备使用：第四号进一步拟议规则（GN 13-111）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：FCC 第四号进一步拟议规则（FCC 26-80，GN 13-111，2026-11-19 通过、11-20 发布），涉 47 CFR 第 2、15、90 部分。\n· 核心动作：就惩教设施场景下取消无照 Part 15 运营的框架、以及在无牌照频谱上授权部署干扰解决方案的机制征求意见。\n· 一并征询：干扰方案适用于卫星通信、无线运营商网络为配合干扰所作的调整、方案提供商的合规与监测义务（含保护公共安全等获授权用户），以及在部分惩教设施内外设立「静默区」的方案。\n· 程序时点：评论截止 2027-02-26，回复截止 2027-03-29，IRFA 书面意见截止 2027-01-27；属拟议规则，尚未作出最终决定。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz) FNPRM; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26357/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz-fnprm-correction",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26357",
+      "title_cn": "1675 MHz 与 2020 MHz 频谱拍卖进一步拟议规则：DATES 栏目更正（FCC 26-70）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：FCC 就 2026-12-21 刊载的 1675–1695 MHz 与 2020–2025 MHz 拍卖进一步拟议规则（FR Doc 2026-25976，FCC 26-70）发布更正，更正自 2026-12-28 生效。\n· 核心动作：仅更正 DATES 栏目所载时限，评论截止改为 2027-02-19，回复评论截止改为 2027-03-22，IRFA 书面意见截止改为 2027-02-19。\n· 规则实体内容与案卷（WT 26-284、GN 26-281、WT 19-116）未变，涉 47 CFR 第 1、2、27 部分。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26331",
+      "title_cn": "强化电信认证机构、测量设施与设备认证计划完整性安全：终局规则（ET 24-136）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：FCC 第三号报告与命令（FCC 26-73，ET 24-136，2026-10-29 通过），终局规则，涉 47 CFR 第 2 部分。\n· 核心动作：不再认可位于「非互惠经济体」的测试实验室、电信认证机构（TCB）与实验室认可机构；「互惠经济体」指与美国签有互认协定（MRA）或同等互惠贸易安排的法域。\n· 适用范围：及于机构总部所在地与实质性 FCC 认可活动（测试、认证、认可评估、技术审查及认证所依赖报告的编制）发生地。\n· 程序时点：2027-02-26 生效；受影响实验室过渡期至 2028-12-01，过渡期前已获设备授权继续有效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26326/information-collection-being-reviewed-by-the-federal-communications-commission",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26326",
+      "title_cn": "信息采集审查通告：海底电缆牌照一次性信息采集（OMB 3060-XXXX）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：FCC 信息采集审查通告，就拟新设的一次性信息采集「海底电缆牌照」（OMB 3060-XXXX，控制号尚未分配）征询意见。\n· 核心动作：该采集系落实海底电缆首部报告与命令（FCC 25-49）相关要求，受访方为营利性企业及州、地方、部落政府。\n· 负担估算：236 家受访方、236 份回复，单次 24 小时，年度总负担 2,832 小时、成本 849,600 美元。\n· 程序时点：书面评论截止 2027-01-27。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26325/information-collection-being-reviewed-by-the-federal-communications-commission",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26325",
+      "title_cn": "信息采集审查通告：3.7 GHz 频段空间站过渡计划与地面站一次性支付选择（OMB 3060-1272）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：FCC 信息采集审查通告，对现行批准的「3.7 GHz 频段空间站运营方过渡计划；3.7 GHz 频段在役地面站一次性支付选择」（OMB 3060-1272）作延续审查。\n· 核心动作：属现行采集延期，FCC 说明其与 2026-07-22 通过的 C 频段上部报告与命令（FCC 26-46，调整 4.0–4.2 GHz 频段使用）相关。\n· 负担估算：3,003 家受访方、3,003 份回复；单份空间站过渡计划 2,720 小时、单份地面站支付选择 32 小时；年度总负担 104,160 小时、成本 540,000 美元。\n· 程序时点：书面评论截止 2027-01-27。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26318/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26318",
+      "title_cn": "依授权审查的信息采集：互操作信道管理、州许可与频段计划（OMB 3060-1198）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：FCC 信息采集审查通告（依授权审查），涉 47 CFR 90.525 互操作信道管理、90.529 州许可与 90.531 频段计划（OMB 3060-1198），属现行批准采集的延续。\n· 核心动作：州级应急通信主管机构负责审批 769–775 MHz 与 799–805 MHz 互操作信道申请；各州须在基准日证明已提供或准备提供「实质服务」。\n· 负担估算：299 家受访方、299 份回复，单份 1–2 小时，年度总负担 579 小时，无成本。\n· 程序时点：书面评论截止 2027-02-26。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "Schedule of Application Fees",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26317/schedule-of-application-fees",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26317",
+      "title_cn": "按消费者价格指数调整申请费表（MD 20-270）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：FCC 申请费表命令（FCC 26-85，MD 20-270，2026-12-02 通过、12-03 发布），终局规则，涉 47 CFR 1.1102–1.1109。\n· 核心动作：依《1934 年通信法》第 8(b)(1) 条两年一次调整要求，按消费者价格指数（CPI）修订申请费表。\n· 计算口径：本期按五年 CPI 上涨 24.70% 计算（指数由 2021 年 4 月 267.054 升至 2026 年 4 月 333.020，升 65.966 点），费用按最接近的 5 美元进位。\n· 程序时点：2027-01-27 生效；FCC 认定为非重大规则，无需最终监管弹性分析。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26315/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26315",
+      "title_cn": "依授权审查的信息采集：FM 转播台或增强台牌照申请（OMB 3060-0404）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：FCC 信息采集审查通告（依授权审查），涉「FM 转播台或 FM 增强台牌照申请」（FCC 表 2100 第 350 附表，OMB 3060-0404），属现行批准采集的延续。\n· 核心动作：牌照与许可证持有人须填报该表以取得新建或变更后的台站牌照，FCC 用以核实台站按建设许可条件建成。\n· 负担估算：1,000 家受访方、1,000 份回复，单份 1 小时，年度总负担 1,000 小时、成本 105,000 美元。\n· 程序时点：书面评论截止 2027-02-26。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26364/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26364",
+      "title_cn": "特定 LED 照明器件、联网照明系统及组件：337 调查申诉受理并征询公共利益意见（DN 3962）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：USITC 收到 337 调查申诉（DN 3962），申诉方为 Signify North America、Signify Holding B.V. 与 Cooper Lighting，2026-12-21 提交，涉特定 LED 照明器件、联网照明系统及含其产品与部件。\n· 被申请方 21 家，分布于中国、中国香港、中国台湾、越南与美国。\n· 请求救济：有限排除令、禁止令，及 60 天总统审查期保证金。\n· 程序时点：尚未决定立案；公众须于公告刊登后 8 个日历日内（2027-01-05 前）提交公共利益意见。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26363/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26363",
+      "title_cn": "特定司美格鲁肽化合物及含其产品：337 调查申诉受理并征询公共利益意见（DN 3961）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：USITC 收到 337 调查申诉（DN 3961），申诉方为诺和诺德（Novo Nordisk Inc.、Novo Nordisk Pharmaceutical Industries LP、Novo Nordisk A/S），2026-12-18 提交，涉特定司美格鲁肽化合物及含其产品。\n· 被申请方 32 家，分布于中国、中国香港、美国、印度、英国、比利时、以色列、加拿大与柬埔寨。\n· 请求救济：普遍排除令、禁止令，及 60 天总统审查期保证金。\n· 程序时点：尚未决定立案；公众须于公告刊登后 8 个日历日内（2027-01-05 前）提交公共利益意见。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2026-12-28",
+      "title": "Certain Beverage Brewing Products and Components Thereof; Notice of Commission Determination Not To Review an Initial Determination Terminating the Investigation in Its Entirety Based on Withdrawal of the Complaint; Termination of the Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26354/certain-beverage-brewing-products-and-components-thereof-notice-of-commission-determination-not-to",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26354",
+      "title_cn": "特定饮料酿造器具及组件：委员会不复审基于撤诉终止调查的初裁，调查终止（337-TA-1485）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "· 文种与主体：USITC 就 337-TA-1485「特定饮料酿造器具及组件」作出不复审决定，调查整体终止。\n· 程序经过：2026-02-27 依 Adrian Rivera Maynez Enterprises（加州 La Mirada）申诉立案（91 FR 9885），涉 '597、'039、'588 三项专利，唯一被申请方为 Denys Orlov（以 GoodCups 名义经营，加州 Alpine）。\n· 核心动作：主审行政法官 2026-11-23 第 9 号初裁准予申诉方基于关联诉讼已认定侵权而撤回申诉的无异议动议；委员会 2026-12-21 表决不复审，调查终止。",
+        "tier": "note"
+      }
+    },
     {
       "board": "agencies",
       "date": "2026-12-23",
@@ -13,13 +200,13 @@
       "kind": "通告",
       "agency": "美联储（Federal Reserve）",
       "official_no": "2026-26174",
-      "title_cn": "银行控制权变更通告；银行或银行控股公司股份收购（Doran Christoffels，明尼苏达州 Chandler）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：美联储依《银行控制权变更法》（12 U.S.C. 1817(j)）及 Y 条例 §225.41 发布银行控制权变更通告（FR Doc 2026-26174）。\n· 本期一宗：明尼苏达州 Chandler 的 Doran Christoffels 以个人身份及 State Bank of Chandler 员工利润分享计划共同受托人身份，申请保留 Chandler Bancshares, Inc. 表决权股份，并间接保留 State Bank of Chandler 表决权。\n· 明尼阿波利斯联邦储备银行受理；公众可按该法第 7 款所列标准书面表达意见。\n· 意见须于 2027-01-07 前送达明尼阿波利斯联邦储备银行或理事会秘书处。",
         "tier": "note"
-      }
+      },
+      "title_cn": "银行控制权变更通告；银行或银行控股公司股份收购（Doran Christoffels，明尼苏达州 Chandler）",
+      "domain": "金融/保险"
     },
     {
       "board": "agencies",
@@ -30,13 +217,13 @@
       "kind": "通告",
       "agency": "国际贸易委员会 USITC",
       "official_no": "2026-26120",
-      "title_cn": "特定储物容器、工具箱、收纳盒及冷藏箱：委员会不复审终止唯一剩余专利调查的初裁，调查终止（337-TA-1409）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：USITC 就 337-TA-1409「特定储物容器、工具箱、收纳盒及冷藏箱」发布委员会决定（FR Doc 2026-26120）。\n· 委员会不复审首席行政法官第 26 号初裁：申诉方 2026-11-16 撤回对唯一剩余专利 '167 的侵权主张并申请无异议终止，初裁于 2026-11-20 准予。\n· 调查 2024-07-19 立案（申诉方 Milwaukee Electric Tool、Keter；被申请方 Klein Tools）；2026-09-29 已就 '952、'026 专利认定违规并签发救济令（91 FR 62746）。\n· 2026-12-18 表决不复审，调查全部终止；此前违规认定与救济令不受影响。",
         "tier": "note"
-      }
+      },
+      "title_cn": "特定储物容器、工具箱、收纳盒及冷藏箱：委员会不复审终止唯一剩余专利调查的初裁，调查终止（337-TA-1409）",
+      "domain": "贸易/关税"
     },
     {
       "board": "agencies",
@@ -47,13 +234,13 @@
       "kind": "通告",
       "agency": "国际贸易委员会 USITC",
       "official_no": "2026-26118",
-      "title_cn": "中国生物技术领域国家支持与定价做法对美国产业的影响（332-610 调查报告发布日变更）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：USITC 发布 332-610「中国生物技术领域国家支持与定价做法对美国产业的影响」调查报告发布日期变更通告（FR Doc 2026-26118）。\n· 报告现拟于 2027-02-19 发布，理由为委员会组成发生变化；其余日期与要求按原调查通知不变。\n· 该调查由委员会 2026-02-26 依 1930 年关税法第 332(b) 条自行启动（2026-03-02 刊发通知，91 FR 10153），依据 2026 财年拨款法（P.L. 119-74）参议院拨款委员会报告指示。\n· 报告须涵盖中国生物技术企业补贴与产能过剩程度及其对基因组测序、合成生物学、原料药制造的影响，并评估国家支持与定价做法对美国市场份额与竞争力的影响。",
         "tier": "note"
-      }
+      },
+      "title_cn": "中国生物技术领域国家支持与定价做法对美国产业的影响（332-610 调查报告发布日变更）",
+      "domain": "贸易/关税"
     },
     {
       "board": "agencies",
@@ -64,13 +251,13 @@
       "kind": "通告",
       "agency": "国际贸易委员会 USITC",
       "official_no": "2026-26105",
-      "title_cn": "中国、德国、印度、意大利流体端块：五年复审裁决（肯定性）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：USITC 就 701-TA-632-635、731-TA-1466 与 1468（复审）「中国、德国、印度、意大利流体端块」五年复审作出肯定性裁决（FR Doc 2026-26105）。\n· 认定撤销对中国、印度的反补贴税令，以及对德国、意大利的反补贴与反倾销税令，可能导致美国国内产业实质损害在合理可预见期间内继续或再度发生。\n· 程序：2025-12-01 立案（90 FR 55162），2026-03-06 决定适用全面复审（91 FR 14588），2026-10-20 举行听证，2026-12-18 完成并提交裁决，见第 5826 号出版物。\n· 后果：现行双反令继续有效。",
         "tier": "note"
-      }
+      },
+      "title_cn": "中国、德国、印度、意大利流体端块：五年复审裁决（肯定性）",
+      "domain": "贸易/关税"
     },
     {
       "board": "agencies",
@@ -81,13 +268,13 @@
       "kind": "通告",
       "agency": "国际贸易委员会 USITC",
       "official_no": "2026-26104",
-      "title_cn": "特定运动鞋（中国）：337 调查立案（337-TA-1534，New Balance 诉温州两家贸易公司）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：USITC 于 2026-12-18 立案 337-TA-1534，调查特定运动鞋（FR Doc 2026-26104）。\n· 申诉方 New Balance Athletics, Inc.（马萨诸塞州波士顿）2026-11-18 提交申诉，主张 '133、'106、'589、'028 四项美国商标遭侵权，请求签发有限排除令与禁止令。\n· 被申请方为温州 Zibo Trading 与温州 Bobo International Trade 两家中国实体；涉案产品描述为「带有 N 形设计的运动鞋」。\n· 不公平进口调查办公室不参加本案；被申请方须于送达后 20 日内书面答辩。",
         "tier": "note"
-      }
+      },
+      "title_cn": "特定运动鞋（中国）：337 调查立案（337-TA-1534，New Balance 诉温州两家贸易公司）",
+      "domain": "贸易/关税"
     },
     {
       "board": "agencies",
@@ -98,13 +285,13 @@
       "kind": "通告",
       "agency": "美联储（Federal Reserve）",
       "official_no": "2026-26042",
-      "title_cn": "银行控股公司的设立、收购与合并（Logan Valley Investments 增持 Battle Creek State）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：美联储依《银行控股公司法》（12 U.S.C. 1841 等）及 Y 条例发布银行控股公司组建、收购与合并申请通告（FR Doc 2026-26042）。\n· 本期一宗：堪萨斯城辖区 Logan Valley Investments, LLC（内布拉斯加州奥克兰）申请增持 Battle Creek State Company 表决权股份，并间接增持 Battle Creek State Bank（均在内布拉斯加州 Battle Creek）。\n· 申请材料可于堪萨斯城联邦储备银行及理事会办公室即时查阅；公众意见按 12 U.S.C. 1842(c) 标准提出。\n· 意见须于 2027-01-21 前送达堪萨斯城联邦储备银行或理事会秘书处。",
         "tier": "note"
-      }
+      },
+      "title_cn": "银行控股公司的设立、收购与合并（Logan Valley Investments 增持 Battle Creek State）",
+      "domain": "金融/保险"
     },
     {
       "board": "agencies",
@@ -115,13 +302,13 @@
       "kind": "通告",
       "agency": "美联储（Federal Reserve）",
       "official_no": "2026-26041",
-      "title_cn": "银行控制权变更通告；银行或银行控股公司股份收购（Zachary B. Lee；Welle 家族）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：美联储依《银行控制权变更法》（12 U.S.C. 1817(j)）及 Y 条例 §225.41 发布控制权变更通告（FR Doc 2026-26041）。\n· 芝加哥辖区：Zachary B. Lee（艾奥瓦州 Lake View）申请收购 Sac City Limited 表决权股份，并间接收购 Iowa State Bank（艾奥瓦州 Sac City）。\n· 明尼阿波利斯辖区：Hugh Welle 等申请保留 First Bemidji Holding Company 及 First National Bank of Bemidji 表决权，并组建 Welle 家族信托一致行动集团。\n· 意见截止 2027-01-06。",
         "tier": "note"
-      }
+      },
+      "title_cn": "银行控制权变更通告；银行或银行控股公司股份收购（Zachary B. Lee；Welle 家族）",
+      "domain": "金融/保险"
     },
     {
       "board": "agencies",
@@ -132,13 +319,13 @@
       "kind": "拟议规则",
       "agency": "美联储（Federal Reserve）",
       "official_no": "2026-25986",
-      "title_cn": "监管门槛更新（拟议规则，R-1912）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：美联储发布拟议规则（Docket R-1912，RIN 7100-AH40，FR Doc 2026-25986），拟更新存款机构及控股公司的非立法性固定美元监管门槛，并建立定期调整机制（拟新增 12 CFR 262.10、262.11）。\n· 拟按名义 GDP（部分按 CPI-U）回溯调整，如州成员银行简化报告资产门槛由 1.5 亿美元升至 5.05 亿美元、Y 条例部分快速审批门槛由 3 亿美元升至 10 亿美元。\n· 另六项门槛拟提至 30 亿美元，与小型银行控股公司政策声明的法定门槛对齐且后续不再指数化；涉及 H、W、Y、LL、MM、OO、XX、TT 与 YY 条例，初始调整拟于最终规则通过后下一日历季度首日生效。\n· 意见截止 2027-02-22。",
         "tier": "note"
-      }
+      },
+      "title_cn": "监管门槛更新（拟议规则，R-1912）",
+      "domain": "金融/保险"
     },
     {
       "board": "agencies",
@@ -149,13 +336,13 @@
       "kind": "通告",
       "agency": "联邦通信委员会 FCC",
       "official_no": "2026-25970",
-      "title_cn": "联邦通信委员会依授权审查的信息采集：海底电缆中断报告（OMB 3060-1283）",
-      "domain": "电信/媒体",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：联邦通信委员会就 OMB 控制号 3060-1283「改进海底电缆中断报告及增强型海底电缆中断数据」信息采集延期征询意见（FR Doc 2026-25970）。\n· 该采集属委员会网络中断报告系统（NORS）组成部分，依据《1934 年通信法》第 151 条、《1921 年海底电缆登陆许可法》及第 10530 号行政命令，由海底电缆登陆牌照持有人报告中断事件。\n· 估计 92 名受访方、160 份回复，每次 2 小时，年度负担 320 小时，无年度成本。\n· 书面意见截止 2027-02-22。",
         "tier": "note"
-      }
+      },
+      "title_cn": "联邦通信委员会依授权审查的信息采集：海底电缆中断报告（OMB 3060-1283）",
+      "domain": "电信/媒体"
     },
     {
       "board": "agencies",
@@ -166,13 +353,13 @@
       "kind": "通告",
       "agency": "联邦通信委员会 FCC",
       "official_no": "2026-25969",
-      "title_cn": "广播服务：AM 电台社区牌照变更申请（WTOC(AM)，新泽西州）",
-      "domain": "电信/媒体",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：联邦通信委员会媒体局发布广播服务通告（FR ID 383487，FR Doc 2026-25969），公告一项变更 AM 电台社区牌照的申请。\n· 申请人 Cantico Nuevo Ministry Inc. 申请将 WTOC(AM)（设施编号 25414）的社区牌照由新泽西州 Newton 变更为新泽西州 Parsippany-Troy Hills，案卷号 0000301652。\n· 申请全文可通过委员会许可与管理系统（LMS）电子查询平台查阅。\n· 公众意见须于 2027-02-22 前提交。",
         "tier": "note"
-      }
+      },
+      "title_cn": "广播服务：AM 电台社区牌照变更申请（WTOC(AM)，新泽西州）",
+      "domain": "电信/媒体"
     },
     {
       "board": "agencies",
@@ -183,13 +370,13 @@
       "kind": "通告",
       "agency": "国际贸易委员会 USITC",
       "official_no": "2026-26060",
-      "title_cn": "中国、马来西亚、越南空压机：反补贴与反倾销调查终裁阶段日程",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2026-12-24",
         "body": "· 文种与主体：USITC 就 701-TA-794-796、731-TA-1790-1792（终裁）「中国、马来西亚、越南空压机」反补贴与反倾销调查终裁阶段发布日程通告（FR Doc 2026-26060）。\n· 申诉由 MAT Industries, LLC 于 2026-04-30 提交；商务部已作出补贴及低于公平价值销售的肯定性初裁；涉案产品归入 HTS 8414.80.16。\n· 关键节点：预听证工作人员报告 2027-02-04；预听证简报 02-11；出席申请 02-12；预听证会议 02-18；书面证词 02-19；听证 02-22；听证后简报 03-01；最终评论 03-17。\n· 本通告仅属终裁阶段程序安排，委员会尚未作出终裁认定。",
         "tier": "note"
-      }
+      },
+      "title_cn": "中国、马来西亚、越南空压机：反补贴与反倾销调查终裁阶段日程",
+      "domain": "贸易/关税"
     },
     {
       "board": "agencies",
