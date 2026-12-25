@@ -1,9 +1,230 @@
 {
   "schema": 1,
   "board": "whitehouse",
-  "updated_at": "2026-12-24 10:56",
-  "count": 735,
+  "updated_at": "2026-12-25 09:42",
+  "count": 748,
   "items": [
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Determination Regarding Price-Based Beef Safeguard Under the U.S.-Australia Free Trade Agreement",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26229/determination-regarding-price-based-beef-safeguard-under-the-us-australia-free-trade-agreement",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美国贸易代表办公室 USTR",
+      "official_no": "2026-26229",
+      "title_cn": "美澳自由贸易协定牛肉价格保障措施认定（通告）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "美国贸易代表办公室（USTR）发布通告，认定美澳自由贸易协定（AUSFTA）下「基于价格的牛肉保障措施」的触发价格标准未达到（91 FR 86738）。\n• 认定依据为美国农业部公布的「Wholesale Boxed Beef Cut-Out Value Select 1-3 Central U.S. 600-750 磅」月度平均指数价格。\n• 据此，该价格保障措施及 HTSUS 第 98 章第 XXII 分章 U.S. note 8(c) 所列特定澳大利亚牛肉产品的附加关税不予适用。\n• 通告所述变更自 2026-12-28 起适用。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26298/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-correction",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "司法部",
+      "official_no": "2026-26298",
+      "title_cn": "远程医疗特别注册与有限州远程医疗注册；更正（最终规则）",
+      "domain": "医疗/医药",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "司法部缉毒局（DEA）发布最终规则更正，更正 2026-12-02 刊发的「远程医疗特别注册与有限州远程医疗注册」最终规则（91 FR 77660）中的条文引用与编号表述（91 FR 86018）。\n• 将脚注 44、46 及正文援引的 21 CFR 1301.11(c)(3) 更正为 1301.11(e)(3)，(c)(1) 更正为 (e)(1)。\n• 特别注册编号格式删去「8 位」限定。\n• 原规则设远程医疗处方与高级远程医疗处方两类特别注册，2027-01-01 生效；临时处方授权延至 2027-08-15 日终，部分合规日为 2028-01-01 及 2032-01-01。\n• 本件仅更正文字，不改实质内容。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Off-Highway Vehicles",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26242/off-highway-vehicles",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "内政部",
+      "official_no": "2026-26242",
+      "title_cn": "越野车（拟议规则）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "内政部土地管理局（BLM）发布拟议规则，拟修订并更名其越野车（Off-Road Vehicle）法规，并作一致性修订，以衔接「取消对联邦土地准入的不必要和适得其反的限制」行政令（91 FR 86109）。\n• 该拟议规则同时被 BLM 列为第 14192 号行政令下的放松规制行动。\n• BLM 就拟议规则的全部方面征求公众意见，评论截止 2027-02-26。\n• 具体修订条文与更名后法规名称以拟议规则文本为准；当前处于拟议阶段，尚未生效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Fisheries of the Northeastern United States; 2027 Mid-Atlantic Joint Specifications Confirmation",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26346/fisheries-of-the-northeastern-united-states-2027-mid-atlantic-joint-specifications-confirmation",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-26346",
+      "title_cn": "美国东北部渔业；2027 年中大西洋联合规格确认（最终规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "商务部国家海洋渔业局（NMFS）发布最终规则，确认 2027 年大西洋鲭鱼、鲐鱼（chub mackerel）、Illex 鱿鱼、夏鲆、scup、黑海鲈、蓝鱼与金线笛鲷八个渔业的管理规格（91 FR 86077）。\n• 依各渔业管理计划的实施法规，须在捕捞年度开始前公布规格；本件系对此前已公布规格的确认。\n• 规格旨在依据最新科学信息设定 2027 捕捞年度允许捕捞水平，防止过度捕捞。\n• 最终规格自 2027-01-01 生效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Reef Fish Fishery of the Gulf of America; Removing Outdated Regulatory Requirements Regarding Descending Devices and Venting Tools",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26338/reef-fish-fishery-of-the-gulf-of-america-removing-outdated-regulatory-requirements-regarding",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-26338",
+      "title_cn": "美洲湾礁鱼渔业；移除关于降沉装置与排压工具的过时法规要求（最终规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "商务部国家海洋渔业局（NMFS）发布最终规则，移除美洲湾专属经济区联邦管理礁鱼渔业的一项过时要求，即商业与休闲渔民捕鱼时船上须配备并备妥降沉装置或排压工具（91 FR 86071）。\n• 该要求已于 2026-01-14 到期失效，本件旨在使法规与现行状态一致并降低公众误读风险。\n• 规则不改变任何现行实质性要求或限制。\n• 自 2026-12-28 生效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26312/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "商务部",
+      "official_no": "2026-26312",
+      "title_cn": "《海岸带管理法》州海岸带管理计划与河口研究保护区审阅及联邦一致性要求法规；更正（拟议规则）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "商务部国家海洋和大气管理局海岸管理办公室发布拟议规则更正，更正 2026-12-01 刊发的《海岸带管理法》州海岸带管理计划与国家河口研究保护区审阅及联邦一致性要求拟议规则（91 FR 77445）的联系信息（91 FR 86084）。\n• 更正事项为「FOR FURTHER INFORMATION CONTACT」栏所载联系人及联系方式。\n• 原拟议规则涉及 15 CFR 第 921、923、930 部分；本件仅更正联系信息，不改变拟议规制内容与评论安排（以原文为准）。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Magnuson-Stevens Act Provisions; Fisheries of the Northeastern United States; 2027-2031 Atlantic Herring Fishery Specifications",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26297/magnuson-stevens-act-provisions-fisheries-of-the-northeastern-united-states-2027-2031-atlantic",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "商务部",
+      "official_no": "2026-26297",
+      "title_cn": "《马格努森-史蒂文斯法》条款；美国东北部渔业；2027–2031 年大西洋鲱鱼渔业规格（最终规则）",
+      "domain": "农业/食品",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "商务部国家海洋渔业局（NMFS）发布最终规则，批准并实施 2027 年大西洋鲱鱼渔业规格，并批准和预测 2028—2031 年规格（含河鲱与西鲱渔获上限）（91 FR 86072）。\n• 规格由新英格兰渔业管理委员会建议，依据 2026 年管理追踪资源评估的最新科学信息。\n• 目的为防止过度捕捞、帮助资源重建并持续实现最适产量，符合《马格努森-史蒂文斯法》要求。\n• 自 2026-12-28 生效；公众评论截止 2027-01-12。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "劳工部",
+      "official_no": "2026-26294",
+      "title_cn": "呼吸防护标准：新增受控负压（CNP）重复佩戴（REDON）适合性检验规程（拟议规则）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "劳工部职业安全与健康管理局（OSHA）发布拟议规则，拟在呼吸防护标准（29 CFR 1910.134）中新增一项受控负压（CNP）重复佩戴（REDON）定量适合性检验规程（91 FR 86093）。\n• 适用于一般工业、海事与建筑业的雇主，系现有 OSHA 认可的 CNP REDON 规程的变体。\n• 主要改动为取消前两项测试动作（面向前方、弯腰）前的 30 秒等待期，缩短测试约 1 分钟。\n• 拟将第二次佩戴改为可选以进一步省时；OSHA 亦考虑最终规则保留第二次佩戴为必做动作。\n• 评论截止 2027-02-26。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Procurement, Management, and Administration of Engineering and Design Related Services; Withdrawal",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26356/procurement-management-and-administration-of-engineering-and-design-related-services-withdrawal",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "交通部",
+      "official_no": "2026-26356",
+      "title_cn": "工程与设计相关服务的采购、管理与行政；撤回（拟议规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "交通部联邦公路管理局（FHWA）发布拟议规则撤回公告，撤回 2024-01-30 刊发的拟议规则（89 FR 5819，RIN 2125-AG12）（91 FR 86093）。\n• 原拟议规则拟修订 FHWA 关于联邦公路局资助项目工程与设计相关服务采购、管理与行政的法规。\n• FHWA 表示将在下一期《统一议程》（Unified Agenda）中反映该撤回。\n• 撤回自 2026-12-28 起生效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Establishment of Class E Airspace; Peoria, IL",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26347/establishment-of-class-e-airspace-peoria-il",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-26347",
+      "title_cn": "设立 E 类空域；伊利诺伊州皮奥里亚（最终规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "交通部联邦航空管理局（FAA）发布最终规则更正，更正 2026-10-06 刊发的设立伊利诺伊州皮奥里亚 OSF St Francis 医疗中心直升机场 E 类空域的最终规则（91 FR 63475，FR Doc. 2026-20479）序言中的一处不准确表述（91 FR 86017）。\n• 更正对象为 FAA 回应公众评论时所作的一段说明文字。\n• 原最终规则生效时间不变，仍为世界协调时 2026-12-24 09:01。\n• 本件仅更正序言文字，不改动空域指定内容。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Hazardous Materials: Harmonization With International Standards",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-26340",
+      "title_cn": "危险材料：与国际标准协调（最终规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "交通部管道与有害物质安全管理局（PHMSA）发布最终规则，修订《危险材料规章》（HMR）以与最新国际标准保持一致（91 FR 86744，HM-215R）。\n• 修订涉及正式运输名称、危险类别、包装类别、特殊规定、包装授权、航空运输数量限制及船舶积载要求等。\n• PHMSA 同时撤回相关的「关于国际标准的执法政策通知」，因本最终规则已使其无必要。\n• 自 2027-01-27 生效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-26287",
+      "title_cn": "适航指令：波音公司飞机（最终规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "交通部联邦航空管理局（FAA）发布适航指令，针对部分波音 757-200 系列飞机（91 FR 86014，AD 2026-26-02，Amendment 39-23547）。\n• 指令起因于配备弯刀式融合翼梢小翼的飞机上发现裂纹的报告。\n• 要求核查维修记录中既有修理情况，检查外侧下机翼蒙皮是否存在裂纹，并依情况执行相应措施。\n• 自 2027-01-12 生效。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "whitehouse",
+      "date": "2026-12-28",
+      "title": "Airworthiness Directives; Airbus Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26198/airworthiness-directives-airbus-helicopters",
+      "source": "联邦公报",
+      "kind": "规则",
+      "agency": "交通部",
+      "official_no": "2026-26198",
+      "title_cn": "适航指令：空中客车直升机（最终规则）",
+      "domain": "交通",
+      "brief": {
+        "at": "2026-12-25",
+        "body": "交通部联邦航空管理局（FAA）发布适航指令，针对部分空中客车直升机 H160-B 型直升机（91 FR 86011，AD 2026-26-01，Amendment 39-23546）。\n• 指令起因于试飞中直升机偏离航迹、发生意外掉高的报告。\n• 要求修订现有旋翼机飞行手册，加入飞行员限制：在起飞决策点（TDP）之后单发失效（OEI）条件下使用辅助起飞模式时须人工（手动）操纵。\n• 自 2027-01-12 生效。",
+        "tier": "note"
+      }
+    },
     {
       "board": "whitehouse",
       "date": "2026-12-23",
@@ -13,13 +234,13 @@
       "kind": "规则",
       "agency": "财政部",
       "official_no": "2026-26208",
-      "title_cn": "1996年《个人责任与工作机会协调法》对部分可退还联邦税收抵免退款部分的适用（最终规则）",
-      "domain": "财政/税收",
       "brief": {
         "at": "2026-12-24",
         "body": "财政部与国税局发布最终规则，将个人可享有的部分可退还联邦所得税抵免的「退款部分」界定为 1996 年《个人责任与工作机会协调法》（PRWORA）下的「联邦公共福利」。\n• 据此，不属于 PRWORA 项下「合格外国人」的外国人无资格领取此类可退还抵免的退款部分。\n• 规则列举涉及的抵免包括收养税收抵免等，具体适用范围以最终规则文本为准。\n• 属对该法的实施性解释，生效日期以规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "1996年《个人责任与工作机会协调法》对部分可退还联邦税收抵免退款部分的适用（最终规则）",
+      "domain": "财政/税收"
     },
     {
       "board": "whitehouse",
@@ -30,13 +251,13 @@
       "kind": "规则",
       "agency": "财政部",
       "official_no": "2026-26205",
-      "title_cn": "举报人激励与保护（最终规则）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-24",
         "body": "金融犯罪执法局（FinCEN）发布最终规则，设立举报人激励与保护计划。\n• 面向掌握《银行保密法》《国际紧急经济权力法》《1917 年与敌国贸易法》及《外国毒品走私头目认定法》潜在违规信息的人员，鼓励其自愿报告。\n• 政策目标为防范金融体系被非法利用、维护国家安全，打击洗钱、恐怖融资、扩散融资及相关犯罪。\n• 激励条件、保护范围与生效时间以规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "举报人激励与保护（最终规则）",
+      "domain": "金融/保险"
     },
     {
       "board": "whitehouse",
@@ -47,13 +268,13 @@
       "kind": "拟议规则",
       "agency": "财政部",
       "official_no": "2026-26176",
-      "title_cn": "保费税收抵免（更正）",
-      "domain": "财政/税收",
       "brief": {
         "at": "2026-12-24",
         "body": "财政部发布更正公告，更正 2026 年 10 月 15 日《联邦公报》所载的一项拟议规则（REG-101576-26）。\n• 原拟议规则旨在修订保费税收抵免（PTC）相关规定，以反映法定变更。\n• 本件为技术性更正，不改变拟议规则的政策内容；评论安排以原文为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "保费税收抵免（更正）",
+      "domain": "财政/税收"
     },
     {
       "board": "whitehouse",
@@ -64,13 +285,13 @@
       "kind": "通告",
       "agency": "国防部",
       "official_no": "2026-26173",
-      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）第215部分「谈判」（通告）",
-      "domain": "国防/安全",
       "brief": {
         "at": "2026-12-24",
         "body": "国防采购条例系统（DARS）依据《文书工作削减法》，就 DFARS 第 215 部分「谈判」相关信息收集要求向 OMB 提交清除申请。\n• 文件属程序性通告，用于履行信息收集审批与公众评论程序。\n• 具体信息收集项目与负担估计以联邦公报原文为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）第215部分「谈判」（通告）",
+      "domain": "国防/安全"
     },
     {
       "board": "whitehouse",
@@ -81,13 +302,13 @@
       "kind": "通告",
       "agency": "国防部",
       "official_no": "2026-26172",
-      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）：职业安全与无毒品劳动力（通告）",
-      "domain": "国防/安全",
       "brief": {
         "at": "2026-12-24",
         "body": "国防采购条例系统（DARS）依据《文书工作削减法》，就 DFARS「职业安全与无毒品劳动力」相关信息收集要求向 OMB 提交清除申请。\n• 文件属程序性通告，用于履行信息收集审批与公众评论程序。\n• 具体信息收集项目与负担估计以联邦公报原文为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）：职业安全与无毒品劳动力（通告）",
+      "domain": "国防/安全"
     },
     {
       "board": "whitehouse",
@@ -98,13 +319,13 @@
       "kind": "通告",
       "agency": "国防部",
       "official_no": "2026-26171",
-      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）：检验与接收报告（通告）",
-      "domain": "国防/安全",
       "brief": {
         "at": "2026-12-24",
         "body": "国防采购条例系统（DARS）依据《文书工作削减法》，就 DFARS「检验与接收报告」相关信息收集要求向 OMB 提交清除申请。\n• 文件属程序性通告，用于履行信息收集审批与公众评论程序。\n• 具体信息收集项目与负担估计以联邦公报原文为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）：检验与接收报告（通告）",
+      "domain": "国防/安全"
     },
     {
       "board": "whitehouse",
@@ -115,13 +336,13 @@
       "kind": "通告",
       "agency": "国防部",
       "official_no": "2026-26170",
-      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）第245部分：政府财产及相关条款与表格（通告）",
-      "domain": "国防/安全",
       "brief": {
         "at": "2026-12-24",
         "body": "国防采购条例系统（DARS）依据《文书工作削减法》，就 DFARS 第 245 部分「政府财产」相关条款与表格的信息收集要求向 OMB 提交清除申请。\n• 文件属程序性通告，用于履行信息收集审批与公众评论程序。\n• 具体信息收集项目与负担估计以联邦公报原文为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "信息收集要求；国防联邦采购条例补充（DFARS）第245部分：政府财产及相关条款与表格（通告）",
+      "domain": "国防/安全"
     },
     {
       "board": "whitehouse",
@@ -132,13 +353,13 @@
       "kind": "规则",
       "agency": "内政部",
       "official_no": "2026-26136",
-      "title_cn": "外大陆架租约与授权义务的风险管理与财务保证（最终规则）",
-      "domain": "能源/环境",
       "brief": {
         "at": "2026-12-24",
         "body": "内政部通过海洋能源管理局（BOEM）修订外大陆架风险管理与财务保证法规。\n• 内政部已将 BOEM 与安全与环境执法局合并为海洋矿产管理局。\n• 主要修订包括调整油气硫租赁人、通行权与地役权（RUE）受让人、管道通行权（ROW）受让人履行财务保证所适用的信用评级门槛等。\n• 生效日期与合规过渡安排以最终规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "外大陆架租约与授权义务的风险管理与财务保证（最终规则）",
+      "domain": "能源/环境"
     },
     {
       "board": "whitehouse",
@@ -149,13 +370,13 @@
       "kind": "拟议规则",
       "agency": "农业部",
       "official_no": "2026-26181",
-      "title_cn": "乳制品生产成本强制调查（拟议规则）",
-      "domain": "农业/食品",
       "brief": {
         "at": "2026-12-24",
         "body": "农业部依据《2014 年农业法》第 1614(c)(5) 条授权，发布拟议规则建立「强制生产成本与产品产出调查」（COMPYS）实施程序。\n• 拟要求开展乳制品生产成本与产出信息调查，并每两年发布《生产成本与产品产出报告》。\n• 农产品营销局（AMS）同时就拟议程序征求公众意见，意见截止日期以原文为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "乳制品生产成本强制调查（拟议规则）",
+      "domain": "农业/食品"
     },
     {
       "board": "whitehouse",
@@ -166,13 +387,13 @@
       "kind": "规则",
       "agency": "商务部",
       "official_no": "2026-26220",
-      "title_cn": "美洲湾礁鱼渔业；第58B号修正案（最终规则）",
-      "domain": "农业/食品",
       "brief": {
         "at": "2026-12-24",
         "body": "国家海洋渔业局（NMFS）发布最终规则，实施《美洲湾礁鱼资源渔业管理计划》第 58B 号修正案。\n• 针对深水石斑鱼复合体，修订捕捞限额、设定休闲渔业年度捕捞限额，并修订休闲渔业问责措施。\n• 同时修订该复合体的状态判定标准与部门配额分配。\n• 生效与适用时点以规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "美洲湾礁鱼渔业；第58B号修正案（最终规则）",
+      "domain": "农业/食品"
     },
     {
       "board": "whitehouse",
@@ -183,13 +404,13 @@
       "kind": "规则",
       "agency": "商务部",
       "official_no": "2026-26217",
-      "title_cn": "阿拉斯加专属经济区渔业；白令海—阿留申群岛管理区白令海分区太平洋鲈（最终规则）",
-      "domain": "农业/食品",
       "brief": {
         "at": "2026-12-24",
         "body": "国家海洋渔业局（NMFS）发布最终规则，在白令海与阿留申群岛管理区白令海分区禁止对太平洋鲈（Pacific ocean perch）进行定向捕捞。\n• 措施目的在于防止超过 2026 年该分区太平洋鲈总可捕量（TAC）。\n• 禁捕起止时间与适用区域以规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "阿拉斯加专属经济区渔业；白令海—阿留申群岛管理区白令海分区太平洋鲈（最终规则）",
+      "domain": "农业/食品"
     },
     {
       "board": "whitehouse",
@@ -200,13 +421,13 @@
       "kind": "拟议规则",
       "agency": "劳工部",
       "official_no": "2026-26192",
-      "title_cn": "关系银行与经纪业务拟议豁免（拟议规则）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2026-12-24",
         "body": "劳工部发布拟议禁止交易类别豁免公告。\n• 豁免拟允许个人及特定家庭成员通过银行或经纪—交易商提供的、以个人 IRA 或类似账户确定权益金额或类型的计划获取权益。\n• 无豁免时此类交易将违反 ERISA 及《国内税收法典》的禁止交易条款。\n• 目前三家金融机构依据个案豁免开展相关业务，本拟议类别豁免拟扩大适用范围；意见征询安排以原文为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "关系银行与经纪业务拟议豁免（拟议规则）",
+      "domain": "金融/保险"
     },
     {
       "board": "whitehouse",
@@ -217,13 +438,13 @@
       "kind": "规则",
       "agency": "卫生与公众服务部",
       "official_no": "2026-26226",
-      "title_cn": "医疗器械；普通与整形外科器械：肛瘘闭合装置分类（最终规则）",
-      "domain": "医疗/医药",
       "brief": {
         "at": "2026-12-24",
         "body": "食品药品管理局（FDA）发布最终规则，将肛瘘闭合装置归入 II 类（特殊控制）医疗器械。\n• 适用的特殊控制要求将纳入该器械分类的成文法条，作为该器械类型的合规依据。\n• 本件为该器械类型的分类规则，归入 II 类后适用相应特殊控制与通用上市前要求。\n• FDA 认定归入 II 类可在合理保证安全有效的同时减少监管负担、促进患者获得创新器械；生效日期以规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "医疗器械；普通与整形外科器械：肛瘘闭合装置分类（最终规则）",
+      "domain": "医疗/医药"
     },
     {
       "board": "whitehouse",
@@ -234,13 +455,13 @@
       "kind": "规则",
       "agency": "卫生与公众服务部",
       "official_no": "2026-26199",
-      "title_cn": "进一步减少美洲原住民管理局的行政负担（最终规则）",
-      "domain": "社会保障",
       "brief": {
         "at": "2026-12-24",
         "body": "卫生与公众服务部儿童与家庭管理局（ACF）发布最终规则，进一步修订《美洲原住民项目法》实施条例。\n• 规则旨在精简该部分法规条文，减少受资助方与受监管方的行政管理与合规负担。\n• 属该部精简法规负担系列规则之一，针对《美洲原住民项目法》授权项目的实施程序。\n• 摘要未列明具体删改条款与生效日期，具体内容以最终规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "进一步减少美洲原住民管理局的行政负担（最终规则）",
+      "domain": "社会保障"
     },
     {
       "board": "whitehouse",
@@ -251,13 +472,13 @@
       "kind": "规则",
       "agency": "卫生与公众服务部",
       "official_no": "2026-26196",
-      "title_cn": "减少精神疾病国民遣返的行政负担（最终规则）",
-      "domain": "医疗/医药",
       "brief": {
         "at": "2026-12-24",
         "body": "卫生与公众服务部发布最终规则，删除《精神疾病国民的照护与治疗（自外国遣返）》相关法规条文。\n• 规则将原有内容精简，并把相关条文重新编号至法规其他部分，以统一体例、减少行政负担。\n• 属精简法规负担的删除型规则，原部分涉及自外国遣返的精神疾病国民之照护与治疗。\n• 摘要未列明生效日期与过渡安排，具体内容以规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "减少精神疾病国民遣返的行政负担（最终规则）",
+      "domain": "医疗/医药"
     },
     {
       "board": "whitehouse",
@@ -268,13 +489,13 @@
       "kind": "规则",
       "agency": "卫生与公众服务部",
       "official_no": "2026-26168",
-      "title_cn": "2027 日历年家庭健康预期支付系统（HH PPS）费率更新及相关政策（更正）",
-      "domain": "医疗/医药",
       "brief": {
         "at": "2026-12-24",
         "body": "卫生与公众服务部发布更正公告，纠正 2026 年 11 月 9 日《联邦公报》所载 2027 日历年家庭健康预期支付系统费率更新最终规则中的一处印刷错误。\n• 该最终规则同时涉及家庭健康质量报告计划、扩大版家庭健康价值导向采购模式、联邦医疗保险提供者登记、耐用医疗设备（DME）及 DMEPOS 政策。\n• 本件为技术性更正，不改变原最终规则的政策内容。",
         "tier": "note"
-      }
+      },
+      "title_cn": "2027 日历年家庭健康预期支付系统（HH PPS）费率更新及相关政策（更正）",
+      "domain": "医疗/医药"
     },
     {
       "board": "whitehouse",
@@ -285,13 +506,13 @@
       "kind": "规则",
       "agency": "交通部",
       "official_no": "2026-26231",
-      "title_cn": "适航指令；ATR-GIE 支线运输机（最终规则）",
-      "domain": "交通",
       "brief": {
         "at": "2026-12-24",
         "body": "联邦航空管理局（FAA）对全部 ATR-GIE Avions de Transport Régional ATR42 与 ATR72 型飞机采用一项新适航指令（AD）。\n• 指令缘于前起落架非指令性收起的报告。\n• 要求对特定起落架选择活门进行泄漏测试并视情况更换，同时限制特定条件下受影响部件的安装。\n• 属强制性适航要求，合规期限以文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "适航指令；ATR-GIE 支线运输机（最终规则）",
+      "domain": "交通"
     },
     {
       "board": "whitehouse",
@@ -353,13 +574,13 @@
       "kind": "规则",
       "agency": "国土安全部",
       "official_no": "2026-26193",
-      "title_cn": "安全区；布兰登路船闸与大坝至密歇根湖（含德斯普兰斯河、芝加哥卫生与航运运河、芝加哥河及卡卢梅特—萨加纳什基运河），伊利诺伊州芝加哥（最终规则）",
-      "domain": "交通",
       "brief": {
         "at": "2026-12-24",
         "body": "海岸警卫队将于 2026 年 12 月 31 日至 2027 年 1 月 1 日在芝加哥河（主支）全部水域执行安全区一区段，用于新年烟花表演。\n• 执行期间，未经密歇根湖港务长或指定代表许可，禁止进入、通行或于安全区内锚泊。\n• 具体执行时段以规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "安全区；布兰登路船闸与大坝至密歇根湖（含德斯普兰斯河、芝加哥卫生与航运运河、芝加哥河及卡卢梅特—萨加纳什基运河），伊利诺伊州芝加哥（最终规则）",
+      "domain": "交通"
     },
     {
       "board": "whitehouse",
@@ -370,13 +591,13 @@
       "kind": "规则",
       "agency": "国土安全部",
       "official_no": "2026-26191",
-      "title_cn": "安全区；美洲湾与南湾，得克萨斯州星舰基地（最终规则）",
-      "domain": "交通",
       "brief": {
         "at": "2026-12-24",
         "body": "海岸警卫队发布最终规则，在美洲湾与南湾部分可航水域设立临时安全区。\n• 该安全区用于商业航天活动期间保护人员、船舶与海洋环境免受潜在危害。\n• 除经科珀斯克里斯蒂扇区港务长或其指定代表许可外，禁止船舶或人员进入该区域。\n• 安全区仅限商业航天活动相关时段与水域，具体坐标、生效与解除时间以规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "安全区；美洲湾与南湾，得克萨斯州星舰基地（最终规则）",
+      "domain": "交通"
     },
     {
       "board": "whitehouse",
@@ -387,13 +608,13 @@
       "kind": "规则",
       "agency": "国土安全部",
       "official_no": "2026-26190",
-      "title_cn": "南加州年度烟花活动；洛杉矶—长滩港务长管区（最终规则）",
-      "domain": "交通",
       "brief": {
         "at": "2026-12-24",
         "body": "海岸警卫队将在洛杉矶—长滩港务长管区执行年度烟花活动安全区，执行时间为 2026 年 12 月 31 日至 2027 年 1 月 1 日。\n• 措施旨在保障可航水域活动期间的生命与财产安全。\n• 执行期间，管制区域内船舶须服从巡逻指挥官或公务巡逻艇的指令。\n• 该安全区覆盖年度系列烟花活动的各场次，属周期性重复设立；具体水域与时段以规则文本为准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "南加州年度烟花活动；洛杉矶—长滩港务长管区（最终规则）",
+      "domain": "交通"
     },
     {
       "board": "whitehouse",
