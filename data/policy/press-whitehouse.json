@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-25T09:48:42+08:00",
+ "updated_at": "2026-12-26T10:20:02+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -9,7 +9,7 @@
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
    "fetched": 8,
-   "added": 3,
+   "added": 1,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 14,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -177,6 +177,21 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
+   "title_cn": "总统就华盛顿横渡特拉华河250周年发表文告",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-25",
+    "tier": "news",
+    "body": "· 文告纪念1776年12月25日华盛顿率2400名将士夜渡特拉华河。\n· 渡河历时约11小时，26日凌晨抵新泽西后行军约9英里突袭特伦顿。\n· 此后大陆军1月2日阿森平克溪再战、1月3日普林斯顿告捷，史称「十日关键」。"
    }
   },
   {
@@ -8712,7 +8727,12 @@
    "kind": "新闻稿",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/disrupting-irans-pursuit-of-man-portable-air-defense-systems/",
    "source": "State Department",
-   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Disrupting Iran’s Pursuit of Man-Portable Air-Defense Systems Press Statement November 4, 2026 Today, the Department of State is imposing sanctions on two individuals and one entity based in Belarus, Russia, and Nigeria, respectively, for their involvement in the Iranian regime’s efforts to procure man-portable air-defense systems (MANPADS). "
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman Disrupting Iran’s Pursuit of Man-Portable Air-Defense Systems Press Statement November 4, 2026 Today, the Department of State is imposing sanctions on two individuals and one entity based in Belarus, Russia, and Nigeria, respectively, for their involvement in the Iranian regime’s efforts to procure man-portable air-defense systems (MANPADS). ",
+   "brief": {
+    "at": "2026-11-05",
+    "tier": "news",
+    "body": "· 国务院对分处白俄罗斯、俄罗斯和尼日利亚的两名个人与一个实体实施制裁。\n· 该行动属「经济放逐行动」，系继2026年5月8日、6月10日与7月15日列名后的最新一轮。\n· 制裁依据第13949号行政令，并配合2025年9月恢复的联合国相关限制措施。"
+   }
   },
   {
    "date": "2026-11-05",
@@ -8737,7 +8757,12 @@
    "kind": "新闻稿",
    "url": "https://www.energy.gov/nnsa/articles/us-restores-key-nuclear-weapons-manufacturing-capability-after-20-years",
    "source": "Energy",
-   "summary": ""
+   "summary": "",
+   "brief": {
+    "at": "2026-11-05",
+    "tier": "news",
+    "body": "· 国家核安全局（NNSA）批准Y-12国家安保综合体恢复二元合金生产。\n· 二元合金用于制造核武器辐射外壳，此前美国已依赖存量供应约二十年。\n· 获准前，劳伦斯利弗莫尔与洛斯阿拉莫斯国家实验室已评估工艺与成品材料。"
+   }
   },
   {
    "date": "2026-11-05",
@@ -8802,7 +8827,12 @@
    "kind": "新闻稿",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/u-s-sanctions-fraudulent-ship-registries-and-aviation-support-for-iranian-regime/",
    "source": "State Department",
-   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime Press Statement November 4, 2026 Today, the United States is acting against a criminal network that sells fraudulent flags to the Iranian regime’s shadow fleet of ships. The United States is also targeting a Türkiye-based company that provides ground services to"
+   "summary": "Thomas \"Tommy\" Pigott, SpokesmanOffice of the Spokesman U.S. Sanctions Fraudulent Ship Registries and Aviation Support for Iranian Regime Press Statement November 4, 2026 Today, the United States is acting against a criminal network that sells fraudulent flags to the Iranian regime’s shadow fleet of ships. The United States is also targeting a Türkiye-based company that provides ground services to",
+   "brief": {
+    "at": "2026-11-04",
+    "tier": "news",
+    "body": "· 美方制裁印度籍夏尔马夫妇名下网络13名个人与企业，指其伪造多国船旗。\n· 涉案公司冒充圭亚那、阿鲁巴、马里等八国船旗注册机构，向运载伊朗石油船只出售虚假证书。\n· 另有土耳其企业为受制裁伊朗航空公司提供地面服务，行动依据第13902号行政令。"
+   }
   },
   {
    "date": "2026-11-04",
