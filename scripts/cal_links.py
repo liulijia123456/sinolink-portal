@@ -175,6 +175,14 @@ def explicit_domain(text):
 # 人工回填的精确链接：按 (日期, 标题) 命中后直接采用，规则不再覆盖。
 # 用于「已找到原文、且原文不是机构首页」的条目——回填时把 URL 与出处日期写进标签。
 OVERRIDES = {
+    ('2026-12-28', '美军对古巴哈瓦那港实施精确打击'): [
+        ('白宫 2026-12-28 事实清单（古巴无人机与导弹威胁）',
+         'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/'),
+        ('新华社 2026-12-28（特朗普宣布对古巴精确打击）',
+         'https://www.news.cn/world/20261229/b647a7b0c6194115ab8321eb38443ac5/c.html'),
+        ('央视新闻 2026-12-28（古巴谴责与伤亡情况）',
+         'https://tv.cctv.com/2026/12/28/VIDE4cVhFhCRLL2LkIzDkwIY261228.shtml'),
+    ],
     ('2027-01-27', 'PHMSA 危险材料国际标准协调规则生效'): [
         ('联邦公报 2026-26340（91 FR 86744）', 'https://www.federalregister.gov/d/2026-26340'),
     ],
