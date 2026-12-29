@@ -1,9 +1,45 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-28 09:55",
-  "count": 243,
+  "updated_at": "2026-12-29 09:55",
+  "count": 246,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-28",
+      "title": "Willowbend at Marion LLC v. Rebecca Adelman",
+      "url": "https://www.courtlistener.com/opinion/11456507/willowbend-at-marion-llc-v-rebecca-adelman/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第八巡回上诉法院",
+      "summary": "threatened—and eventually unsuccessfully moved for—sanctions against Ludwig. Adelman then unsuccessfully tried",
+      "official_no": "",
+      "title_cn": "Willowbend at Marion 公司诉 Rebecca Adelman（前律师过失致缺席判决，第八巡回维持赔偿判决）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-29",
+        "body": "第八巡回上诉法院维持原判。阿肯色州一家护理康复机构及其关联方起诉前代理律师 Rebecca Adelman 及 Adelman Law Firm 专业过失，主张其未及时应诉导致缺席判决，推高了原非正常死亡索赔的和解金额。陪审团判给原告 80 万美元，地区法院驳回律师的依法判决动议与原告的判决前利息申请。\n\n第八巡回认为，阿肯色州法未对缺席判决情形施加「案中案」的严格证明要求：原告无须证明原索赔若正常应诉必然胜诉，只需证明若无过失原案结果会有所不同，缺席判决与和解金额上升本身即属可赔偿损害。判决前利息一项，因 10 万美元的和解预期取决于新律师的证言与判断，在和解协议签署时并非可经数学计算确定的金额，故不予支持。Justin D. Smith 法官主笔。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-27",
+      "title": "Nicolas Talbott v. United States",
+      "url": "https://www.courtlistener.com/opinion/11456467/nicolas-talbott-v-united-states/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区巡回上诉法院",
+      "summary": "emergency motion for administrative stay and stay pending appeal, the opposition thereto, and the reply, it",
+      "official_no": "",
+      "title_cn": "Nicolas Talbott 诉美国政府（跨性别者服役禁令，特区巡回驳回上诉期间中止执行动议）",
+      "domain": "国防/安全",
+      "brief": {
+        "at": "2026-12-29",
+        "body": "哥伦比亚特区巡回上诉法院驳回政府的上诉期间中止执行紧急动议。本案系跨性别者服役禁令系列诉讼。地区法院 12 月 17 日指令要求军方允许相关跨性别原告按自我认同性别服役，并重新接纳 12 名在禁令暂缓期间离役的原告；政府主张该指令修改了初步禁令，依 28 U.S.C. § 1292(a)(1) 上诉。\n\n合议庭（Millett、Wilkins、Walker 法官，per curiam）认为政府未证明管辖权与胜诉可能：澄清禁令的裁定不属于「修改」，地区法院明确表示未作修改，重申适用 DoDI 1300.28 与既有禁令一致；重新接纳离役原告属维持「最后未争状态」，且生效指令仅撤销涉及入伍条款的部分，离役原告受留用条款保护。Walker 法官就结果协同，另发表意见。该裁定未涉及禁令实体合法性。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-26",
@@ -147,6 +183,24 @@
       },
       "title_cn": "阿塔莱诉诺姆（EB-2 国家利益豁免被拒，缺乏司法审查管辖权）",
       "domain": "政府运作"
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-23",
+      "title": "National Federation of Federal Employees, Iam, Afl-Cio v. United States Department of Agricu",
+      "url": "https://www.courtlistener.com/opinion/11456539/national-federation-of-federal-employees-iam-afl-cio-v-united-states/",
+      "source": "CourtListener",
+      "kind": "裁定",
+      "agency": "第九巡回上诉法院",
+      "summary": "Agriculture’s (USDA) emergency motion for a stay pending appeal. The motion is denied because the Secretary",
+      "official_no": "",
+      "title_cn": "全国联邦雇员联合会诉美国农业部（部长群发宗教内容邮件，驳回上诉期间暂缓申请）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-29",
+        "body": "本条与本站 2026-12-24 入库的同名条目系同一份判决（第九巡回 2026-12-23 裁定），属数据源重复建目。\n\n该裁定驳回农业部长针对地区法院初步禁令提出的上诉期间暂缓执行紧急动议。禁令限制部长向约十万名农业部雇员群发含基督教神学内容的邮件。多数意见（Forrest 法官主笔，Friedland 法官加入）认为部长未满足紧急救济要件，禁令亦未妨碍其履行农业部法定职责，并明示对上诉实体争点不表态；VanDyke 法官持异议，认为依 Kennedy v. Bremerton 案政府实体上可能胜诉，应准予暂缓。",
+        "tier": "note"
+      }
     },
     {
       "board": "judicial",
