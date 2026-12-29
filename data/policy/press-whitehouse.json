@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-26T10:20:02+08:00",
+ "updated_at": "2026-12-29T08:26:52+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 8,
-   "added": 1,
+   "fetched": 9,
+   "added": 5,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 0,
+   "added": 2,
    "error": ""
   },
   {
@@ -177,6 +177,111 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+   "title_cn": "特朗普下令对古巴无人机与导弹项目实施精确打击",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-28",
+    "tier": "news",
+    "body": "· 美军与南方司令部对古巴实施精确打击，目标为哈瓦那港军事设施与海军船厂。\n· 白宫称该设施用于建造、组装和测试攻击型无人机，打击已摧毁全部被瞄准的进攻性武器。\n· 事实清单称古巴无人机与导弹能力威胁佛州两座核电站及逾2000万美国人。"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Fact Sheet: President Donald J. Trump Signs the Major Richard Star Take Care of America’s Veterans Act into Law",
+   "title_cn": "特朗普签署《斯塔尔少校关爱退伍军人法》",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-28",
+    "tier": "news",
+    "body": "· 特朗普签署《斯塔尔少校关爱美国退伍军人法》，白宫称系2018年以来最重要退伍军人立法。\n· 法案保障战斗负伤退伍军人全额养老金，终止「负伤战士税」，并扩大《退伍军人权利法》学徒培训。\n· 重度伤残退伍军人每年增发1万美元补助，另设服务犬试点，并允许55岁前再婚遗属保留福利。"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Fact Sheet: President Donald J. Trump Signs Kayleigh’s Law",
+   "title_cn": "特朗普签署《凯莉法》保护暴力和性侵犯罪受害者",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-28",
+    "tier": "news",
+    "body": "· 特朗普签署《2026年凯莉法》，要求法官宣判时对暴力或性侵罪犯发出永久禁止接触令。\n· 该禁止接触令在服刑、缓刑或监督释放结束后仍有效，且不得向受害者收取任何费用。\n· 法案以性侵受害者凯莉·科扎克命名，她在施害者缓刑期满后失去保护，推动统一联邦标准。"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Presidential Message on National Pledge of Allegiance Day",
+   "title_cn": "总统就全国效忠誓词日发表纪念文告",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-28",
+    "tier": "news",
+    "body": "· 特朗普发表全国效忠誓词日文告，称誓词所载建国价值逾250年支撑国家与人民。\n· 文告称誓词由贝尔拉米于1892年为纪念哥伦布抵达400周年撰写，1945年获国会正式承认。\n· 文告提及1954年法律加入「上帝庇佑下」字样，并称去年已签行政令惩处亵渎国旗行为。"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Congressional Bills H.R. 8481 and H.R. 9237 Signed into Law",
+   "title_cn": "特朗普签署H.R.8481与H.R.9237两部法案",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-28",
+    "tier": "news",
+    "body": "· 白宫公布特朗普于2026年12月28日签署H.R.8481与H.R.9237两部法案。\n· H.R.8481即《2026年凯莉法》，允许特定联邦性犯罪与暴力犯罪受害者获得永久禁止接触令。\n· H.R.9237即《斯塔尔少校关爱退伍军人法》，涉退伍军人补偿、教育、医疗及遗属福利等。"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "title": "WORST OF THE WORST: ICE Arrests Pedophiles, Rapists, Drug Traffickers, and Robbers over Christmas Weekend",
+   "title_cn": "圣诞节周末ICE逮捕18名重罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/28/worst-worst-ice-arrests-pedophiles-rapists-drug-traffickers-and-robbers-over",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-28",
+    "tier": "news",
+    "body": "· 国土安全部通报，圣诞节周末ICE逮捕18名有重罪定罪的非法移民，涉性侵儿童、强奸、贩毒和抢劫。\n· 被捕者中墨西哥籍11人，来自萨尔瓦多、多米尼加、柬埔寨、委内瑞拉、危地马拉、哥伦比亚和洪都拉斯。\n· 通报列举犹他州普罗沃儿童性侵三罪、宾州兰开斯特儿童强奸、加州斯托克顿猥亵儿童等个案。"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "title": "ICE Arrests Illegal Alien NYPD Employee Charged with Anal Rape",
+   "title_cn": "ICE逮捕涉强奸指控的纽约市警局雇员",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/28/ice-arrests-illegal-alien-nypd-employee-charged-anal-rape",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-28",
+    "tier": "news",
+    "body": "· ICE于12月24日在纽约布鲁克林逮捕孟加拉籍非法移民卡博，其为纽约市警局雇员。\n· 卡博被控三级强奸，涉对无行为能力者实施肛交，另被控二级藐视法庭罪。\n· 其2023年7月合法入境，2024年1月身份终止；2026年7月与11月曾在纳苏县两次被捕。"
    }
   },
   {
