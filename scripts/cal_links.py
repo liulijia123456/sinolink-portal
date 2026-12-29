@@ -183,6 +183,32 @@ OVERRIDES = {
         ('央视新闻 2026-12-28（古巴谴责与伤亡情况）',
          'https://tv.cctv.com/2026/12/28/VIDE4cVhFhCRLL2LkIzDkwIY261228.shtml'),
     ],
+    # 2026-12-30 批次：俄乌新年停火（新华社 + 央视 + 中央社）、S. 6088 自动生效（congress.gov +
+    # 众院书记官 Roll 382 + 央广网）、12-30 联邦公报预阅两项规则（IRS 特朗普账户、OCC 银行申诉）。
+    ('2026-12-31', '俄乌新年停火生效（阿布扎比协议）'): [
+        ('新华社 2026-12-29（梅金斯基确认 700 对 700 换俘、特朗普宣布新年停火）',
+         'https://www.news.cn/world/20261230/a1c1631e9ba448cbb3ae56cfa52d2e7a/c.html'),
+        ('央视新闻 2026-12-29（特朗普宣布 1400 名战俘与新年停火安排）',
+         'https://ysxw.cctv.cn/article.html?item_id=13395661902006264742'),
+        ('中央社 2026-12-30（特朗普称俄乌将换俘并呼吁遵守新年停火）',
+         'https://www.cna.com.tw/news/aopl/202612300002.aspx'),
+    ],
+    ('2027-01-01', '《2026 年出口管制现代化法案》（S. 6088）自动生效'): [
+        ('S. 6088 立法进程（参院 12-20 一致同意、众院 12-21 通过，congress.gov）',
+         'https://www.congress.gov/bill/119th-congress/senate-bill/6088'),
+        ('美国众议院书记官办公室 Roll 382（2026-12-21，331—0）',
+         'https://clerk.house.gov/evs/2026/roll382.xml'),
+        ('央广网 2026-12-28（特朗普称不会签署、允许法案继续推进）',
+         'https://www.cnr.cn/newscenter/sq/20261228/t20261228_527918210.shtml'),
+    ],
+    ('2027-02-28', 'IRS 特朗普账户出资试点最终规则生效'): [
+        ('联邦公报 2026-26575（TD 10062，2026-12-30 刊发）',
+         'https://www.federalregister.gov/d/2026-26575'),
+    ],
+    ('2027-02-28', 'OCC 银行申诉程序最终规则生效'): [
+        ('联邦公报 2026-26516（OCC-2026-0001，2026-12-30 刊发）',
+         'https://www.federalregister.gov/d/2026-26516'),
+    ],
     ('2027-01-27', 'PHMSA 危险材料国际标准协调规则生效'): [
         ('联邦公报 2026-26340（91 FR 86744）', 'https://www.federalregister.gov/d/2026-26340'),
     ],
@@ -476,6 +502,7 @@ OVERRIDES = {
         ('白宫 2026-12-23 事实清单（农业法案）', 'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/'),
     ],
     ('2027-01-18', '财政部 GENIUS 法州监管实质相似规则过渡安全港生效'): [
+        ('联邦公报 2026-26548（2026-12-30 刊发）', 'https://www.federalregister.gov/d/2026-26548'),
         ('财政部 2026-12-23 新闻稿（sb0721）', 'https://home.treasury.gov/news/press-releases/sb0721/'),
         ('规则文本（TREAS-DO-2026-0232）', 'https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf'),
     ],
