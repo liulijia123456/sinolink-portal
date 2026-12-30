@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "built_at": "2026-12-30T08:05:06+08:00",
-  "source_fetched_at": "2026-12-30 08:04",
+  "built_at": "2026-12-30T08:49:41+08:00",
+  "source_fetched_at": "2026-12-30 08:45",
   "boards": {
-    "congress": {
-      "count": 3304,
-      "updated_at": "2026-12-29 08:42"
+    "whitehouse": {
+      "count": 748,
+      "updated_at": "2026-12-30 08:04"
     },
     "agencies": {
       "count": 290,
@@ -15,9 +15,9 @@
       "count": 246,
       "updated_at": "2026-12-29 09:55"
     },
-    "whitehouse": {
-      "count": 748,
-      "updated_at": "2026-12-30 08:04"
+    "congress": {
+      "count": 3307,
+      "updated_at": "2026-12-30 08:45"
     }
   }
 }
