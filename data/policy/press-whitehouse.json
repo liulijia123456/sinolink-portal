@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-29T08:26:52+08:00",
+ "updated_at": "2026-12-30T08:20:13+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 9,
-   "added": 5,
+   "fetched": 8,
+   "added": 1,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 2,
+   "added": 3,
    "error": ""
   },
   {
@@ -177,6 +177,66 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": "White House Christmas 2026: Volunteer Decorators and Performers",
+   "title_cn": "白宫公布2026年圣诞志愿者装饰师与表演者",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-29",
+    "tier": "news",
+    "body": "· 第一夫人梅拉尼娅与总统延续年度传统，邀请全国志愿者参与白宫圣诞布置与演出。\n· 本年度主题为「白宫圣诞2026：美国绽放」，白宫页面汇编各地媒体对入选者的报道。\n· 报道提及143名志愿者参与装饰，并有高中合唱团等在白宫开放日表演。"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": "WORST OF THE WORST: ICE Arrests Rapists, Sexual Predators, and Violent Assailants",
+   "title_cn": "国土安全部通报ICE逮捕五名强奸与暴力犯罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/29/worst-worst-ice-arrests-rapists-sexual-predators-and-violent-assailants",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-29",
+    "tier": "news",
+    "body": "· 国土安全部通报，ICE于前一日逮捕五名犯强奸、性侵、持械伤人等罪的非法移民。\n· 五人中洪都拉斯2人、墨西哥2人、委内瑞拉1人，均因各自罪名被判有罪。\n· 部长马林称将追捕并遣返非法居留者，通报提示可在WOW.DHS.Gov查看相关信息。"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": "MAKING AMERICA SAFER: Under President Trump and Secretary Mullin, FLETC Celebrates Record-Shattering 2026",
+   "title_cn": "国土安全部FLETC 2026财年毕业学员逾7.9万人创纪录",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/29/making-america-safer-under-president-trump-and-secretary-mullin-fletc-celebrates",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-29",
+    "tier": "news",
+    "body": "· 国土安全部宣布联邦执法培训中心（FLETC）2026财年毕业79,762名学员。\n· 较此前年度高点增逾5,500人、增幅7.5%，高出五年均值39%，停摆四个月未停训。\n· 新开反无人机培训与两门领导力课程，2027年将获4.65亿美元设施建设经费。"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": "ICE Lodges Detainer for Illegal Alien Admitted Under Obama Charged with Murder in Texas",
+   "title_cn": "ICE就得州谋杀案嫌犯向达拉斯县监狱发出拘留令",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/29/ice-lodges-detainer-illegal-alien-admitted-under-obama-charged-murder-texas",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-29",
+    "tier": "news",
+    "body": "· ICE于12月23日向得克萨斯州达拉斯县监狱发出拘留令，要求不得释放谋杀案嫌犯。\n· 嫌犯为2016年9月经得州非法入境的洪都拉斯人，未成年时获释，曾因盗枪等被捕。\n· 12月20日理查森市一名女性中枪身亡，其承认开枪；移民法官5月29日下达遣返令。"
    }
   },
   {
@@ -8947,7 +9007,12 @@
    "kind": "事实清单",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/further-sanctions-on-the-cuban-regimes-foreign-military-support-and-illicit-revenue-networks-fact-sheet/",
    "source": "State Department",
-   "summary": "Office of the Spokesman Further Sanctions on the Cuban Regime’s Foreign Military Support and Illicit Revenue Networks – Fact Sheet Fact Sheet November 5, 2026 Today, the Department of State is designating eight entities and two individuals, and identifying five vessels as blocked property, to further the Trump Administration’s comprehensive push to end the Cuban regime’s malign activities, both in"
+   "summary": "Office of the Spokesman Further Sanctions on the Cuban Regime’s Foreign Military Support and Illicit Revenue Networks – Fact Sheet Fact Sheet November 5, 2026 Today, the Department of State is designating eight entities and two individuals, and identifying five vessels as blocked property, to further the Trump Administration’s comprehensive push to end the Cuban regime’s malign activities, both in",
+   "brief": {
+    "at": "2026-11-04",
+    "tier": "news",
+    "body": "· 国务院依第14404号行政令制裁8家实体、2名个人，并把5艘船只列为冻结财产。\n· 对象涉古巴石油航运网络、政权精英、国有进口与技术服务企业及在华军工供应商。\n· OFAC同日认定制造、技术、电子与海运四个新行业可被制裁，并继续放行人道贸易。"
+   }
   },
   {
    "date": "2026-11-04",
@@ -8967,7 +9032,12 @@
    "kind": "新闻稿",
    "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-northeast-home-heating-oil-reserve",
    "source": "Energy",
-   "summary": ""
+   "summary": "",
+   "brief": {
+    "at": "2026-11-04",
+    "tier": "news",
+    "body": "· 能源部宣布从东北家庭取暖油储备交换30万桶超低硫馏分燃油，并授予相关合同。\n· 燃油来自波士顿与新黑文储存点，依10月21日征询书，11月6日前完成交付。\n· 承接方须返还原量燃油并附加溢价，确保储备在2027–2028取暖季前补足。"
+   }
   },
   {
    "date": "2026-11-04",
@@ -8992,7 +9062,12 @@
    "kind": "新闻稿",
    "url": "https://www.whitehouse.gov/presidential-actions/2026/11/the-american-declaration-of-freedom-in-space/",
    "source": "White House",
-   "summary": ""
+   "summary": "",
+   "brief": {
+    "at": "2026-11-03",
+    "tier": "news",
+    "body": "· 特朗普11月3日签署宣言，称太阳系与外层空间属全人类并向美国公民开放开发。\n· 宣言提出2028年前重返月球、建立永久驻留，并让美国人率先踏上火星。\n· 文中提及今年4月阿尔忒弥斯二号完成绕月，明年夏季将执行阿尔忒弥斯三号。"
+   }
   },
   {
    "date": "2026-11-03",
