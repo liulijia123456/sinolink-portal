@@ -1,9 +1,135 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-29 09:55",
-  "count": 246,
+  "updated_at": "2026-12-30 09:50",
+  "count": 253,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-29",
+      "title": "Brinkerhoff Restaurants v. Castle Pines Golf Club",
+      "url": "https://www.courtlistener.com/opinion/11457143/brinkerhoff-restaurants-v-castle-pines-golf-club/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第十巡回上诉法院",
+      "summary": "appeals from the denial of its motion for a preliminary injunction. It sought to enjoin Brinkerhoff Restaurants",
+      "official_no": "",
+      "title_cn": "Brinkerhoff 餐饮诉 Castle Pines 高尔夫俱乐部（涉蜂鸟商标初步禁令之驳回）",
+      "domain": "产业/企业",
+      "brief": {
+        "at": "2026-12-30",
+        "body": "第十巡回上诉法院于2026年12月29日公布判决，维持科罗拉多州联邦地区法院驳回初步禁令动议的裁定。Murphy法官主笔，Eid法官与借调的Teeter法官加入。\n\nCastle Pines高尔夫俱乐部主张Brinkerhoff餐饮拟开的鸡尾酒吧使用「Bar Hummingbird at the Brinkerhoff」名称及蜂鸟图案，侵犯其依《兰纳姆法》受保护的蜂鸟商标，请求初步禁令。地区法院认为两造标识不致造成消费者混淆，驳回申请。\n\n上诉法院审查混淆可能性因素，认为地区法院的事实认定无明显错误；商标强度本身不足以压过其余有利于被上诉人的因素，Castle Pines未证明胜诉的实质可能，故地区法院驳回初步禁令未滥用裁量权。该判决为初步禁令阶段的裁定，非商标有效或侵权的实体判断。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-29",
+      "title": "Stenson Tamaddon, LLC v. United States Internal Revenue Service",
+      "url": "https://www.courtlistener.com/opinion/11457064/stenson-tamaddon-llc-v-united-states-internal-revenue-service/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第九巡回上诉法院",
+      "summary": "SUMMARY * Administrative Procedure Act The panel affirmed the district",
+      "official_no": "",
+      "title_cn": "Stenson Tamaddon 诉美国国税局（涉员工保留税收抵免国税局指引的效力）",
+      "domain": "财政/税收",
+      "brief": {
+        "at": "2026-12-30",
+        "body": "第九巡回上诉法院于2026年12月29日公布判决，维持亚利桑那州联邦地区法院支持国税局的简易判决。Graber、Hurwitz、Bade法官组成合议庭一致判决，Graber另行协同。\n\n原告Stenson Tamaddon系协助雇主申报员工保留税收抵免（ERC）的税务咨询与技术公司，其请求撤销国税局2021年第20号通知，主张该通知未经《行政程序法》通告评论程序、任意专断且超越法定权限。该通知就CARES法案下ERC的「部分停业」认定等作出指引。\n\n法院认定该通知属解释性规则，不创设权利义务且国税局保留个案适用裁量，故无需通告评论程序；通知中10%基准仅属安全港而非强制要件，国税局解释逻辑透明，未构成任意专断或越权。协同意见认为本院区分立法性与解释性规则的标准过窄，建议适当案件由全院复审。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-29",
+      "title": "Sadam Ali v. Todd Blanche",
+      "url": "https://www.courtlistener.com/opinion/11457504/sadam-ali-v-todd-blanche/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第七巡回上诉法院",
+      "summary": "369, 394–96 (2024) (holding that the Administrative Procedure Act does not require courts to defer to",
+      "official_no": "",
+      "title_cn": "Sadam Ali 诉 Blanche（涉移民羁押期间保释听证与第五修正案）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-30",
+        "body": "第七巡回上诉法院于2026年12月29日驳回索马里籍公民阿里的羁押上诉，维持威斯康星西区地区法院驳回其人身保护令申请的裁定。Scudder法官主笔，Maldonado、Taibleson法官加入，Maldonado法官异议。\n\n阿里2024年10月无证入境被查获，后转入普通遣返程序；移民法官驳回其庇护申请并令其遣返，其向移民上诉委员会（BIA）上诉并申请发回，至口头辩论未获裁决。其被羁押逾两年，主张无保释听证违反第五修正案正当程序。\n\n法院认定其属《移民与国籍法》第1225(b)(1)(B)(ii)条规定的强制羁押对象，须羁押至庇护申请审理完毕；短暂在境者的正当程序权利以国会立法为限，给予救济将侵及三权分立。异议意见认为政府未作「可信恐惧」认定即援引该条不成立，且案卷无逮捕令，应发回重审。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-29",
+      "title": "Mostafa v. Blanche",
+      "url": "https://www.courtlistener.com/opinion/11457342/mostafa-v-blanche/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第十巡回上诉法院",
+      "summary": "other constitutional claims under the Administrative Procedure Act (“APA”), 5 U.S.C. § 551 et seq.; (2)",
+      "official_no": "",
+      "title_cn": "Mostafa 诉 Blanche（涉驳回全院复审并依职权修订原判决）",
+      "domain": "司法/执法",
+      "brief": {
+        "at": "2026-12-30",
+        "body": "第十巡回上诉法院于2026年12月29日发布命令，驳回原告穆斯塔法的全院庭审复审申请——无合议庭成员或在职法官要求全院投票（《联邦上诉程序规则》第40(c)条）；法院同时依职权修订2026年11月2日的原判决，撤回原意见并以所附修订意见取代。Matheson法官在修订意见中主笔，McHugh、Federico法官加入。\n\n修订意见维持原判：拒绝将《行政程序法》审查延伸至宪法诉求；认定其在ADX服刑期间的第八修正案医疗漠视主张属Bivens新语境且存在特别因素，不承认诉因；拒绝准许修改诉状；笔录费用异议因未及时提出而放弃。\n\n穆斯塔法因恐怖主义相关罪名在科罗拉多州弗洛伦斯ADX服终身监禁，双臂截肢、左眼失明。本条与本站2026年11月2日同名条目系同一案件的后续命令与修订意见，非新的独立裁判。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-29",
+      "title": "Emilia Kuentz v. CACI International Inc.",
+      "url": "https://www.courtlistener.com/opinion/11457065/emilia-kuentz-v-caci-international-inc/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区巡回上诉法院",
+      "summary": "an official regulation promulgated after notice-and-comment rule 7 employer",
+      "official_no": "",
+      "title_cn": "Kuentz 诉 CACI 国际公司（涉服务合同法加班费与现金替代福利计入基本工资）",
+      "domain": "教育/劳动",
+      "brief": {
+        "at": "2026-12-30",
+        "body": "哥伦比亚特区巡回上诉法院于2026年12月29日就CACI国际公司与司法部合同项下服务人员提起的工资诉讼作出判决，部分维持、部分撤销并发回。Randolph资深法官主笔，Srinivasan首席法官与Katsas法官加入。\n\n两名原告系CACI为司法部提供信息技术与诉讼支持服务期间的雇员，依《服务合同法》主张CACI未按劳工部长更新的最低工资率支付工资，且在计算加班费时未将现金替代福利计入基本工资。地区法院未经集体认证即驳回起诉。\n\n上诉法院认为《服务合同法》的行政执法条款为排他救济，雇员无独立诉权，地方工资法不能取代联邦法，故维持该部分驳回；但就加班费争点，认定第6707(e)条所指「依FLSA第7(e)条排除的附加福利」不含现金替代福利，此类支付须计入基本工资计算加班费，撤销并发回。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-29",
+      "title": "Olivarez Arreaga v. Blanche",
+      "url": "https://www.courtlistener.com/opinion/11457335/olivarez-arreaga-v-blanche/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第五巡回上诉法院",
+      "summary": "We should not “convert judicial review of agency action into a ping- pong game.” Id. These principles",
+      "official_no": "",
+      "title_cn": "Olivarez Arreaga 诉 Blanche（取消遣返与身份调整，第二意见条目）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-30",
+        "body": "本条与本站2026年12月15日同名条目系同一份第五巡回上诉法院判决（No. 25-60280，与No. 25-60519合并审理），属数据源重复建目；文书所载裁判日期为2026年12月15日，现将本条补入并附简要说明。\n\n该判决由Stewart法官主笔，Higginson法官加入，Ho法官部分异议，对墨西哥公民Olivarez Arreaga的复审申请部分驳回、部分准许，并撤销移民上诉委员会（BIA）相关裁定发回。请愿人取消遣返请求因未证明子女「特别且极不寻常困难」被拒，BIA后以劳工证未获批为由驳回其重新考虑动议。\n\n法院认定BIA关于劳工证的事实认定缺乏实质证据支持，且其I-130申请现已获批，BIA应待审理后再作判断；但明示发回不等于请愿人应获身份调整。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-29",
+      "title": "United States v. California State Water Resources Control Board",
+      "url": "https://www.courtlistener.com/opinion/11457063/united-states-v-california-state-water-resources-control-board/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第九巡回上诉法院",
+      "summary": "decisions have explicitly mandated that an agency action be final before a declaratory judgment action",
+      "official_no": "",
+      "title_cn": "美国诉加州州水资源控制委员会（涉新梅洛内斯坝水质控制计划与政府间豁免原则）",
+      "domain": "能源/环境",
+      "brief": {
+        "at": "2026-12-30",
+        "body": "第九巡回上诉法院于2026年12月29日维持加州东区联邦地区法院以审慎成熟性（prudential ripeness）为由驳回美国政府起诉的裁定。Wardlaw法官主笔，Bress法官异议。\n\n联邦内政部垦务局就加州州水资源控制委员会2018年修订的新梅洛内斯坝水质控制计划提起诉讼，主张该计划歧视联邦政府、违反政府间豁免原则。地区法院以案件尚未成熟为由驳回。\n\n上诉法院认为垦务局已满足宪法第三条的损害具体性、可追溯性与可救济性要求，亦达到宪法意义上的成熟；但依Ohio Forestry三要素，虽然延迟审查会造成困难，持续的行政程序使争议尚未定型，且相关监管体系尚在形成，故审慎成熟性要件不成立。异议意见主张应弃用审慎成熟性教义，本案应即时审理。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-28",
