@@ -1,6 +1,6 @@
 {
  "board": "agencies",
- "updated_at": "2026-12-22T09:40:32+08:00",
+ "updated_at": "2026-12-30T09:35:26+08:00",
  "sources": [
   {
    "agency": "美联储（Federal Reserve）",
@@ -54,6 +54,21 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-29",
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "title_cn": "美联储与FDIC发布2027年社区再投资法资产规模门槛",
+   "agency": "美联储（Federal Reserve）",
+   "kind": "新闻稿",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "source": "Federal Reserve",
+   "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "brief": {
+    "at": "2026-12-29",
+    "tier": "news",
+    "body": "· 美联储与FDIC于12月29日发布2027年社区再投资法资产规模门槛。\n· 调整依据为截至2026年11月CPI-W同比上涨3.49%，属年度例行调整。\n· 小银行门槛为资产低于17.07亿美元，新标准自2027年1月1日起施行。"
+   }
+  },
   {
    "date": "2026-12-21",
    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
