@@ -201,13 +201,38 @@ OVERRIDES = {
         ('央广网 2026-12-28（特朗普称不会签署、允许法案继续推进）',
          'https://www.cnr.cn/newscenter/sq/20261228/t20261228_527918210.shtml'),
     ],
-    ('2027-02-28', 'IRS 特朗普账户出资试点最终规则生效'): [
-        ('联邦公报 2026-26575（TD 10062，2026-12-30 刊发）',
+    ('2027-03-01', 'IRS 特朗普账户出资试点最终规则生效'): [
+        ('联邦公报 2026-26575（TD 10062，2026-12-30 刊发，明定 2027-03-01 生效）',
          'https://www.federalregister.gov/d/2026-26575'),
     ],
-    ('2027-02-28', 'OCC 银行申诉程序最终规则生效'): [
-        ('联邦公报 2026-26516（OCC-2026-0001，2026-12-30 刊发）',
+    ('2027-03-01', 'OCC 银行申诉程序最终规则生效'): [
+        ('联邦公报 2026-26516（OCC-2026-0001，2026-12-30 刊发，明定 2027-03-01 生效）',
          'https://www.federalregister.gov/d/2026-26516'),
+    ],
+    # 2026-12-31 批次：12-30 白宫签署 103 项法案（含 S. 5985 EXIM 重新授权、S. 1353 FISA 第 702 条延期）。
+    ('2027-02-13', 'FISA 第 702 条延期生效条件期限'): [
+        ('S. 1353 登记文本 § 2(c)（45 日生效条件，congress.gov）',
+         'https://www.congress.gov/119/bills/s1353/BILLS-119s1353enr.htm'),
+        ('白宫 2026-12-30 签署声明（103 项法案，含 S. 1353）',
+         'https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/'),
+        ('S. 1353 立法进程（congress.gov）',
+         'https://www.congress.gov/bill/119th-congress/senate-bill/1353'),
+    ],
+    ('2027-06-17', 'FISA 第 702 条授权届满（延期后）'): [
+        ('S. 1353 登记文本 § 2（将 FISA 第 403(b) 条废止日改为 2027-06-17，congress.gov）',
+         'https://www.congress.gov/119/bills/s1353/BILLS-119s1353enr.htm'),
+        ('白宫 2026-12-30 签署声明（103 项法案，含 S. 1353）',
+         'https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/'),
+        ('美国参议院书记官 Record Vote 339（2026-12-20，73—25）',
+         'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.htm'),
+    ],
+    ('2031-12-31', 'EXIM 出口信贷授权与 CTEP 计划届满（延期后）'): [
+        ('S. 5985 登记文本 § 101、§ 201(a)（授权延至 2031，congress.gov）',
+         'https://www.congress.gov/119/bills/s5985/BILLS-119s5985enr.htm'),
+        ('白宫 2026-12-30 签署声明（103 项法案，含 S. 5985）',
+         'https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/'),
+        ('S. 5985 立法进程（congress.gov，2026-12-30 签署）',
+         'https://www.congress.gov/bill/119th-congress/senate-bill/5985'),
     ],
     ('2027-01-27', 'PHMSA 危险材料国际标准协调规则生效'): [
         ('联邦公报 2026-26340（91 FR 86744）', 'https://www.federalregister.gov/d/2026-26340'),
