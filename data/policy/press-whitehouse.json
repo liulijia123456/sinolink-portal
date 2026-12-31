@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-30T08:20:13+08:00",
+ "updated_at": "2026-12-31T08:27:04+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 8,
-   "added": 1,
+   "fetched": 7,
+   "added": 3,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 0,
+   "added": 3,
    "error": ""
   },
   {
@@ -37,9 +37,9 @@
    "name": "Interior",
    "type": "html",
    "url": "https://www.doi.gov/news",
-   "status": "empty",
-   "fetched": 0,
-   "added": 0,
+   "status": "ok",
+   "fetched": 2,
+   "added": 2,
    "error": ""
   },
   {
@@ -48,8 +48,8 @@
    "type": "html",
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
-   "fetched": 14,
-   "added": 0,
+   "fetched": 13,
+   "added": 1,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 3,
+   "added": 1,
    "error": ""
   },
   {
@@ -87,10 +87,10 @@
    "name": "Justice",
    "type": "html",
    "url": "https://www.justice.gov/news",
-   "status": "empty",
+   "status": "error",
    "fetched": 0,
    "added": 0,
-   "error": ""
+   "error": "RuntimeError: 渲染返回空页面"
   },
   {
    "agency": "农业部",
@@ -180,6 +180,141 @@
    }
   },
   {
+   "date": "2026-12-30",
+   "title": "Joint Declaration by the Shield of the Americas on Cuba",
+   "title_cn": "美国等14国领导人发表「美洲之盾」古巴联合宣言",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 美国等14国领导人联署「美洲之盾」古巴联合宣言，认同美方对古巴开发无人机与导弹能力的关切。\n· 宣言重申共同应对西半球和平与安全威胁，并表示与古巴人民追求自由的愿望站在一起。\n· 宣言呼吁古巴政权停止对本国人民及成员国公民升级暴力，智利因时间所限未签署。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "President Trump Signed 65 Congressional Bills Into Law",
+   "title_cn": "特朗普签署65项国会法案使其成为法律",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 特朗普签署65项国会法案，涉及联邦土地交换、退伍军人诊所命名、医疗项目延期与灾害救助等。\n· 其中包括《2026年沉洞测绘法》，要求美国地质调查局建立沉洞高风险区域测绘计划。\n· 《灾后保护法》将联邦灾害援助申诉期由60天延长至90天，《保护巨杉法》建立巨杉健康框架。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
+   "title_cn": "特朗普签署103项国会法案并否决3项法案",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 特朗普签署103项国会法案，并否决涉及加州佩钱加部落土地信托、阿肯色河谷输水管道等3项法案。\n· 签署法案包括《2025年保障半导体供应链法》，要求「选择美国」署协调各州吸引半导体产业外资。\n· 另有《超音速航空现代化法》要求联邦航空局制定民事超音速飞机噪音认证标准，及多项邮局命名。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Secretary Rubio’s Call with Colombian President De La Espriella",
+   "title_cn": "鲁比奥与哥伦比亚总统通话，讨论古巴自由与打击毒品恐怖主义",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-colombian-president-de-la-espriella-4/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Call with Colombian President De La Espriella Readout December 30, 2026 Secretary of State Marco Rubio spoke with Colombian President Abelardo de la Espriella yesterday to discuss the importance of defending the Cuban people’s freedom, continuing cooperation to combat narcoterrorists, and advancing opportunities for mutual economic and commercial interests",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥与哥伦比亚总统德拉埃斯普列利亚通电话，讨论维护古巴人民自由的重要性。\n· 双方表示将持续合作打击毒品恐怖分子，并推进两国共同的经济与商业利益机会。\n· 双方强调致力于美哥强有力外交关系，鲁比奥肯定哥方对西半球安全繁荣的持续贡献。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand",
+   "title_cn": "国务卿鲁比奥与加拿大外长阿南德通话",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-canadian-minister-of-foreign-affairs-anand-3/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand Readout December 30, 2026 Secretary of State Marco Rubio spoke today with Canadian Minister of Foreign Affairs Anita Anand about security, economic, and regional challenges in our hemisphere. Secretary Rubio reiterated the need for immediate, significant reforms in Cuba and reaffirmed the U.S. obligation",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 国务卿鲁比奥12月30日与加拿大外长阿妮塔·阿南德通电话，讨论西半球安全、经济与地区挑战。\n· 鲁比奥在通话中重申美方立场，即古巴需要立即进行重大改革。\n· 鲁比奥并重申美方保护美国民众免受直接国家安全威胁的义务。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Appointment of Jay Mens as Director of Policy Planning",
+   "title_cn": "国务院任命杰伊·门斯为政策规划主任",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/appointment-of-jay-mens-as-director-of-policy-planning/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Appointment of Jay Mens as Director of Policy Planning Media Note December 30, 2026 The Department of State is pleased to announce the appointment of Jay Mens as Director of Policy Planning. In this role, Mens will oversee the Office of Policy Planning, which serves as a source of policy analysis and advice for the Secretary of State. Mens brings extensive experience from t",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 国务院12月30日宣布任命杰伊·门斯为政策规划主任，主管政策规划办公室。\n· 该办公室是政策分析与建议的来源，负责为国务卿提供政策咨询。\n· 国务院称门斯在私营部门与学术界经验丰富，近期在政策规划室及国务卿顾问处任职。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Ocmulgee Mounds National Historical Park Becomes America’s Newest National Park",
+   "title_cn": "内政部：奥克马尔吉土丘成为佐治亚州首个国家公园",
+   "agency": "内政部",
+   "kind": "新闻稿",
+   "url": "https://www.doi.gov/pressreleases/ocmulgee-mounds-national-historical-park-becomes-americas-newest-national-park",
+   "source": "Interior",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 特朗普12月30日签署《奥克马尔吉土丘国家公园重新指定法》，该地成为佐治亚州首个国家公园。\n· 公园位于梅肯市奥克马尔吉河畔，保存古土丘与祭祀遗址，记录逾1.2万年持续人类历史。\n· 该地1936年设为国家纪念地、2019年改设国家历史公园，园内有8英里步道与展陈。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Interior Reinstates Critical Mineral Leases in Minnesota, Taking Bold Step to Support National Security, Economic Growth",
+   "title_cn": "内政部恢复明尼苏达州两处关键矿产租约",
+   "agency": "内政部",
+   "kind": "新闻稿",
+   "url": "https://www.doi.gov/pressreleases/interior-reinstates-critical-mineral-leases-minnesota-taking-bold-step-support",
+   "source": "Interior",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 内政部恢复苏必利尔国家森林两处关键矿产租约，涉MNES-001352与MNES-001353。\n· 租约由Twin Metals公司提交第三次续期，范围约4865英亩，位于莱克县与圣路易斯县。\n· 内政部称恢复租约不授权扰动地面的作业，采矿仍须提交作业计划并接受环境审查与部落磋商。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Kidnappers",
+   "title_cn": "国土安全部通报ICE逮捕五名谋杀与强奸儿童等重罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/30/worst-worst-ice-arrests-murderers-pedophiles-and-kidnappers",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 国土安全部通报，ICE逮捕五名犯有谋杀未遂、强奸儿童、绑架等重罪的非法移民。\n· 五人分别来自危地马拉、墨西哥（2人）、厄瓜多尔与萨尔瓦多，均已被判有罪。\n· 部长马林称ICE每天都在拘捕并移除公共安全威胁，通报指可在WOW.DHS.Gov查看。"
+   }
+  },
+  {
    "date": "2026-12-29",
    "title": "White House Christmas 2026: Volunteer Decorators and Performers",
    "title_cn": "白宫公布2026年圣诞志愿者装饰师与表演者",
@@ -192,6 +327,21 @@
     "at": "2026-12-29",
     "tier": "news",
     "body": "· 第一夫人梅拉尼娅与总统延续年度传统，邀请全国志愿者参与白宫圣诞布置与演出。\n· 本年度主题为「白宫圣诞2026：美国绽放」，白宫页面汇编各地媒体对入选者的报道。\n· 报道提及143名志愿者参与装饰，并有高中合唱团等在白宫开放日表演。"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Energy Secretary Acts to Prevent Blackouts in Guam",
+   "title_cn": "能源部发布紧急命令防止关岛出现大范围停电",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-29",
+    "tier": "news",
+    "body": "· 能源部长赖特12月29日发布紧急命令，允许关岛电力局运行指定发电机组以保障电网可靠。\n· 关岛电力局12月1日提出申请，称若无命令将面临至多75兆瓦缺口并需大范围轮流停电。\n· 缺口源于15兆瓦应急发电合同到期与69兆瓦机组检修，命令2027年1月1日至3月31日有效。"
    }
   },
   {
