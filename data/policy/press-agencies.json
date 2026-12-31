@@ -1,6 +1,6 @@
 {
  "board": "agencies",
- "updated_at": "2026-12-30T09:35:26+08:00",
+ "updated_at": "2026-12-31T09:36:13+08:00",
  "sources": [
   {
    "agency": "美联储（Federal Reserve）",
@@ -54,6 +54,21 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "title_cn": "美联储发布12月8—9日FOMC会议纪要",
+   "agency": "美联储（Federal Reserve）",
+   "kind": "新闻稿",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "source": "Federal Reserve",
+   "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 美联储12月30日发布12月8—9日FOMC会议纪要。\n· 美联储称，委员会例行会议纪要一般在政策决定后约三周发布。\n· 纪要所述经济与金融状况仅基于会议时委员会掌握的信息。"
+   }
+  },
   {
    "date": "2026-12-29",
    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
