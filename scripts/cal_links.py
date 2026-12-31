@@ -175,6 +175,28 @@ def explicit_domain(text):
 # 人工回填的精确链接：按 (日期, 标题) 命中后直接采用，规则不再覆盖。
 # 用于「已找到原文、且原文不是机构首页」的条目——回填时把 URL 与出处日期写进标签。
 OVERRIDES = {
+    # 2027-01-01 日更批次：12-30 白宫精炼铜 232 公告（15% 自 2027-01-01、30% 自 2028-01-01）
+    # 与 AGOA 延期公告（AGOA 免税待遇、区域服装、第三国面料延至 2028-12-31）。
+    ('2027-01-01', '232 条款精炼铜关税生效'): [
+        ('白宫 2026-12-30 公告（Further Strengthening Actions Taken to Adjust Imports of Copper into the United States）',
+         'https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/'),
+        ('白宫 2026-12-30 事实清单（Protecting the American Copper Refining Industry）',
+         'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/'),
+        ('新华社 2026-12-30（对精炼铜加征 15% 关税，2028 年升至 30%）',
+         'https://world.people.com.cn/n1/2026/1231/c1002-40861534.html'),
+    ],
+    ('2028-01-01', '232 条款精炼铜关税上调至 30%'): [
+        ('白宫 2026-12-30 公告（精炼铜关税 2028-01-01 起由 15% 提高至 30%）',
+         'https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/'),
+        ('白宫 2026-12-30 事实清单（Protecting the American Copper Refining Industry）',
+         'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/'),
+    ],
+    ('2028-12-31', '《非洲增长与机遇法案》（AGOA）免税待遇届满（延期后）'): [
+        ('白宫 2026-12-30 公告（AGOA 免税待遇、区域服装与第三国面料延至 2028-12-31）',
+         'https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/'),
+        ('公法 119-103 第 2008 条（AGOA 延期条款，congress.gov）',
+         'https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.htm'),
+    ],
     ('2026-12-28', '美军对古巴哈瓦那港实施精确打击'): [
         ('白宫 2026-12-28 事实清单（古巴无人机与导弹威胁）',
          'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/'),
