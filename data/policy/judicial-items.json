@@ -1,9 +1,81 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2026-12-30 09:50",
-  "count": 253,
+  "updated_at": "2026-12-31 09:49",
+  "count": 257,
   "items": [
+    {
+      "board": "judicial",
+      "date": "2026-12-30",
+      "title": "Jeremias Medrado Pasqual-Andres v. U.S. Attorney General",
+      "url": "https://www.courtlistener.com/opinion/11458315/jeremias-medrado-pasqual-andres-v-us-attorney-general/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第十一巡回上诉法院",
+      "summary": "the authority to im- pose disciplinary sanctions on a number of grounds. 8 C.F.R. § 1003",
+      "official_no": "",
+      "title_cn": "帕斯夸尔-安德烈斯诉美国司法部长（涉律师无效帮助与 Lozada 纪律申诉要件）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-31",
+        "body": "第十一巡回上诉法院（No. 22-12848，Abudu 主笔，Newsom、Grant 部分协同）就危地马拉籍移民的移送程序作出判决。移民法官与移民上诉委员会（BIA）先后驳回其庇护、中止遣返及《禁止酷刑公约》救济申请；此后当事人以原上诉律师无效帮助为由申请重开，并向移民审查执行办公室（EOIR）纪律机构申诉，未向州律师协会申诉。\n\nBIA 认定其未满足 Lozada 案第三项要件，即向适格纪律机关申诉或说明未申诉的理由，拒绝重开。法院认为当事人已就核心争点向 BIA 提出，行政救济已穷尽；EOIR 纪律申诉在威慑无据主张、规范移民律师执业上与州律师协会申诉目标一致，构成实质遵守，BIA 裁量滥用。\n\n法院准许复审申请，撤销 BIA 驳回重开的裁定并发回重审；对拒绝依职权重开未作判断。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-30",
+      "title": "Ortega v. Off of the Com of the Curcy",
+      "url": "https://www.courtlistener.com/opinion/11458421/ortega-v-off-of-the-com-of-the-curcy/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "第五巡回上诉法院",
+      "summary": "519 U.S. 337, 341 (1997). The Administrative Procedure Act (APA) establishes the scope of review",
+      "official_no": "",
+      "title_cn": "奥尔特加诉美国货币监理署（涉银行执法处罚的第七修正案陪审团审理权）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-31",
+        "body": "第五巡回上诉法院（No. 23-60617，Wiener、Douglas、Ramirez 合议庭，per curiam）就货币监理署（OCC）对得克萨斯州 First National Bank 两名前高管的行业禁业令与民事罚款作出新判决：准许再审申请并撤回 2025 年原意见（155 F.4th 394），以本判决替代。\n\nOCC 认定二人从事不安全不稳健银行业务、违反信义义务并提交重大失实报告。法院认为，§1818(e) 禁业令事项及 §1818(i) 项下不安全不稳健执业、失实报告事项属公共权利例外，第七修正案陪审团审理权主张不成立；但 §1818(i) 项下违反信义义务一项的陪审团审理权主张成立。时效、证据等其余主张未获支持。\n\n法院准许复审申请，撤销 OCC 决定并发回重审。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-30",
+      "title": "Times Navigation Inc. v. Bessent",
+      "url": "https://www.courtlistener.com/opinion/11458644/times-navigation-inc-v-bessent/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "plaintiff the shipping vessels, to violate U.S. sanctions against Iran, Compl. ¶¶ 1, 5, 9, ECF No. 1. The",
+      "official_no": "",
+      "title_cn": "Times Navigation 公司诉贝森特（涉 OFAC 伊朗制裁民事罚款权限与行政程序合宪性）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2026-12-31",
+        "body": "哥伦比亚特区联邦地区法院（Civil Action No. 26-2345，Howell 法官）就外国资产控制办公室（OFAC）对希腊航运公司 Times Navigation 的伊朗制裁民事罚款案作出即决判决。OFAC 于 2026 年 5 月发出处罚前通知，指其 2018 至 2019 年间 11 次将伊朗原产矿产金属运往亚洲，致美国出租人 YieldStreet 违反伊朗制裁；原告未向 OFAC 申辩即起诉质疑其权限与架构，初步禁令申请此前已被驳回。\n\n法院认定：依《国际紧急经济权力法》，OFAC 有权行政征收民事罚款；该程序不违反第三条、第七修正案及正当程序条款；其架构不违反任命条款。\n\n法院驳回原告即决判决动议，准予被告交叉动议。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "judicial",
+      "date": "2026-12-30",
+      "title": "District of Columbia v. National Capital Planning Commission",
+      "url": "https://www.courtlistener.com/opinion/11458617/district-of-columbia-v-national-capital-planning-commission/",
+      "source": "CourtListener",
+      "kind": "判决",
+      "agency": "哥伦比亚特区联邦地区法院",
+      "summary": "705. For the avoidance of any doubt, the Preliminary Injunction Orders the Court entered in D.C. Preservation",
+      "official_no": "",
+      "title_cn": "哥伦比亚特区诉国家首都规划委员会（涉特别会议审批前的信息获取权与起诉资格）",
+      "domain": "政府运作",
+      "brief": {
+        "at": "2026-12-31",
+        "body": "哥伦比亚特区联邦地区法院（Case No. 1:26-cv-4457-ACR，Reyes 法官）就特区及议会主席门德尔森申请临时限制令与 §705 中止执行作出裁定。原告主张国家首都规划委员会（NCPC）拟于 12 月 31 日特别会议加速表决东波托马克公园高尔夫球场及林肯纪念堂步道方案，合并初审与终审，并拟以「放弃批准」方式绕过程序，指委员的信息获取与参与权受损。\n\n法院认为，《国家首都规划法》仅规定委员会构成与表决方式，不像《联邦咨询委员会法》设有公平平衡与独立判断条款，未赋予委员资讯请求权，委员身份不足以构成信息性伤害的起诉资格。\n\n法院驳回上述动议，明示对项目获批后的争议不作判断，并指 D.C. Preservation League 诉内政部案的初步禁令继续有效。",
+        "tier": "note"
+      }
+    },
     {
       "board": "judicial",
       "date": "2026-12-29",
@@ -14,13 +86,13 @@
       "agency": "第十巡回上诉法院",
       "summary": "appeals from the denial of its motion for a preliminary injunction. It sought to enjoin Brinkerhoff Restaurants",
       "official_no": "",
-      "title_cn": "Brinkerhoff 餐饮诉 Castle Pines 高尔夫俱乐部（涉蜂鸟商标初步禁令之驳回）",
-      "domain": "产业/企业",
       "brief": {
         "at": "2026-12-30",
         "body": "第十巡回上诉法院于2026年12月29日公布判决，维持科罗拉多州联邦地区法院驳回初步禁令动议的裁定。Murphy法官主笔，Eid法官与借调的Teeter法官加入。\n\nCastle Pines高尔夫俱乐部主张Brinkerhoff餐饮拟开的鸡尾酒吧使用「Bar Hummingbird at the Brinkerhoff」名称及蜂鸟图案，侵犯其依《兰纳姆法》受保护的蜂鸟商标，请求初步禁令。地区法院认为两造标识不致造成消费者混淆，驳回申请。\n\n上诉法院审查混淆可能性因素，认为地区法院的事实认定无明显错误；商标强度本身不足以压过其余有利于被上诉人的因素，Castle Pines未证明胜诉的实质可能，故地区法院驳回初步禁令未滥用裁量权。该判决为初步禁令阶段的裁定，非商标有效或侵权的实体判断。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Brinkerhoff 餐饮诉 Castle Pines 高尔夫俱乐部（涉蜂鸟商标初步禁令之驳回）",
+      "domain": "产业/企业"
     },
     {
       "board": "judicial",
@@ -32,13 +104,13 @@
       "agency": "第九巡回上诉法院",
       "summary": "SUMMARY * Administrative Procedure Act The panel affirmed the district",
       "official_no": "",
-      "title_cn": "Stenson Tamaddon 诉美国国税局（涉员工保留税收抵免国税局指引的效力）",
-      "domain": "财政/税收",
       "brief": {
         "at": "2026-12-30",
         "body": "第九巡回上诉法院于2026年12月29日公布判决，维持亚利桑那州联邦地区法院支持国税局的简易判决。Graber、Hurwitz、Bade法官组成合议庭一致判决，Graber另行协同。\n\n原告Stenson Tamaddon系协助雇主申报员工保留税收抵免（ERC）的税务咨询与技术公司，其请求撤销国税局2021年第20号通知，主张该通知未经《行政程序法》通告评论程序、任意专断且超越法定权限。该通知就CARES法案下ERC的「部分停业」认定等作出指引。\n\n法院认定该通知属解释性规则，不创设权利义务且国税局保留个案适用裁量，故无需通告评论程序；通知中10%基准仅属安全港而非强制要件，国税局解释逻辑透明，未构成任意专断或越权。协同意见认为本院区分立法性与解释性规则的标准过窄，建议适当案件由全院复审。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Stenson Tamaddon 诉美国国税局（涉员工保留税收抵免国税局指引的效力）",
+      "domain": "财政/税收"
     },
     {
       "board": "judicial",
@@ -50,13 +122,13 @@
       "agency": "第七巡回上诉法院",
       "summary": "369, 394–96 (2024) (holding that the Administrative Procedure Act does not require courts to defer to",
       "official_no": "",
-      "title_cn": "Sadam Ali 诉 Blanche（涉移民羁押期间保释听证与第五修正案）",
-      "domain": "政府运作",
       "brief": {
         "at": "2026-12-30",
         "body": "第七巡回上诉法院于2026年12月29日驳回索马里籍公民阿里的羁押上诉，维持威斯康星西区地区法院驳回其人身保护令申请的裁定。Scudder法官主笔，Maldonado、Taibleson法官加入，Maldonado法官异议。\n\n阿里2024年10月无证入境被查获，后转入普通遣返程序；移民法官驳回其庇护申请并令其遣返，其向移民上诉委员会（BIA）上诉并申请发回，至口头辩论未获裁决。其被羁押逾两年，主张无保释听证违反第五修正案正当程序。\n\n法院认定其属《移民与国籍法》第1225(b)(1)(B)(ii)条规定的强制羁押对象，须羁押至庇护申请审理完毕；短暂在境者的正当程序权利以国会立法为限，给予救济将侵及三权分立。异议意见认为政府未作「可信恐惧」认定即援引该条不成立，且案卷无逮捕令，应发回重审。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Sadam Ali 诉 Blanche（涉移民羁押期间保释听证与第五修正案）",
+      "domain": "政府运作"
     },
     {
       "board": "judicial",
@@ -68,13 +140,13 @@
       "agency": "第十巡回上诉法院",
       "summary": "other constitutional claims under the Administrative Procedure Act (“APA”), 5 U.S.C. § 551 et seq.; (2)",
       "official_no": "",
-      "title_cn": "Mostafa 诉 Blanche（涉驳回全院复审并依职权修订原判决）",
-      "domain": "司法/执法",
       "brief": {
         "at": "2026-12-30",
         "body": "第十巡回上诉法院于2026年12月29日发布命令，驳回原告穆斯塔法的全院庭审复审申请——无合议庭成员或在职法官要求全院投票（《联邦上诉程序规则》第40(c)条）；法院同时依职权修订2026年11月2日的原判决，撤回原意见并以所附修订意见取代。Matheson法官在修订意见中主笔，McHugh、Federico法官加入。\n\n修订意见维持原判：拒绝将《行政程序法》审查延伸至宪法诉求；认定其在ADX服刑期间的第八修正案医疗漠视主张属Bivens新语境且存在特别因素，不承认诉因；拒绝准许修改诉状；笔录费用异议因未及时提出而放弃。\n\n穆斯塔法因恐怖主义相关罪名在科罗拉多州弗洛伦斯ADX服终身监禁，双臂截肢、左眼失明。本条与本站2026年11月2日同名条目系同一案件的后续命令与修订意见，非新的独立裁判。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Mostafa 诉 Blanche（涉驳回全院复审并依职权修订原判决）",
+      "domain": "司法/执法"
     },
     {
       "board": "judicial",
@@ -86,13 +158,13 @@
       "agency": "哥伦比亚特区巡回上诉法院",
       "summary": "an official regulation promulgated after notice-and-comment rule 7 employer",
       "official_no": "",
-      "title_cn": "Kuentz 诉 CACI 国际公司（涉服务合同法加班费与现金替代福利计入基本工资）",
-      "domain": "教育/劳动",
       "brief": {
         "at": "2026-12-30",
         "body": "哥伦比亚特区巡回上诉法院于2026年12月29日就CACI国际公司与司法部合同项下服务人员提起的工资诉讼作出判决，部分维持、部分撤销并发回。Randolph资深法官主笔，Srinivasan首席法官与Katsas法官加入。\n\n两名原告系CACI为司法部提供信息技术与诉讼支持服务期间的雇员，依《服务合同法》主张CACI未按劳工部长更新的最低工资率支付工资，且在计算加班费时未将现金替代福利计入基本工资。地区法院未经集体认证即驳回起诉。\n\n上诉法院认为《服务合同法》的行政执法条款为排他救济，雇员无独立诉权，地方工资法不能取代联邦法，故维持该部分驳回；但就加班费争点，认定第6707(e)条所指「依FLSA第7(e)条排除的附加福利」不含现金替代福利，此类支付须计入基本工资计算加班费，撤销并发回。",
         "tier": "note"
-      }
+      },
+      "title_cn": "Kuentz 诉 CACI 国际公司（涉服务合同法加班费与现金替代福利计入基本工资）",
+      "domain": "教育/劳动"
     },
     {
       "board": "judicial",
