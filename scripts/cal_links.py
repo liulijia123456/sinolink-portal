@@ -175,6 +175,19 @@ def explicit_domain(text):
 # 人工回填的精确链接：按 (日期, 标题) 命中后直接采用，规则不再覆盖。
 # 用于「已找到原文、且原文不是机构首页」的条目——回填时把 URL 与出处日期写进标签。
 OVERRIDES = {
+    # 2027-01-02 日更批次：
+    #   众议院能源与商业委员会 2026-12-29 新闻稿（一手）——2027-02-09 AI 企业领袖听证与证人名单。
+    ('2027-02-09', '众议院能源与商业委员会 AI 企业领袖听证'): [
+        ('众议院能源与商业委员会（民主党）2026-12-29 新闻稿（Pallone Announces February 9 Hearing with AI CEOs）',
+         'https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos'),
+    ],
+    #   乌克兰 TPS 自动延期（联邦公报 2026-26671，2027-01-04 刊发）：一手公告页与引证页。
+    ('2027-04-19', '乌克兰临时保护身份（TPS）自动延期届满'): [
+        ('联邦公报 2026-26671（Extension of Ukraine Designation for Temporary Protected Status，92 FR 88261）',
+         'https://www.federalregister.gov/d/2026-26671'),
+        ('联邦公报引证 92 FR 88261',
+         'https://www.federalregister.gov/citation/92-FR-88261'),
+    ],
     # 2027-01-01 日更批次：12-30 白宫精炼铜 232 公告（15% 自 2027-01-01、30% 自 2028-01-01）
     # 与 AGOA 延期公告（AGOA 免税待遇、区域服装、第三国面料延至 2028-12-31）。
     ('2027-01-01', '232 条款精炼铜关税生效'): [
