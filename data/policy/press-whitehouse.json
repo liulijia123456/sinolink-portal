@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2026-12-31T08:27:04+08:00",
+ "updated_at": "2027-01-01T08:16:23+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 7,
-   "added": 3,
+   "fetched": 9,
+   "added": 9,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 3,
+   "added": 1,
    "error": ""
   },
   {
@@ -39,7 +39,7 @@
    "url": "https://www.doi.gov/news",
    "status": "ok",
    "fetched": 2,
-   "added": 2,
+   "added": 0,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 1,
+   "added": 5,
    "error": ""
   },
   {
@@ -87,10 +87,10 @@
    "name": "Justice",
    "type": "html",
    "url": "https://www.justice.gov/news",
-   "status": "error",
+   "status": "empty",
    "fetched": 0,
    "added": 0,
-   "error": "RuntimeError: 渲染返回空页面"
+   "error": ""
   },
   {
    "agency": "农业部",
@@ -180,6 +180,201 @@
    }
   },
   {
+   "date": "2026-12-31",
+   "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+   "title_cn": "特朗普将加拿大乘用车及核心汽车零部件关税提至35%",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· 特朗普12月31日签署公告，将加拿大乘用车关税由25%提高至35%。\n· 加拿大核心汽车零部件进口关税同步定为35%，依232条款实施。\n· 符合美墨加协定的车辆仅对非美国成分价值征税，联邦公报公告后一周内生效。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
+   "title_cn": "特朗普令司法部依《共产党控制法》调查古巴政权关联对象",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· 白宫12月31日发布备忘录，要求司法部长认定相关人员与组织是否担责。\n· 《共产党控制法》载于50 U.S.C. 841及以后条款，限制共产党组织权利。\n· 司法部长须先与总统国家安全事务助理及相关部门负责人协商后认定。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States",
+   "title_cn": "特朗普发布公告设立汽车制造业投资关税激励计划",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· 公告授权商务部长设立计划，鼓励企业新建或扩建美国汽车与发动机产能。\n· 获批企业可按新增产能规模以10%税率进口汽车，或按USMCA对非美国成分征20%。\n· 申请须承诺2027年12月31日前开工，并提高美国核心零部件采购。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
+   "title_cn": "白宫事实清单：以关税优惠激励美国汽车制造投资",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· 事实清单称特朗普12月31日签署公告，加速美国汽车制造业大规模投资。\n· 公告指示商务部设立激励计划，获批企业按新增产能获得优惠税率进口。\n· 清单提及奥迪2026年10月宣布在佐治亚州投资逾40亿美元建厂，年产20万辆。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
+   "title_cn": "白宫事实清单：加拿大乘用车与核心零部件关税升至35%",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· 事实清单称加拿大乘用车关税由25%提高至35%，核心零部件同为35%。\n· 符合美墨加协定的车辆和零部件，仅对非美国成分价值征税。\n· 关税将在商务部联邦公报公告发布后一周内生效，具体日期见公告。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "President Trump Signed 7 Congressional Bills Into Law",
+   "title_cn": "特朗普签署七项国会法案，含NASA授权与联网汽车安全法",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· 特朗普12月30日签署七项法案，其中H.R. 7273为2027财年NASA授权法。\n· H.R. 8730《2026年联网汽车安全法》禁止进口受敌对国家控制的车辆软硬件。\n· 另含761坦克营国会金质奖章、牙科健康法、2026年水资源开发法等。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Joint Statement by the Representatives of the Government of the Democratic Republic of the Congo and of the Front for the Refoundation of the Nation on a Humanitarian Pause",
+   "title_cn": "美国等方发布刚果（金）政府与民族重建阵线人道停火联合声明",
+   "agency": "国务院",
+   "kind": "声明",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-by-the-representatives-of-the-government-of-the-democratic-republic-of-the-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman Joint Statement by the Representatives of the Government of the Democratic Republic of the Congo and of the Front for the Refoundation of the Nation on a Humanitarian Pause Media Note December 31, 2026 The following statement is released, further to the meeting of the Ceasefire Oversight and Verification Mechanism (COVM) held on 24 December 2026, by the representatives of t",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· 声明称刚果（金）政府与民族重建阵线同意人道停火，12月31日22时生效。\n· 停火为期一个月，经双方同意可续期，优先区域含米嫩布韦与鲁济济平原。\n· 声明于12月24日停火监督核查机制会议后发布，由美国、卡塔尔等多方参与。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "WORST OF THE WORST: ICE Arrests Pedophiles, Violent Assailants, and Drug Dealers",
+   "title_cn": "国土安全部通报ICE逮捕五名涉性侵与暴力犯罪非法移民",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/31/worst-worst-ice-arrests-pedophiles-violent-assailants-and-drug-dealers",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· DHS通报ICE逮捕五名非法移民，涉儿童性侵、持械加重伤害与毒品共谋。\n· 五人分别来自墨西哥与萨尔瓦多，定罪地含拉斯维加斯、巴尔的摩与艾奥瓦。\n· 部长马林称将继续依据「最恶劣者」行动逮捕并遣返此类人员。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Under President Trump and Secretary Mullin, DHS Records Many Historic Wins in 2026",
+   "title_cn": "国土安全部发布2026年边境、遣返与灾害应对成绩总结",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/31/under-president-trump-and-secretary-mullin-dhs-records-many-historic-wins-2026",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· DHS称2025年1月21日以来已遣返逾130万名非法移民，实施逾140万次逮捕。\n· 2026财年西南边境逮捕少于9.9万人，较拜登政府时期下降95%。\n· CBP称已建成约466英里新边境屏障，FEMA今年宣布165项灾害声明。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "ICE Lodges Detainer for Illegal Alien Charged with Bestiality in Texas",
+   "title_cn": "ICE就得州一名被控兽交的委内瑞拉籍移民发出拘留令",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/31/ice-lodges-detainer-illegal-alien-charged-bestiality-texas",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· 得州埃克托县一名委内瑞拉籍非法移民被控兽交，ICE于12月18日发拘留令。\n· 当地报道称行为发生在7月29日，嫌犯12月12日在贝克萨尔县被捕。\n· 国土安全部部长马林要求该县移交嫌犯，以便尽快将其遣返。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "HSI Smashes Criminal Arrest Records in FY2026, Delivers Strongest Child-Exploitation Enforcement Results in DHS History",
+   "title_cn": "移民与海关执法局调查司FY2026刑事逮捕逾5.9万人",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/31/hsi-smashes-criminal-arrest-records-fy2026-delivers-strongest-child-exploitation",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· HSI称2026财年实施逾5.9万次刑事逮捕，较2025财年增长逾28%。\n· 全年立案逾4.65万起、起诉逾1.59万件、定罪逾1.02万件。\n· 涉儿童剥削案件逾7200起，刑事逮捕逾5100人，解救或确认近2000名儿童。"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "DHS Applauds President Trump’s Signing of the SAFEGUARDS Act, Fueling a New Era of TSA Modernization",
+   "title_cn": "特朗普签署SAFEGUARDS法案，将乘客安检费转回机场安检",
+   "agency": "国土安全部",
+   "kind": "新闻稿",
+   "url": "https://www.dhs.gov/news/2026/12/31/dhs-applauds-president-trumps-signing-safeguards-act-fueling-new-era-tsa",
+   "source": "Homeland Security",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-31",
+    "tier": "news",
+    "body": "· 特朗普签署S. 2378号SAFEGUARDS法案，将乘客安检费转回机场安全。\n· 航空安全资本基金年度强制拨款由2.5亿美元增至4亿美元，延续至2036年。\n· 新设安检技术基金每年2.5亿美元，用于CT、成像与证件认证等设备。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+   "title_cn": "特朗普延长AGOA至2028年，终止卢旺达与南非受惠资格",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 特朗普12月30日发布公告，将AGOA免税待遇延长至2028年12月31日。\n· 区域服装与第三国面料条款同延至2028年，海地免税待遇亦延至2028年。\n· 卢旺达与南非自2027年1月1日起终止撒哈拉以南非洲受惠国资格。"
+   }
+  },
+  {
    "date": "2026-12-30",
    "title": "Joint Declaration by the Shield of the Americas on Cuba",
    "title_cn": "美国等14国领导人发表「美洲之盾」古巴联合宣言",
@@ -192,6 +387,36 @@
     "at": "2026-12-30",
     "tier": "news",
     "body": "· 美国等14国领导人联署「美洲之盾」古巴联合宣言，认同美方对古巴开发无人机与导弹能力的关切。\n· 宣言重申共同应对西半球和平与安全威胁，并表示与古巴人民追求自由的愿望站在一起。\n· 宣言呼吁古巴政权停止对本国人民及成员国公民升级暴力，智利因时间所限未签署。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+   "title_cn": "特朗普对精炼铜进口加征15%关税，2028年起升至30%",
+   "agency": "白宫",
+   "kind": "新闻稿",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 公告对精炼铜及铜合金进口征收15%从价关税，2027年1月1日东部时间零时01分生效。\n· 2028年1月1日起税率提高至30%，并与贸易伙伴谈判调整铜产品进口。\n· 依1962年贸易扩展法232条款作出，并设退税与自贸区特权外国地位规则。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+   "title_cn": "白宫事实清单：以精炼铜关税保护美国铜冶炼产业",
+   "agency": "白宫",
+   "kind": "事实清单",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+   "source": "White House",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 事实清单称精炼铜进口关税自2027年1月1日起为15%，2028年起为30%。\n· 商务部将在未来数周提出对铜衍生产品加征关税的补充清单。\n· 清单称美国铜冶炼厂数量已大幅减少，精炼铜进口过去一年上升。"
    }
   },
   {
@@ -267,6 +492,21 @@
     "at": "2026-12-30",
     "tier": "news",
     "body": "· 国务院12月30日宣布任命杰伊·门斯为政策规划主任，主管政策规划办公室。\n· 该办公室是政策分析与建议的来源，负责为国务卿提供政策咨询。\n· 国务院称门斯在私营部门与学术界经验丰富，近期在政策规划室及国务卿顾问处任职。"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Energy Secretary Issues Emergency Order to Strengthen Grid Reliability in U.S. Virgin Islands",
+   "title_cn": "能源部长就美属维尔京群岛电网发布紧急命令",
+   "agency": "能源部",
+   "kind": "新闻稿",
+   "url": "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands",
+   "source": "Energy",
+   "summary": "",
+   "brief": {
+    "at": "2026-12-30",
+    "tier": "news",
+    "body": "· 能源部长赖特12月30日发布紧急令，有效期至2027年3月29日，以防停电。\n· 命令要求维尔京群岛水电局调度兰道夫·哈利电厂四台机组等发电资源。\n· 该局10月15日以来轮流停电，12月8日报约15兆瓦缺口，12月22日提出申请。"
    }
   },
   {
