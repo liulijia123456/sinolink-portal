@@ -1,9 +1,179 @@
 {
   "schema": 1,
   "board": "agencies",
-  "updated_at": "2027-01-01 09:20",
-  "count": 306,
+  "updated_at": "2027-01-02 09:26",
+  "count": 316,
   "items": [
+    {
+      "board": "agencies",
+      "date": "2027-01-04",
+      "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26691/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "美联储（Federal Reserve）",
+      "official_no": "2026-26691",
+      "title_cn": "银行控制权变更通告：收购银行或银行控股公司股份（Sanford 遗产控制集团，南达科他州 First Premier 银行）",
+      "domain": "金融/保险",
+      "brief": {
+        "at": "2027-01-02",
+        "body": "美联储依据《银行控制权变更法》（12 U.S.C. 1817(j)）及 Y 条例 §225.41 发布银行控制权变更通告，本期共一宗申请。\n- 明尼阿波利斯辖区：T. Denny Sanford 遗产及 Miles Beacom、David L. Knudson、David Zimbeck 作为遗产表决委员会成员，申请加入遗产家族控制集团，保留南达科他州 United National Corporation 表决权，并间接收购 First Premier Bank 表决权，两公司均位于苏福尔斯。\n- 公众意见须于 2027-01-19 前送达指定储备银行或理事会秘书处，审查标准为《法案》第 7 款所列因素。\n- 属个案申请通告，未涉及规则修订。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2027-01-04",
+      "title": "Eliminating Accessibility Barriers",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26700/eliminating-accessibility-barriers",
+      "source": "联邦公报",
+      "kind": "拟议规则",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26700",
+      "title_cn": "消除无障碍壁垒：通信无障碍规则现代化拟议规则评论与回复期延长 14 天",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2027-01-02",
+        "body": "FCC 消费者与政府事务局（DA 26-1387，2026-12-28 通过）延长通信无障碍规则现代化拟议规则的评论与回复期。\n- 评论截止日由 2027-01-11 延至 2027-01-25，回复意见由 2027-02-09 延至 2027-02-23，均顺延 14 天。\n- 申请方为九家残障与盲人权益组织，理由为 NPRM（FCC 26-76，91 FR 81424）范围广泛、评论期跨多个联邦假日且同期另有相关程序；CTA、CTIA 与 NCTA 另具文支持。\n- 该局依 §1.46 认定存在正当理由，并称延期不影响委员会推进该程序。\n- 仅延长意见期限，未改动拟议规则实体内容。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2027-01-04",
+      "title": "Information Collections Being Submitted for Review and Approval to Office of Management and Budget",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26675/information-collections-being-submitted-for-review-and-approval-to-office-of-management-and-budget",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26675",
+      "title_cn": "信息采集事项提交管理与预算办公室（OMB）审查批准：视频字幕规则与全国聋盲设备分配项目（OMB 3060-0761、3060-1225）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2027-01-02",
+        "body": "FCC 依《1995 年文书减负法》向白宫管理与预算办公室报送两项信息采集以进行 30 日审查，意见截止 2027-02-03。\n- OMB 3060-0761：视频节目字幕规则（47 CFR 79.1），受访方 36,543 家、回复 459,091 份，年均工时 657,271 小时、年均成本约 3,514 万美元，属现行采集修订。\n- OMB 3060-1225：全国聋盲设备分配项目（iCanConnect），受访方 2,222 家、回复 6,067 份，年均工时 19,421 小时、年均成本 3,000 美元。\n- 另依《2002 年小企业文书减负法》征询对雇员少于 25 人小企业的减负方案。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2027-01-04",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26673/information-collection-being-reviewed-by-the-federal-communications-commission",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "联邦通信委员会 FCC",
+      "official_no": "2026-26673",
+      "title_cn": "信息采集审查通告：轻许可（light licensing）框架与频谱共享（OMB 3060-XXXX，新增采集）",
+      "domain": "电信/媒体",
+      "brief": {
+        "at": "2027-01-02",
+        "body": "FCC 就新增信息采集征求公众意见（OMB 3060-XXXX，控制号尚未分配），意见截止 2027-03-05。\n- 事由为 2026-12-18 发布的光许可（light licensing）框架报告与命令及进一步拟议规则通知（FCC 26-90，GN 26-318），规则新设 47 CFR 第 102 部分。\n- 采集分两类：第三方协调方的遴选、运营与监督信息；持全国性非站点（NWNS）牌照者在协调方门户登记站点与技术信息。\n- 预计受访方 1,060 家、回复 1,168 份，年均工时 1,575 小时、年均成本 673,750 美元。\n- 依《1995 年文书减负法》就必要性、负担估计与减负途径征集意见。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2027-01-04",
+      "title": "Certain Quick Disconnect Devices, Products Containing the Same, and Components Thereof; Notice of Institution of Investigation",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26702/certain-quick-disconnect-devices-products-containing-the-same-and-components-thereof-notice-of",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26702",
+      "title_cn": "快速断开装置、含其产品及组件：337 调查立案（337-TA-1536，Colder Products 诉 Nidec 等八家）",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2027-01-02",
+        "body": "USITC 于 2026-12-30 对快速断开装置及组件启动 337 调查（337-TA-1536）。\n- 申诉方 Colder Products Company 2026-11-30 提交申诉、12-17 补充，主张侵犯 '662、'437、'165 三件专利相关权利要求。\n- 涉案产品为流体连接用机械接头及由其组成的冷板、歧管、母排、冷却液分配单元、服务器、机架与机架总成；申诉方请求签发普遍或有限排除令及停止令。\n- 被申请方八家：Nidec 株式会社、Nidec America、Nidec 泰国两家子公司、Nidec Motor，Super Micro，加拿大 CES（Intelliflex）与 Intelliflex USA；OUII 为当事方。\n- 被申请方应在送达后 20 日内答辩。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2027-01-04",
+      "title": "Carbon Steel Butt-Weld Pipe Fittings From Brazil, China, Japan, Taiwan, and Thailand; Institution of Five-Year Reviews",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26695/carbon-steel-butt-weld-pipe-fittings-from-brazil-china-japan-taiwan-and-thailand-institution-of",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26695",
+      "title_cn": "碳钢对焊管件（巴西、中国、日本、中国台湾、泰国）反倾销第六次五年复审立案",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2027-01-02",
+        "body": "USITC 于 2027-01-04 立案启动碳钢对焊管件（巴西、中国、日本、中国台湾、泰国）反倾销第六次五年复审（731-TA-308-310、520-521）。\n- 现行反倾销令 1986-12-12（巴西、中国台湾）、1987-02-10（日本）、1992-07-06（中国、泰国）签发，历经五轮五年复审续延，最近一次 2022-02-11 生效（87 FR 7998）。\n- 依 19 U.S.C. 1675(c) 审查撤销命令是否可能导致实质损害继续或再发；委员会将视应诉充分性决定全面或加速复审。\n- 答复截止 2027-02-03，对答复充分性的评论截止 2027-03-17。\n- 属立案通告，不含实体结论。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2027-01-04",
+      "title": "Hydrofluorocarbon Blends From China; Institution of a Five-Year Review",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26694/hydrofluorocarbon-blends-from-china-institution-of-a-five-year-review",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26694",
+      "title_cn": "氢氟碳化合物混合物（中国）反倾销第二次五年复审立案",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2027-01-02",
+        "body": "USITC 于 2027-01-04 立案启动氢氟碳化合物混合物（中国）反倾销第二次五年复审（731-TA-1279）。\n- 现行反倾销令 2016-08-19 签发（81 FR 55436），首轮五年复审后于 2022-02-28 续延（87 FR 11044）。\n- 依 19 U.S.C. 1675(c) 审查撤销命令是否可能导致实质损害继续或再发；委员会将视应诉充分性决定全面或加速复审。\n- 本次国内同类产品界定为涉案 HFC 混合物，不含原审认定的 HFC 组分。\n- 答复截止 2027-02-03，对答复充分性的评论截止 2027-03-17；属立案通告，不含实体结论。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2027-01-04",
+      "title": "Certain Uncoated Paper From Australia, Brazil, China, Indonesia, and Portugal; Institution of Five-Year Reviews",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26693/certain-uncoated-paper-from-australia-brazil-china-indonesia-and-portugal-institution-of-five-year",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26693",
+      "title_cn": "未涂布纸（澳大利亚、巴西、中国、印度尼西亚、葡萄牙）双反第二次五年复审立案",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2027-01-02",
+        "body": "USITC 于 2027-01-04 立案启动未涂布纸（澳大利亚、巴西、中国、印度尼西亚、葡萄牙）双反第二次五年复审（701-TA-528-529、731-TA-1264-1268）。\n- 现行反补贴令针对中国、印度尼西亚，反倾销令覆盖上述五国，均 2016-03-03 签发（81 FR 11187、81 FR 11174），首轮复审后 2022-02-09 续延（87 FR 7426）。\n- 依 19 U.S.C. 1675(c) 审查撤销命令是否可能导致实质损害继续或再发；委员会将视应诉充分性决定全面或加速复审。\n- 答复截止 2027-02-03，对答复充分性的评论截止 2027-03-17；属立案通告，不含实体结论。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2027-01-04",
+      "title": "Stainless Steel Wire Rod From Japan, South Korea, and Taiwan; Institution of Five-Year Reviews",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26692/stainless-steel-wire-rod-from-japan-south-korea-and-taiwan-institution-of-five-year-reviews",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26692",
+      "title_cn": "不锈钢线材（日本、韩国、中国台湾）反倾销第五次五年复审立案",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2027-01-02",
+        "body": "USITC 于 2027-01-04 立案启动不锈钢线材（日本、韩国、中国台湾）反倾销第五次五年复审（731-TA-771-772、775）。\n- 现行反倾销令 1998-09-15 签发（63 FR 49327），经四轮复审续延；第三轮复审（2016-08-15 生效）撤销对意大利、西班牙的命令，第四轮（2022-02-24 生效，87 FR 10335）续延日、韩、台三地命令。\n- 依 19 U.S.C. 1675(c) 审查撤销命令是否可能导致实质损害继续或再发；委员会将视应诉充分性决定全面或加速复审。\n- 答复截止 2027-02-03，对答复充分性的评论截止 2027-03-17；属立案通告，不含实体结论。",
+        "tier": "note"
+      }
+    },
+    {
+      "board": "agencies",
+      "date": "2027-01-04",
+      "title": "Van-Type Trailers and Subassemblies From Canada and Mexico; Supplemental Schedule for the Final Phase of the Investigations",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26670/van-type-trailers-and-subassemblies-from-canada-and-mexico-supplemental-schedule-for-the-final-phase",
+      "source": "联邦公报",
+      "kind": "通告",
+      "agency": "国际贸易委员会 USITC",
+      "official_no": "2026-26670",
+      "title_cn": "厢式挂车及组件（加拿大、墨西哥）双反终局阶段补充日程",
+      "domain": "贸易/关税",
+      "brief": {
+        "at": "2027-01-02",
+        "body": "USITC 就厢式挂车及组件（加拿大、墨西哥）双反终局阶段发布补充日程（701-TA-782、731-TA-1767、1769）。\n- 起因：商务部 2026-12-23 公布对加拿大、墨西哥的肯定性终裁（91 FR 85326、91 FR 85304、91 FR 85316）；对中国部分委员会已于 2026-10-20 作出实质损害终裁（91 FR 66359），加拿大反补贴调查经撤诉已于 2026-06-05 终止。\n- 当事方对商务部终裁的补充评论截止 2027-01-07 17:15，仅限加、墨终裁事项，不得含新事实，不超过 5 页。\n- 终局阶段补充工作人员报告将于 2027-01-19 入非公开记录。\n- 属日程通告，未含委员会对加、墨的实体认定。",
+        "tier": "note"
+      }
+    },
     {
       "board": "agencies",
       "date": "2026-12-31",
@@ -13,13 +183,13 @@
       "kind": "通告",
       "agency": "美联储（Federal Reserve）",
       "official_no": "2026-26657",
-      "title_cn": "《社区再投资法》条例资产规模门槛：2027 年度小型银行与中小型银行认定标准（美联储、FDIC 联合通告）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2027-01-01",
         "body": "· 美联储与 FDIC 依《社区再投资法》（CRA）条例，按 CPI-W（城市工薪与文员物价指数）年度变动联合通告 2027 年资产规模门槛。\n· 适用期 2027-01-01 至 2027-12-31：「小型银行」为前两个日历年任一 12-31 资产低于 17.07 亿美元；「中小型银行」为前两个日历年 12-31 资产均不低于 4.26 亿美元且任一低于 17.07 亿美元（现行 16.49 亿／4.12 亿）。\n· 依据 2026 年 11 月止 12 个月 CPI-W 上涨 3.49%；因 2025 年秋政府停摆缺当年 10 月数据，按 11 个月数据计算。\n· 2023 年 CRA 终局规则（89 FR 6574）现被诉讼禁令中止，故适用现行旧条例；OCC 另行调整其辖内门槛。",
         "tier": "note"
-      }
+      },
+      "title_cn": "《社区再投资法》条例资产规模门槛：2027 年度小型银行与中小型银行认定标准（美联储、FDIC 联合通告）",
+      "domain": "金融/保险"
     },
     {
       "board": "agencies",
@@ -30,13 +200,13 @@
       "kind": "通告",
       "agency": "美联储（Federal Reserve）",
       "official_no": "2026-26644",
-      "title_cn": "银行控股公司组建、收购与合并申请（AllBank Holding 收购 Farmers and Merchants Bank；Woodforest 员工持股计划增持至 35%）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2027-01-01",
         "body": "· 美联储依《银行控股公司法》（12 U.S.C. 1841 及以下）与 Y 条例发布组建、收购与合并申请通告，共两宗。\n· 堪萨斯城辖区：俄克拉何马州 Locust Grove 的 AllBank Holding Company 申请收购同州 Maysville 的 Farmers and Merchants Bank。\n· 达拉斯辖区：得州 The Woodlands 的 Woodforest Financial Group 员工持股计划（含 401(k)）及关联信托申请收购该公司至多 35% 表决权股份，并间接收购 Woodforest National Bank。\n· 书面意见须于 2027-02-01 前送达；属个案申请通告，非规则修订，尚未批准。",
         "tier": "note"
-      }
+      },
+      "title_cn": "银行控股公司组建、收购与合并申请（AllBank Holding 收购 Farmers and Merchants Bank；Woodforest 员工持股计划增持至 35%）",
+      "domain": "金融/保险"
     },
     {
       "board": "agencies",
@@ -47,13 +217,13 @@
       "kind": "通告",
       "agency": "美联储（Federal Reserve）",
       "official_no": "2026-26643",
-      "title_cn": "银行控制权变更通告：银行或银行控股公司股份收购（Ryan 家族控制集团两成员加入，得州 R Bank）",
-      "domain": "金融/保险",
       "brief": {
         "at": "2027-01-01",
         "body": "· 美联储依《银行控制权变更法》（12 U.S.C. 1817(j)）及 Y 条例 §225.41 发布控制权变更通告，共一宗。\n· 达拉斯辖区：得州 Austin 的 Caroline Ryan Neugebauer 与得州 Hutto 的 Jackson Ray Ryan 申请加入 Ryan 家族控制集团（一致行动集团），以保留得州 Round Rock 的 R Corp Financial 及其子行 R Bank 的表决权股份。\n· 审查标准为该法第 7 段所列因素；申请材料可向达拉斯联邦储备银行及理事会查阅。\n· 书面意见须于 2027-01-15 前送达；属个案申请通告，非规则修订，亦非批准决定。",
         "tier": "note"
-      }
+      },
+      "title_cn": "银行控制权变更通告：银行或银行控股公司股份收购（Ryan 家族控制集团两成员加入，得州 R Bank）",
+      "domain": "金融/保险"
     },
     {
       "board": "agencies",
@@ -64,13 +234,13 @@
       "kind": "通告",
       "agency": "国际贸易委员会 USITC",
       "official_no": "2026-26608",
-      "title_cn": "特定半导体器件、含其产品及部件 II：337 调查立案（337-TA-1535，Tower Semiconductor 诉 GlobalFoundries）",
-      "domain": "贸易/关税",
       "brief": {
         "at": "2027-01-01",
         "body": "· 美国国际贸易委员会 2026-12-28 依 1930 年关税法第 337 条立案（337-TA-1535）；申诉方 Tower Semiconductor（以色列）及三家美国关联实体（11-24 提交、12-15 补充）。\n· 涉 '681、'713、'486、'907、'716 五项专利；调查范围为 GlobalFoundries 的 RF/SOI/GaN、电源管理、BCD、CMOS、FinFET、FD-SOI、SiGe、BiCMOS 等工艺制造的半导体器件，含晶圆与芯片。\n· 被申请方为 GlobalFoundries 开曼、荷兰、纽约三家实体；请求签发有限排除令与停止及终止令。\n· 不公平进口调查办公室（OUII）不参加；答辩须于送达后 20 日内提交；立案不等于侵权认定。",
         "tier": "note"
-      }
+      },
+      "title_cn": "特定半导体器件、含其产品及部件 II：337 调查立案（337-TA-1535，Tower Semiconductor 诉 GlobalFoundries）",
+      "domain": "贸易/关税"
     },
     {
       "board": "agencies",
