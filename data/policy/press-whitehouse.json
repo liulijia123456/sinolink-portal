@@ -1,6 +1,6 @@
 {
  "board": "whitehouse",
- "updated_at": "2027-01-01T08:16:23+08:00",
+ "updated_at": "2027-01-02T08:16:05+08:00",
  "sources": [
   {
    "agency": "白宫",
@@ -8,8 +8,8 @@
    "type": "html",
    "url": "https://www.whitehouse.gov/news/",
    "status": "ok",
-   "fetched": 9,
-   "added": 9,
+   "fetched": 8,
+   "added": 0,
    "error": ""
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.state.gov/rss-feed/press-releases/feed/",
    "status": "ok",
    "fetched": 10,
-   "added": 1,
+   "added": 2,
    "error": ""
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.energy.gov/newsroom",
    "status": "ok",
    "fetched": 13,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://www.dhs.gov/news-releases/press-releases",
    "status": "ok",
    "fetched": 10,
-   "added": 5,
+   "added": 0,
    "error": ""
   },
   {
@@ -177,6 +177,36 @@
     "at": "2027-02-03",
     "tier": "news",
     "body": "· 12月11日，能源部长赖特访问印第安纳州印第安纳波利斯，推介电费缴纳者保护承诺。\n· 印第安纳密歇根电力公司提交全美规模最大的降费方案之一，预计2027年为用户节省5900万美元。\n· 该州用户最早2027年2月起获临时电费抵扣，方案另含三年居民费率冻结。"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "State Department Delivers Historic Victories for the American People in 2026",
+   "title_cn": "国务院发布2026年外交成果年度盘点",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2027/01/state-department-delivers-historic-victories-for-the-american-people-in-2026/",
+   "source": "State Department",
+   "summary": "Office of the Spokesman State Department Delivers Historic Victories for the American People in 2026 Media Note January 1, 2027 During 2026, under the leadership of President Donald Trump and Secretary of State Marco Rubio, the State Department delivered historic victories for the American people – making the United States safer, stronger, and more prosperous. Securing American Leadership in the W",
+   "brief": {
+    "at": "2027-01-01",
+    "tier": "news",
+    "body": "· 国务院1月1日发布媒体声明，盘点2026年外交与安全成果。\n· 全年撤销逾40万份签证，并处理逾480万份护照在线续签申请。\n· 称精简659份合同、终止533份合同，为纳税人节省2.709亿美元。"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Haiti National Day",
+   "title_cn": "美国祝贺海地独立223周年，承诺支持安全稳定",
+   "agency": "国务院",
+   "kind": "新闻稿",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2027/01/haiti-national-day-2/",
+   "source": "State Department",
+   "summary": "Marco Rubio, Secretary of State Haiti National Day Press Statement January 1, 2027 On behalf of the United States of America, I congratulate the people of Haiti on 223 years of independence. As the second nation in the Americas to gain its independence, Haiti holds a proud place in our hemisphere’s history. The past year brought meaningful progress toward strengthening Haiti’s security and stabili",
+   "brief": {
+    "at": "2027-01-01",
+    "tier": "news",
+    "body": "· 鲁比奥1月1日发表声明，祝贺海地独立223周年，称其为美洲第二个独立国家。\n· 声明肯定海地安全部队在帮派镇压部队（GSF）等支持下恢复国家权威的努力。\n· 美方表示牵头推动安理会延长帮派镇压部队授权，将继续与海地及伙伴合作。"
    }
   },
   {
@@ -9487,7 +9517,12 @@
    "kind": "新闻稿",
    "url": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1744-and-h-r-8205-signed-into-law/",
    "source": "White House",
-   "summary": ""
+   "summary": "",
+   "brief": {
+    "at": "2026-11-03",
+    "tier": "news",
+    "body": "· 白宫11月3日宣布，特朗普当日签署H.R.1744与H.R.8205两部法案。\n· H.R.1744重授权国际宗教自由委员会至2028财年，并批准年度拨款。\n· H.R.8205将ALS关键疗法加速准入法重授权至2031财年。"
+   }
   },
   {
    "date": "2026-11-03",
@@ -9517,7 +9552,12 @@
    "kind": "声明",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/joint-statement-on-united-states-iceland-strategic-dialogue/",
    "source": "State Department",
-   "summary": "Office of the Spokesman Joint Statement on United States – Iceland Strategic Dialogue Media Note November 3, 2026 The text of the following statement was released by the Governments of the United States of America and Iceland on the occasion of the United States-Iceland Strategic Dialogue. Begin text: The United States and Iceland held the annual bilateral Strategic Dialogue in Reykjavik from Nove"
+   "summary": "Office of the Spokesman Joint Statement on United States – Iceland Strategic Dialogue Media Note November 3, 2026 The text of the following statement was released by the Governments of the United States of America and Iceland on the occasion of the United States-Iceland Strategic Dialogue. Begin text: The United States and Iceland held the annual bilateral Strategic Dialogue in Reykjavik from Nove",
+   "brief": {
+    "at": "2026-11-03",
+    "tier": "news",
+    "body": "· 美冰11月2日至3日在雷克雅未克举行年度双边战略对话并发表联合声明。\n· 双方称防务安全合作已历75年，将深化北极合作、强化北约威慑与防御。\n· 对话还聚焦地区态势感知、关键基础设施保护、供应链安全与国民警卫队合作。"
+   }
   },
   {
    "date": "2026-11-03",
@@ -9527,7 +9567,12 @@
    "kind": "声明",
    "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/joint-statement-on-the-53rd-u-s-portugal-standing-bilateral-commission/",
    "source": "State Department",
-   "summary": "Office of the Spokesman Joint Statement on the 53rd U.S.-Portugal Standing Bilateral Commission Media Note November 3, 2026 The text of the following statement was released by the Governments of the United States of America and the Republic of Portugal on the occasion of the 53rd meeting of the U.S.-Portugal Standing Bilateral Commission. Begin Text: The Governments of the United States of America"
+   "summary": "Office of the Spokesman Joint Statement on the 53rd U.S.-Portugal Standing Bilateral Commission Media Note November 3, 2026 The text of the following statement was released by the Governments of the United States of America and the Republic of Portugal on the occasion of the 53rd meeting of the U.S.-Portugal Standing Bilateral Commission. Begin Text: The Governments of the United States of America",
+   "brief": {
+    "at": "2026-11-03",
+    "tier": "news",
+    "body": "· 美葡11月3日发表第53届常设双边委员会会议联合声明，聚焦防务与经济安全。\n· 双方确认首届美葡CEO论坛全体会议将于2026年11月10日在里斯本举行。\n· 美方祝贺葡萄牙当选2027至2028年度联合国安理会非常任理事国。"
+   }
   },
   {
    "date": "2026-11-03",
