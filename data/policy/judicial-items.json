@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "board": "judicial",
-  "updated_at": "2027-01-01 09:56",
+  "updated_at": "2027-01-02 10:05",
   "count": 259,
   "items": [
     {
@@ -14,13 +14,13 @@
       "agency": "第九巡回上诉法院",
       "summary": "of the best available information was arbitrary and capricious.” Id. at *19. The court remanded without",
       "official_no": "",
-      "title_cn": "大峡谷狼群恢复项目诉伯古姆（涉墨西哥狼实验种群「非必需」认定）",
-      "domain": "能源/环境",
       "brief": {
         "at": "2027-01-01",
         "body": "第九巡回上诉法院维持亚利桑那联邦地区法院简易判决，驳回保护团体对鱼类及野生动植物管理局（FWS）2022 年依《濒危物种法》第 10(j) 条修订规则的上诉。该规则将重新引入的墨西哥狼实验种群认定为「非必需」，并划定墨西哥狼实验种群区（MWEPA）。\n\n合议庭认定 FWS 适用 50 C.F.R. § 17.80(b) 标准无误（「必需」指种群丧失可能明显降低物种野外存活可能性），驳回 MWEPA 必然属「必需」的主张，并认定 FWS 实际进行了比较分析，仅未采原告偏好的具体形式。\n\n法院指出「最佳可得信息」只要求考虑最佳可得、非最佳可能信息，FWS 依据圈养繁育计划与墨西哥野外种群作出认定具合理联系。「非必需」不等于不受保护，仅使 FWS 得放宽部分 ESA 要求。",
         "tier": "note"
-      }
+      },
+      "title_cn": "大峡谷狼群恢复项目诉伯古姆（涉墨西哥狼实验种群「非必需」认定）",
+      "domain": "能源/环境"
     },
     {
       "board": "judicial",
@@ -32,13 +32,13 @@
       "agency": "第九巡回上诉法院",
       "summary": "SUMMARY * Fourteenth Amendment / Preliminary Injunction The panel affirmed in part and reversed",
       "official_no": "",
-      "title_cn": "亨廷顿海滩市诉邦塔（涉加州 AB 1955 禁止强制向家长披露学生性别认同）",
-      "domain": "教育/劳动",
       "brief": {
         "at": "2027-01-01",
         "body": "第九巡回上诉法院部分维持、部分撤销并发回联邦地区法院的驳回起诉判决。原告为亨廷顿海滩市与八名匿名家长，挑战加州议会第 1955 号法案新增条款：禁止学区强制向家长披露学生性别认同或表达信息（须获学生同意）。\n\n合议庭维持驳回市政府诉请，依 City of South Lake Tahoe 案认定其缺乏起诉资格，亦不得代居民主张关联人资格；但依 Mirabelli 诉邦塔案（607 U.S. 492），子女仍就读公立学校的家长已充分主张资格，Parent 8A 则发回考虑是否准许修改。\n\n实体上，法院认定家长参与子女医疗（含心理）决定的基本权利经 Mirabelli 案重申，AB 1955 非严格限定；遂发回指令对 2A–7A、10A 家长发出初步禁令。Koh 法官异议，认为未满足可救济性。",
         "tier": "note"
-      }
+      },
+      "title_cn": "亨廷顿海滩市诉邦塔（涉加州 AB 1955 禁止强制向家长披露学生性别认同）",
+      "domain": "教育/劳动"
     },
     {
       "board": "judicial",
